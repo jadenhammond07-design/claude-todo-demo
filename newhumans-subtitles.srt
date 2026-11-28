@@ -1,447 +1,495 @@
 1
-00:00:00,400 --> 00:00:02,110
+00:00:00,400 --> 00:00:01,970
 What if you woke up tomorrow and
 
 2
-00:00:02,110 --> 00:00:04,340
+00:00:01,970 --> 00:00:04,220
 discovered that humans weren't the only humans
 
 3
-00:00:04,340 --> 00:00:07,870
+00:00:04,220 --> 00:00:07,610
 anymore Imagine waking up tomorrow and discovering
 
 4
-00:00:07,870 --> 00:00:10,330
+00:00:07,610 --> 00:00:10,080
 that humans aren't the only human species
 
 5
-00:00:10,330 --> 00:00:13,750
+00:00:10,080 --> 00:00:13,360
 anymore Overnight millions of unfamiliar people have
 
 6
-00:00:13,750 --> 00:00:17,000
+00:00:13,360 --> 00:00:16,430
 appeared across the planet On subway platforms
 
 7
-00:00:17,200 --> 00:00:19,890
-In city streets In small towns that
+00:00:16,860 --> 00:00:18,040
+In city streets
 
 8
-00:00:19,890 --> 00:00:22,020
-have never seen a stranger Your new
+00:00:18,470 --> 00:00:20,210
+In small towns that have never seen
 
 9
-00:00:22,020 --> 00:00:24,950
-neighbor The stranger on the train The
+00:00:20,210 --> 00:00:22,170
+a stranger Your new neighbor
 
 10
-00:00:24,950 --> 00:00:26,840
-kid sitting next to you at school
+00:00:22,670 --> 00:00:24,270
+The stranger on the train
 
 11
-00:00:27,100 --> 00:00:29,270
-Nobody saw them arrive There are no
+00:00:24,690 --> 00:00:25,870
+The kid sitting next to you at
 
 12
-00:00:29,270 --> 00:00:32,510
-records no birth certificates no passports They
+00:00:25,870 --> 00:00:28,110
+school Nobody saw them arrive
 
 13
-00:00:32,510 --> 00:00:34,700
-look like us speak our languages and
+00:00:28,580 --> 00:00:30,710
+There are no records no birth certificates
 
 14
-00:00:34,700 --> 00:00:37,580
-understand our world But there's one problem
+00:00:30,710 --> 00:00:33,130
+no passports They look like us speak
 
 15
-00:00:37,830 --> 00:00:39,530
-They're not exactly human
+00:00:33,130 --> 00:00:35,620
+our languages and understand our world But
 
 16
-00:00:43,341 --> 00:00:46,231
-At first scientists believe they're simply people
+00:00:35,620 --> 00:00:36,910
+there's one problem
 
 17
-00:00:46,301 --> 00:00:49,631
-with unusual genetic differences Hospitals run blood
+00:00:37,350 --> 00:00:38,960
+They're not exactly human
 
 18
-00:00:49,631 --> 00:00:52,561
-tests brain scans and DNA checks But
+00:00:43,584 --> 00:00:46,444
+At first scientists believe they're simply people
 
 19
-00:00:52,561 --> 00:00:55,621
-the tests reveal something impossible Their brains
+00:00:46,444 --> 00:00:49,684
+with unusual genetic differences Hospitals run blood
 
 20
-00:00:55,621 --> 00:00:58,411
-process information much faster A book that
+00:00:49,684 --> 00:00:52,384
+tests brain scans and DNA checks But
 
 21
-00:00:58,411 --> 00:01:00,141
-takes us a week to read takes
+00:00:52,384 --> 00:00:55,214
+the tests reveal something impossible Their brains
 
 22
-00:01:00,141 --> 00:01:02,351
-them an hour They can remember almost
+00:00:55,214 --> 00:00:57,854
+process information much faster A book that
 
 23
-00:01:02,351 --> 00:01:05,681
-everything they've experienced every face every word
+00:00:57,854 --> 00:00:59,484
+takes us a week to read takes
 
 24
-00:01:05,681 --> 00:01:08,541
-every number Some can recognize patterns that
+00:00:59,484 --> 00:01:01,634
+them an hour They can remember almost
 
 25
-00:01:08,541 --> 00:01:11,391
-ordinary humans completely miss in weather in
+00:01:01,634 --> 00:01:04,864
+everything they've experienced every face every word
 
 26
-00:01:11,391 --> 00:01:14,161
-markets even in crowds And their bodies
+00:01:04,864 --> 00:01:07,624
+every number Some can recognize patterns that
 
 27
-00:01:14,161 --> 00:01:15,931
-seem to adapt to their surroundings in
+00:01:07,624 --> 00:01:10,364
+ordinary humans completely miss in weather in
 
 28
-00:01:15,931 --> 00:01:19,121
-ways scientists have never seen before In
+00:01:10,364 --> 00:01:12,994
+markets even in crowds And their bodies
 
 29
-00:01:19,121 --> 00:01:21,411
-the cold their bodies warm up In
+00:01:12,994 --> 00:01:14,714
+seem to adapt to their surroundings in
 
 30
-00:01:21,411 --> 00:01:24,241
-thin mountain air they breathe easily One
+00:01:14,714 --> 00:01:17,674
+ways scientists have never seen before In
 
 31
-00:01:24,241 --> 00:01:26,231
-researcher writes a single line in her
+00:01:17,674 --> 00:01:19,644
+the cold their bodies warm up In
 
 32
-00:01:26,231 --> 00:01:29,151
-notes This is not a mutation This
+00:01:19,644 --> 00:01:22,064
+thin mountain air they breathe easily One
 
 33
-00:01:29,151 --> 00:01:30,591
-is a different design
+00:01:22,064 --> 00:01:23,884
+researcher writes a single line in her
 
 34
-00:01:34,391 --> 00:01:38,551
-Governments begin investigating Borders close Armies are
+00:01:23,884 --> 00:01:26,154
+notes This is not a mutation
 
 35
-00:01:38,551 --> 00:01:41,611
-placed on alert Emergency meetings run through
+00:01:26,584 --> 00:01:28,064
+This is a different design
 
 36
-00:01:41,611 --> 00:01:44,081
-the night Scientists try to understand where
+00:01:32,691 --> 00:01:34,711
+Governments begin investigating
 
 37
-00:01:44,081 --> 00:01:46,531
-this new species came from Every news
+00:01:35,161 --> 00:01:36,251
+Borders close
 
 38
-00:01:46,531 --> 00:01:48,391
-channel on Earth is asking the same
+00:01:36,681 --> 00:01:38,241
+Armies are placed on alert
 
 39
-00:01:48,391 --> 00:01:51,771
-question who are they Schools workplaces and
+00:01:38,661 --> 00:01:41,511
+Emergency meetings run through the night Scientists
 
 40
-00:01:51,771 --> 00:01:55,001
-communities suddenly face questions nobody has ever
+00:01:41,511 --> 00:01:43,381
+try to understand where this new species
 
 41
-00:01:55,001 --> 00:01:57,231
-had to answer Should these new humans
+00:01:43,381 --> 00:01:45,751
+came from Every news channel on Earth
 
 42
-00:01:57,231 --> 00:01:59,401
-have the same rights Can they attend
+00:01:45,751 --> 00:01:47,861
+is asking the same question who are
 
 43
-00:01:59,401 --> 00:02:02,551
-ordinary schools Can they vote Can they
+00:01:47,861 --> 00:01:51,391
+they Schools workplaces and communities suddenly face
 
 44
-00:02:02,551 --> 00:02:05,451
-work Online the world splits in two
+00:01:51,391 --> 00:01:54,051
+questions nobody has ever had to answer
 
 45
-00:02:05,661 --> 00:02:08,781
-Some people welcome them Others are afraid
+00:01:54,201 --> 00:01:55,691
+Should these new humans have the same
 
 46
-00:02:09,011 --> 00:02:10,791
-And what happens when two different human
+00:01:55,691 --> 00:01:58,551
+rights Can they attend ordinary schools
 
 47
-00:02:10,791 --> 00:02:12,991
-species have to share one planet
+00:01:58,971 --> 00:01:59,991
+Can they vote
 
 48
-00:02:16,861 --> 00:02:18,621
-At first the two species try to
+00:02:00,411 --> 00:02:01,331
+Can they work
 
 49
-00:02:18,621 --> 00:02:21,631
-live together They move into neighborhoods They
+00:02:01,861 --> 00:02:04,001
+Online the world splits in two Some
 
 50
-00:02:21,631 --> 00:02:24,471
-make friends Some even start families with
+00:02:04,001 --> 00:02:05,301
+people welcome them
 
 51
-00:02:24,471 --> 00:02:28,271
-ordinary humans But differences begin creating tension
+00:02:05,751 --> 00:02:06,901
+Others are afraid
 
 52
-00:02:28,491 --> 00:02:31,401
-The new humans learn faster solve complicated
+00:02:07,341 --> 00:02:09,181
+And what happens when two different human
 
 53
-00:02:31,401 --> 00:02:34,271
-problems and develop technology at an incredible
+00:02:09,181 --> 00:02:11,201
+species have to share one planet
 
 54
-00:02:34,271 --> 00:02:36,311
-pace In one month a team of
+00:02:15,698 --> 00:02:17,298
+At first the two species try to
 
 55
-00:02:36,311 --> 00:02:38,201
-them designs a battery that lasts for
+00:02:17,298 --> 00:02:19,918
+live together They move into neighborhoods
 
 56
-00:02:38,201 --> 00:02:40,641
-years In another they solve a math
+00:02:20,338 --> 00:02:21,458
+They make friends
 
 57
-00:02:40,641 --> 00:02:43,011
-problem that stumped humans for a century
+00:02:21,878 --> 00:02:24,698
+Some even start families with ordinary humans
 
 58
-00:02:43,211 --> 00:02:46,111
-Companies start competing to hire them Salaries
+00:02:24,818 --> 00:02:27,088
+But differences begin creating tension
 
 59
-00:02:46,111 --> 00:02:49,061
-soar Schools struggle to keep up because
+00:02:27,508 --> 00:02:30,368
+The new humans learn faster solve complicated
 
 60
-00:02:49,061 --> 00:02:50,801
-a new human finishes a whole year
+00:02:30,368 --> 00:02:33,038
+problems and develop technology at an incredible
 
 61
-00:02:50,801 --> 00:02:53,171
-of lessons in a week Some ordinary
+00:02:33,038 --> 00:02:34,858
+pace In one month a team of
 
 62
-00:02:53,171 --> 00:02:55,881
-humans begin wondering if their own species
+00:02:34,858 --> 00:02:36,668
+them designs a battery that lasts for
 
 63
-00:02:55,881 --> 00:02:59,071
-is becoming outdated Protests fill the streets
+00:02:36,668 --> 00:02:38,968
+years In another they solve a math
 
 64
-00:02:59,281 --> 00:03:01,001
-And for the first time in history
+00:02:38,968 --> 00:02:41,318
+problem that stumped humans for a century
 
 65
-00:03:01,111 --> 00:03:02,961
-humans aren't the smartest people in the
+00:02:41,458 --> 00:02:44,178
+Companies start competing to hire them Salaries
 
 66
-00:03:02,961 --> 00:03:03,571
-room
+00:02:44,178 --> 00:02:44,818
+soar
 
 67
-00:03:07,355 --> 00:03:09,895
-Then scientists make a discovery that changes
+00:02:45,268 --> 00:02:47,118
+Schools struggle to keep up because a
 
 68
-00:03:09,895 --> 00:03:13,235
-everything Deep in a cave archaeologists compare
+00:02:47,118 --> 00:02:48,998
+new human finishes a whole year of
 
 69
-00:03:13,235 --> 00:03:15,085
-the new humans' DNA to an ancient
+00:02:48,998 --> 00:02:51,608
+lessons in a week Some ordinary humans
 
 70
-00:03:15,085 --> 00:03:17,575
-skull buried for tens of thousands of
+00:02:51,608 --> 00:02:53,848
+begin wondering if their own species is
 
 71
-00:03:17,575 --> 00:03:20,535
-years It's a match The new species
+00:02:53,848 --> 00:02:56,678
+becoming outdated Protests fill the streets
 
 72
-00:03:20,535 --> 00:03:23,845
-isn't actually new Their DNA contains evidence
+00:02:57,108 --> 00:02:58,768
+And for the first time in history
 
 73
-00:03:23,845 --> 00:03:26,445
-of an ancient human branch that disappeared
+00:02:58,768 --> 00:03:00,608
+humans aren't the smartest people in the
 
 74
-00:03:26,445 --> 00:03:29,135
-thousands of years ago A branch scientists
+00:03:00,608 --> 00:03:01,178
+room
 
 75
-00:03:29,135 --> 00:03:31,625
-thought was gone forever Somehow they have
+00:03:05,531 --> 00:03:07,991
+Then scientists make a discovery that changes
 
 76
-00:03:31,625 --> 00:03:34,535
-returned But nobody can explain how millions
+00:03:07,991 --> 00:03:11,131
+everything Deep in a cave archaeologists compare
 
 77
-00:03:34,535 --> 00:03:37,455
-of them appeared overnight Not from caves
+00:03:11,131 --> 00:03:12,991
+the new humans' DNA to an ancient
 
 78
-00:03:37,645 --> 00:03:40,295
-Not from space Not from anywhere anyone
+00:03:12,991 --> 00:03:15,421
+skull buried for tens of thousands of
 
 79
-00:03:40,295 --> 00:03:41,265
-can find
+00:03:15,421 --> 00:03:17,171
+years It's a match
 
 80
-00:03:45,052 --> 00:03:46,702
-Then one of the new humans finally
+00:03:17,591 --> 00:03:19,871
+The new species isn't actually new Their
 
 81
-00:03:46,702 --> 00:03:49,532
-explains something terrifying Live in front of
+00:03:19,871 --> 00:03:22,521
+DNA contains evidence of an ancient human
 
 82
-00:03:49,532 --> 00:03:51,862
-the whole world she speaks calmly They
+00:03:22,521 --> 00:03:25,361
+branch that disappeared thousands of years ago
 
 83
-00:03:51,862 --> 00:03:54,332
-didn't just appear randomly They remember a
+00:03:25,501 --> 00:03:27,691
+A branch scientists thought was gone forever
 
 84
-00:03:54,332 --> 00:03:56,852
-world that hasn't happened yet According to
+00:03:27,841 --> 00:03:29,271
+Somehow they have returned
 
 85
-00:03:56,852 --> 00:03:59,262
-them humanity was supposed to disappear in
+00:03:29,681 --> 00:03:31,731
+But nobody can explain how millions of
 
 86
-00:03:59,262 --> 00:04:03,232
-the future Empty cities Silent streets No
+00:03:31,731 --> 00:03:34,401
+them appeared overnight Not from caves
 
 87
-00:04:03,232 --> 00:04:05,322
-one left They say they have already
+00:03:34,821 --> 00:03:36,001
+Not from space
 
 88
-00:04:05,322 --> 00:04:07,332
-seen how the story ends and they
+00:03:36,431 --> 00:03:38,381
+Not from anywhere anyone can find
 
 89
-00:04:07,332 --> 00:04:09,242
-don't want to see it again Their
+00:03:42,729 --> 00:03:44,339
+Then one of the new humans finally
 
 90
-00:04:09,242 --> 00:04:11,182
-arrival was an attempt to prevent that
+00:03:44,339 --> 00:03:46,989
+explains something terrifying Live in front of
 
 91
-00:04:11,182 --> 00:04:13,452
-future from happening They aren't here to
+00:03:46,989 --> 00:03:49,179
+the whole world she speaks calmly They
 
 92
-00:04:13,452 --> 00:04:16,042
-replace us They're here to save us
+00:03:49,179 --> 00:03:50,799
+didn't just appear randomly
 
 93
-00:04:16,252 --> 00:04:18,332
-But they refuse to explain what causes
+00:03:51,219 --> 00:03:52,949
+They remember a world that hasn't happened
 
 94
-00:04:18,332 --> 00:04:21,832
-humanity's disappearance When reporters ask why she
+00:03:52,949 --> 00:03:55,749
+yet According to them humanity was supposed
 
 95
-00:04:21,832 --> 00:04:24,032
-gives only one answer If we told
+00:03:55,749 --> 00:03:58,469
+to disappear in the future Empty cities
 
 96
-00:04:24,032 --> 00:04:25,992
-you it would happen sooner And for
+00:03:58,899 --> 00:04:00,009
+Silent streets
 
 97
-00:04:25,992 --> 00:04:28,122
-a moment the whole world goes silent
+00:04:00,459 --> 00:04:01,549
+No one left
 
 98
-00:04:31,937 --> 00:04:35,077
-Now humanity faces its biggest decision Should
+00:04:01,969 --> 00:04:03,459
+They say they have already seen how
 
 99
-00:04:35,077 --> 00:04:36,727
-we trust a species that knows our
+00:04:03,459 --> 00:04:05,289
+the story ends and they don't want
 
 100
-00:04:36,727 --> 00:04:38,947
-future Should we work beside them and
+00:04:05,289 --> 00:04:07,349
+to see it again Their arrival was
 
 101
-00:04:38,947 --> 00:04:40,737
-let them guide us Or should we
+00:04:07,349 --> 00:04:09,119
+an attempt to prevent that future from
 
 102
-00:04:40,737 --> 00:04:42,777
-be afraid of what they might become
+00:04:09,119 --> 00:04:11,569
+happening They aren't here to replace us
 
 103
-00:04:43,007 --> 00:04:45,237
-After all a species that remembers the
+00:04:11,719 --> 00:04:13,069
+They're here to save us
 
 104
-00:04:45,237 --> 00:04:47,577
-future could change it For better or
+00:04:13,479 --> 00:04:15,579
+But they refuse to explain what causes
 
 105
-00:04:47,577 --> 00:04:50,447
-for worse Maybe the biggest threat isn't
+00:04:15,579 --> 00:04:18,859
+humanity's disappearance When reporters ask why she
 
 106
-00:04:50,447 --> 00:04:53,267
-that another human species has appeared Maybe
+00:04:18,859 --> 00:04:20,849
+gives only one answer If we told
 
 107
-00:04:53,267 --> 00:04:54,787
-it's that they know something about our
+00:04:20,849 --> 00:04:22,649
+you it would happen sooner And for
 
 108
-00:04:54,787 --> 00:04:56,897
-future that we don't So if a
+00:04:22,649 --> 00:04:24,779
+a moment the whole world goes silent
 
 109
-00:04:56,897 --> 00:04:58,777
-new kind of human showed up tomorrow
+00:04:29,125 --> 00:04:31,965
+Now humanity faces its biggest decision Should
 
 110
-00:04:58,777 --> 00:05:00,057
-and told you they came to save
+00:04:31,965 --> 00:04:33,555
+we trust a species that knows our
 
 111
-00:05:00,057 --> 00:05:02,337
-us would you believe them Tell me
+00:04:33,555 --> 00:04:35,785
+future Should we work beside them and
 
 112
-00:05:02,337 --> 00:05:03,147
-in the comments
+00:04:35,785 --> 00:04:37,555
+let them guide us Or should we
+
+113
+00:04:37,555 --> 00:04:39,495
+be afraid of what they might become
+
+114
+00:04:39,785 --> 00:04:41,935
+After all a species that remembers the
+
+115
+00:04:41,935 --> 00:04:44,025
+future could change it For better or
+
+116
+00:04:44,025 --> 00:04:44,855
+for worse
+
+117
+00:04:45,285 --> 00:04:47,395
+Maybe the biggest threat isn't that another
+
+118
+00:04:47,395 --> 00:04:50,025
+human species has appeared Maybe it's that
+
+119
+00:04:50,025 --> 00:04:51,775
+they know something about our future that
+
+120
+00:04:51,775 --> 00:04:53,495
+we don't So if a new kind
+
+121
+00:04:53,495 --> 00:04:55,315
+of human showed up tomorrow and told
+
+122
+00:04:55,315 --> 00:04:56,845
+you they came to save us would
+
+123
+00:04:56,845 --> 00:04:58,545
+you believe them Tell me in the
+
+124
+00:04:58,545 --> 00:04:59,185
+comments
