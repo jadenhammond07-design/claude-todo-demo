@@ -11,3 +11,8 @@
 - Voice per chapter: `TTS_GAP=0.32 tools/tts.py chapter.txt out.mp3 am_adam 1.0`, align each with `tools/voice/align.py`, stitch with 3 s chapter cards (see 02-videos/wealth/timeline.json build).
 - Deliver: mp4 (compress with crf 20 if >100 MB for GitHub), 1280x720 thumbnail, YOUTUBE.txt (3 titles, description with chapter timestamps, tags), .srt subtitles from word timings.
 - ~150 words = 1 minute; tell the user if the script is shorter than the length they want.
+
+## Update (latest)
+- Newest pack: `Stick3D-Pack-v32.zip` (includes AnimalKit/AnimalBeats, NewHumanBeats + nhmap.json time-remap, puppet `glow` look option for "new human" glowing eyes).
+- Long-form voice now: Kokoro blend am_adam 0.55 + am_puck 0.45, per-sentence pacing (short lines 0.93 speed + 0.6s pause), compressor + loudnorm. If re-voicing an already-animated video, remap time via word anchors (see NewHumans.tsx `remap`).
+- Starter kit draft for selling: `starter-pack/kit.html` (render to PDF with Playwright). Plan: sell on Etsy + offer Fiverr gigs (script writing / animated Shorts).
