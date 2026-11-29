@@ -34,3 +34,12 @@
 - Scripts: `imposters-ep1-SCRIPT-clean.txt`, `imposters-ep1-ELEVENLABS.txt`; story bibles in `stories/`.
 - Shorts must start at the beginning of something interesting, cut on a cliffhanger, then end card "WHAT HAPPENS NEXT? FULL EPISODE ON MY CHANNEL ↓".
 - Network: huggingface.co and YouTube are blocked in this environment (user could not approve changes); don't rely on them.
+
+## Cinematic upgrade (user request, applies to ALL future episodes)
+- Character life: `stick.ts` adds breathing, sway, head tilt, eye glances, mood lean (shock leans back + arms out, worry fidgets to chest, angry leans in). Imposters (`stare`) stay perfectly still on purpose (creepier).
+- Camera: each beat gets a `cam` chosen for the moment (see `setCam` block at the end of `Imp2Beats.ts`; renderer in `Imp2.tsx`):
+  push (slow push-in, tension) · pull (reveal / aftermath) · punch (fast zoom on a shock word, `at` = word time) · pan (travel/chase) · still (eerie) · `shake` (handheld chase/panic). Don't overdo it: pick by moment.
+- Music: `tools/score.py cues.json duration out.wav` makes an original score with moods dread / pulse / eerie / sad / riser / hit. Mix at about -31 LUFS under the voice (-16 LUFS) with sidechain ducking:
+  `[1:a]volume=-1dB[m];[0:a]asplit=2[v][k];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=500[md];[v][md]amix=inputs=2:normalize=0,alimiter=limit=0.95`
+  Riser before every big reveal, hit on the reveal word, sad pad on emotional beats, pulse on chases.
+- SFX: earshot (sfx bank for Ep2 in pack `sfx-ep2/`), sparse, ~15–20 dB under the voice.
