@@ -43,3 +43,8 @@
   `[1:a]volume=-1dB[m];[0:a]asplit=2[v][k];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=20:release=500[md];[v][md]amix=inputs=2:normalize=0,alimiter=limit=0.95`
   Riser before every big reveal, hit on the reveal word, sad pad on emotional beats, pulse on chases.
 - SFX: earshot (sfx bank for Ep2 in pack `sfx-ep2/`), sparse, ~15–20 dB under the voice.
+
+## HyperFrames (HeyGen, Apache 2.0): installed and saved
+- Skills saved in repo: `.claude/skills/{hyperframes,hyperframes-cli,hyperframes-registry,media-use,reverse-any-video,style-sampling}` (auto-load on this repo).
+- CLI per new container: `npm i -g hyperframes` (tested v0.9.106: `hyperframes init x --example blank`, `hyperframes render`, `hyperframes add <block>` all work here; software GL, ~17 s for a 10 s test).
+- Use it for polish on top of the stick-figure engine: transitions (e.g. `flash-through-white`), title cards, kinetic captions, film grain, glitch, camera moves from the ~450-block registry.
