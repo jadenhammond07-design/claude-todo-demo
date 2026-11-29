@@ -16,3 +16,21 @@
 - Newest pack: `Stick3D-Pack-v32.zip` (includes AnimalKit/AnimalBeats, NewHumanBeats + nhmap.json time-remap, puppet `glow` look option for "new human" glowing eyes).
 - Long-form voice now: Kokoro blend am_adam 0.55 + am_puck 0.45, per-sentence pacing (short lines 0.93 speed + 0.6s pause), compressor + loudnorm. If re-voicing an already-animated video, remap time via word anchors (see NewHumans.tsx `remap`).
 - Starter kit draft for selling: `starter-pack/kit.html` (render to PDF with Playwright). Plan: sell on Etsy + offer Fiverr gigs (script writing / animated Shorts).
+
+## Sound effects: earshot (use in EVERY future episode)
+- Skills saved in this repo: `.claude/skills/earshot` and `.claude/skills/real-sound` (from github.com/Leonxlnx/earshot, MIT). They load automatically in sessions on this repo.
+- The tool itself must be installed once per new container (no model, no network beyond GitHub/PyPI):
+  `uv tool install "earshot @ git+https://github.com/Leonxlnx/earshot"` then `export PATH="$HOME/.local/bin:$PATH"`.
+- Usage: `earshot make "small dog low growl" -o growl.wav`. Output is free for commercial use, no credit needed.
+- House rule for the 365 Days / Imposters series: add a sound-design pass to every episode and Short:
+  dark ominous drone under tense scenes, slow heartbeat before reveals, dog growl when Biscuit growls,
+  distant police siren for officers/Day 60, phone vibrating for messages, creaky door for doors.
+  Mix SFX ~15–20 dB under the narration (tools/mix_sfx.py style), never over the voice.
+- Sample SFX already made: `earshot-sfx/*.mp3`.
+
+## Imposters series state (latest)
+- Episode 1 final: `imposters-ep1-LONG.mp4` (13:34, chronological: hook → Day 1 background → Day 60 cliffhanger), Michael voice (Kokoro `am_michael`, natural, no effects; user rejected pitch-shift/echo).
+- Style the user approved: dark cinematic stick figures (src/long/stick.ts), minimal on-screen text, vignette grade.
+- Scripts: `imposters-ep1-SCRIPT-clean.txt`, `imposters-ep1-ELEVENLABS.txt`; story bibles in `stories/`.
+- Shorts must start at the beginning of something interesting, cut on a cliffhanger, then end card "WHAT HAPPENS NEXT? FULL EPISODE ON MY CHANNEL ↓".
+- Network: huggingface.co and YouTube are blocked in this environment (user could not approve changes); don't rely on them.
