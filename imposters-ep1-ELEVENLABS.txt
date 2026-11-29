@@ -23,7 +23,7 @@ PART 2: DAY 1 (BACKGROUND)
 Day One. <break time="1.0s" />
 Noah is nineteen. Red hoodie. Always the same one. <break time="0.5s" />
 He lives in a quiet little town, in a small house at the end of a quiet street. <break time="0.4s" />
-Their dad left a long time ago. Their mom works night shifts two towns away. <break time="0.4s" /> So most nights, Noah is in charge. <break time="0.8s" />
+His dad left a long time ago. His mom works night shifts two towns away. <break time="0.4s" /> So most nights, Noah is in charge. <break time="0.8s" />
 In charge of Mia, his ten-year-old sister. <break time="0.4s" /> She talks too much, laughs too loud, and she never, ever takes off her yellow hair clip. <break time="0.4s" /> Always on the left side. <break time="0.8s" />
 And in charge of Biscuit. A small brown dog with a blue collar that jingles every time he runs. <break time="0.8s" />
 Next door lives Mr. Collins. Brown cardigan. Kindest man on the street. He waves at Noah every single morning. <break time="0.8s" />
