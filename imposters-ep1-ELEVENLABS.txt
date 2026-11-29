@@ -1,0 +1,235 @@
+365 DAYS: THE IMPOSTERS: EPISODE 1 (Days 1–60)
+ELEVENLABS NARRATION SCRIPT
+
+HOW TO USE
+- Paste ONE PART at a time into ElevenLabs (Text to Speech). Shorter chunks sound more natural.
+- Model: "Eleven Multilingual v2" (it reads the <break time="1.0s" /> pause tags).
+- Voice: in the Voice Library, search for "horror narrator", "deep storyteller" or "documentary narrator". Pick a deep, calm, slightly raspy male voice. Use the same voice for every part.
+- Settings to start with: Stability 40–50% · Similarity 75% · Style Exaggeration 20–30% · Speaker Boost ON · Speed 1.0–1.05.
+- Download each part as MP3 and send them to me (part1.mp3, part2.mp3 …). I'll sync all the animation to your voice.
+- Say lines in quotes the same calm way, a little quieter. The imposters' lines should sound flat and too friendly.
+
+==================================================================
+PART 1: HOOK
+==================================================================
+On Day One, at eleven forty-eight at night, every person on Earth stopped moving. <break time="0.8s" />
+For sixty seconds, nobody blinked. <break time="0.4s" /> Nobody breathed. <break time="1.0s" />
+And when they started moving again… <break time="0.8s" /> they weren't the same people anymore. <break time="1.2s" />
+This is the story of Noah. <break time="0.5s" /> And the sixty days it took for the world to disappear.
+
+==================================================================
+PART 2: DAY 1 (BACKGROUND)
+==================================================================
+Day One. <break time="1.0s" />
+Noah is nineteen. Red hoodie. Always the same one. <break time="0.5s" />
+He lives in a quiet little town, in a small house at the end of a quiet street. <break time="0.4s" />
+Their dad left a long time ago. Their mom works night shifts two towns away. <break time="0.4s" /> So most nights, Noah is in charge. <break time="0.8s" />
+In charge of Mia, his ten-year-old sister. <break time="0.4s" /> She talks too much, laughs too loud, and she never, ever takes off her yellow hair clip. <break time="0.4s" /> Always on the left side. <break time="0.8s" />
+And in charge of Biscuit. A small brown dog with a blue collar that jingles every time he runs. <break time="0.8s" />
+Next door lives Mr. Collins. Brown cardigan. Kindest man on the street. He waves at Noah every single morning. <break time="0.8s" />
+There's one thing you should know about Noah. <break time="0.5s" /> He can't fake a smile. <break time="0.4s" /> Never could. His friends say his face is an open book. Whatever he feels, everyone can see it. <break time="1.0s" />
+In a normal world, that doesn't matter. <break time="1.2s" />
+But tonight, the world stops being normal.
+
+==================================================================
+PART 3: DAY 1 (11:48 PM)
+==================================================================
+Eleven forty-eight at night. <break time="0.6s" />
+Noah is walking home from work through the center of town. <break time="0.4s" />
+Then, every screen goes black. <break time="0.4s" /> Every phone. <break time="0.3s" /> Every streetlight. <break time="0.3s" /> Every car. <break time="0.8s" />
+And every person on the street stops moving. <break time="0.5s" /> Frozen in place, like statues. <break time="1.0s" />
+For sixty seconds, nobody moves. <break time="1.5s" />
+Then, all at once… <break time="0.6s" /> they smile. <break time="1.2s" />
+Noah runs home. Mia is asleep. Biscuit is shaking under the kitchen table. <break time="0.5s" />
+The power is out. Noah unplugs the TV and the computer, so a power surge can't damage them when the power comes back. <break time="0.4s" /> He grabs a flashlight, not a candle. Candles start house fires, and tonight is not the night for a fire. <break time="0.8s" />
+He tries to call his mom. <break time="0.5s" /> No signal. <break time="1.0s" />
+He doesn't sleep.
+
+==================================================================
+PART 4: DAY 2
+==================================================================
+Day Two. <break time="1.0s" />
+Noah looks out from behind his bedroom curtain. <break time="0.5s" /> The neighbors are outside. All of them. <break time="0.4s" /> Standing on their lawns. Facing the same direction. <break time="0.4s" /> Not talking. Not moving. <break time="1.0s" />
+Then the man across the street turns his head… slowly… and looks right at Noah's window. <break time="0.8s" />
+"Today is a wonderful day to be normal." <break time="1.2s" />
+Noah lets the curtain fall. <break time="0.5s" />
+If something feels wrong outside, stay inside. <break time="0.3s" /> Watch before you act.
+
+==================================================================
+PART 5: DAY 3
+==================================================================
+Day Three. <break time="0.8s" />
+Noah has a bad feeling. So he gets ready. <break time="0.4s" />
+He fills the bathtub with water. Then every bottle, every pot, and every jug in the kitchen. <break time="0.4s" />
+Plan for about one gallon of water, per person, per day. <break time="0.3s" /> Tub water is for flushing and washing. Clean, closed bottles are for drinking. <break time="0.5s" />
+He keeps the fridge shut. A closed fridge keeps food cold for about four hours. Every time you open it, the cold escapes.
+
+==================================================================
+PART 6: DAY 4
+==================================================================
+Day Four. <break time="0.8s" />
+Biscuit is the only one who still acts normal. <break time="0.5s" />
+Noah takes him into the backyard. The neighbor is standing at the fence. <break time="0.4s" /> Smiling. <break time="0.8s" />
+Biscuit stops. His fur stands up. <break time="0.5s" /> And he growls. <break time="0.5s" /> Not a playful growl. A real one. <break time="0.8s" />
+The neighbor doesn't even blink. <break time="0.8s" />
+Noah picks Biscuit up and goes inside. <break time="0.4s" /> Pets are part of the plan too. They need their own food, their own water, and a leash by the door.
+
+==================================================================
+PART 7: DAY 6
+==================================================================
+Day Six. <break time="0.8s" />
+Noah turns the tap. <break time="0.6s" /> Nothing. <break time="0.5s" /> The water is off. <break time="0.5s" /> He looks at the full bathtub and breathes out. <break time="1.0s" />
+That night, every TV in town turns on by itself. <break time="0.5s" /> A calm voice speaks. <break time="0.5s" />
+"Unusual behavior will be investigated." <break time="0.8s" />
+Then the screens go dark again. <break time="0.5s" />
+Noah digs out an old hand crank radio. When phones and internet die, a battery or hand crank radio can still bring you the news. <break time="0.5s" />
+But tonight, every station plays the same thing. <break time="0.8s" /> Silence.
+
+==================================================================
+PART 8: DAY 8
+==================================================================
+Day Eight. <break time="0.8s" />
+Food is running low, so Noah goes to the grocery store. <break time="0.4s" /> It's full. Too full. <break time="0.4s" /> Everyone is shopping slowly. Calmly. <break time="0.8s" />
+Then a man at the checkout tells a joke. <break time="0.5s" /> And every person in the store laughs. <break time="0.3s" /> At the exact same second. <break time="0.6s" /> And stops. <break time="0.3s" /> At the exact same second. <break time="1.0s" />
+Everyone turns to look at Noah. <break time="0.8s" />
+He tries to smile. <break time="0.6s" /> He can't. <break time="0.8s" />
+He grabs what he came for and leaves. <break time="0.3s" /> Canned food. Crackers. Peanut butter. Food that needs no cooking. <break time="0.3s" /> And a manual can opener, because an electric one is useless without power.
+
+==================================================================
+PART 9: DAY 10
+==================================================================
+Day Ten. <break time="0.8s" />
+Noah sits Mia down at the kitchen table. <break time="0.5s" />
+"If anyone ever acts strange," he says, "we need a way to know it's really us." <break time="0.6s" />
+They pick a code word. A memory only the two of them share. <break time="0.5s" /> The summer the tent blew away. <break time="0.6s" />
+If someone can't answer it, they aren't family. <break time="0.5s" />
+Every family should have a code word like this. And never post your real one online.
+
+==================================================================
+PART 10: DAY 12
+==================================================================
+Day Twelve. <break time="0.8s" />
+Mr. Collins is out watering his flowers when a grey car stops in front of his house. <break time="0.5s" />
+Two officers in grey uniforms walk him to the car. <break time="0.5s" /> He looks back at Noah. <break time="0.8s" /> Then he's gone. <break time="1.0s" />
+Noah wants to run out and help. <break time="0.4s" /> But he doesn't. <break time="0.4s" /> If something dangerous is happening outside, don't move toward it. Go inside and stay back. <break time="1.0s" />
+That evening, Mia takes Biscuit for a walk. <break time="0.4s" /> Alone. <break time="0.8s" /> She comes back very quiet. <break time="1.2s" />
+The next morning, Mr. Collins is back. <break time="0.5s" /> Watering his flowers. Waving. Smiling. <break time="0.8s" />
+And he never blinks. <break time="0.6s" /> Not once.
+
+==================================================================
+PART 11: DAY 13
+==================================================================
+Day Thirteen. <break time="0.8s" />
+Something is wrong with Biscuit. He's hiding under Noah's bed, shaking. <break time="0.5s" />
+When Mia calls him, he won't come out. <break time="0.5s" /> He just stares at her. <break time="0.8s" />
+Noah thinks the dog is scared of everything that's happening. <break time="0.4s" /> A dog that hides, growls, or tucks its tail is stressed. Give it space. Don't force it. <break time="1.0s" />
+So Noah gives Biscuit space. <break time="0.5s" /> But he doesn't notice what you might have noticed. <break time="1.0s" />
+Mia's yellow hair clip. <break time="0.5s" /> She always wears it on the left. <break time="1.0s" /> Today… it's on the right.
+
+==================================================================
+PART 12: DAY 17
+==================================================================
+Day Seventeen. <break time="0.8s" />
+Outside the store, an officer steps in front of Noah. Grey uniform. Grey eyes. <break time="0.6s" />
+"Where are you going?" <break time="1.0s" />
+Noah takes a second too long to answer. <break time="0.8s" />
+"Why did you hesitate?" <break time="1.0s" />
+Noah's heart pounds. He tries to smile. <break time="0.5s" /> It doesn't work. <break time="0.6s" /> The officer leans closer. <break time="0.6s" />
+"We will remember that." <break time="1.0s" />
+Then he walks away. Noah's hands shake all the way home. <break time="0.5s" />
+When panic hits, try box breathing. <break time="0.3s" /> Breathe in for four seconds. Hold for four. Breathe out for four. Hold for four. Then do it again.
+
+==================================================================
+PART 13: DAY 21
+==================================================================
+Day Twenty One. <break time="0.8s" />
+Noah follows a chalk mark on a wall to an abandoned building. <break time="0.5s" />
+Inside, there are people. <break time="0.4s" /> Real people. <break time="0.4s" /> Scared, tired… blinking people. <break time="0.8s" />
+They call themselves the Unregistered. <break time="0.4s" /> Their leader is Jack. Green cap. Calm voice. <break time="0.6s" />
+"The police aren't arresting anyone," Jack says. <break time="0.6s" /> "They're collecting humans." <break time="1.0s" />
+The Unregistered have rules. <break time="0.5s" />
+Never ask "why" out loud. <break time="0.4s" /> Close every curtain before eleven forty-eight. <break time="0.4s" /> Never answer a question too slowly. <break time="0.4s" /> Every family needs a code word. <break time="0.4s" /> And if your dog won't go near someone… <break time="0.5s" /> neither should you. <break time="1.0s" />
+Noah thinks about Biscuit. <break time="0.8s" />
+Groups are safer. Use the buddy system, and never go out alone.
+
+==================================================================
+PART 14: DAY 26
+==================================================================
+Day Twenty Six. <break time="0.8s" />
+The bathtub is almost empty. Noah's water is running out. <break time="0.5s" />
+On the roof of the building, the group sets out buckets to catch the rain. <break time="0.4s" />
+Rainwater still needs to be made safe. They boil it at a rolling boil for one full minute, then let it cool. <break time="0.6s" />
+It tastes like nothing. <break time="0.6s" /> It tastes like another week alive.
+
+==================================================================
+PART 15: DAY 34
+==================================================================
+Day Thirty Four. <break time="0.8s" />
+Jack shows Noah a security room full of old tapes. <break time="0.4s" /> They find a recording from the night it all began. <break time="0.5s" /> Day One. Eleven forty-eight. <break time="0.8s" />
+On the screen, the whole street freezes. <break time="0.4s" /> Every single person. <break time="0.8s" /> Except one. <break time="1.0s" />
+A little girl. <break time="0.5s" /> She doesn't freeze. <break time="0.5s" /> She turns, looks straight into the camera, and says… <break time="0.8s" />
+"They're not the first ones." <break time="1.5s" />
+Then the tape cuts to a new screen. <break time="0.5s" /> Subject identified. <break time="0.6s" /> Noah. <break time="1.0s" />
+His own face looks back at him. <break time="0.5s" /> They've been watching him… since Day One. <break time="1.0s" />
+Write important phone numbers and meeting places on paper. <break time="0.3s" /> Devices fail. Paper doesn't.
+
+==================================================================
+PART 16: DAY 45
+==================================================================
+Day Forty Five. <break time="0.8s" />
+The Unregistered find a building full of photos. <break time="0.4s" /> A whole wall of missing people. <break time="0.6s" />
+Next to every photo, there's a second photo. <break time="0.4s" /> The same face. The same clothes. The same smile. <break time="0.6s" /> The replacement. <break time="1.0s" />
+Noah walks along the wall. <break time="0.5s" /> Mr. Collins. <break time="0.4s" /> The man across the street. <break time="0.4s" /> The officer from the store. <break time="1.0s" />
+And at the very end… <break time="1.0s" /> Mia. <break time="1.2s" />
+Two photos. <break time="0.5s" /> Two Mias. <break time="1.0s" />
+Noah stops breathing. <break time="1.0s" />
+Keep a go bag by the door. Water, snacks, a flashlight, spare batteries, and a first aid kit. <break time="0.3s" /> If you need to leave fast, you won't have time to pack.
+
+==================================================================
+PART 17: DAY 52
+==================================================================
+Day Fifty Two. <break time="0.8s" />
+Noah sits down across from Mia at the kitchen table. <break time="0.6s" />
+"Hey," he says softly. <break time="0.5s" /> "What happened the summer the tent blew away?" <break time="1.5s" />
+Mia smiles. <break time="0.5s" /> A big smile. <break time="0.4s" /> A fixed smile. <break time="1.0s" />
+"Today is a wonderful day to be normal." <break time="1.5s" />
+Noah's blood goes cold. <break time="1.0s" />
+Later, under his door, he finds a paper. <break time="0.5s" /> His photo. <break time="0.5s" /> And two words stamped in red. <break time="0.8s" />
+Collection approved. <break time="0.8s" /> Day Sixty. <break time="1.2s" />
+Eight days left. <break time="1.0s" />
+Trust your gut. If someone makes you feel unsafe, calmly put distance between you, and go to people you trust.
+
+==================================================================
+PART 18: DAY 58
+==================================================================
+Day Fifty Eight. <break time="0.8s" />
+Noah acts normal. <break time="0.5s" /> He eats dinner with the thing that looks like his sister. <break time="0.6s" /> He even tries to smile. <break time="1.0s" />
+Late at night, he packs his go bag. <break time="0.4s" /> Water. Food. Flashlight. Biscuit's leash. <break time="0.6s" />
+He plans two ways out of the house. <break time="0.4s" /> The front door. <break time="0.5s" /> And the back door, through the yard. <break time="0.5s" />
+Always know two ways out of every building, and agree on a place to meet if you get split up. <break time="0.8s" />
+Biscuit watches him pack. <break time="0.8s" /> He doesn't make a sound.
+
+==================================================================
+PART 19: DAY 60 (CLIFFHANGER)
+==================================================================
+Day Sixty. <break time="0.8s" /> Midnight. <break time="1.0s" />
+Red and blue lights fill every window. <break time="0.5s" /> Grey cars line the street. <break time="0.8s" />
+A loudspeaker booms. <break time="0.8s" />
+"Noah. <break time="0.6s" /> We know you are still human." <break time="1.5s" />
+His phone buzzes. A number he doesn't know. <break time="0.8s" />
+Don't trust Mia. <break time="0.6s" /> She was taken on Day Twelve. <break time="1.5s" />
+Noah turns around. <break time="1.0s" />
+Mia is standing right behind him. <break time="0.8s" /> Smiling. <break time="0.8s" /> Not blinking. <break time="1.5s" />
+Then something tugs at his sleeve. <break time="0.5s" /> Biscuit. <break time="0.4s" /> Pulling him toward the back door. The exit he planned two days ago. <break time="0.6s" />
+In an emergency, leave by your planned exit, and leave your stuff behind. <break time="0.6s" />
+Noah runs. <break time="0.8s" />
+The lights go out. <break time="0.8s" /> Sirens. <break time="1.2s" /> And then… <break time="1.0s" /> darkness.
+
+==================================================================
+PART 20: ENDING + EPISODE 2 TEASE
+==================================================================
+Sixty days have passed. <break time="0.6s" /> And Noah is only beginning to understand what happened to Earth. <break time="1.0s" />
+Someone sent him that message. <break time="0.5s" /> Someone who knows a lot more than he does. <break time="0.8s" />
+And somewhere out there, his mom still hasn't called. <break time="1.5s" />
+Next time: Days Sixty One to One Hundred Twenty. <break time="1.0s" />
+Would you have noticed Mia was gone? <break time="0.6s" /> And which Unregistered rule would you break first? <break time="0.5s" /> Tell me in the comments.
