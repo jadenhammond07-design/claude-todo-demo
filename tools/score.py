@@ -7,6 +7,7 @@ Moods:
   pulse  dread + slow heartbeat-like low thump that speeds up a little (chases, tension)
   eerie  thin high detuned pad + quiet low drone (strange places, mysteries)
   sad    soft warm minor chord pad Am-F-C-G (grief, reunions, emotional beats)
+  stab   sharp dissonant orchestra-style hit (dramatic reveal stinger)
   riser  rising tone + noise swell over the cue (right before a reveal)
   hit    one deep boom at "s" (the reveal itself)
 Everything fades in/out over 1.5 s so cues blend. Output is 48 kHz mono, peak ~ -6 dBFS; mix it far under the voice."""
@@ -75,11 +76,17 @@ def hit(n, t0):
     x[:L] = np.sin(2 * np.pi * (38 + 40 * np.exp(-tt * 8)) * tt) * np.exp(-tt * 1.3) * 0.9 + lowpass(rng.standard_normal(L), 0.05) * np.exp(-tt * 4) * 0.6
     return x
 
-GEN = {"dread": dread, "pulse": pulse, "eerie": eerie, "sad": sad, "riser": riser, "hit": hit}
+def stab(n, t0):
+    L = min(n, int(2.2 * SR)); tt = np.arange(L) / SR; x = np.zeros(n)
+    ch = sum(sum(np.sin(2 * np.pi * f * k * tt + k) / k for k in (1, 2, 3, 4, 5)) for f in (110.0, 116.5, 164.8, 233.1, 311.1))
+    x[:L] = ch * np.exp(-tt * 2.6) * 0.16 + np.sin(2 * np.pi * (42 + 30 * np.exp(-tt * 10)) * tt) * np.exp(-tt * 2.0) * 0.7
+    return x
+
+GEN = {"dread": dread, "pulse": pulse, "eerie": eerie, "sad": sad, "riser": riser, "hit": hit, "stab": stab}
 for c in cues:
     a = int(c["s"] * SR); b = int(c.get("e", c["s"] + 3.5) * SR); n = max(1, b - a)
     seg = GEN[c["m"]](n, a) * (10 ** (c.get("db", 0) / 20))
-    fade = 0.05 if c["m"] == "hit" else (0.3 if c["m"] == "riser" else 1.5)
+    fade = 0.03 if c["m"] in ("hit", "stab") else (0.3 if c["m"] == "riser" else 1.5)
     out[a:a + n] += seg * env(n, fade) if c["m"] != "riser" else seg * env(n, 0.05)
 peak = np.max(np.abs(out)) or 1
 out = out / peak * 0.5
