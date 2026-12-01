@@ -1,0 +1,540 @@
+league,player,stat,line,opp,type,team,start
+nba,Anthony Davis,Points,22.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Brandon Miller,Points,20.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,Points,18.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Coby White,Points,18.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Brandon Miller,FG Attempted,18,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Anthony Davis,FG Attempted,17.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Points,16.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Kyshawn George,Points,15.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Trae Young,Points,15.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,FG Attempted,14,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Grayson Allen,Points,11.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Kyshawn George,FG Attempted,11.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Moussa Diabaté,Rebounds,10.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,Two Pointers Attempted,10.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Two Pointers Attempted,10,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Anthony Davis,Rebounds,9.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Moussa Diabaté,Points,9.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Alex Sarr,Points,9.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Brandon Miller,3-PT Attempted,9,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grayson Allen,FG Attempted,8.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,Rebounds,8.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Trae Young,Assists,8,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Coby White,3-PT Attempted,7,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Brandon Miller,FG Made,7,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,3-PT Attempted,7,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Rebounds,6.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Points,6.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Moussa Diabaté,Two Pointers Attempted,6.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grant Williams,Points,6.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,Two Pointers Made,6,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grayson Allen,3-PT Attempted,6,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Coby White,FG Made,6,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,FG Made,6,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Sion James,Points,5.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Trae Young,Two Pointers Attempted,5.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Kyshawn George,3-PT Attempted,5.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,FG Attempted,5.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Trae Young,3-PT Attempted,5.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Anthony Davis,Free Throws Attempted,5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Kyshawn George,Rebounds,4.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Coby White,Free Throws Attempted,4.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Trae Young,Free Throws Attempted,4.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Brandon Miller,Rebounds,4.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Coby White,Assists,4,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Free Throws Attempted,4,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Coby White,Free Throws Made,4,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Free Throws Made,4,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Anthony Davis,Free Throws Made,4,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,AJ Dybantsa,Assists,3.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Sion James,Rebounds,3.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Brandon Miller,Free Throws Attempted,3.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Naz Reid,Free Throws Attempted,3.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grayson Allen,FG Made,3.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grayson Allen,Rebounds,2.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Grayson Allen,Two Pointers Attempted,2.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Moussa Diabaté,Personal Fouls,2.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Alex Sarr,Two Pointers Made,2.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Personal Fouls,2.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Two Pointers Attempted,2.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Alex Sarr,Personal Fouls,2.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Naz Reid,Assists,2.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Sion James,Two Pointers Attempted,1.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Free Throws Attempted,1.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Anthony Davis,3-PT Made,0.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,3-PT Made,0.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Free Throws Made,0.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Blocked Shots,0.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Brandon Miller,Blocked Shots,0.5,WAS,standard,CHA,11/30/26 06:00 PM CST
+nba,Bilal Coulibaly,Turnovers,0.5,CHA,standard,WAS,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Points,23.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Jamal Murray,Points,21.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,Points,16.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Isaiah Joe,Points,15.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,FG Attempted,13,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Points,12.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Kevin Huerter,Points,12.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Paul Reed,Points,12.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Rebounds,11.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Aaron Gordon,Points,11.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,Points,11.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,John Collins,Points,11.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Christian Braun,Points,11.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Two Pointers Attempted,11.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Jamal Murray,Two Pointers Attempted,10.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,FG Attempted,10,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,DeMar DeRozan,Points,9.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Christian Braun,FG Attempted,9,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Ausar Thompson,FG Attempted,9,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,John Collins,FG Attempted,9,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Isaiah Joe,3-PT Attempted,9,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Javonte Green,Points,8.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Assists,8.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Nikola Jokić,FG Made,8.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Two Pointers Attempted,8.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Rebounds,7.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,Two Pointers Attempted,7.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Jamal Murray,FG Made,7.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Free Throws Attempted,6,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Jamal Murray,3-PT Attempted,6,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Assists,5.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,Assists,5.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Aaron Gordon,Two Pointers Attempted,5.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,John Collins,Two Pointers Attempted,5.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,3-PT Attempted,5.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Jamal Murray,Free Throws Attempted,5.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,3-PT Attempted,5.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Two Pointers Made,5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Jamal Murray,Two Pointers Made,5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Ausar Thompson,FG Made,5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Free Throws Made,5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Christian Braun,Rebounds,4.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,John Collins,FG Made,4.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Christian Braun,Two Pointers Attempted,4.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,Two Pointers Attempted,4.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,Rebounds,3.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Javonte Green,Rebounds,3.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Daniss Jenkins,Rebounds,3.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Kevin Huerter,Rebounds,3.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Nikola Jokić,3-PT Attempted,3.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Aaron Gordon,3-PT Attempted,3.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Nikola Jokić,Turnovers,3.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,John Collins,3-PT Attempted,3.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,John Collins,Personal Fouls,2.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Isaiah Joe,Two Pointers Attempted,2.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Jamal Murray,Turnovers,2.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Aaron Gordon,Free Throws Attempted,2.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Javonte Green,3-PT Made,1.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Christian Braun,Free Throws Made,1.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,Cameron Johnson,Free Throws Made,1.5,DET,standard,DEN,11/30/26 06:00 PM CST
+nba,John Collins,Free Throws Made,1.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Free Throws Made,1.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Isaiah Joe,Two Pointers Made,1.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Ausar Thompson,Steals,1.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,John Collins,Steals,0.5,DEN,standard,DET,11/30/26 06:00 PM CST
+nba,Anthony Davis,Defensive Rebounds,7,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,AJ Dybantsa,Defensive Rebounds,5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,Anthony Davis,Offensive Rebounds,2.5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,AJ Dybantsa,Dunks,2,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,Anthony Davis,Dunks,1.5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,AJ Dybantsa,Offensive Rebounds,1.5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,Kyshawn George,Dunks,0.5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,Kyshawn George,Offensive Rebounds,0.5,CHA,standard,WAS,11/30/26 06:10 PM CST
+nba,Shai Gilgeous-Alexander,Points,31.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,FG Attempted,22,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,Points,20.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Points,18.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Points,18.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Two Pointers Attempted,16.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,FG Attempted,15.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,FG Attempted,15,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,FG Attempted,14,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,Points,13.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Jared McCain,Points,13.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,FG Attempted,13,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Isaiah Hartenstein,Rebounds,11.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Two Pointers Attempted,11,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,FG Attempted,11,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,FG Made,11,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Egor Dëmin,Points,10.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Julius Randle,Two Pointers Attempted,10.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Egor Dëmin,FG Attempted,10,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Day'Ron Sharpe,Points,9.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Day'Ron Sharpe,Rebounds,8.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Noah Clowney,Points,8.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Free Throws Attempted,8.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Kenrich Williams,Points,8.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Two Pointers Made,8.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Alex Caruso,Points,8,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,3-PT Attempted,8,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Bennett Stirtz,Points,7.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Danny Wolf,Points,7.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,FG Made,7.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,3-PT Attempted,7.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,FG Made,7,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Micah Peavy,Points,6.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Free Throws Made,6.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,3-PT Attempted,6.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,FG Made,6.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Egor Dëmin,3-PT Attempted,6.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Rebounds,6,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Assists,6,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Two Pointers Made,6,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,Free Throws Attempted,6,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Julius Randle,Two Pointers Made,5.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Micah Peavy,FG Attempted,5.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,3-PT Attempted,5.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,Two Pointers Attempted,5.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,FG Made,5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,3-PT Attempted,5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Isaiah Hartenstein,Two Pointers Made,4.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Noah Clowney,3-PT Attempted,4.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,FG Made,4.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,Two Pointers Attempted,4.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Julius Randle,Free Throws Made,4,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Micah Peavy,Rebounds,3.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Alex Caruso,Rebounds,3.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Free Throws Attempted,3.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Alex Caruso,3-PT Attempted,3.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Day'Ron Sharpe,Two Pointers Made,3.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Free Throws Attempted,3.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,Assists,3.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Two Pointers Made,3.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Alex Caruso,Personal Fouls,2.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Day'Ron Sharpe,Personal Fouls,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Personal Fouls,2.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Personal Fouls,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Alex Caruso,Two Pointers Attempted,2.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,Free Throws Attempted,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Danny Wolf,Two Pointers Attempted,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Mikel Brown Jr.,Personal Fouls,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Michael Porter Jr.,Free Throws Made,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Free Throws Made,2.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Micah Peavy,3-PT Attempted,2.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Julius Randle,Personal Fouls,2.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Julius Randle,3-PT Made,1.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Noah Clowney,3-PT Made,1.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Danny Wolf,3-PT Made,1.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Bennett Stirtz,3-PT Made,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Isaiah Hartenstein,Turnovers,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Alex Caruso,Free Throws Attempted,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Ajay Mitchell,Turnovers,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Egor Dëmin,Two Pointers Made,1.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Bennett Stirtz,Assists,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Kenrich Williams,Assists,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,Free Throws Made,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Egor Dëmin,Free Throws Made,1.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Alex Caruso,Two Pointers Made,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Jared McCain,Assists,1.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Micah Peavy,3-PT Made,0.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Danny Wolf,Free Throws Attempted,0.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Kenrich Williams,Turnovers,0.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Shai Gilgeous-Alexander,Blocked Shots,0.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Egor Dëmin,Steals,0.5,OKC,standard,BKN,11/30/26 06:30 PM CST
+nba,Isaiah Hartenstein,Blocked Shots,0.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Alex Caruso,Blocked Shots,0.5,BKN,standard,OKC,11/30/26 06:30 PM CST
+nba,Luka Dončić,Points,32.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Luka Dončić,FG Attempted,25,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Alperen Şengün,Points,20.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Points,20.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Austin Reaves,Points,20.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Amen Thompson,Points,15.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Austin Reaves,FG Attempted,15,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Alperen Şengün,FG Attempted,14.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,Points,13.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Fred VanVleet,Points,13.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,Two Pointers Attempted,13,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Kevin Durant,FG Attempted,13,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Quentin Grimes,Points,12.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Alperen Şengün,Two Pointers Attempted,12.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,3-PT Attempted,12.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Walker Kessler,Points,11.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Amen Thompson,FG Attempted,10.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Walker Kessler,Rebounds,10,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Quentin Grimes,FG Attempted,10,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Fred VanVleet,FG Attempted,10,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,FG Made,10,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,FG Attempted,10,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,Free Throws Attempted,9.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Austin Reaves,Two Pointers Attempted,9.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Amen Thompson,Two Pointers Attempted,9.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Tari Eason,Points,8.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Two Pointers Attempted,8.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Alperen Şengün,FG Made,8,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Tari Eason,FG Attempted,8,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Reed Sheppard,Points,7.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,Free Throws Made,7.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Walker Kessler,Two Pointers Attempted,7.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Austin Reaves,FG Made,7,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Fred VanVleet,3-PT Attempted,7,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,FG Made,7,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Amen Thompson,Rebounds,6.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,Rebounds,6.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Jake LaRavia,Points,6.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Austin Reaves,Free Throws Attempted,6,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Luka Dončić,Two Pointers Made,6,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Amen Thompson,FG Made,6,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Marcus Smart,Points,5.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Alperen Şengün,Free Throws Attempted,5.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Free Throws Attempted,5.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Austin Reaves,3-PT Attempted,5.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Matisse Thybulle,Points,5.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Austin Reaves,Free Throws Made,5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Quentin Grimes,3-PT Attempted,5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Austin Reaves,Two Pointers Made,5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,FG Made,5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Two Pointers Made,5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,3-PT Attempted,5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Free Throws Made,4.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Tari Eason,Two Pointers Attempted,4.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Quentin Grimes,FG Made,4.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,Two Pointers Attempted,4.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Reed Sheppard,3-PT Attempted,4.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Amen Thompson,Free Throws Attempted,4.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Kevin Durant,Assists,3.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Austin Reaves,Rebounds,3.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Walker Kessler,Personal Fouls,3.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Tari Eason,FG Made,3.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Alperen Şengün,Free Throws Made,3.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Jake LaRavia,Rebounds,3.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Amen Thompson,Free Throws Made,3,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Fred VanVleet,3-PT Made,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Fred VanVleet,Rebounds,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Walker Kessler,Free Throws Attempted,2.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Tari Eason,Personal Fouls,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,Personal Fouls,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Fred VanVleet,Two Pointers Attempted,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Austin Reaves,Personal Fouls,2.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Tari Eason,Two Pointers Made,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Reed Sheppard,FG Made,2.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,Free Throws Made,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Tari Eason,Free Throws Attempted,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Amen Thompson,Turnovers,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Fred VanVleet,Free Throws Attempted,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Reed Sheppard,Personal Fouls,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Walker Kessler,Assists,1.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Jabari Smith Jr.,Assists,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Walker Kessler,Turnovers,1.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Fred VanVleet,Two Pointers Made,1.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Alperen Şengün,3-PT Made,0.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Reed Sheppard,Two Pointers Made,0.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Amen Thompson,Blocked Shots,0.5,LAL,standard,HOU,11/30/26 06:30 PM CST
+nba,Luka Dončić,Blocked Shots,0.5,HOU,standard,LAL,11/30/26 06:30 PM CST
+nba,Isaiah Hartenstein,Defensive Rebounds,9,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Day'Ron Sharpe,Defensive Rebounds,5,OKC,standard,BKN,11/30/26 06:40 PM CST
+nba,Ajay Mitchell,Rebounds,4,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Day'Ron Sharpe,Assists,4,OKC,standard,BKN,11/30/26 06:40 PM CST
+nba,Isaiah Hartenstein,Assists,4,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Day'Ron Sharpe,Offensive Rebounds,3,OKC,standard,BKN,11/30/26 06:40 PM CST
+nba,Isaiah Hartenstein,Offensive Rebounds,2.5,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Julius Randle,Dunks,0.5,OKC,standard,BKN,11/30/26 06:40 PM CST
+nba,Isaiah Hartenstein,Dunks,0.5,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Ajay Mitchell,Offensive Rebounds,0.5,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Shai Gilgeous-Alexander,Offensive Rebounds,0.5,BKN,standard,OKC,11/30/26 06:40 PM CST
+nba,Alperen Şengün,Rebounds,9,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Jabari Smith Jr.,Rebounds,6,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Alperen Şengün,Defensive Rebounds,5.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Walker Kessler,Defensive Rebounds,5.5,HOU,standard,LAL,11/30/26 06:40 PM CST
+nba,Kevin Durant,Rebounds,5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Tari Eason,Rebounds,5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Fred VanVleet,Assists,5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Jabari Smith Jr.,Defensive Rebounds,4.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Walker Kessler,Offensive Rebounds,4,HOU,standard,LAL,11/30/26 06:40 PM CST
+nba,Amen Thompson,Defensive Rebounds,4,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Austin Reaves,Assists,4,HOU,standard,LAL,11/30/26 06:40 PM CST
+nba,Alperen Şengün,Offensive Rebounds,3.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Walker Kessler,Dunks,2.5,HOU,standard,LAL,11/30/26 06:40 PM CST
+nba,Amen Thompson,Dunks,2.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Amen Thompson,Offensive Rebounds,2.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Jabari Smith Jr.,Offensive Rebounds,1.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Jabari Smith Jr.,Dunks,0.5,LAL,standard,HOU,11/30/26 06:40 PM CST
+nba,Quentin Grimes,Offensive Rebounds,0.5,HOU,standard,LAL,11/30/26 06:40 PM CST
+nba,Jayson Tatum,Points,27.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Points,21.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,FG Attempted,21,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Kyrie Irving,Points,20.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Paul George,Points,17.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,FG Attempted,17,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Kyrie Irving,FG Attempted,16.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Paul George,FG Attempted,15,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,Points,14.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Derrick White,Points,13.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Two Pointers Attempted,13,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Two Pointers Attempted,12.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,P.J. Washington,Points,11.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Derrick White,FG Attempted,11,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,FG Attempted,11,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Neemias Queta,Points,10.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Naji Marshall,Points,10.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Zaccharie Risacher,Points,9.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,FG Made,9.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,P.J. Washington,FG Attempted,9,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Naji Marshall,FG Attempted,9,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,3-PT Attempted,9,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Neemias Queta,Rebounds,8.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Daniel Gafford,Points,8.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Kyrie Irving,3-PT Attempted,8.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Zaccharie Risacher,FG Attempted,8,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Cooper Flagg,FG Made,8,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Neemias Queta,FG Attempted,8,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Rebounds,7.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Kyrie Irving,Two Pointers Attempted,7.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Neemias Queta,Two Pointers Attempted,7.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Kyrie Irving,FG Made,7,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Assists,6.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Rebounds,6.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Morez Johnson Jr.,Points,6.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Paul George,FG Made,6.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,3-PT Attempted,6.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Free Throws Attempted,6.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Walter Clayton Jr.,Points,6.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Paul George,3-PT Attempted,6,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,P.J. Washington,3-PT Attempted,5.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Daniel Gafford,Two Pointers Attempted,5.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Derrick White,Two Pointers Attempted,5.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Two Pointers Made,5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Cooper Flagg,3-PT Attempted,5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Free Throws Made,5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Derrick White,Assists,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Paul George,Rebounds,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,Assists,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Hugo González,Points,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Free Throws Attempted,4.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,P.J. Washington,Two Pointers Attempted,4.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Hugo González,FG Attempted,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Neemias Queta,Two Pointers Made,4.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Zaccharie Risacher,Rebounds,4.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Free Throws Made,4,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Derrick White,Rebounds,3.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Kyrie Irving,Rebounds,3.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Hugo González,Rebounds,3.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Zaccharie Risacher,3-PT Attempted,3.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Morez Johnson Jr.,Two Pointers Attempted,3.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Turnovers,3.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Paul George,Two Pointers Made,3.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Paul George,3-PT Made,2.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,3-PT Made,2.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,Turnovers,2.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Kyrie Irving,Free Throws Made,2.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Morez Johnson Jr.,Personal Fouls,2.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Daniel Gafford,Personal Fouls,2.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Payton Pritchard,Two Pointers Made,2.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Hugo González,3-PT Attempted,2.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Paul George,Personal Fouls,2.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Cooper Flagg,3-PT Made,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,P.J. Washington,3-PT Made,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Zaccharie Risacher,Free Throws Attempted,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Naji Marshall,Free Throws Made,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Kyrie Irving,Turnovers,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Neemias Queta,Turnovers,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Derrick White,Turnovers,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,Free Throws Attempted,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Derrick White,Personal Fouls,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Payton Pritchard,Personal Fouls,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Neemias Queta,Free Throws Made,1.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,P.J. Washington,Assists,1.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Morez Johnson Jr.,Free Throws Attempted,0.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Daniel Gafford,Steals,0.5,BOS,standard,DAL,11/30/26 07:00 PM CST
+nba,Hugo González,Turnovers,0.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Derrick White,Blocked Shots,0.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Jayson Tatum,Blocked Shots,0.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Neemias Queta,Steals,0.5,DAL,standard,BOS,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Points,30.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Tyler Herro,Points,19.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Stephon Castle,Points,17.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Dylan Harper,Points,14.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Two Pointers Attempted,14.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Rebounds,12.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,De'Aaron Fox,Points,12.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Jaime Jaquez Jr.,Points,12.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Kyle Kuzma,Points,12.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Julian Champagnie,Points,11.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Devin Vassell,Points,11.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Brayden Burries,Points,11.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Ryan Rollins,Points,11.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Kyle Kuzma,FG Attempted,11.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Kel'el Ware,Points,11.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Devin Vassell,FG Attempted,9.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Tyler Herro,Two Pointers Attempted,8.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Nate Ament,Points,7.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Free Throws Attempted,7.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,De'Aaron Fox,Assists,5.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Julian Champagnie,Rebounds,5.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Free Throws Made,5.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Brayden Burries,Rebounds,5.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Dylan Harper,Rebounds,4.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Devin Vassell,Two Pointers Attempted,4.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Stephon Castle,Free Throws Attempted,4.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Ryan Rollins,FG Made,4.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Jaime Jaquez Jr.,Rebounds,4.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,De'Aaron Fox,Rebounds,3.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Dylan Harper,Assists,3.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Stephon Castle,Free Throws Made,3.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Tyler Herro,Free Throws Attempted,3.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Tyler Herro,3-PT Made,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Brayden Burries,Assists,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Jaime Jaquez Jr.,Assists,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Brayden Burries,Personal Fouls,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Ryan Rollins,Personal Fouls,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Stephon Castle,Personal Fouls,2.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Victor Wembanyama,Turnovers,2.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Stephon Castle,Turnovers,2.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Kyle Kuzma,Assists,2.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Devin Vassell,Assists,2.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Kyle Kuzma,3-PT Made,1.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Ryan Rollins,3-PT Made,1.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Kyle Kuzma,Turnovers,1.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Jaime Jaquez Jr.,Turnovers,1.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Julian Champagnie,Two Pointers Attempted,1.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Ryan Rollins,Free Throws Attempted,1.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Devin Vassell,Free Throws Made,1.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,De'Aaron Fox,Turnovers,1.5,MIL,standard,SAS,11/30/26 07:00 PM CST
+nba,Kel'el Ware,Free Throws Made,0.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Nate Ament,Free Throws Attempted,0.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Kel'el Ware,Free Throws Attempted,0.5,SAS,standard,MIL,11/30/26 07:00 PM CST
+nba,Darius Acuff Jr.,Points,24.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Zion Williamson,Points,21.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Jeremiah Fears,Points,18.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Zach LaVine,Points,18.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Trey Murphy III,Points,16.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,Points,15.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,Points,14.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,Rebounds,12.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Trey Murphy III,FG Attempted,12.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Zion Williamson,Two Pointers Attempted,12.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Keegan Murray,Points,11.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Jeremiah Fears,Two Pointers Attempted,10.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,FG Attempted,10.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,Two Pointers Attempted,9.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Herbert Jones,Points,8.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,3-PT Attempted,8.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,Assists,7.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Zion Williamson,Free Throws Attempted,7.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Zion Williamson,Two Pointers Made,7.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Yves Missi,Points,5.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,3-PT Attempted,5.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,Two Pointers Attempted,5.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Keegan Murray,Rebounds,4.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,Rebounds,4.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,Free Throws Attempted,4.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,Rebounds,3.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Herbert Jones,Two Pointers Attempted,3.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,Free Throws Attempted,3.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,Personal Fouls,3.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,Turnovers,3.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Trey Murphy III,3-PT Made,2.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Trey Murphy III,Assists,2.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Zach LaVine,Assists,2.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Trey Murphy III,Free Throws Made,2.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Jeremiah Fears,Turnovers,2.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,De'Andre Hunter,Free Throws Made,2.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Domantas Sabonis,Turnovers,2.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Keegan Murray,Personal Fouls,2.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Darius Acuff Jr.,Personal Fouls,2.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Yves Missi,Two Pointers Made,2.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Keegan Murray,Assists,1.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Herbert Jones,Free Throws Attempted,0.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Yves Missi,Free Throws Made,0.5,SAC,standard,NOP,11/30/26 09:00 PM CST
+nba,Zach LaVine,Blocked Shots,0.5,NOP,standard,SAC,11/30/26 09:00 PM CST
+nba,Yves Missi,Steals,0.5,SAC,standard,NOP,11/30/26 09:00 PM CST

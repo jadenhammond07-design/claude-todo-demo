@@ -12,8 +12,12 @@ confident, and why, in a few lines per prop.
 
 1. If the user sent a **screenshot** of the PrizePicks board or a slip, read every prop off the image: player, stat, line,
    opponent, and whether it's a standard, goblin (green, lower line, over only) or demon (red, higher line, over only).
-2. Otherwise try `python3 scripts/props.py board nba` (or `nfl`). PrizePicks' API is blocked in the default cloud
-   network; if it fails, ask for a screenshot of the board (the "Board" tab for NBA/NFL, scrolled through the stats they want).
+2. Otherwise run `python3 scripts/props.py board nba` (or `nfl`). PrizePicks' own API is blocked in this cloud network,
+   so it automatically falls back to a public GitHub mirror of PrizePicks' feed
+   (`raw.githubusercontent.com/enkday/prizepicks-data-mirror`, refreshed every morning ~6 AM Central, standard lines only,
+   no goblins/demons, no combo stats like PRA). `props.py mirror nba --date YYYY-MM-DD` picks a specific day.
+   If the mirror hasn't posted today's board yet, or the user wants goblins/demons/combos, ask for a screenshot.
+   Save every board you analyze to `picks/board-YYYY-MM-DD.csv` so it can be graded later.
 3. Write the props to a CSV: `league,player,stat,line,opp,type` (opp may be blank: the script finds the next game).
 
 Stat names follow PrizePicks: Points, Rebounds, Assists, Pts+Rebs+Asts, Pts+Rebs, Pts+Asts, Rebs+Asts, 3-PT Made,
@@ -58,7 +62,17 @@ What it computes per prop:
   for that position (CB/S for WR/TE, front seven for RB/QB) and whether they're injured.
 - **Projection:** weighted L15/L5/season/vs-opponent average × pace × DvP × defense tier × game total × injury usage,
   each shrunk toward 1 by sample size, capped 0.75–1.3. P(over) blends a normal/Poisson model (65%) with the L15 hit
-  rate (35%). Grades: A ≥ 64%, B ≥ 59%, C ≥ 54% (flex break-even), else PASS. Goblins/demons are over-only.
+  rate (35%), then is shrunk toward 50% by `CAL` (calibrated by backtest). Whole-number lines exclude pushes.
+  Grades: A ≥ 60%, B ≥ 57.5%, C ≥ 55%, else PASS. Goblins/demons are over-only.
+
+## Backtest (keeps the percentages honest)
+
+`python3 scripts/backtest.py nba 10 40` replays past dates with only the data available before each game (proxy line =
+player's last-10 average). Nov 2026, 1,663 NBA props: raw 70%+ picks won 65%, raw 64%+ won 61%, all picks ≥ 54% won 57%;
+the raw model was overconfident, so `CAL = 0.55`. Points/rebounds/assists alone are close to coin flips (51–54%);
+the edge is in 3-PT Made (60%), PRA (56%) and the matchup/injury spots. Re-run monthly and update CAL.
+`python3 scripts/backtest.py grade picks/board-YYYY-MM-DD.csv YYYY-MM-DD` grades a real saved board once results are in.
+Stat types outside the backtest (fouls, free throws, two-pointers) are less proven; prefer core stats when grades tie.
 
 ## 4. Check before answering (judgment the script can't do)
 

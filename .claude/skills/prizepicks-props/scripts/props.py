@@ -22,7 +22,7 @@ position counterparts on the other team, a projection, P(over) and a grade.
 """
 import csv, io, json, math, os, re, statistics as st, sys, unicodedata, urllib.request
 from collections import defaultdict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 CACHE = os.environ.get("PROPS_CACHE", "/tmp/props-cache")
 SDV = "https://github.com/sportsdataverse/sportsdataverse-data/releases/download"
@@ -42,14 +42,25 @@ def f(x):
 
 def phi(z): return 0.5 * (1 + math.erf(z / math.sqrt(2)))
 
+CAL = 0.55  # confidence shrink toward 50%, fitted by backtest.py on 1,663 NBA props (Nov 2026): raw 70%+ picks won ~65%
+
 def p_over(mu, sd, line, discrete):
+    """P(over | not a push). Whole-number lines can push (refunded), so they're excluded from both sides."""
     if mu <= 0: return 0.0
+    lo, hi = math.floor(line), math.ceil(line)
+    if line == lo: hi = lo  # integer line: over = X >= line+1, under = X <= line-1
     if discrete and mu < 4:  # Poisson for low counts (3PM, blocks, TDs, sacks...)
-        k = math.floor(line); cdf = sum(math.exp(-mu) * mu ** i / math.factorial(i) for i in range(int(k) + 1))
-        return 1 - cdf
-    sd = max(sd, 0.18 * mu, 0.8)
-    c = 0.5 if discrete else 0.0
-    return 1 - phi((math.floor(line) + c - mu) / sd) if discrete else 1 - phi((line - mu) / sd)
+        cdf = lambda k: sum(math.exp(-mu) * mu ** i / math.factorial(i) for i in range(int(k) + 1)) if k >= 0 else 0.0
+        over = 1 - cdf(lo if line != lo else lo)
+        under = cdf(hi - 1) if line == lo else cdf(lo)
+    else:
+        sd = max(sd, 0.18 * mu, 0.8)
+        if discrete:
+            over = 1 - phi((lo + 0.5 - mu) / sd)
+            under = phi((((hi - 0.5) if line == lo else (lo + 0.5)) - mu) / sd)
+        else:
+            over = 1 - phi((line - mu) / sd); under = 1 - over
+    return over / max(1e-9, over + under)
 
 def fetch(url, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -119,7 +130,8 @@ NFL_STATS = {
 }
 NFL_ALIAS = {"passing yards": "pass yards", "rushing yards": "rush yards", "rec yards": "receiving yards", "rec yds": "receiving yards",
              "recs": "receptions", "rush+rec yards": "rush+rec yds", "pass+rush yards": "pass+rush yds", "rush attempts": "rush attempts",
-             "carries": "rush attempts", "completions": "pass completions", "attempts": "pass attempts", "passing tds": "pass tds", "tackles": "tackles+ast"}
+             "carries": "rush attempts", "completions": "pass completions", "attempts": "pass attempts", "passing tds": "pass tds", "tackles": "tackles+ast",
+             "rec targets": "targets", "anytime tds": "rush+rec tds", "rush+rec tds": "rush+rec tds"}
 NFL_DISCRETE_LOW = {"pass tds", "int", "interceptions", "rush+rec tds", "sacks", "fg made"}
 
 NBA_TEAM_ALIAS = {"GSW": "GS", "NYK": "NY", "SAS": "SA", "NOP": "NO", "UTA": "UTAH", "WAS": "WSH", "PHO": "PHX", "BRK": "BKN", "CHO": "CHA"}
@@ -309,12 +321,13 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
     L = []
     if not sk: return None, [f"### {prop['player']} – {prop['stat']} {prop['line']}", f"- Stat type not supported yet: {prop['stat']}"]
     key = norm(prop["player"]); line = float(prop["line"])
-    mine = [g for g in G if g["key"] == key]
+    IX = index(G)
+    mine = IX["key"].get(key, [])
     if not mine:  # loose match on last name + first initial
         parts = key.split()
-        mine = [g for g in G if g["key"].split()[-1:] == parts[-1:] and g["key"][:1] == key[:1]]
+        mine = [g for k, gs in IX["key"].items() if k.split()[-1:] == parts[-1:] and k[:1] == key[:1] for g in gs]
     if not mine: return None, [f"### {prop['player']} – {prop['stat']} {line}", "- Player not found in data."]
-    pid = mine[-1]["pid"]; mine = [g for g in G if g["pid"] == pid]
+    pid = mine[-1]["pid"]; mine = IX["pid"][pid]
     me = mine[-1]; team = me["team"]; bucket = me["bucket"]; cur = max(g["season"] for g in G)
     played = [g for g in mine if g["played"]]
     fn = statf[sk]
@@ -410,8 +423,8 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
             if bucket in ("QB", "WR", "TE") and not fav and abs(sp) >= 6: L.append("- Big underdog → likely passing more from behind.")
     # injuries: teammates & opponents
     out_names = {norm(x) for x in extra_out}
-    team_recent = [g for g in G if g["team"] == team and g["season"] == cur]
-    opp_recent = [g for g in G if g["team"] == opp and g["season"] == cur]
+    team_recent = IX["team"].get((team, cur), [])
+    opp_recent = IX["team"].get((opp, cur), [])
     def key_players(gs, n, offense=True):
         sc = defaultdict(float); nm = {}; ct = defaultdict(int); bk = {}
         for g in gs:
@@ -468,14 +481,15 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
     if len(vs) >= 2: w.append((st.mean(v for _, v in vs[-5:]), 0.15))
     base = sum(a * b for a, b in w) / sum(b for _, b in w)
     factor = max(0.75, min(1.3, factor)); proj = base * factor
-    discrete = sk in (NBA_DISCRETE_LOW if league == "nba" else NFL_DISCRETE_LOW) or proj < 4
+    discrete = sk != "fantasy score"
     pm = p_over(proj, sd, line, discrete)
-    emp = (hit(v15) + 1) / (len(v15) + 2)
-    p = 0.65 * pm + 0.35 * emp
+    push = sum(1 for v in v15 if v == line)
+    emp = (hit(v15) + 1) / (len(v15) - push + 2)
+    p = 0.5 + CAL * (0.65 * pm + 0.35 * emp - 0.5)
     if my_inj and is_out(my_inj[0]): p = float("nan")
     side = "OVER" if p >= 0.5 else "UNDER"; conf = p if p >= 0.5 else 1 - p
     if prop.get("type") in ("goblin", "demon"): side = "OVER"; conf = p  # PrizePicks goblins/demons are over-only
-    grade = "A" if conf >= 0.64 else "B" if conf >= 0.59 else "C" if conf >= BREAKEVEN else "PASS"
+    grade = "A" if conf >= 0.60 else "B" if conf >= 0.575 else "C" if conf >= 0.55 else "PASS"
     if math.isnan(p): grade, side, conf = "VOID", "-", 0
     L.append(f"- Projection **{proj:.1f}** vs line {line} (base {base:.1f}; " + (", ".join(notes) or "no adjustments") + f") · model P(over) {pm:.0%}, L15 hit-rate {emp:.0%}")
     L.append(f"- **Pick: {side} · {conf:.0%} · grade {grade}**")
@@ -486,7 +500,42 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
 def k_out(name, inj, out_names):
     k = norm(name); return k in out_names or is_out((inj.get(k) or ("", ""))[0])
 
+_IX = {}
+def index(G):
+    if id(G) not in _IX:
+        ix = dict(key=defaultdict(list), pid=defaultdict(list), team=defaultdict(list))
+        for g in G:
+            ix["key"][g["key"]].append(g); ix["pid"][g["pid"]].append(g); ix["team"][(g["team"], g["season"])].append(g)
+        _IX.clear(); _IX[id(G)] = ix
+    return _IX[id(G)]
+
 # ---------------------------------------------------------------- PrizePicks board
+MIRROR = "https://raw.githubusercontent.com/enkday/prizepicks-data-mirror/main/data"
+
+def board_mirror(league="nba", out="board.csv", day=None):
+    """Public GitHub mirror of PrizePicks' own projections feed (refreshed each morning ~6 AM CT; standard lines only)."""
+    day = day or (datetime.now(timezone.utc) - timedelta(hours=6)).date().isoformat()  # Central time date
+    files = [f"prizepicks-{league}-today.json", f"prizepicks-{league}-tomorrow.json", f"prizepicks-{league}.json"]
+    props, seen, stamp = [], set(), ""
+    for fn in files:
+        try:
+            req = urllib.request.Request(f"{MIRROR}/{fn}", headers={"User-Agent": "Mozilla/5.0"})
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+        except Exception: continue
+        stamp = stamp or d.get("scrapedAt", "")
+        for p in d.get("props", []):
+            dt = p.get("startDateCST") or (p.get("startTimeIso") or "")[:10]
+            k = p.get("projectionId")
+            if k in seen or not dt or dt < day or (league == "nba" and dt != day): continue
+            seen.add(k); props.append(p)
+    if not props:
+        print(f"Mirror has no {league.upper()} props for {day} yet (last scrape {stamp}). It refreshes around 6 AM Central;"
+              " otherwise send a screenshot of the board."); return 0
+    with open(out, "w", newline="") as fh:
+        w = csv.writer(fh); w.writerow(["league", "player", "stat", "line", "opp", "type", "team", "start"])
+        for p in props:
+            w.writerow([league, p["player"], p["stat"], p["line"], p.get("opponentCode", ""), p.get("oddsType", "standard"), p.get("teamCode", ""), p.get("startTimeCST", "")])
+    print(f"wrote {out}: {len(props)} {league.upper()} props for {day}+ (scraped {stamp})"); return len(props)
 def board(league="nba", out="board.csv"):
     lid = {"nba": 7, "nfl": 9}[league]
     url = f"https://api.prizepicks.com/projections?league_id={lid}&per_page=1000&single_stat=true"
@@ -494,7 +543,8 @@ def board(league="nba", out="board.csv"):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
         d = json.load(urllib.request.urlopen(req, timeout=40))
     except Exception as e:
-        print(f"Could not reach PrizePicks ({e}). Send a screenshot of the board instead."); return
+        print(f"PrizePicks API blocked ({str(e)[:60]}...) -> using the public GitHub mirror of the PrizePicks feed")
+        return board_mirror(league, out)
     players = {x["id"]: x["attributes"] for x in d.get("included", []) if x["type"] in ("new_player", "player")}
     with open(out, "w", newline="") as fh:
         w = csv.writer(fh); w.writerow(["league", "player", "stat", "line", "opp", "type"])
@@ -514,6 +564,7 @@ def run(props, injp=None, on=None, extra_out=(), out=None):
         if not lp: continue
         if lg == "nba": G = load_nba(); games = None
         else: G, games = load_nfl()
+        if on: G = [g for g in G if g["date"] < on]  # no peeking at results on/after the slate date
         ctx, dr, da, _ = team_context(G, lg)
         inj = injuries(lg, G, injp)
         rep += [f"## {lg.upper()}", ""]
@@ -535,7 +586,7 @@ def run(props, injp=None, on=None, extra_out=(), out=None):
         if len(picked) >= 2: summ.append("- 2-pick power: " + " + ".join(f"{r['player']} {r['side'].lower()} {r['line']:g} {r['stat']}" for r in picked[:2]))
         if len(picked) >= 3: summ.append("- 3-pick: " + " + ".join(f"{r['player']} {r['side'].lower()} {r['line']:g} {r['stat']}" for r in picked[:3]))
         if len(picked) >= 5: summ.append(f"- {len(picked)}-pick flex: " + " + ".join(f"{r['player']} {r['side'].lower()} {r['line']:g}" for r in picked))
-    summ += ["", f"Break-even per pick ≈ {BREAKEVEN:.0%} (flex) / 58% (power). Grade A ≥ 64%, B ≥ 59%, C ≥ 54%. Bet only what you can afford to lose.", ""]
+    summ += ["", f"Break-even per pick ≈ {BREAKEVEN:.0%} (flex) / 58% (power). Grade A ≥ 60%, B ≥ 57.5%, C ≥ 55% (calibrated: in backtests A picks hit ~65%). Bet only what you can afford to lose.", ""]
     text = "\n".join(rep[:4] + summ + rep[4:])
     if out: open(out, "w").write(text); print(out)
     else: print(text)
@@ -546,6 +597,7 @@ def main(a):
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
     if a[0] == "update": update(); return
     if a[0] == "board": board(a[1] if len(a) > 1 else "nba", opt("-o", "board.csv")); return
+    if a[0] == "mirror": board_mirror(a[1] if len(a) > 1 else "nba", opt("-o", "board.csv"), opt("--date")); return
     out_list = [x for x in (opt("--out") or "").split(";") if x.strip()]
     if a[0] == "analyze":
         props = [r for r in rows(a[1]) if r.get("player")]
