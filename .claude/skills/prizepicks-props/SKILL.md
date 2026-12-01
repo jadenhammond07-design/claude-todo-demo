@@ -58,6 +58,11 @@ What it computes per prop:
 - **Context:** home/away split, back-to-back (NBA), Vegas implied team total and blowout script (NFL).
 - **Injuries:** the player's own status, teammates out (with a with/without split from this season), opponent players
   out. Pass extra scratches with `--out "Name;Name"`.
+- **Playing time & rotation (top of each league section, per team on the slate):** who is OUT/questionable and how
+  much they normally play; in games without them, which teammates gained minutes (NBA) or snap share (NFL, real
+  nflverse snap counts) and shots/targets; if there are no such games yet, who is next up at that position; and whose
+  role is rising or falling lately (NBA last 5 vs prior 10 games, NFL last 3 vs prior). Per prop it also shows the
+  player's own minutes or snap-share trend. Use this to find value lines on backups stepping into bigger roles.
 - **Matchups:** NBA position counterparts on the other team (steals/blocks/fouls/minutes). NFL key opposing defenders
   for that position (CB/S for WR/TE, front seven for RB/QB) and whether they're injured.
 - **Projection:** weighted L15/L5/season/vs-opponent average × pace × DvP × defense tier × game total × injury usage,

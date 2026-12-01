@@ -89,6 +89,7 @@ def update():
     for s in nfl_seasons():
         jobs.append((f"{NFLV}/stats_player/stats_player_week_{s}.csv", f"{CACHE}/nfl_wk_{s}.csv"))
         jobs.append((f"{NFLV}/injuries/injuries_{s}.csv", f"{CACHE}/nfl_inj_{s}.csv"))
+        jobs.append((f"{NFLV}/snap_counts/snap_counts_{s}.csv", f"{CACHE}/nfl_snaps_{s}.csv"))
     jobs.append((f"{NFLV}/schedules/games.csv", f"{CACHE}/nfl_games.csv"))
     for u, p in jobs:
         try: fetch(u, p); print("ok  ", os.path.basename(p), os.path.getsize(p) // 1024, "KB")
@@ -173,6 +174,12 @@ def load_nfl():
     for s in nfl_seasons(): need(f"{CACHE}/nfl_wk_{s}.csv")
     G = []
     games = {r["game_id"]: r for r in rows(f"{CACHE}/nfl_games.csv")} if os.path.exists(f"{CACHE}/nfl_games.csv") else {}
+    snaps = {}
+    for s in nfl_seasons():
+        p = f"{CACHE}/nfl_snaps_{s}.csv"
+        if not os.path.exists(p): update()
+        if os.path.exists(p):
+            for r in rows(p): snaps[(r["game_id"], norm(r["player"]))] = f(r["offense_pct"]) or None
     for s in nfl_seasons():
         p = f"{CACHE}/nfl_wk_{s}.csv"
         if not os.path.exists(p): continue
@@ -185,7 +192,7 @@ def load_nfl():
             G.append(dict(league="nfl", season=int(r["season"]), gid=r["game_id"], date=g.get("gameday", f"{r['season']}-{int(r['week']):02d}"),
                           week=int(r["week"]), pid=r["player_id"], name=r["player_display_name"], key=norm(r["player_display_name"]),
                           team=r["team"], opp=r["opponent_team"], home=home, pos=r["position"], bucket=r["position"] if r["position"] in ("QB", "RB", "WR", "TE") else r["position_group"],
-                          starter=True, played=True, reason="", s=st_,
+                          starter=True, played=True, reason="", s=st_, snap=snaps.get((r["game_id"], norm(r["player_display_name"]))),
                           team_pts=f(g.get("home_score" if home else "away_score")), opp_pts=f(g.get("away_score" if home else "home_score"))))
     G.sort(key=lambda x: (x["date"], x["gid"]))
     return G, games
@@ -357,6 +364,10 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
         vol = lambda g: g["s"]["targets"] + g["s"]["carries"] + g["s"]["attempts"]
         o15 = [vol(g) for g, _ in vals15]
         if o15: L.append(f"- Opportunities (targets+carries+attempts): L15 {st.mean(o15):.1f} · L5 {st.mean(o15[-5:]):.1f}")
+        sn = [g["snap"] for g, _ in vals15 if g.get("snap")]
+        if sn:
+            a, b = st.mean(sn), st.mean(sn[-3:])
+            L.append(f"- Snap share: L15 {a:.0%} · last 3 {b:.0%}" + ("  ↑ role growing" if b > a + 0.08 else "  ↓ snaps dropping" if b < a - 0.08 else ""))
     # vs opponent
     if vs:
         L.append(f"- Vs {opp} ({len(vs)} g): " + ", ".join(f"{g['date'][2:]} {v:g}" for g, v in vs[-6:]) + f" → avg {st.mean(v for _, v in vs):.1f}, hit {hit([v for _, v in vs])}/{len(vs)}")
@@ -554,6 +565,78 @@ def board(league="nba", out="board.csv"):
             w.writerow([league, pl.get("name") or pl.get("display_name"), a.get("stat_type"), a.get("line_score"), a.get("description", ""), a.get("odds_type", "standard")])
     print("wrote", out)
 
+# ---------------------------------------------------------------- playing time / rotation
+def rotation_report(league, G, props, inj, out_names, games=None, on=None):
+    """Per team on the slate: who's out, who gains minutes/snaps without them, whose role is rising or falling."""
+    IX = index(G); cur = max(g["season"] for g in G)
+    pt = (lambda g: g["s"]["min"]) if league == "nba" else (lambda g: g.get("snap") or 0)
+    vol = (lambda g: g["s"]["fga"] + 0.44 * g["s"]["fta"] + g["s"]["ast"]) if league == "nba" else (lambda g: g["s"]["targets"] + g["s"]["carries"])
+    fmt = (lambda x: f"{x:.0f} min") if league == "nba" else (lambda x: f"{x:.0%} snaps")
+    big = 4.0 if league == "nba" else 0.12
+    teams = set()
+    for p in props:
+        gs = IX["key"].get(norm(p["player"]))
+        if gs:
+            teams.add(gs[-1]["team"])
+            nx = next_game(league, gs[-1]["team"], on, games)
+            if nx: teams.add(nx["opp"])
+    L = ["### Playing time & rotation", ""]
+    for team in sorted(teams):
+        tg = [g for g in IX["team"].get((team, cur), []) if league == "nba" or g["pos"] in ("QB", "RB", "WR", "TE")]
+        if not tg: continue
+        gids = sorted({g["gid"] for g in tg}, key=lambda x: next(g["date"] for g in tg if g["gid"] == x))
+        by = defaultdict(dict); nm = {}; pos = {}
+        for g in tg:
+            nm[g["key"]] = g["name"]; pos[g["key"]] = g["pos"]
+            if g["played"] and pt(g) > 0: by[g["key"]][g["gid"]] = g
+        seen = defaultdict(set)
+        for g in tg: seen[g["key"]].add(g["gid"])
+        avg_pt = {k: st.mean(pt(g) for g in v.values()) for k, v in by.items() if v}
+        lines = []
+        # who is out
+        outs = [k for k in by if (k in out_names or is_out((inj.get(k) or ("", ""))[0])) and avg_pt.get(k, 0) >= (18 if league == "nba" else 0.45)]
+        quest = [k for k in by if (inj.get(k) or ("", ""))[0].lower().startswith("quest") and avg_pt.get(k, 0) >= (18 if league == "nba" else 0.45)]
+        for k in sorted(outs, key=lambda k: -avg_pt[k]):
+            first_g = gids.index(min(by[k], key=gids.index)) if by[k] else 0
+            window = gids[first_g:]
+            without = [x for x in window if x not in by[k] and (league == "nfl" or x in seen[k])]
+            withg = [x for x in window if x in by[k]]
+            src = (inj.get(k) or ("Out", ""))
+            line = f"- **{nm[k]} ({pos[k]}) OUT** ({src[1] or src[0]}) – normally {fmt(avg_pt[k])}."
+            gains = []
+            if without:
+                for t, gm in by.items():
+                    if t == k: continue
+                    w = [pt(gm[x]) for x in withg if x in gm]; wo = [pt(gm[x]) for x in without if x in gm]
+                    if len(w) >= 2 and wo:
+                        vw = [vol(gm[x]) for x in withg if x in gm]; vwo = [vol(gm[x]) for x in without if x in gm]
+                        gains.append((st.mean(wo) - st.mean(w), t, st.mean(w), st.mean(wo), st.mean(vw), st.mean(vwo), len(wo)))
+                gains.sort(reverse=True)
+                gl = [x for x in gains if x[0] > (1.5 if league == "nba" else 0.04)][:4]
+                if gl:
+                    line += f" In {len(without)} game(s) without him: " + "; ".join(
+                        f"{nm[t]} {fmt(a)}→**{fmt(b)}** ({'shots+ast' if league == 'nba' else 'tgt+car'} {c:.1f}→{d:.1f})" for _, t, a, b, c, d, n in gl)
+                else: line += f" {len(without)} game(s) without him, no clear minutes winner."
+            else:
+                same = sorted((t for t in by if t != k and (pos_bucket_nba(pos[t]) == pos_bucket_nba(pos[k]) if league == "nba" else pos[t] == pos[k])
+                               and t not in outs), key=lambda t: -avg_pt.get(t, 0))[:3]
+                line += " No games without him yet – next up at his spot: " + ", ".join(f"{nm[t]} ({fmt(avg_pt[t])})" for t in same)
+            lines.append(line)
+        for k in quest: lines.append(f"- {nm[k]} ({pos[k]}) **questionable** – normally {fmt(avg_pt[k])}; check status before lock.")
+        # rising / falling roles
+        ch = []
+        for k, gm in by.items():
+            if k in outs or len(gm) < 6: continue
+            seq = [gm[x] for x in gids if x in gm]
+            if gids[-1] not in gm and (len(gids) < 2 or gids[-2] not in gm): continue
+            recent = st.mean(pt(g) for g in seq[-(5 if league == "nba" else 3):]); before = st.mean(pt(g) for g in seq[-15:-(5 if league == "nba" else 3)] or seq)
+            if abs(recent - before) >= big: ch.append((recent - before, k, before, recent))
+        up = sorted([c for c in ch if c[0] > 0], reverse=True)[:3]; dn = sorted([c for c in ch if c[0] < 0])[:3]
+        if up: lines.append("- ↑ More playing time lately: " + ", ".join(f"{nm[k]} {fmt(a)}→**{fmt(b)}**" for _, k, a, b in up))
+        if dn: lines.append("- ↓ Less playing time lately: " + ", ".join(f"{nm[k]} {fmt(a)}→**{fmt(b)}**" for _, k, a, b in dn))
+        if lines: L += [f"**{team}**"] + lines + [""]
+    return L
+
 # ---------------------------------------------------------------- main
 def run(props, injp=None, on=None, extra_out=(), out=None):
     rep = [f"# PrizePicks prop analysis · {on or TODAY.isoformat()}", "",
@@ -568,6 +651,7 @@ def run(props, injp=None, on=None, extra_out=(), out=None):
         ctx, dr, da, _ = team_context(G, lg)
         inj = injuries(lg, G, injp)
         rep += [f"## {lg.upper()}", ""]
+        rep += rotation_report(lg, G, lp, inj, {norm(x) for x in extra_out}, games, on)
         for p in lp:
             r, L = analyze_prop(lg, G, ctx, dr, da, inj, p, games, on, extra_out)
             rep += L + [""]

@@ -547,6 +547,66 @@ Break-even per pick ≈ 54% (flex) / 58% (power). Grade A ≥ 60%, B ≥ 57.5%, 
 
 ## NBA
 
+### Playing time & rotation
+
+**BKN**
+- ↑ More playing time lately: Julius Randle 31 min→**36 min**
+- ↓ Less playing time lately: Terance Mann 16 min→**5 min**, Chaney Johnson 19 min→**9 min**, Josh Minott 10 min→**5 min**
+
+**BOS**
+- ↑ More playing time lately: Mike Conley 6 min→**12 min**, Sam Hauser 20 min→**25 min**, Chris Cenac Jr. 6 min→**10 min**
+
+**CHA**
+- ↑ More playing time lately: Naz Reid 29 min→**38 min**, Coby White 18 min→**27 min**, Christian Anderson 13 min→**21 min**
+- ↓ Less playing time lately: Tidjane Salaun 14 min→**10 min**
+
+**DAL**
+- ↑ More playing time lately: Daniel Gafford 21 min→**26 min**, Zaccharie Risacher 21 min→**25 min**
+- ↓ Less playing time lately: P.J. Washington 32 min→**25 min**, Santi Aldama 15 min→**11 min**
+
+**DEN**
+- ↓ Less playing time lately: Trevon Brazile 18 min→**10 min**
+
+**DET**
+- ↑ More playing time lately: Isaiah Joe 14 min→**27 min**, Elijah Harkless 2 min→**14 min**, Chaz Lanier 4 min→**13 min**
+
+**HOU**
+- ↑ More playing time lately: Steven Adams 8 min→**14 min**, Clint Capela 10 min→**15 min**
+- ↓ Less playing time lately: Alperen Sengun 35 min→**29 min**, Jabari Smith Jr. 34 min→**29 min**
+
+**LAL**
+- ↑ More playing time lately: Jake LaRavia 26 min→**30 min**
+- ↓ Less playing time lately: Sandro Mamukelashvili 23 min→**17 min**
+
+**MEM**
+- ↑ More playing time lately: Kris Murray 10 min→**28 min**, Jahmai Mashack 3 min→**17 min**, Taylor Hendricks 15 min→**24 min**
+
+**MIL**
+- ↑ More playing time lately: Ousmane Dieng 10 min→**18 min**, Gary Trent Jr. 8 min→**16 min**, Tyler Herro 29 min→**36 min**
+- ↓ Less playing time lately: AJ Green 16 min→**12 min**
+
+**NO**
+- ↑ More playing time lately: Bryce McGowens 8 min→**12 min**, Yves Missi 20 min→**25 min**
+- ↓ Less playing time lately: Karlo Matkovic 20 min→**10 min**
+
+**OKC**
+- **Aday Mara (C) OUT** (missed last 2 (Right Shin Contusion)) – normally 22 min. In 4 game(s) without him: Micah Peavy 16 min→**26 min** (shots+ast 4.6→6.7); Brooks Barnhizer 5 min→**14 min** (shots+ast 1.8→5.3); Alex Caruso 19 min→**25 min** (shots+ast 8.7→11.5); Bennett Stirtz 18 min→**23 min** (shots+ast 7.2→10.2)
+- ↑ More playing time lately: Micah Peavy 16 min→**23 min**, Shai Gilgeous-Alexander 33 min→**37 min**
+
+**PHI**
+- ↑ More playing time lately: Labaron Philon Jr. 6 min→**12 min**, Jabari Walker 15 min→**21 min**, Justin Edwards 3 min→**7 min**
+
+**SA**
+- ↑ More playing time lately: Carter Bryant 11 min→**17 min**, Julian Champagnie 25 min→**31 min**, Victor Wembanyama 29 min→**33 min**
+
+**SAC**
+- ↑ More playing time lately: Keegan Murray 28 min→**36 min**
+- ↓ Less playing time lately: Precious Achiuwa 26 min→**15 min**, Dylan Cardwell 17 min→**10 min**, Leaky Black 21 min→**15 min**
+
+**WSH**
+- ↑ More playing time lately: Khris Middleton 14 min→**19 min**
+- ↓ Less playing time lately: Tre Johnson 24 min→**10 min**, Bub Carrington 18 min→**6 min**, Alex Sarr 29 min→**24 min**
+
 ### Anthony Davis (WSH, F) – POINTS 22.5 vs CHA · away 2026-11-30
 - Last 15: 36✓ 25✓ 23✓ 14✗ 30✓ 21✗ 44✓ 26✓ 27✓ 25✓ 18✗ 29✓ 19✗ 9✗ 34✓
 - L15 avg **25.3** (median 25) · hit **10/15** · L5 avg 21.8 hit 2/5 · season avg 25.6 (17 g)
