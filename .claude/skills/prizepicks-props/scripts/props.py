@@ -502,6 +502,15 @@ def analyze_prop(league, G, ctx, dvp_raw, dvp_adj, inj, prop, games=None, on=Non
     if prop.get("type") in ("goblin", "demon"): side = "OVER"; conf = p  # PrizePicks goblins/demons are over-only
     grade = "A" if conf >= 0.60 else "B" if conf >= 0.575 else "C" if conf >= 0.55 else "PASS"
     if math.isnan(p): grade, side, conf = "VOID", "-", 0
+    # market check: PrizePicks sets lines near the expected outcome. A line far from recent form usually means news
+    # the box scores don't show yet (role change, teammate out, minutes limit) -> don't trust the model there.
+    gap = (line - a15) / max(a15, 1.0)
+    if grade != "VOID" and len(v15) >= 5 and abs(gap) > 0.25 and ((gap > 0 and side == "UNDER") or (gap < 0 and side == "OVER")):
+        L.append(f"- ⚠️ **Line is {abs(gap):.0%} {'above' if gap > 0 else 'below'} his recent average.** The market likely knows something (bigger role, teammate out, minutes limit). Model says {side}, but treat as a trap → PASS.")
+        grade = "PASS"
+    if grade in ("A", "B") and len(v15) < 8:
+        L.append(f"- ⚠️ Only {len(v15)} recent games (just back from injury or new role?) — capped at C until there's more data; a low line can mean a minutes limit.")
+        grade = "C"
     L.append(f"- Projection **{proj:.1f}** vs line {line} (base {base:.1f}; " + (", ".join(notes) or "no adjustments") + f") · model P(over) {pm:.0%}, L15 hit-rate {emp:.0%}")
     L.append(f"- **Pick: {side} · {conf:.0%} · grade {grade}**")
     res = dict(player=me["name"], team=team, opp=opp, stat=sk, line=line, proj=proj, side=side, conf=conf, grade=grade,
@@ -660,9 +669,10 @@ def run(props, injp=None, on=None, extra_out=(), out=None):
     summ = ["## Best plays (ranked)", "", "| # | Player | Prop | Line | Proj | Pick | Conf | L15 hit | Grade |", "|---|---|---|---:|---:|---|---:|---|---|"]
     for i, r in enumerate(results, 1):
         summ.append(f"| {i} | {r['player']} ({r['team']} vs {r['opp']}) | {r['stat']} | {r['line']:g} | {r['proj']:.1f} | {r['side']} | {r['conf']:.0%} | {r['hit']} | {r['grade']} |")
-    good = [r for r in results if r["grade"] in ("A", "B")]
+    CORE = {"points", "rebounds", "assists", "3-pt made", "pts+rebs+asts", "pts+rebs", "pts+asts", "rebs+asts", "receiving yards", "receptions", "rush yards", "pass yards", "rush+rec yds"}
+    good = [r for r in results if r["grade"] in ("A", "B") and r["stat"] in CORE]
     if len(good) >= 2:
-        summ += ["", "**Suggested entries** (different games first, to keep legs independent):"]
+        summ += ["", "**Suggested entries** (backtested stat types only; different games first, to keep legs independent):"]
         picked, used = [], set()
         for r in good:
             if r["gid"] not in used or len(picked) >= 4: picked.append(r); used.add(r["gid"])
