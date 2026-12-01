@@ -48,3 +48,7 @@
 - Skills saved in repo: `.claude/skills/{hyperframes,hyperframes-cli,hyperframes-registry,media-use,reverse-any-video,style-sampling}` (auto-load on this repo).
 - CLI per new container: `npm i -g hyperframes` (tested v0.9.106: `hyperframes init x --example blank`, `hyperframes render`, `hyperframes add <block>` all work here; software GL, ~17 s for a 10 s test).
 - Use it for polish on top of the stick-figure engine: transitions (e.g. `flash-through-white`), title cards, kinetic captions, film grain, glitch, camera moves from the ~450-block registry.
+
+## Viral Shorts builder (use for every future Short)
+`python3 tools/viral_short.py cfg.json` (see `/tmp`-style config in session notes: timeline, clean episode mp4 without burned captions, sfx dir, tag, sub line, clips[name,start,end,cliff,ffhook,hook,q]).
+Techniques baked in: 1.4 s flash-forward of the cliffhanger line, dead-air jump cuts + 1.07x pace, bigger 1600-wide vertical frame, 1–3 word pop captions with yellow keywords and red cliffhanger line, red progress bar, whoosh/riser/boom SFX, 2.2 s loopable end card (question + "full episode on my channel" + "subscribe for part N"). Keep every Short ≤ 25 s.
