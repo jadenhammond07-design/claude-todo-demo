@@ -1,0 +1,251 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0.5,0,1,5,3,2,160,160,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.27,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 287.
+Dialogue: 0,0:00:02.31,0:00:03.26,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}If Noah blinks,
+Dialogue: 0,0:00:03.28,0:00:04.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the light takes him.
+Dialogue: 0,0:00:04.64,0:00:06.14,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A girl with a yellow hair clip
+Dialogue: 0,0:00:06.16,0:00:08.86,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}leans in, inches from his face.
+Dialogue: 0,0:00:08.88,0:00:09.78,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It's Mia.
+Dialogue: 0,0:00:09.80,0:00:11.97,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}But Mia is standing behind him.
+Dialogue: 0,0:00:12.08,0:00:12.95,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Three.
+Dialogue: 0,0:00:12.97,0:00:13.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Two.
+Dialogue: 0,0:00:14.32,0:00:16.07,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Last time, the other Noah shut
+Dialogue: 0,0:00:16.09,0:00:17.90,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}down the imposters' tower.
+Dialogue: 0,0:00:17.92,0:00:19.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then one message: you stopped the
+Dialogue: 0,0:00:19.83,0:00:21.04,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}wrong signal.
+Dialogue: 0,0:00:21.12,0:00:22.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And above the clouds,
+Dialogue: 0,0:00:22.56,0:00:24.33,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}something enormous turned on its
+Dialogue: 0,0:00:24.35,0:00:25.18,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}lights.
+Dialogue: 0,0:00:26.99,0:00:28.93,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 241.
+Dialogue: 0,0:00:29.20,0:00:30.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The ship doesn't land.
+Dialogue: 0,0:00:30.86,0:00:32.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It just hangs over the town.
+Dialogue: 0,0:00:32.76,0:00:33.71,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Silent.
+Dialogue: 0,0:00:33.77,0:00:35.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Wider than the clouds.
+Dialogue: 0,0:00:35.87,0:00:37.30,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Down in the streets,
+Dialogue: 0,0:00:37.39,0:00:39.15,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}every imposter tilts their head
+Dialogue: 0,0:00:39.17,0:00:41.05,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}up at the exact same moment.
+Dialogue: 0,0:00:41.22,0:00:42.70,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Like they're listening.
+Dialogue: 0,0:00:43.35,0:00:44.56,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah wakes up in the
+Dialogue: 0,0:00:44.58,0:00:46.09,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}snow, shaking.
+Dialogue: 0,0:00:46.26,0:00:47.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"They're the First Ones,"
+Dialogue: 0,0:00:47.56,0:00:48.67,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}he whispers.
+Dialogue: 0,0:00:48.76,0:00:50.10,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"They made Ivy.
+Dialogue: 0,0:00:50.14,0:00:51.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}They made me.
+Dialogue: 0,0:00:51.49,0:00:53.23,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}And they came back to finish it."
+Dialogue: 0,0:00:53.70,0:00:55.36,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Biscuit won't stop barking at the
+Dialogue: 0,0:00:55.38,0:00:56.24,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}sky.
+Dialogue: 0,0:00:56.34,0:00:58.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Dogs can hear sounds about four
+Dialogue: 0,0:00:58.36,0:01:00.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}times farther away than people
+Dialogue: 0,0:01:00.43,0:01:01.11,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}can.
+Dialogue: 0,0:01:01.20,0:01:02.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Whatever he hears up there,
+Dialogue: 0,0:01:02.71,0:01:04.10,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}it's getting closer.
+Dialogue: 0,0:01:05.90,0:01:07.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 244.
+Dialogue: 0,0:01:08.21,0:01:10.38,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}They go back to the cabin for Mom.
+Dialogue: 0,0:01:10.58,0:01:12.87,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The door is ripped off its hinges.
+Dialogue: 0,0:01:12.97,0:01:14.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The fire is out.
+Dialogue: 0,0:01:14.71,0:01:16.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}On the frosted window there's a
+Dialogue: 0,0:01:16.43,0:01:17.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}handprint.
+Dialogue: 0,0:01:17.65,0:01:19.00,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}On the inside.
+Dialogue: 0,0:01:19.44,0:01:20.45,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}On the table,
+Dialogue: 0,0:01:20.47,0:01:22.38,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}a note in Mom's handwriting.
+Dialogue: 0,0:01:22.57,0:01:24.28,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Don't come looking for me."
+Dialogue: 0,0:01:24.91,0:01:26.89,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mia wants to search the woods.
+Dialogue: 0,0:01:26.91,0:01:28.56,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"She'd never leave us!"
+Dialogue: 0,0:01:28.75,0:01:30.28,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah shakes his head.
+Dialogue: 0,0:01:30.30,0:01:31.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"She told us to run.
+Dialogue: 0,0:01:31.79,0:01:33.04,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}If we go looking,
+Dialogue: 0,0:01:33.06,0:01:35.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}we're doing exactly what they want."
+Dialogue: 0,0:01:35.58,0:01:37.75,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah takes Mia's side.
+Dialogue: 0,0:01:37.77,0:01:38.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"If she were my mom,
+Dialogue: 0,0:01:38.83,0:01:39.71,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}I'd go."
+Dialogue: 0,0:01:39.90,0:01:41.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah snaps.
+Dialogue: 0,0:01:41.18,0:01:42.55,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"She is your mom.
+Dialogue: 0,0:01:42.82,0:01:43.89,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Isn't she?"
+Dialogue: 0,0:01:44.59,0:01:46.66,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Nobody says a word after that.
+Dialogue: 0,0:01:46.95,0:01:48.26,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}So who's right?
+Dialogue: 0,0:01:48.28,0:01:49.15,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Search for Mom,
+Dialogue: 0,0:01:49.17,0:01:50.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}or do what she asked?
+Dialogue: 0,0:01:50.62,0:01:52.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Tell me in the comments.
+Dialogue: 0,0:01:53.96,0:01:55.88,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 252.
+Dialogue: 0,0:01:56.17,0:01:57.98,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The town has a new rule.
+Dialogue: 0,0:01:58.16,0:02:00.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every night at 11:48,
+Dialogue: 0,0:02:00.61,0:02:02.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}every replaced person walks out
+Dialogue: 0,0:02:02.46,0:02:04.01,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}of their house and into the town
+Dialogue: 0,0:02:04.03,0:02:04.78,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}square.
+Dialogue: 0,0:02:04.88,0:02:06.83,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}They stand in perfect rows.
+Dialogue: 0,0:02:06.85,0:02:07.95,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Looking up.
+Dialogue: 0,0:02:08.40,0:02:09.85,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A white light sweeps over their
+Dialogue: 0,0:02:09.87,0:02:11.39,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}faces from the ship.
+Dialogue: 0,0:02:11.57,0:02:14.07,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Anyone who isn't in line gets found.
+Dialogue: 0,0:02:14.26,0:02:16.21,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Anyone who blinks while the light
+Dialogue: 0,0:02:16.23,0:02:17.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}is on them gets taken.
+Dialogue: 0,0:02:18.56,0:02:19.73,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}From a rooftop,
+Dialogue: 0,0:02:19.75,0:02:21.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah watches a man in the third
+Dialogue: 0,0:02:21.53,0:02:22.08,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}row.
+Dialogue: 0,0:02:22.28,0:02:23.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The man blinks.
+Dialogue: 0,0:02:23.88,0:02:25.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The light stops on him.
+Dialogue: 0,0:02:25.72,0:02:26.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And he rises,
+Dialogue: 0,0:02:26.46,0:02:28.19,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}slowly, into the sky.
+Dialogue: 0,0:02:28.45,0:02:30.09,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}He doesn't even scream.
+Dialogue: 0,0:02:30.70,0:02:32.80,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The average person blinks about
+Dialogue: 0,0:02:32.82,0:02:34.86,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}15 to 20 times a minute.
+Dialogue: 0,0:02:34.89,0:02:36.55,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Each blink spreads tears across
+Dialogue: 0,0:02:36.57,0:02:38.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}your eyes to keep them clean and
+Dialogue: 0,0:02:38.63,0:02:39.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}wet.
+Dialogue: 0,0:02:41.05,0:02:42.96,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 259.
+Dialogue: 0,0:02:43.24,0:02:44.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}To move through town,
+Dialogue: 0,0:02:44.43,0:02:46.01,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}they have to blend in.
+Dialogue: 0,0:02:46.12,0:02:47.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}So they practice.
+Dialogue: 0,0:02:47.48,0:02:49.06,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Staring at a flashlight.
+Dialogue: 0,0:02:49.08,0:02:50.32,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Not blinking.
+Dialogue: 0,0:02:50.79,0:02:52.70,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah lasts 40 seconds.
+Dialogue: 0,0:02:52.79,0:02:54.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mia lasts 12.
+Dialogue: 0,0:02:54.53,0:02:56.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah lasts forever.
+Dialogue: 0,0:02:56.56,0:02:58.17,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}He doesn't even try.
+Dialogue: 0,0:02:58.65,0:03:00.40,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Never stare into a very bright
+Dialogue: 0,0:03:00.42,0:03:01.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}light for long.
+Dialogue: 0,0:03:01.52,0:03:03.18,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Strong light can burn the back
+Dialogue: 0,0:03:03.20,0:03:04.19,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}of your eye,
+Dialogue: 0,0:03:04.31,0:03:06.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}and that damage can be permanent.
+Dialogue: 0,0:03:07.06,0:03:08.83,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}That night, Noah wakes up.
+Dialogue: 0,0:03:09.00,0:03:10.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah is standing at the
+Dialogue: 0,0:03:10.76,0:03:11.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}window.
+Dialogue: 0,0:03:11.79,0:03:13.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}11:48.
+Dialogue: 0,0:03:13.50,0:03:14.53,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Frozen.
+Dialogue: 0,0:03:14.62,0:03:16.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Smiling up at the ship.
+Dialogue: 0,0:03:16.81,0:03:19.00,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}60 seconds later, he blinks.
+Dialogue: 0,0:03:19.18,0:03:21.08,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And he remembers none of it.
+Dialogue: 0,0:03:22.79,0:03:24.80,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 266.
+Dialogue: 0,0:03:25.06,0:03:26.86,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mia says it out loud.
+Dialogue: 0,0:03:26.94,0:03:28.10,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"He froze.
+Dialogue: 0,0:03:28.12,0:03:29.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}He's still one of them.
+Dialogue: 0,0:03:29.69,0:03:31.79,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}What if the ship can control him?
+Dialogue: 0,0:03:31.91,0:03:33.11,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}What if he leads them straight
+Dialogue: 0,0:03:33.13,0:03:33.94,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}to us?"
+Dialogue: 0,0:03:34.38,0:03:36.37,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah doesn't argue.
+Dialogue: 0,0:03:36.53,0:03:38.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"She's right," {\c&H00FFFFFF&}he says quietly.
+Dialogue: 0,0:03:38.75,0:03:40.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Leave me behind.
+Dialogue: 0,0:03:40.18,0:03:41.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}It's safer."
+Dialogue: 0,0:03:41.79,0:03:43.26,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah refuses.
+Dialogue: 0,0:03:43.28,0:03:45.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"He saved my life at the tower.
+Dialogue: 0,0:03:45.38,0:03:47.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}We don't leave people behind."
+Dialogue: 0,0:03:47.68,0:03:49.49,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mia crosses her arms.
+Dialogue: 0,0:03:49.68,0:03:51.11,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"He's not people."
+Dialogue: 0,0:03:51.76,0:03:52.86,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Be honest.
+Dialogue: 0,0:03:52.88,0:03:54.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Would you keep the other Noah,
+Dialogue: 0,0:03:54.44,0:03:55.56,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}or leave him?
+Dialogue: 0,0:03:57.35,0:03:59.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 273.
+Dialogue: 0,0:03:59.76,0:04:00.66,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Static.
+Dialogue: 0,0:04:00.89,0:04:03.33,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then Mom's old radio crackles.
+Dialogue: 0,0:04:03.42,0:04:04.84,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And it's her voice.
+Dialogue: 0,0:04:05.36,0:04:06.23,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Noah.
+Dialogue: 0,0:04:06.25,0:04:07.28,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}It's me.
+Dialogue: 0,0:04:07.51,0:04:08.65,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}I'm in the light.
+Dialogue: 0,0:04:08.82,0:04:09.89,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Come home."
+Dialogue: 0,0:04:10.52,0:04:12.37,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah grabs the radio.
+Dialogue: 0,0:04:12.39,0:04:13.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"What happened the summer the tent
+Dialogue: 0,0:04:13.76,0:04:14.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}blew away?"
+Dialogue: 0,0:04:15.58,0:04:16.96,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A long pause.
+Dialogue: 0,0:04:17.23,0:04:18.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"You fell in the lake trying to
+Dialogue: 0,0:04:18.53,0:04:19.36,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}catch it."
+Dialogue: 0,0:04:20.00,0:04:21.59,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}That's the right story.
+Dialogue: 0,0:04:21.67,0:04:23.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}But Mom never tells it that way.
+Dialogue: 0,0:04:23.96,0:04:25.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She always says Noah jumped in
+Dialogue: 0,0:04:25.94,0:04:26.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}after it.
+Dialogue: 0,0:04:26.83,0:04:27.93,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Never fell.
+Dialogue: 0,0:04:28.41,0:04:30.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah goes pale.
+Dialogue: 0,0:04:30.34,0:04:32.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"That's how Ivy told it to me."
+Dialogue: 0,0:04:34.23,0:04:35.88,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 280.
+Dialogue: 0,0:04:36.18,0:04:38.47,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}There's only one way into the ship.
+Dialogue: 0,0:04:38.56,0:04:39.73,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Through the light.
+Dialogue: 0,0:04:40.18,0:04:42.03,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah will stand in the line.
+Dialogue: 0,0:04:42.11,0:04:43.72,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And when the light finds him,
+Dialogue: 0,0:04:43.74,0:04:45.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}he'll blink on purpose.
+Dialogue: 0,0:04:45.76,0:04:47.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mia grabs his arm.
+Dialogue: 0,0:04:47.36,0:04:48.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"That's the dumbest plan you've
+Dialogue: 0,0:04:48.79,0:04:49.57,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}ever had."
+Dialogue: 0,0:04:49.91,0:04:51.83,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"It's the only one we've got."
+Dialogue: 0,0:04:52.30,0:04:54.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other Noah gives him one warning.
+Dialogue: 0,0:04:54.86,0:04:56.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Inside, everyone looks like someone
+Dialogue: 0,0:04:56.94,0:04:57.40,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}you love.
+Dialogue: 0,0:04:57.42,0:04:59.56,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Don't believe any of them."
+Dialogue: 0,0:05:00.04,0:05:02.90,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Cold air dries out your eyes faster,
+Dialogue: 0,0:05:02.96,0:05:04.50,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}which makes it even harder not
+Dialogue: 0,0:05:04.52,0:05:05.39,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}to blink.
+Dialogue: 0,0:05:05.85,0:05:07.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah makes Mia promise to stay
+Dialogue: 0,0:05:07.79,0:05:08.76,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}at the hideout.
+Dialogue: 0,0:05:08.98,0:05:10.23,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She promises.
+Dialogue: 0,0:05:10.69,0:05:11.88,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She's lying.
+Dialogue: 0,0:05:13.69,0:05:15.66,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 287.
+Dialogue: 0,0:05:15.79,0:05:17.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}11:47.
+Dialogue: 0,0:05:17.87,0:05:19.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah walks into the square and
+Dialogue: 0,0:05:19.62,0:05:21.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}steps into the third row.
+Dialogue: 0,0:05:21.56,0:05:23.29,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Snow lands on his face.
+Dialogue: 0,0:05:23.31,0:05:24.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}He doesn't move.
+Dialogue: 0,0:05:25.15,0:05:26.68,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}11:48.
+Dialogue: 0,0:05:26.85,0:05:28.36,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The light comes on.
+Dialogue: 0,0:05:28.80,0:05:30.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Footsteps crunch along the rows.
+Dialogue: 0,0:05:31.11,0:05:33.12,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A girl with a yellow hair clip.
+Dialogue: 0,0:05:33.21,0:05:34.57,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}On the right side.
+Dialogue: 0,0:05:34.85,0:05:35.94,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The copy.
+Dialogue: 0,0:05:35.96,0:05:37.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The Mia that replaced his sister
+Dialogue: 0,0:05:37.75,0:05:38.94,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}on Day 12.
+Dialogue: 0,0:05:39.38,0:05:41.17,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She stops in front of Noah.
+Dialogue: 0,0:05:41.31,0:05:42.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Inches from his face.
+Dialogue: 0,0:05:43.19,0:05:44.40,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Hi, brother."
+Dialogue: 0,0:05:45.01,0:05:46.59,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}His eyes are burning.
+Dialogue: 0,0:05:46.69,0:05:48.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A tear runs down his cheek.
+Dialogue: 0,0:05:48.79,0:05:49.67,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Three.
+Dialogue: 0,0:05:49.76,0:05:50.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Two.
+Dialogue: 0,0:05:51.01,0:05:52.57,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then she looks past him.
+Dialogue: 0,0:05:52.79,0:05:54.06,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Three rows back,
+Dialogue: 0,0:05:54.07,0:05:55.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}a yellow hair clip.
+Dialogue: 0,0:05:55.51,0:05:56.86,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}On the left side.
+Dialogue: 0,0:05:57.12,0:05:58.36,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The real Mia.
+Dialogue: 0,0:05:58.38,0:05:59.73,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She followed him.
+Dialogue: 0,0:06:00.17,0:06:01.79,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The copy smiles.
+Dialogue: 0,0:06:01.88,0:06:02.93,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Found you."
+Dialogue: 0,0:06:03.39,0:06:05.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The light swings toward Mia.
+Dialogue: 0,0:06:05.54,0:06:07.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And Noah does the only thing he
+Dialogue: 0,0:06:07.32,0:06:08.00,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}can.
+Dialogue: 0,0:06:08.46,0:06:09.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}He blinks.
+Dialogue: 0,0:06:10.79,0:06:12.98,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The light hits him like ice water.
+Dialogue: 0,0:06:13.11,0:06:14.84,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}His feet leave the ground.
+Dialogue: 0,0:06:15.02,0:06:17.29,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Below him, Mia screams his name.
+Dialogue: 0,0:06:17.55,0:06:19.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then everything goes white.
+Dialogue: 0,0:06:20.28,0:06:22.10,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}When Noah opens his eyes,
+Dialogue: 0,0:06:22.12,0:06:24.05,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}he's lying on a glass floor.
+Dialogue: 0,0:06:24.47,0:06:26.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Rows of glass beds stretch into
+Dialogue: 0,0:06:26.33,0:06:27.21,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the dark.
+Dialogue: 0,0:06:27.30,0:06:28.75,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Thousands of them.
+Dialogue: 0,0:06:28.83,0:06:30.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A sleeping person in every one.
+Dialogue: 0,0:06:31.36,0:06:32.30,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}In the nearest bed,
+Dialogue: 0,0:06:32.32,0:06:33.04,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Mom.
+Dialogue: 0,0:06:33.49,0:06:34.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Her eyes open.
+Dialogue: 0,0:06:35.13,0:06:36.59,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}She looks right at him.
+Dialogue: 0,0:06:36.76,0:06:38.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And she mouths two words.
+Dialogue: 0,0:06:39.00,0:06:40.23,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Don't blink.
+Dialogue: 0,0:06:41.04,0:06:42.84,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Behind him, a voice.
+Dialogue: 0,0:06:43.03,0:06:44.36,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}His own voice.
+Dialogue: 0,0:06:44.86,0:06:46.39,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Welcome home, Noah.
+Dialogue: 0,0:06:46.60,0:06:48.18,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}We've been waiting a very long
+Dialogue: 0,0:06:48.20,0:06:48.93,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}time."
+Dialogue: 0,0:06:50.13,0:06:52.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Part 6 is the final chapter.
+Dialogue: 0,0:06:52.46,0:06:54.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 365.
+Dialogue: 0,0:06:55.04,0:06:56.83,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}So here's my question.
+Dialogue: 0,0:06:56.91,0:06:58.53,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Was blinking the bravest thing
+Dialogue: 0,0:06:58.55,0:06:59.92,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Noah has ever done,
+Dialogue: 0,0:06:59.94,0:07:01.63,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}or the biggest mistake?
+Dialogue: 0,0:07:02.08,0:07:03.59,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Tell me in the comments.
+Dialogue: 0,0:07:03.66,0:07:06.02,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And subscribe, because Part 6 is
+Dialogue: 0,0:07:06.04,0:07:07.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the end of everything.
