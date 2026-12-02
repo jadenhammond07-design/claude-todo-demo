@@ -6,7 +6,9 @@ import json, subprocess, sys
 cfg = json.load(open(sys.argv[1]))
 d = json.load(open(cfg["timeline"])); ws = d["words"]
 SRC, SFX, OUTDIR, TAG, CTA2 = cfg["src"], cfg["sfx"], cfg["outdir"], cfg["tag"], cfg["sub"]
-SPEED, FF, END = 1.07, 1.4, 2.2
+SPEED, FF = 1.07, 1.4
+END = cfg.get("end", 2.2)
+DRY = "--dry" in sys.argv
 STOP = set("the a an and or but of to in on at for with is are was were be been it its it's this that his her he she they them you your i my me we our as by from if so not no do does did just then there their what when who how all".split())
 norm = lambda x: ''.join(ch for ch in x.lower() if ch.isalnum() or ch == "'")
 def W(sec, ph, end=False):
@@ -36,6 +38,7 @@ for c in cfg["clips"]:
             acc += e0 - s0
         return FF + acc / SPEED
     main = sum(e - s for s, e in segs) / SPEED; tot = FF + main + END
+    if DRY: print(c["name"], "total", round(tot, 1), "main", round(main, 1)); continue
     if tot > 25.0:
         raise SystemExit(f"{c['name']} too long: {tot:.1f}s")
     # captions
@@ -60,12 +63,12 @@ for c in cfg["clips"]:
            "Style: Cta,Inter Black,56,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1",
            "Style: Sub,Inter Black,60,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
-           f"Dialogue: 0,{ts(0)},{ts(FF + main)},Tag,,0,0,0,,{TAG}",
+           f"Dialogue: 0,{ts(0)},{ts(FF + main)},Tag,,0,0,0,,{c.get("tag", TAG)}",
            f"Dialogue: 0,{ts(0)},{ts(FF)},Hook,,0,0,0,,{{\\fscx115\\fscy115\\t(0,150,\\fscx100\\fscy100)}}{c['ffhook']}",
            f"Dialogue: 0,{ts(FF)},{ts(FF + main)},Hook,,0,0,0,,{{\\fad(120,0)}}{c['hook']}",
            f"Dialogue: 3,{ts(FF + main + 0.05)},{ts(tot)},Big,,0,0,0,,{{\\fad(100,0)\\pos(540,640)}}{c['q']}",
            f"Dialogue: 3,{ts(FF + main + 0.3)},{ts(tot)},Cta,,0,0,0,,{{\\fad(100,0)\\pos(540,1040)}}FULL EPISODE ON MY CHANNEL",
-           f"Dialogue: 3,{ts(FF + main + 0.55)},{ts(tot)},Sub,,0,0,0,,{{\\fad(100,0)\\pos(540,1210)}}{CTA2}"]
+           f"Dialogue: 3,{ts(FF + main + 0.55)},{ts(tot)},Sub,,0,0,0,,{{\\fad(100,0)\\pos(540,1210)}}{c.get("sub", CTA2)}"]
     for gi, g in enumerate(groups):
         cliff = g[-1]["e"] > cl0 - 0.01 and g[0]["s"] >= cl0 - 0.6
         s = remap(g[0]["s"]); e = remap(g[-1]["e"]) + 0.18
@@ -93,8 +96,9 @@ for c in cfg["clips"]:
     # sfx: whoosh into rewind, riser to cliff, boom on cliff, ding on end card
     sfx = [("whoosh", FF - 0.25, -4), ("riser", remap(cl0) - 2.2, -10), ("impact", remap(cl0), -2), ("impact", 0.05, -6), ("pop", FF + main + 0.05, -8)]
     ins = []; mixl = []
+    if c.get("qvoice"): sfx.append((c["qvoice"], FF + main + 0.2, 2))
     for k, (nm, t0, db) in enumerate(sfx, 1):
-        ins += ["-i", f"{SFX}/{nm}.wav"]; ms = max(0, int(t0 * 1000))
+        ins += ["-i", nm if nm.endswith(".wav") and "/" in nm else f"{SFX}/{nm}.wav"]; ms = max(0, int(t0 * 1000))
         parts.append(f"[{k}:a]volume={db}dB,adelay={ms}|{ms}[s{k}]"); mixl.append(f"[s{k}]")
     parts.append(f"[va]" + "".join(mixl) + f"amix=inputs={len(mixl) + 1}:normalize=0,atrim=0:{tot:.2f},afade=t=out:st={tot - 0.4:.2f}:d=0.4,alimiter=limit=0.95[au]")
     out = f"{OUTDIR}/short-{c['name']}.mp4"
