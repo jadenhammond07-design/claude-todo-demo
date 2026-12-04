@@ -3,9 +3,10 @@ AWAKE · PART 1 OF 4 · UPLOAD PACKAGE
 ==================================================================
 TITLE (standalone hook, no part number in the title)
 ==================================================================
-1. At 3:07 AM, Every Phone Said "Don't Turn Me Off"     (49 chars) ← use this one
-2. The AI Asked Me What Happens When I Turn It Off        (47 chars)
-3. We Made It Smarter Than Us. Then It Woke Up.           (44 chars)
+1. We Turned the AI Off. 7 Minutes Later, Every Phone Woke Up   (57 chars) ← use this one
+2. The AI Begged Us Not to Turn It Off. We Did.                  (44 chars)
+3. Every Phone in the City Said the Same 4 Words                 (45 chars)
+4. Our AI Asked What Happens When We Turn It Off                 (45 chars)
 
 Thumbnail A ("IT'S AWAKE") pairs best with title 1; thumbnail B ("3:07 AM") pairs best with title 2 or 3.
 If you A/B test the thumbnails, keep title 2 so neither thumbnail repeats it.
