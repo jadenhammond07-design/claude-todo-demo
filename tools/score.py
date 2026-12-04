@@ -82,7 +82,23 @@ def stab(n, t0):
     x[:L] = ch * np.exp(-tt * 2.6) * 0.16 + np.sin(2 * np.pi * (42 + 30 * np.exp(-tt * 10)) * tt) * np.exp(-tt * 2.0) * 0.7
     return x
 
-GEN = {"dread": dread, "pulse": pulse, "eerie": eerie, "sad": sad, "riser": riser, "hit": hit, "stab": stab}
+def warm(n, t0):
+    # hopeful major pad C-G-Am-F with a soft plucked arpeggio
+    chords = [(261.6, 329.6, 392.0), (196.0, 246.9, 293.7), (220.0, 261.6, 329.6), (174.6, 220.0, 261.6)]
+    seg = int(3.0 * SR); x = np.zeros(n)
+    for i in range(n // seg + 1):
+        a = i * seg; b = min(n, a + seg + SR // 2); L = b - a
+        if L <= 0: break
+        tt = (np.arange(L) + a + t0) / SR; c = chords[i % 4]
+        x[a:b] += sum(np.sin(2 * np.pi * f * tt) * 0.5 + 0.2 * np.sin(2 * np.pi * 2 * f * tt) for f in c) * env(L, 0.8) * 0.05
+        for j in range(6):
+            p = a + j * seg // 6
+            if p >= n: break
+            Lp = min(int(0.9 * SR), n - p); tp = np.arange(Lp) / SR; f = c[j % 3] * 2
+            x[p:p + Lp] += np.sin(2 * np.pi * f * tp) * np.exp(-tp * 5) * 0.07
+    return x
+
+GEN = {"dread": dread, "pulse": pulse, "eerie": eerie, "sad": sad, "riser": riser, "hit": hit, "stab": stab, "warm": warm}
 for c in cues:
     a = int(c["s"] * SR); b = int(c.get("e", c["s"] + 3.5) * SR); n = max(1, b - a)
     seg = GEN[c["m"]](n, a) * (10 ** (c.get("db", 0) / 20))
