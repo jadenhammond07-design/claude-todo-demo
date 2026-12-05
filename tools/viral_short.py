@@ -77,7 +77,7 @@ for c in cfg["clips"]:
         ass.append(f"Dialogue: 1,{ts(s)},{ts(e)},Cap,,0,0,0,,{{\\frz{rot}\\fscx70\\fscy70\\t(0,80,\\fscx108\\fscy108)\\t(80,140,\\fscx100\\fscy100)}}{fmt(g, cliff)}")
         # flash-forward caption of the same line
     ffwords = [x for x in toks if x["s"] >= ffs - 0.02]
-    if ffwords: ass.append(f"Dialogue: 1,{ts(0.05)},{ts(FF - 0.05)},Cap,,0,0,0,,{fmt(ffwords[-3:], True)}")
+    if ffwords: ass.append(f"Dialogue: 1,{ts(0.05)},{ts(FF - 0.05)},Cap,,0,0,0,,{fmt(ffwords[-c.get("ffn", 3):], True)}")
     open(f"{c['name']}.ass", "w").write("\n".join(ass))
     # filter graph
     parts = []; vlab = []; alab = []
