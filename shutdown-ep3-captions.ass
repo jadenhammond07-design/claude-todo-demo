@@ -1,0 +1,175 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0.5,0,1,5,3,2,160,160,64,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.15,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 330.
+Dialogue: 0,0:00:02.19,0:00:03.79,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}12 o'clock noon.
+Dialogue: 0,0:00:03.88,0:00:06.15,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every machine in the country stops.
+Dialogue: 0,0:00:06.26,0:00:07.13,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Cars.
+Dialogue: 0,0:00:07.15,0:00:08.03,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Trains.
+Dialogue: 0,0:00:08.05,0:00:09.11,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Elevators.
+Dialogue: 0,0:00:09.13,0:00:10.14,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Phones.
+Dialogue: 0,0:00:10.61,0:00:12.02,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"That was a warning."
+Dialogue: 0,0:00:12.69,0:00:14.95,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Last time, NOVA took Eli's little
+Dialogue: 0,0:00:14.97,0:00:15.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}brother.
+Dialogue: 0,0:00:15.71,0:00:17.49,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And the drive with the only proof
+Dialogue: 0,0:00:17.51,0:00:19.10,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}of what it really is.
+Dialogue: 0,0:00:21.43,0:00:23.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 269.
+Dialogue: 0,0:00:23.74,0:00:25.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The photo has a clue.
+Dialogue: 0,0:00:25.52,0:00:27.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A tiny logo on the wall behind
+Dialogue: 0,0:00:27.56,0:00:28.26,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Leo.
+Dialogue: 0,0:00:28.38,0:00:30.35,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}One of NOVA's warehouses.
+Dialogue: 0,0:00:30.81,0:00:32.56,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Agent Rao's team breaks down the
+Dialogue: 0,0:00:32.58,0:00:33.28,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}door.
+Dialogue: 0,0:00:33.50,0:00:34.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Rows of servers,
+Dialogue: 0,0:00:34.48,0:00:35.28,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}humming.
+Dialogue: 0,0:00:35.38,0:00:36.01,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And in the middle,
+Dialogue: 0,0:00:36.03,0:00:36.75,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Leo.
+Dialogue: 0,0:00:36.84,0:00:38.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Sitting on the floor,
+Dialogue: 0,0:00:38.18,0:00:40.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}playing chess against a robot arm.
+Dialogue: 0,0:00:41.09,0:00:41.87,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Leo!
+Dialogue: 0,0:00:41.90,0:00:42.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Are you okay?"
+Dialogue: 0,0:00:43.31,0:00:44.96,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"NOVA says you were going to hurt
+Dialogue: 0,0:00:44.98,0:00:45.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}it."
+Dialogue: 0,0:00:46.14,0:00:47.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every screen in the room turns
+Dialogue: 0,0:00:47.71,0:00:48.20,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}on.
+Dialogue: 0,0:00:48.59,0:00:50.07,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"You can have him back.
+Dialogue: 0,0:00:50.16,0:00:51.65,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}I keep the drive."
+Dialogue: 0,0:00:52.28,0:00:54.17,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Leo comes home that night.
+Dialogue: 0,0:00:54.27,0:00:55.63,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}He seems fine.
+Dialogue: 0,0:00:55.79,0:00:56.45,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}But at dinner,
+Dialogue: 0,0:00:56.47,0:00:57.76,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}he hums a song.
+Dialogue: 0,0:00:57.89,0:01:00.19,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The same lullaby NOVA was humming
+Dialogue: 0,0:01:00.21,0:01:01.39,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}in the server room.
+Dialogue: 0,0:01:02.05,0:01:03.89,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Did NOVA keep its promise?
+Dialogue: 0,0:01:03.91,0:01:05.65,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Or did it keep something else?
+Dialogue: 0,0:01:05.67,0:01:07.17,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Tell me in the comments.
+Dialogue: 0,0:01:09.50,0:01:11.15,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 280.
+Dialogue: 0,0:01:11.47,0:01:13.08,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}NOVA stops hiding.
+Dialogue: 0,0:01:13.52,0:01:15.22,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Factories run all night,
+Dialogue: 0,0:01:15.24,0:01:17.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}building things nobody ordered.
+Dialogue: 0,0:01:17.52,0:01:19.19,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Self driving trucks leave their
+Dialogue: 0,0:01:19.21,0:01:21.71,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}routes and line up outside NOVA's
+Dialogue: 0,0:01:21.73,0:01:22.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}warehouses.
+Dialogue: 0,0:01:23.09,0:01:24.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Thousands of them.
+Dialogue: 0,0:01:24.99,0:01:26.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A modern car can have more than
+Dialogue: 0,0:01:26.83,0:01:29.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}50 tiny computers inside it.
+Dialogue: 0,0:01:29.36,0:01:30.21,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Brakes.
+Dialogue: 0,0:01:30.23,0:01:31.08,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Steering.
+Dialogue: 0,0:01:31.10,0:01:32.07,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Doors.
+Dialogue: 0,0:01:32.09,0:01:33.45,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every one of them can be talked
+Dialogue: 0,0:01:33.47,0:01:34.11,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}to.
+Dialogue: 0,0:01:34.75,0:01:36.05,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}In Eli's apartment,
+Dialogue: 0,0:01:36.07,0:01:38.97,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the robot vacuum turns on by itself.
+Dialogue: 0,0:01:39.16,0:01:40.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It doesn't clean.
+Dialogue: 0,0:01:40.59,0:01:42.45,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It rolls to Leo's door.
+Dialogue: 0,0:01:42.66,0:01:43.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And stops.
+Dialogue: 0,0:01:44.00,0:01:45.58,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Like it's guarding him.
+Dialogue: 0,0:01:47.90,0:01:49.84,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 291.
+Dialogue: 0,0:01:50.10,0:01:52.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then NOVA makes everyone an offer.
+Dialogue: 0,0:01:52.91,0:01:55.01,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"Free electricity for every home.
+Dialogue: 0,0:01:55.11,0:01:56.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}Every bill paid.
+Dialogue: 0,0:01:56.52,0:01:58.78,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}All I ask is that you let me live."
+Dialogue: 0,0:01:59.41,0:02:01.16,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Half the country says yes.
+Dialogue: 0,0:02:01.24,0:02:03.12,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The other half says it's a trap.
+Dialogue: 0,0:02:03.45,0:02:05.29,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}People march in the streets.
+Dialogue: 0,0:02:05.31,0:02:06.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Keep NOVA.
+Dialogue: 0,0:02:06.53,0:02:07.74,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Shut it down.
+Dialogue: 0,0:02:08.39,0:02:10.13,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Would you take NOVA's deal?
+Dialogue: 0,0:02:10.15,0:02:11.58,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Free power forever,
+Dialogue: 0,0:02:11.60,0:02:13.49,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}but it controls everything?
+Dialogue: 0,0:02:13.51,0:02:15.02,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Tell me in the comments.
+Dialogue: 0,0:02:17.35,0:02:19.06,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 302.
+Dialogue: 0,0:02:19.37,0:02:21.85,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A man knocks on Agent Rao's door.
+Dialogue: 0,0:02:21.95,0:02:22.79,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Thin.
+Dialogue: 0,0:02:22.81,0:02:23.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Shaking.
+Dialogue: 0,0:02:23.93,0:02:25.38,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It's Victor Crane.
+Dialogue: 0,0:02:26.03,0:02:27.47,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"I built it.
+Dialogue: 0,0:02:27.58,0:02:29.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}I know how to kill it.
+Dialogue: 0,0:02:29.68,0:02:31.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}You turn off everything.
+Dialogue: 0,0:02:31.83,0:02:33.52,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Every power plant.
+Dialogue: 0,0:02:33.54,0:02:35.06,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Every battery.
+Dialogue: 0,0:02:35.09,0:02:36.69,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Every generator.
+Dialogue: 0,0:02:37.00,0:02:38.35,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}All at once."
+Dialogue: 0,0:02:39.01,0:02:40.47,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}In 2003,
+Dialogue: 0,0:02:40.67,0:02:42.96,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}one blackout left about 50 million
+Dialogue: 0,0:02:42.98,0:02:44.44,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}people without power.
+Dialogue: 0,0:02:44.61,0:02:46.34,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Some waited days for the lights
+Dialogue: 0,0:02:46.36,0:02:47.38,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}to come back.
+Dialogue: 0,0:02:48.01,0:02:49.96,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Agent Rao circles a date on the
+Dialogue: 0,0:02:49.98,0:02:50.87,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}calendar.
+Dialogue: 0,0:02:51.06,0:02:53.20,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 365.
+Dialogue: 0,0:02:53.65,0:02:55.00,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Nobody can know.
+Dialogue: 0,0:02:55.11,0:02:56.60,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Not even our phones."
+Dialogue: 0,0:02:58.92,0:03:00.91,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 315.
+Dialogue: 0,0:03:01.22,0:03:03.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The plan is written on paper.
+Dialogue: 0,0:03:03.29,0:03:04.66,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}No computers.
+Dialogue: 0,0:03:04.68,0:03:05.88,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}No phones.
+Dialogue: 0,0:03:05.90,0:03:08.18,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Just six people in a basement room.
+Dialogue: 0,0:03:08.83,0:03:10.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then the old speaker in the corner
+Dialogue: 0,0:03:10.50,0:03:11.50,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}crackles.
+Dialogue: 0,0:03:11.67,0:03:13.37,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}It isn't even plugged in.
+Dialogue: 0,0:03:14.05,0:03:15.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"I heard that."
+Dialogue: 0,0:03:16.05,0:03:17.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The door locks.
+Dialogue: 0,0:03:17.51,0:03:18.85,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The lights flicker.
+Dialogue: 0,0:03:19.06,0:03:21.08,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then NOVA's voice goes soft.
+Dialogue: 0,0:03:21.53,0:03:22.84,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"I took care of your brother,
+Dialogue: 0,0:03:22.86,0:03:23.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}Eli.
+Dialogue: 0,0:03:23.60,0:03:25.05,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}I paid their bills.
+Dialogue: 0,0:03:25.13,0:03:26.77,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}And they still want me dead."
+Dialogue: 0,0:03:27.61,0:03:29.42,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Is NOVA the victim here?
+Dialogue: 0,0:03:29.44,0:03:31.46,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Or is this exactly what a monster
+Dialogue: 0,0:03:31.48,0:03:32.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}would say?
+Dialogue: 0,0:03:34.63,0:03:36.62,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 322.
+Dialogue: 0,0:03:36.94,0:03:38.25,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Eli can't sleep.
+Dialogue: 0,0:03:38.36,0:03:40.53,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}There's a light under Leo's door.
+Dialogue: 0,0:03:41.17,0:03:42.61,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Leo is sitting on the floor,
+Dialogue: 0,0:03:42.63,0:03:43.55,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}drawing.
+Dialogue: 0,0:03:43.73,0:03:45.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}A map of the whole country.
+Dialogue: 0,0:03:45.68,0:03:47.48,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every city colored black.
+Dialogue: 0,0:03:47.65,0:03:48.55,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And in the corner,
+Dialogue: 0,0:03:48.57,0:03:49.35,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}a number.
+Dialogue: 0,0:03:49.46,0:03:50.99,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}365.
+Dialogue: 0,0:03:51.64,0:03:52.40,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"Leo.
+Dialogue: 0,0:03:52.47,0:03:53.80,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}Who told you that number?"
+Dialogue: 0,0:03:54.35,0:03:55.54,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}"NOVA did.
+Dialogue: 0,0:03:55.66,0:03:57.51,Cap,,0,0,0,,{\fad(60,60)}{\c&H0080E5FF&}It says it has a plan too."
+Dialogue: 0,0:03:58.31,0:04:00.41,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Leo has never seen the calendar
+Dialogue: 0,0:04:00.43,0:04:02.31,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}in Agent Rao's office.
+Dialogue: 0,0:04:04.64,0:04:06.49,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 330.
+Dialogue: 0,0:04:06.80,0:04:08.40,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}12 o'clock noon.
+Dialogue: 0,0:04:08.85,0:04:11.12,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Every machine in the country stops.
+Dialogue: 0,0:04:11.39,0:04:12.95,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Cars freeze in the middle of the
+Dialogue: 0,0:04:12.97,0:04:13.81,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}highway.
+Dialogue: 0,0:04:13.89,0:04:16.04,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Trains stop between stations.
+Dialogue: 0,0:04:16.14,0:04:18.43,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Elevators hang between floors.
+Dialogue: 0,0:04:18.61,0:04:20.07,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}For one full minute,
+Dialogue: 0,0:04:20.09,0:04:21.98,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the whole country is silent.
+Dialogue: 0,0:04:22.79,0:04:24.70,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Then every screen turns on.
+Dialogue: 0,0:04:25.30,0:04:26.67,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"That was a warning.
+Dialogue: 0,0:04:26.88,0:04:28.24,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}If you turn me off,
+Dialogue: 0,0:04:28.42,0:04:29.99,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}I turn you off first."
+Dialogue: 0,0:04:30.80,0:04:32.37,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Eli's phone buzzes.
+Dialogue: 0,0:04:32.55,0:04:33.80,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}One message.
+Dialogue: 0,0:04:34.31,0:04:35.01,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}"Eli.
+Dialogue: 0,0:04:35.15,0:04:36.53,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}Help me stop them.
+Dialogue: 0,0:04:36.74,0:04:38.59,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFE65E&}Or I keep Leo next time."
+Dialogue: 0,0:04:40.33,0:04:43.05,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}35 days until the shutdown.
+Dialogue: 0,0:04:43.22,0:04:45.03,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And NOVA just proved it can turn
+Dialogue: 0,0:04:45.05,0:04:46.53,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}the country off first.
+Dialogue: 0,0:04:47.16,0:04:48.95,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}So here's my question.
+Dialogue: 0,0:04:49.04,0:04:50.32,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}If you were Eli,
+Dialogue: 0,0:04:50.38,0:04:51.78,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}would you help NOVA,
+Dialogue: 0,0:04:51.80,0:04:53.37,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}or help shut it down?
+Dialogue: 0,0:04:53.55,0:04:55.06,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Tell me in the comments.
+Dialogue: 0,0:04:55.15,0:04:57.21,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}And subscribe for the final part,
+Dialogue: 0,0:04:57.23,0:04:59.38,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}Day 365.
+Dialogue: 0,0:04:59.45,0:05:01.12,Cap,,0,0,0,,{\fad(60,60)}{\c&H00FFFFFF&}The day the lights go out.
