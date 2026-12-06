@@ -1,0 +1,283 @@
+<title>ASVAB Field Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday (study tool)
+   IDEA a soldier's field manual: olive covers, stencil type, tabbed sections, a notebook page beside a drill card
+   PICTURE the AFQT score bar showing what counts double, then the live quiz card
+   COLOUR olive #3d4a1e dominant, white ground, safety orange accent, green/red for right/wrong
+   TYPE Saira Stencil One display + Inter text
+   LAYOUT laptop: olive header band with score bar; section tiles; notes left, quiz right (sticky). phone: stacked title, bar, tiles, quiz, notes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#11140b);--ink:light-dark(#1b1f12,#eef0e4);--soft:light-dark(#5b6148,#b6bba2);--olive:light-dark(#3d4a1e,#2a3314);--oliveInk:#f4f6ea;--line:light-dark(#d9dccb,#343b24);--panel:light-dark(#f4f5ee,#1a1e12);--acc:#f26b1d;--ok:light-dark(#1d7a3a,#5fd07f);--okbg:light-dark(#e6f5ea,#173322);--no:light-dark(#b3261e,#ff8a80);--nobg:light-dark(#fdecea,#3a1a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(22px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--olive);color:var(--oliveInk);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.2rem)}
+h1{font:400 clamp(36px,6vw,58px)/1.05 "Saira Stencil One",Inter,sans-serif;margin:0;letter-spacing:.01em}
+.lede{margin:.5rem 0 1.4rem;max-width:62ch;color:#dfe3cc}
+.top{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:end}}
+.afqt h2{font:800 15px/1.3 Inter;margin:0 0 8px;color:#fff}
+.bar{display:flex;height:64px;border-radius:6px;overflow:hidden;border:2px solid #0006}
+.bar div{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#111;font-weight:800;line-height:1.15;font-size:14px}
+.bar small{font-weight:600;font-size:12px}
+.afqt p{margin:8px 0 0;font-size:14px;color:#dfe3cc}
+.overall{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.big{font:400 64px/1 "Saira Stencil One",Inter;color:var(--acc)}
+.overall p{margin:0;font-size:14px;color:#dfe3cc;max-width:28ch}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.tile{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--panel);min-height:96px}
+.tile:hover{border-color:var(--acc)}.tile:focus-visible{outline:3px solid var(--acc)}
+.tile[aria-current=true]{background:var(--olive);color:var(--oliveInk);border-color:var(--olive)}
+.tile b{display:block;font:400 22px/1.1 "Saira Stencil One",Inter}
+.tile span{font-size:13px;opacity:.85}
+.tile .pg{height:6px;background:#8884;border-radius:3px;margin-top:10px;overflow:hidden}.tile .pg i{display:block;height:100%;background:var(--acc)}
+.tag{display:inline-block;font-size:12px;font-weight:800;background:var(--acc);color:#111;border-radius:3px;padding:0 6px;margin-left:4px}
+.sec{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.sec{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:start}.quizcol{position:sticky;top:16px;order:2}}
+.sechead h2{font:400 clamp(30px,4vw,44px)/1.05 "Saira Stencil One",Inter;margin:0}
+.sechead p{margin:.4rem 0 0;color:var(--soft);max-width:70ch}
+.note{border-left:4px solid var(--olive);padding:2px 0 2px 16px;margin:0 0 22px}
+.note h3{font-size:17px;margin:0 0 6px}
+.note ul{margin:0;padding-left:20px}.note li{margin:3px 0}
+.note code,.f{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 5px;overflow-wrap:anywhere;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.figs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 0 22px}
+.figs figure{margin:0;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--panel)}
+.figs svg{width:100%;height:auto;display:block}.figs figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.quiz{border:2px solid var(--olive);border-radius:10px;overflow:hidden;background:var(--bg)}
+.qtop{background:var(--olive);color:var(--oliveInk);display:flex;justify-content:space-between;align-items:center;padding:10px 16px;font-weight:800;font-size:14px;gap:10px;flex-wrap:wrap}
+.qbody{padding:16px}
+.q{font-size:18px;font-weight:600;margin:0 0 14px}
+.ch{display:grid;gap:8px}
+.ch button{all:unset;cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:22px;display:flex;gap:12px;align-items:center;background:var(--panel)}
+.ch button:hover:not([disabled]){border-color:var(--acc)}.ch button:focus-visible{outline:3px solid var(--acc)}
+.ch button b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);flex:none;font-size:13px}
+.ch button.right{background:var(--okbg);border-color:var(--ok)}.ch button.wrong{background:var(--nobg);border-color:var(--no)}
+.ch button[disabled]{cursor:default}
+.fb{margin-top:14px;border-radius:8px;padding:12px 14px;font-size:15px}
+.fb.ok{background:var(--okbg);border:1px solid var(--ok)}.fb.no{background:var(--nobg);border:1px solid var(--no)}
+.fb strong{display:block;margin-bottom:4px}
+.fb .nb{margin-top:8px;font-size:14px;border-top:1px dashed currentColor;padding-top:8px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.btn{all:unset;cursor:pointer;background:var(--acc);color:#111;font-weight:800;border-radius:8px;padding:10px 16px;min-height:24px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--ink)}
+.done{text-align:center;padding:10px 0}.done .big{color:var(--olive)}
+:root[data-theme=dark] .done .big{color:var(--acc)}
+footer{font-size:13px;color:var(--soft)}
+@media(max-width:600px){.bar{height:72px}.bar div{font-size:12px;padding:0 6px}.big{font-size:52px}}
+</style>
+
+<header class="band"><div class="wrap top">
+  <div>
+    <h1>ASVAB Field Guide</h1>
+    <p class="lede">Every section of the test, broken down. Copy the notebook notes for each section, then drill the quiz. Miss a question and it teaches you the lesson on the spot.</p>
+    <div class="afqt">
+      <h2>What decides if you can enlist: your AFQT score</h2>
+      <div class="bar" role="img" aria-label="AFQT is made of verbal counted twice, plus arithmetic reasoning, plus math knowledge">
+        <div style="flex:2;background:#f2b33d">Verbal ×2<small>Word Knowledge + Paragraph Comp</small></div>
+        <div style="flex:1;background:#9fc46b">Arithmetic<small>Word problems</small></div>
+        <div style="flex:1;background:#7fb7d9">Math<small>Math Knowledge</small></div>
+      </div>
+      <p>AFQT = 2 × Verbal + Arithmetic Reasoning + Math Knowledge. Vocabulary and reading count double. The other sections decide which jobs you qualify for.</p>
+    </div>
+  </div>
+  <div class="overall">
+    <div class="big" id="ovr">0%</div>
+    <p id="ovrTxt">of all quiz questions answered right so far. Pick a section below to start.</p>
+  </div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <div class="tiles" id="tiles"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="sechead" id="sechead"></div>
+  <div class="sec" style="margin-top:22px">
+    <div class="quizcol"><div class="quiz" id="quiz"></div></div>
+    <div id="notes"></div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">The computer test (CAT-ASVAB) has about 15 questions per section, you can't skip or go back, and there's no calculator. Ask your recruiter for the scores your branch and job need. Practice questions here are original, written to match the style of the real test.</div></footer>
+
+<script>
+{
+const GEAR=`<svg viewBox="0 0 220 110" aria-label="two meshing gears turn opposite ways"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="70" cy="55" r="40"/><circle cx="150" cy="55" r="28"/><circle cx="70" cy="55" r="5" fill="currentColor"/><circle cx="150" cy="55" r="4" fill="currentColor"/></g><g stroke="#f26b1d" stroke-width="3" fill="none"><path d="M45 25 A35 35 0 0 1 95 25"/><path d="M95 25 l-2 -9 M95 25 l-9 -1"/><path d="M170 80 A24 24 0 0 1 130 80"/><path d="M130 80 l1 9 M130 80 l9 -1"/></g><text x="70" y="108" font-size="12" text-anchor="middle" fill="currentColor">big: slower</text><text x="150" y="108" font-size="12" text-anchor="middle" fill="currentColor">small: faster</text></svg>`;
+const LEVER=`<svg viewBox="0 0 220 110" aria-label="lever classes"><g stroke="currentColor" stroke-width="3" fill="currentColor"><line x1="10" y1="40" x2="210" y2="40"/></g><polygon points="140,42 128,64 152,64" fill="#f26b1d"/><rect x="18" y="16" width="34" height="24" fill="currentColor" opacity=".7"/><path d="M200 12 v24" stroke="currentColor" stroke-width="3"/><path d="M200 36 l-5 -8 M200 36 l5 -8" stroke="currentColor" stroke-width="3"/><text x="35" y="58" font-size="12" text-anchor="middle" fill="currentColor">load</text><text x="140" y="80" font-size="12" text-anchor="middle" fill="currentColor">fulcrum</text><text x="200" y="58" font-size="12" text-anchor="middle" fill="currentColor">effort</text><text x="110" y="102" font-size="12" text-anchor="middle" fill="currentColor">effort × its distance = load × its distance</text></svg>`;
+const PULLEY=`<svg viewBox="0 0 220 120" aria-label="movable pulley halves the effort"><g fill="none" stroke="currentColor" stroke-width="3"><line x1="20" y1="8" x2="200" y2="8"/><circle cx="80" cy="22" r="12"/><circle cx="80" cy="70" r="12"/><line x1="68" y1="22" x2="68" y2="70"/><line x1="92" y1="22" x2="92" y2="70"/><line x1="80" y1="8" x2="80" y2="10"/><line x1="80" y1="82" x2="80" y2="92"/></g><rect x="64" y="92" width="32" height="20" fill="#f26b1d"/><text x="140" y="40" font-size="12" fill="currentColor">count ropes</text><text x="140" y="56" font-size="12" fill="currentColor">holding the load:</text><text x="140" y="74" font-size="13" font-weight="800" fill="currentColor">2 ropes = MA 2</text></svg>`;
+const OHM=`<svg viewBox="0 0 220 110" aria-label="Ohm's law triangle V over I times R"><polygon points="110,8 30,100 190,100" fill="none" stroke="currentColor" stroke-width="3"/><line x1="62" y1="62" x2="158" y2="62" stroke="currentColor" stroke-width="3"/><line x1="110" y1="62" x2="110" y2="100" stroke="currentColor" stroke-width="3"/><text x="110" y="50" font-size="24" font-weight="800" text-anchor="middle" fill="#f26b1d">V</text><text x="86" y="92" font-size="22" font-weight="800" text-anchor="middle" fill="currentColor">I</text><text x="134" y="92" font-size="22" font-weight="800" text-anchor="middle" fill="currentColor">R</text></svg>`;
+const S=[
+{id:"ar",k:"AR",name:"Arithmetic Reasoning",sub:"Word problems",afqt:1,why:"Math word problems. Part of your AFQT. Most points come from percents, rates, ratios and averages.",
+notes:[
+{h:"How to attack every word problem",i:["Read the LAST sentence first: what are they asking for?","Write down the numbers and units.","Set it up, then estimate before solving so you can spot a silly answer.","Check: does the answer make sense (a sale price is less than the original)?"]},
+{h:"Percents (most tested)",i:["<span class=f>part = percent × whole</span>","Percent change: <span class=f>(new − old) ÷ old × 100</span>","25% off means you pay 75%: price × 0.75","Discount then tax: multiply one after the other, don't add percents"]},
+{h:"Rates, ratios and averages",i:["<span class=f>distance = rate × time</span>","Ratio 3:2 means 5 total parts","Two workers together: <span class=f>1/a + 1/b = 1/time together</span>","Average = total ÷ how many. Score needed = (goal average × count) − points you have","Simple interest: <span class=f>I = P × r × t</span> (rate as a decimal)"]},
+{h:"Conversions to memorize",i:["12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mile","16 oz = 1 lb, 2,000 lb = 1 ton","2 pints = 1 quart, 4 quarts = 1 gallon","60 min = 1 hour (2.5 hours = 150 min)"]}],
+quiz:[
+["A jacket costs $80 and is on sale for 25% off. What is the sale price?",["$55","$60","$65","$20"],1,"25% off means you pay 75%. $80 × 0.75 = $60. Trap: $20 is the discount, not the price."],
+["A car drives 180 miles in 3 hours. At the same speed, how far will it go in 5 hours?",["240 miles","300 miles","360 miles","900 miles"],1,"Rate = 180 ÷ 3 = 60 mph. Distance = 60 × 5 = 300 miles."],
+["A recipe uses 3 cups of flour for every 2 cups of sugar. How much sugar goes with 9 cups of flour?",["4.5 cups","6 cups","7 cups","13.5 cups"],1,"9 cups is 3 times as much flour (9 ÷ 3), so use 3 times the sugar: 2 × 3 = 6 cups."],
+["Your test scores are 80, 85 and 90. What do you need on the 4th test to average 88?",["92","95","97","100"],2,"Goal total = 88 × 4 = 352. You have 80 + 85 + 90 = 255. You need 352 − 255 = 97."],
+["Pipe A fills a tank in 6 hours. Pipe B fills it in 3 hours. How long working together?",["1.5 hours","2 hours","4.5 hours","9 hours"],1,"Per hour: 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 tank. So the full tank takes 2 hours. Together is always faster than the faster pipe alone."],
+["A price goes from $40 to $50. What is the percent increase?",["10%","20%","25%","80%"],2,"Change = 10. Divide by the OLD price: 10 ÷ 40 = 0.25 = 25%. Trap: dividing by 50 gives 20%."],
+["You put $500 in an account paying 4% simple interest per year. How much interest after 3 years?",["$20","$60","$120","$560"],1,"I = P × r × t = 500 × 0.04 × 3 = $60. $560 would be the total, not the interest."],
+["A class has 12 boys and 18 girls. What fraction of the class is boys?",["2/3","2/5","3/5","1/2"],1,"Boys ÷ total = 12 ÷ 30 = 2/5. Trap: 12/18 = 2/3 compares boys to girls, not to the whole class."],
+["You earn $18 an hour and work 7.5 hours. How much do you earn?",["$126","$135","$144","$125.50"],1,"18 × 7 = 126, plus 18 × 0.5 = 9. Total $135."],
+["On a map, 1 inch = 40 miles. How far apart are two towns that are 3.5 inches apart on the map?",["120 miles","140 miles","150 miles","160 miles"],1,"3.5 × 40 = 140 miles. Do 3 × 40 = 120, plus half of 40 = 20."]]},
+{id:"mk",k:"MK",name:"Math Knowledge",sub:"Algebra & geometry",afqt:1,why:"Straight math: no story. Part of your AFQT. Expect algebra, exponents, fractions and shape formulas.",
+notes:[
+{h:"Order of operations: PEMDAS",i:["Parentheses → Exponents → Multiply/Divide (left to right) → Add/Subtract (left to right)","Example: 3 + 4 × 2² = 3 + 4 × 4 = 19"]},
+{h:"Fractions and exponents",i:["Add/subtract: common denominator first","Multiply: straight across. Divide: flip the second fraction and multiply","<span class=f>xᵃ · xᵇ = xᵃ⁺ᵇ</span>, <span class=f>(xᵃ)ᵇ = xᵃᵇ</span>, <span class=f>x⁰ = 1</span>, <span class=f>x⁻² = 1/x²</span>","Know squares 1² to 15² by heart (12²=144, 13²=169, 14²=196, 15²=225)","Scientific notation: 0.004 = 4 × 10⁻³"]},
+{h:"Algebra",i:["Solve by undoing: + ↔ −, × ↔ ÷, do the same to both sides","Inequalities: FLIP the sign when you multiply or divide by a negative","Factoring: x² + 5x + 6 → find two numbers that multiply to 6 and add to 5 → (x+2)(x+3)","Slope = rise ÷ run = (y₂ − y₁) ÷ (x₂ − x₁)"]},
+{h:"Geometry formulas (write these big)",i:["Triangle angles = 180°, four-sided shape = 360°, straight line = 180°, right angle = 90°","Rectangle area = l × w. Triangle area = ½ × b × h","Circle: area = πr², circumference = 2πr (π ≈ 3.14)","Box volume = l × w × h. Cylinder volume = πr²h","Right triangle: <span class=f>a² + b² = c²</span>. Common sets: 3-4-5, 6-8-10, 5-12-13"]}],
+quiz:[
+["3 + 4 × 2² = ?",["19","28","67","35"],0,"Exponent first: 2² = 4. Then multiply: 4 × 4 = 16. Then add: 3 + 16 = 19. Trap: going left to right gives 28."],
+["Solve: 3x − 7 = 11",["x = 4","x = 6","x = 3","x = 18"],1,"Add 7 to both sides: 3x = 18. Divide by 3: x = 6. Check: 3(6) − 7 = 11 ✓"],
+["x² · x³ = ?",["x⁵","x⁶","x⁹","2x⁵"],0,"Same base being multiplied: ADD the exponents. 2 + 3 = 5."],
+["A triangle has a base of 10 and a height of 6. What is its area?",["16","30","60","32"],1,"Area = ½ × 10 × 6 = 30. Trap: forgetting the ½ gives 60."],
+["A right triangle has legs 6 and 8. How long is the hypotenuse?",["10","12","14","48"],0,"6² + 8² = 36 + 64 = 100, and √100 = 10. It's the 3-4-5 pattern doubled."],
+["Two angles form a straight line. One is 65°. What is the other?",["25°","115°","125°","295°"],1,"A straight line is 180°: 180 − 65 = 115°. 25° would be for a right angle (90°)."],
+["Solve: −2x > 8",["x > −4","x < −4","x > 4","x < 4"],1,"Divide both sides by −2 and FLIP the sign: x < −4."],
+["Factor: x² + 5x + 6",["(x+1)(x+6)","(x+2)(x+3)","(x−2)(x−3)","(x+5)(x+1)"],1,"Need two numbers that multiply to 6 AND add to 5: 2 and 3."],
+["3/4 ÷ 1/2 = ?",["3/8","3/2","2/3","1/4"],1,"Flip the second fraction and multiply: 3/4 × 2/1 = 6/4 = 3/2."],
+["What is the volume of a box 4 ft long, 3 ft wide and 5 ft tall?",["12 cubic ft","47 cubic ft","60 cubic ft","94 cubic ft"],2,"Volume = 4 × 3 × 5 = 60 cubic feet."],
+["A circle has a radius of 7. Using π ≈ 22/7, what is its circumference?",["22","44","154","49"],1,"Circumference = 2πr = 2 × 22/7 × 7 = 44. Trap: 154 is the AREA (πr²)."]]},
+{id:"wk",k:"WK",name:"Word Knowledge",sub:"What does this word mean",afqt:1,why:"Pick the word closest in meaning. Counts DOUBLE in your AFQT, so every word you learn is worth a lot.",
+notes:[
+{h:"How to crack a word you don't know",i:["Break it into parts: prefix + root + suffix","Is it a positive or negative word? Kill the choices with the wrong feeling","Put each choice into the sentence: which one still makes sense?","Watch for look-alike traps (impartial does NOT mean unfinished)"]},
+{h:"Prefixes to memorize",i:["bene- = good (benefit), mal- = bad (malfunction)","un-, in-, im-, dis-, non- = not","pre- = before, post- = after, re- = again","sub- = under, super- = above, trans- = across, circum- = around","anti- = against, co-/con- = with, inter- = between"]},
+{h:"Roots and suffixes",i:["-cide = kill, -logy = study of, -phobia = fear","dict = say, spect = look, port = carry, rupt = break","mort = death, vid/vis = see, aud = hear, chron = time","-less = without, -ful = full of, -ous = full of, -able = can be"]},
+{h:"Word list: start your notebook with these",i:["abate (lessen), adept (skilled), ample (plenty), benevolent (kind), candid (honest)","concise (short and clear), covert (secret), deter (discourage), diligent (hardworking), elated (very happy)","feasible (possible), frugal (thrifty), hostile (unfriendly), impartial (fair), lethargic (sluggish)","meticulous (very careful), mitigate (lessen), mundane (ordinary), novice (beginner), obsolete (outdated)","placid (calm), prudent (wise, careful), reluctant (unwilling), resilient (bounces back), scrutinize (examine closely)","tenacious (won't give up), terse (brief), vigilant (watchful), vivid (bright, clear), wary (cautious)"]}],
+quiz:[
+["FRUGAL most nearly means:",["wasteful","thrifty","friendly","careless"],1,"Frugal = careful with money, thrifty. Wasteful is the opposite."],
+["CANDID most nearly means:",["secret","honest","sweet","angry"],1,"Candid = honest and open. Think 'candid camera' catching people as they really are."],
+["The guard stayed VIGILANT all night. Vigilant most nearly means:",["sleepy","watchful","brave","nervous"],1,"Vigilant = watchful, alert. A guard's job is to watch; 'brave' doesn't fit 'all night'."],
+["OBSOLETE most nearly means:",["outdated","expensive","broken","popular"],0,"Obsolete = no longer used, outdated (like a flip phone). It may still work, so 'broken' is a trap."],
+["TENACIOUS most nearly means:",["weak","persistent","fearful","lazy"],1,"Tenacious = holds on, won't give up."],
+["The new wall helped MITIGATE flood damage. Mitigate most nearly means:",["increase","lessen","measure","ignore"],1,"Mitigate = make less severe. A wall against floods lessens damage."],
+["BENEVOLENT most nearly means:",["cruel","kind","wealthy","lucky"],1,"bene- = good. Benevolent = kind, wanting to do good."],
+["LETHARGIC most nearly means:",["energetic","sluggish","angry","curious"],1,"Lethargic = tired, slow, no energy. Energetic is the opposite trap."],
+["TERSE most nearly means:",["wordy","brief","loud","confused"],1,"Terse = using few words, brief (often a little cold). Wordy is the opposite."],
+["IMPARTIAL most nearly means:",["unfinished","fair","angry","quick"],1,"Im- = not, partial = taking sides. Impartial = not taking sides = fair. Trap: 'partial' can mean incomplete, but not here."]]},
+{id:"pc",k:"PC",name:"Paragraph Comprehension",sub:"Reading",afqt:1,why:"Read a short passage, answer a question. Counts DOUBLE in your AFQT along with Word Knowledge.",
+notes:[
+{h:"The 5 question types",i:["Main idea: what is the WHOLE passage about?","Detail: the answer is stated in the passage, so find it","Inference: what must be true, based on the passage?","Purpose: why did the author write it (inform, persuade, explain, warn)?","Word in context: what does a word mean in THIS sentence?"]},
+{h:"Method",i:["Read the question first, then the passage","Pick the answer the passage PROVES, not one that is just true in real life","Main idea answers are not too narrow (one detail) and not too broad","Be suspicious of extreme words: always, never, all, only"]}],
+quiz:[
+["“Many people think camels store water in their humps. In fact, the hump stores fat, which the body can break down for energy when food is scarce. Camels can go days without drinking because their bodies lose water very slowly.” The passage mainly shows that:",["camels store water in their humps","a common belief about camels is wrong","camels need more food than water","camels cannot live in deserts"],1,"Main idea: it corrects a popular belief (water in the hump). Choice A is the myth the passage disproves."],
+["(Same passage) According to the passage, a camel's hump stores:",["water","fat","muscle","air"],1,"Detail question: the passage says 'the hump stores fat.' Find it, don't guess."],
+["“The town closed the old bridge after inspectors found deep cracks in its supports. Drivers must now take the highway, adding about ten minutes to most trips. A new bridge is planned, but work won't start until spring.” It can be inferred that:",["the new bridge is finished","for now, many trips take longer","inspectors built the highway","the town wants higher taxes"],1,"Inference: the detour adds ten minutes, so trips take longer for now. A is false (work hasn't started); C and D aren't supported."],
+["“Before a jump, every parachutist checks their own gear, then a partner checks it again. This double check catches mistakes one person can easily miss.” The author's main purpose is to:",["get readers to try parachuting","explain why gear is checked twice","describe how parachutes are made","warn that parachuting is unsafe"],1,"Purpose: the passage explains the reason for the double check. Nothing persuades or warns."],
+["“The sergeant's orders were EXPLICIT: no one leaves the barracks after 2200.” Explicit most nearly means:",["vague","clear and exact","friendly","temporary"],1,"The order states an exact rule and time, so explicit = clearly stated. Vague is the opposite."]]},
+{id:"mc",k:"MC",name:"Mechanical Comprehension",sub:"Gears, levers, pulleys",why:"How machines and forces work. Counts for mechanical and maintenance jobs. The big ideas: you trade distance for force, and you count teeth and ropes.",
+figs:[[GEAR,"Gears that touch turn opposite ways. Bigger gear = slower and stronger."],[LEVER,"Lever balance: the longer the effort arm, the less force you need."],[PULLEY,"Mechanical advantage = number of ropes holding up the load."]],
+notes:[
+{h:"Gears",i:["Two gears that touch turn OPPOSITE directions","In a row: gear 1, 3, 5 turn the same way; 2, 4, 6 turn the other way","Gears on the same shaft turn the same way at the same speed","Speed: <span class=f>teeth₁ × RPM₁ = teeth₂ × RPM₂</span>. Big gear = slower but more torque (turning force)","Belts: an open belt keeps the same direction; a crossed belt reverses it"]},
+{h:"Levers",i:["Balance: <span class=f>effort × effort distance = load × load distance</span>","Mechanical advantage (MA) = effort arm ÷ load arm","Class 1: fulcrum in the middle (seesaw, crowbar, scissors)","Class 2: load in the middle (wheelbarrow, nutcracker)","Class 3: effort in the middle (tweezers, broom, fishing rod)","Memory trick: middle thing is F-L-E for class 1-2-3"]},
+{h:"Pulleys, ramps, screws, wheels",i:["Fixed pulley: MA 1, only changes direction","Movable pulley: MA 2. Any system: MA = ropes supporting the load","Ramp MA = length ÷ height (longer ramp = less push, more distance)","Screw: threads closer together = easier to turn, more turns needed","Wheel and axle MA = wheel radius ÷ axle radius","Work = force × distance. A machine never gives free work: less force means more distance"]},
+{h:"Fluids, pressure, stability",i:["Hydraulics: pressure is the same everywhere: <span class=f>F₁ ÷ A₁ = F₂ ÷ A₂</span>","Bigger piston = bigger force but moves less","Water speeds up when the pipe gets narrower","Low, wide base = most stable (hardest to tip)","Cam: turns spinning into up-and-down motion. Crank: turns back-and-forth into spinning"]}],
+quiz:[
+["Gear A turns clockwise and meshes with gear B. Which way does B turn?",["clockwise","counterclockwise","it doesn't turn","depends on size"],1,"Touching gears always turn opposite ways. Size changes speed, not direction."],
+["Four gears are in a row, each touching the next. Gear 1 turns clockwise. Gear 4 turns:",["clockwise","counterclockwise","faster than gear 1","not at all"],1,"Alternate: 1 CW, 2 CCW, 3 CW, 4 CCW. Odd gears match gear 1."],
+["A 20-tooth gear at 60 RPM drives a 40-tooth gear. How fast does the 40-tooth gear turn?",["30 RPM","60 RPM","120 RPM","20 RPM"],0,"20 × 60 = 40 × RPM, so RPM = 1200 ÷ 40 = 30. The bigger gear turns slower."],
+["A 200-lb load is 2 ft from the fulcrum. You push 8 ft from the fulcrum on the other side. How much force do you need?",["25 lb","50 lb","100 lb","800 lb"],1,"200 × 2 = F × 8, so F = 400 ÷ 8 = 50 lb. The longer arm gives you an MA of 4."],
+["A wheelbarrow is which class of lever?",["Class 1","Class 2","Class 3","not a lever"],1,"The wheel is the fulcrum at one end and the load sits in the middle: load in the middle = Class 2."],
+["A pulley system has 4 rope segments holding up a 400-lb load. Ignoring friction, how much pull is needed?",["400 lb","200 lb","100 lb","1,600 lb"],2,"MA = 4 supporting ropes. 400 ÷ 4 = 100 lb (but you pull 4 times as much rope)."],
+["A ramp is 12 ft long and rises 3 ft. What is its mechanical advantage?",["3","4","9","36"],1,"MA = length ÷ height = 12 ÷ 3 = 4. A 200-lb box would take about 50 lb of push."],
+["In a hydraulic jack, a 10-lb force on a 2 sq in piston pushes a 20 sq in piston. What force does the big piston give?",["10 lb","20 lb","100 lb","200 lb"],2,"Pressure = 10 ÷ 2 = 5 lb per sq in. Big piston: 5 × 20 = 100 lb."],
+["Water flows from a wide pipe into a narrow pipe. In the narrow pipe, the water moves:",["slower","faster","at the same speed","backward"],1,"The same amount of water must get through a smaller space, so it speeds up (like thumb over a garden hose)."],
+["A single fixed pulley at the top of a flagpole:",["halves the force","doubles the force","only changes the direction of the pull","adds speed"],2,"A fixed pulley has MA 1. You pull down to lift the flag up; the force stays the same."],
+["Which object is hardest to tip over?",["tall and narrow","short and wide","tall and wide at the top","balanced on a point"],1,"A low center of gravity and a wide base = most stable."]]},
+{id:"as",k:"AS",name:"Auto & Shop",sub:"Engines & tools",why:"How cars work and which tool does what. Counts for mechanic and maintenance jobs. On the computer test it's 2 parts: Auto Info and Shop Info.",
+notes:[
+{h:"The engine (most tested)",i:["4-stroke cycle: intake → compression → power → exhaust (suck, squeeze, bang, blow)","Gas engine: the spark plug lights the fuel-air mix. Diesel: squeezed air gets hot enough to light the fuel (no spark plugs)","Pistons → connecting rods → crankshaft: turns up-and-down into spinning","Camshaft opens and closes the valves; the timing belt or chain keeps it in step with the crankshaft","Ignition coil boosts battery voltage so the plug can spark"]},
+{h:"Cooling, oil, fuel, electric",i:["Cooling: radiator, water pump, coolant, thermostat (stays closed until the engine warms up). Stuck closed = overheating","Oil cuts friction and heat. Low oil = engine damage","Fuel: fuel pump, fuel injectors (older cars: carburetor), air filter","Battery starts the car; starter motor cranks the engine; alternator recharges the battery while running"]},
+{h:"Drivetrain, brakes, exhaust",i:["Transmission changes gear ratios; clutch connects/disconnects the engine (manual)","Differential lets the left and right wheels turn at different speeds in a turn","Brakes are hydraulic: master cylinder pushes fluid. Disc = rotor + caliper + pads. Drum = shoes","ABS stops the wheels from locking up","Shocks/struts stop bouncing. Catalytic converter cleans exhaust gases; muffler cuts noise","Smoke color: blue = burning oil, white = coolant (head gasket), black = too much fuel"]},
+{h:"Shop: tools and fasteners",i:["Claw hammer: nails. Ball-peen: shaping metal, striking punches. Mallet: soft blows","Crosscut saw: across the grain. Rip saw: along the grain. Hacksaw: metal. Coping saw: curves","Torque wrench: tighten to an exact spec. Pipe wrench: pipes. Socket + ratchet: fast bolts","Tap cuts threads INSIDE a hole; die cuts threads on the OUTSIDE of a rod","Level: flat/horizontal. Plumb bob: straight up and down. Square: 90° corners. Micrometer/calipers: precise measuring","Plane smooths wood; file smooths metal; chisel cuts and shapes","Sandpaper: higher grit number = finer","Lock washer keeps a nut from loosening. Rivets are permanent. Soldering joins with low-melt metal; welding melts the metal itself"]}],
+quiz:[
+["What is the correct order of a 4-stroke engine?",["intake, power, compression, exhaust","intake, compression, power, exhaust","compression, intake, exhaust, power","power, intake, exhaust, compression"],1,"Suck (intake), squeeze (compression), bang (power), blow (exhaust)."],
+["What lights the fuel in a diesel engine?",["spark plug","heat from compressed air","the alternator","the glow of the exhaust"],1,"Diesels squeeze air so hard it gets hot enough to ignite the fuel. No spark plugs."],
+["What recharges the battery while the engine runs?",["starter","alternator","ignition coil","radiator"],1,"The alternator makes electricity while the engine runs. The starter only cranks the engine."],
+["A thermostat stuck CLOSED will most likely cause:",["overheating","low oil pressure","a dead battery","worn brakes"],0,"Closed thermostat = coolant can't reach the radiator = engine overheats."],
+["Blue-gray smoke from the exhaust usually means the engine is:",["burning oil","leaking coolant","running rich on fuel","perfectly fine"],0,"Blue = oil, white = coolant, black = too much fuel."],
+["Which tool tightens a bolt to an exact tightness?",["pipe wrench","torque wrench","adjustable wrench","vise grip"],1,"A torque wrench measures how hard you tighten, so you hit the spec exactly."],
+["Which saw cuts wood ALONG the grain?",["crosscut saw","rip saw","hacksaw","coping saw"],1,"Rip saw = along the grain. Crosscut = across. Hacksaw = metal. Coping = curves."],
+["Which tool cuts threads INSIDE a hole?",["die","tap","reamer","punch"],1,"Tap = inside (a hole). Die = outside (a rod or bolt)."],
+["What lets the drive wheels turn at different speeds in a turn?",["transmission","differential","clutch","universal joint"],1,"In a turn the outside wheel travels farther; the differential allows it."],
+["Which sandpaper gives the smoothest finish?",["40 grit","80 grit","120 grit","220 grit"],3,"Higher grit number = finer particles = smoother finish."],
+["What does a catalytic converter do?",["cools the engine","reduces harmful exhaust gases","boosts horsepower","quiets the engine"],1,"It changes harmful gases into less harmful ones. The muffler is what reduces noise."]]},
+{id:"ei",k:"EI",name:"Electronics Information",sub:"Circuits & Ohm's law",why:"Electricity basics. Counts for electronics, communications and technical jobs. Learn Ohm's law and series vs. parallel and you get most of these.",
+figs:[[OHM,"Cover what you want: V = I × R, I = V ÷ R, R = V ÷ I"]],
+notes:[
+{h:"The 4 words to know",i:["Voltage (V, volts): the push","Current (I, amps): the flow","Resistance (R, ohms Ω): what slows the flow","Power (P, watts): <span class=f>P = V × I</span>","Ohm's law: <span class=f>V = I × R</span>"]},
+{h:"Series vs. parallel",i:["Series (one path): same current everywhere, resistances ADD, one bulb out = all out","Parallel (many paths): same voltage on each branch, total resistance is LESS than the smallest one","Two equal resistors in parallel = half of one (two 6 Ω = 3 Ω)","Houses are wired in parallel"]},
+{h:"Parts and terms",i:["Conductors: silver (best), copper, gold, aluminum. Insulators: rubber, plastic, glass, wood","AC changes direction (US outlets: 120 V, 60 Hz). DC goes one way (batteries)","Fuse / circuit breaker: cuts power when there is too much current","Ground wire: a safe path to the earth","Diode: current flows one way only. Transistor: switch or amplifier","Capacitor stores charge (farads). Transformer changes AC voltage up or down","Wire gauge: SMALLER number = THICKER wire (10 gauge is thicker than 14)"]}],
+quiz:[
+["A 12-volt battery is connected to a 4-ohm resistor. What is the current?",["3 amps","8 amps","16 amps","48 amps"],0,"I = V ÷ R = 12 ÷ 4 = 3 amps."],
+["A device uses 120 volts and draws 2 amps. How much power does it use?",["60 watts","122 watts","240 watts","118 watts"],2,"P = V × I = 120 × 2 = 240 watts."],
+["Two 6-ohm resistors are connected in series. Total resistance?",["3 ohms","6 ohms","12 ohms","36 ohms"],2,"Series: add them. 6 + 6 = 12 ohms."],
+["Two 6-ohm resistors are connected in parallel. Total resistance?",["3 ohms","6 ohms","12 ohms","36 ohms"],0,"Two equal resistors in parallel = half of one: 3 ohms. Parallel total is always less than the smallest."],
+["Which material conducts electricity best?",["rubber","glass","silver","wood"],2,"Silver is the best conductor. Copper is used more because it's cheaper."],
+["The unit of resistance is the:",["volt","amp","ohm","watt"],2,"Resistance is measured in ohms (Ω)."],
+["Which part lets current flow in only one direction?",["resistor","capacitor","diode","transformer"],2,"A diode is a one-way valve for current."],
+["A transformer is used to:",["store charge","change AC voltage","turn AC into DC","block current"],1,"Transformers step AC voltage up or down. They don't work on DC."],
+["Which wire is thicker?",["10 gauge","14 gauge","18 gauge","22 gauge"],0,"Smaller gauge number = thicker wire. 10 gauge is the thickest here."],
+["A circuit breaker protects a circuit from:",["too much current","too little voltage","static","magnetism"],0,"It trips (opens) when too much current flows, preventing overheating and fires."]]},
+{id:"gs",k:"GS",name:"General Science",sub:"Life, earth, physical",why:"High-school science. Counts toward several job scores. Wide but shallow: learn the basics in each area.",
+notes:[
+{h:"Life science",i:["Cell parts: nucleus (control center), mitochondria (energy), cell membrane (gatekeeper), cell wall and chloroplasts (plants only)","Photosynthesis: CO₂ + water + sunlight → sugar + oxygen","Heart has 4 chambers. Arteries carry blood Away from the heart; veins bring it back","Small intestine absorbs most nutrients. Adults have 206 bones","DNA carries genes. Dominant traits show with one copy; recessive need two","Classification: kingdom, phylum, class, order, family, genus, species"]},
+{h:"Earth and space",i:["Earth layers: crust, mantle, outer core (liquid), inner core (solid)","Rocks: igneous (cooled magma), sedimentary (layers), metamorphic (changed by heat and pressure)","Atmosphere: troposphere (weather) → stratosphere (ozone layer)","Planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune (My Very Educated Mother Just Served Us Nachos)","Rotation = 1 day. Revolution around the sun = 1 year. Earth's tilt causes seasons"]},
+{h:"Physical science",i:["Atom: protons (+), neutrons (0), electrons (−). Atomic number = number of protons","pH: 7 is neutral, below 7 acid, above 7 base","Physical change (melting, cutting) vs. chemical change (burning, rusting)","Newton: 1) objects keep doing what they're doing, 2) F = m × a, 3) every action has an equal and opposite reaction","Heat moves by conduction (touch), convection (moving fluid), radiation (waves, like sunlight)","Water: freezes 0°C/32°F, boils 100°C/212°F. kilo = 1,000, centi = 1/100, milli = 1/1,000","Sound needs a medium (can't travel in space); light can"]}],
+quiz:[
+["Which part of the cell makes energy?",["nucleus","mitochondria","cell wall","ribosome"],1,"Mitochondria are the cell's power plants. The nucleus is the control center."],
+["Plants make their own food through:",["respiration","photosynthesis","digestion","fermentation"],1,"Photosynthesis uses sunlight, water and CO₂ to make sugar, giving off oxygen."],
+["Arteries carry blood:",["toward the heart","away from the heart","only to the lungs","only to the brain"],1,"Arteries = Away. Veins bring blood back."],
+["Most weather happens in which layer of the atmosphere?",["stratosphere","troposphere","mesosphere","thermosphere"],1,"The troposphere is the lowest layer, where we live and weather forms."],
+["Rock formed from cooled magma or lava is:",["sedimentary","metamorphic","igneous","fossil"],2,"Igneous = fire-formed (cooled magma)."],
+["A pH of 7 is:",["acidic","neutral","basic","toxic"],1,"7 is neutral (pure water). Below 7 is acid, above 7 is base."],
+["Which particle has a negative charge?",["proton","neutron","electron","nucleus"],2,"Electrons are negative, protons positive, neutrons neutral."],
+["Which planet is closest to the sun?",["Venus","Mercury","Mars","Earth"],1,"Mercury is first: My (Mercury) Very Educated Mother..."],
+["Heat moving through a metal spoon in hot soup is:",["conduction","convection","radiation","insulation"],0,"Heat passing through direct contact is conduction."],
+["Where are most nutrients absorbed?",["stomach","small intestine","large intestine","liver"],1,"The small intestine absorbs most nutrients. The large intestine mainly absorbs water."],
+["The prefix kilo- means:",["one hundred","one thousand","one tenth","one million"],1,"Kilo = 1,000 (1 kilometer = 1,000 meters)."]]},
+{id:"ao",k:"AO",name:"Assembling Objects",sub:"Shape puzzles",why:"Picture puzzles: which shapes fit together, and where two parts connect. Used by Navy and Marines for some jobs. Practice with real picture questions in a prep book or app.",
+notes:[
+{h:"Two kinds of questions",i:["Puzzle: loose pieces → pick the picture where they fit together into the shape","Connection: two parts with a dot and a line → pick where the line attaches"]},
+{h:"Method",i:["Track ONE feature at a time (a notch, a long side, a corner) and kill the answers that get it wrong","Count the pieces: wrong answers often have an extra or missing piece","Compare sizes: a piece can't grow or shrink","Pieces may be turned, but never flipped like a mirror","Connection: note exactly where each dot sits on its shape (corner, middle of a side) and check each answer"]}],
+quiz:[]}
+];
+let save={};try{save=JSON.parse(localStorage.getItem("asvabFG1")||"{}")}catch(e){}
+const persist=()=>{try{localStorage.setItem("asvabFG1",JSON.stringify(save))}catch(e){}};
+let cur="ar",st={i:0,picked:null,queue:null};
+let rh=location.hash.slice(1);if(S.some(s=>s.id===rh))cur=rh;
+const sv=id=>save[id]||(save[id]={});
+const stats=s=>{const r=sv(s.id);const n=s.quiz.length;const right=Object.values(r).filter(v=>v===1).length;const tried=Object.keys(r).length;return{n,right,tried}};
+function tiles(){document.getElementById("tiles").innerHTML=S.map(s=>{const t=stats(s);const p=t.n?Math.round(t.right/t.n*100):0;return `<button class="tile" data-id="${s.id}" aria-current="${s.id===cur}"><b>${s.k}${s.afqt?'<span class="tag">AFQT</span>':''}</b><span>${s.name}</span><div class="pg"><i style="width:${p}%"></i></div><span>${t.n?t.right+" / "+t.n+" right":"notes only"}</span></button>`}).join("");
+let a=0,b=0;S.forEach(s=>{const t=stats(s);a+=t.right;b+=t.n});document.getElementById("ovr").textContent=Math.round(a/b*100)+"%";
+document.getElementById("ovrTxt").textContent=a?`${a} of ${b} quiz questions answered right. Keep going on the sections with the shortest bars.`:"of all quiz questions answered right so far. Pick a section below to start."}
+function notes(){const s=S.find(x=>x.id===cur);
+document.getElementById("sechead").innerHTML=`<h2>${s.k}: ${s.name}</h2><p>${s.why}</p>`;
+document.getElementById("notes").innerHTML=`<h3 style="margin:0 0 14px;font:400 24px/1.1 'Saira Stencil One',Inter">Notebook notes: copy these</h3>`+(s.figs?`<div class="figs">${s.figs.map(f=>`<figure>${f[0]}<figcaption>${f[1]}</figcaption></figure>`).join("")}</div>`:"")+s.notes.map(n=>`<div class="note"><h3>${n.h}</h3><ul>${n.i.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("")}
+function quiz(){const s=S.find(x=>x.id===cur),el=document.getElementById("quiz");
+if(!s.quiz.length){el.innerHTML=`<div class="qtop"><span>${s.k} drill</span></div><div class="qbody"><p class="q">This section is picture puzzles.</p><p>Copy the method notes, then ask Claude in chat for an Assembling Objects walkthrough, or practice picture questions in a prep book.</p></div>`;return}
+if(!st.queue)st.queue=s.quiz.map((_,i)=>i);
+const t=stats(s);
+if(st.i>=st.queue.length){const wrong=s.quiz.map((_,i)=>i).filter(i=>sv(s.id)[i]!==1);
+el.innerHTML=`<div class="qtop"><span>${s.k} drill: done</span><span>${t.right} / ${t.n} right</span></div><div class="qbody done"><div class="big">${Math.round(t.right/t.n*100)}%</div><p>${wrong.length?`You missed ${wrong.length}. Go back over those lessons in your notebook, then retry just those.`:"Perfect. Move to the next section, and come back in a few days to make it stick."}</p><div class="acts" style="justify-content:center">${wrong.length?'<button class="btn" id="retry">Retry the ones I missed</button>':''}<button class="btn ghost" id="again">Start the whole quiz over</button></div></div>`;
+const r=document.getElementById("retry");if(r)r.onclick=()=>{st={i:0,picked:null,queue:wrong};quiz()};
+document.getElementById("again").onclick=()=>{save[s.id]={};persist();st={i:0,picked:null,queue:null};quiz();tiles()};return}
+const qi=st.queue[st.i],[q,c,a,why]=s.quiz[qi],L="ABCD";
+el.innerHTML=`<div class="qtop"><span>${s.k} drill · question ${st.i+1} of ${st.queue.length}</span><span>${t.right} / ${t.n} right</span></div><div class="qbody"><p class="q">${q}</p><div class="ch">${c.map((x,i)=>`<button data-i="${i}" ${st.picked!==null?"disabled":""} class="${st.picked===null?"":i===a?"right":i===st.picked?"wrong":""}"><b>${L[i]}</b><span>${x}</span></button>`).join("")}</div>${st.picked===null?"":st.picked===a?`<div class="fb ok"><strong>Right.</strong>${why}</div>`:`<div class="fb no"><strong>Not quite. The answer is ${L[a]}. Here's the lesson:</strong>${why}<div class="nb">✎ Write this one in your ${s.k} notebook section.</div></div>`}${st.picked===null?"":`<div class="acts"><button class="btn" id="next">${st.i+1<st.queue.length?"Next question":"See my score"}</button></div>`}</div>`;
+el.querySelectorAll(".ch button").forEach(b=>b.onclick=()=>{if(st.picked!==null)return;st.picked=+b.dataset.i;sv(s.id)[qi]=st.picked===a?1:0;persist();quiz();tiles()});
+const n=document.getElementById("next");if(n){n.onclick=()=>{st.i++;st.picked=null;quiz()};n.focus()}}
+function go(id,scroll){cur=id;st={i:0,picked:null,queue:null};tiles();notes();quiz();try{history.replaceState(null,"","#"+id)}catch(e){}if(scroll)document.getElementById("sechead").scrollIntoView({behavior:"smooth"})}
+document.getElementById("tiles").onclick=e=>{const b=e.target.closest(".tile");if(b)go(b.dataset.id,true)};
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==cur&&S.some(s=>s.id===h))go(h,false)});
+go(cur,false);
+}
+</script>

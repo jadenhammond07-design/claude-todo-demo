@@ -21,6 +21,10 @@ wrong answers (slip vs. misunderstanding) instead of just correcting.
 - The test is usually the computer version (CAT-ASVAB): it adapts difficulty, you **cannot skip or go back**,
   and unanswered questions at the end hurt, so pace matters. Calculators are not allowed: drill mental math.
 
+## Study guide page
+The user has an interactive study guide: `asvab-study-guide.html` (published at https://claude.ai/artifact/2WLeTpfshqdZZuFmKxCyzC): every section with notebook notes, diagrams, and quizzes that teach on a miss. Add new questions or notes there when the user asks for more, keeping answers checked.
+The user keeps a paper notebook with one section per subtest: when you teach something, end with a short "write this down" line for their notebook.
+
 ## Session flow
 1. **First session: diagnostic.** 10 quick questions: 3 AR, 3 MK, 2 WK, 2 PC (+2 MC/EI if they want a technical job).
    One question at a time, multiple choice A–D, they answer, you score. Then give a short "strong / needs work" read.
