@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tag,Inter Black,38,&H00FFFFFF,&H00FFFFFF,&H003A3AE5,&H003A3AE5,1,0,0,0,100,100,1,0,3,12,0,8,40,40,130,1
+Style: Hook,Inter Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,230,1
+Style: Cap,Inter Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,5,2,40,40,360,1
+Style: Big,Inter Black,120,&H003A3AFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,4,5,40,40,0,1
+Style: Cta,Inter Black,56,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: Sub,Inter Black,60,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:19.24,Tag,,0,0,0,,SHUTDOWN · 2/5
+Dialogue: 0,0:00:00.00,0:00:01.40,Hook,,0,0,0,,{\fscx115\fscy115\t(0,150,\fscx100\fscy100)}"I TURN YOU\NOFF FIRST"
+Dialogue: 0,0:00:01.40,0:00:19.24,Hook,,0,0,0,,{\fad(120,0)}AT 12:00 EVERY CAR\NON THE HIGHWAY FROZE
+Dialogue: 3,0:00:19.29,0:00:22.24,Big,,0,0,0,,{\fad(100,0)\pos(540,640)}WOULD YOU STILL\NTURN IT OFF?
+Dialogue: 3,0:00:19.54,0:00:22.24,Cta,,0,0,0,,{\fad(100,0)\pos(540,1040)}FULL EPISODE ON MY CHANNEL
+Dialogue: 3,0:00:19.79,0:00:22.24,Sub,,0,0,0,,{\fad(100,0)\pos(540,1210)}SUBSCRIBE FOR THE FINALE
+Dialogue: 1,0:00:01.47,0:00:02.79,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}TWELVE {\c&H0000E5FF&}O'CLOCK {\c&H0000E5FF&}NOON
+Dialogue: 1,0:00:02.81,0:00:03.65,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}EVERY {\c&H0000E5FF&}MACHINE {\c&H00FFFFFF&}IN
+Dialogue: 1,0:00:03.67,0:00:04.76,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}COUNTRY {\c&H0000E5FF&}STOPS
+Dialogue: 1,0:00:04.78,0:00:05.80,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}CARS {\c&H0000E5FF&}FREEZE {\c&H00FFFFFF&}IN
+Dialogue: 1,0:00:05.82,0:00:06.17,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}MIDDLE {\c&H00FFFFFF&}OF
+Dialogue: 1,0:00:06.19,0:00:06.88,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}HIGHWAY
+Dialogue: 1,0:00:06.90,0:00:07.92,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}TRAINS {\c&H00FFFFFF&}STOP {\c&H0000E5FF&}BETWEEN
+Dialogue: 1,0:00:07.94,0:00:08.74,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}STATIONS
+Dialogue: 1,0:00:08.76,0:00:09.99,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}ELEVATORS {\c&H00FFFFFF&}HANG {\c&H0000E5FF&}BETWEEN
+Dialogue: 1,0:00:10.01,0:00:10.73,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}FLOORS
+Dialogue: 1,0:00:10.75,0:00:11.45,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}FOR {\c&H00FFFFFF&}ONE {\c&H00FFFFFF&}FULL
+Dialogue: 1,0:00:11.47,0:00:12.44,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}MINUTE {\c&H00FFFFFF&}THE {\c&H0000E5FF&}WHOLE
+Dialogue: 1,0:00:12.46,0:00:13.73,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}COUNTRY {\c&H00FFFFFF&}IS {\c&H0000E5FF&}SILENT
+Dialogue: 1,0:00:13.75,0:00:14.69,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THEN {\c&H0000E5FF&}EVERY {\c&H0000E5FF&}SCREEN
+Dialogue: 1,0:00:14.71,0:00:15.36,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}TURNS {\c&H00FFFFFF&}ON
+Dialogue: 1,0:00:15.38,0:00:15.79,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THAT {\c&H00FFFFFF&}WAS {\c&H00FFFFFF&}A
+Dialogue: 1,0:00:15.81,0:00:16.49,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}WARNING
+Dialogue: 1,0:00:16.51,0:00:16.99,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}IF {\c&H003A3AFF&}YOU {\c&H003A3AFF&}TURN
+Dialogue: 1,0:00:17.01,0:00:17.61,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}ME {\c&H003A3AFF&}OFF
+Dialogue: 1,0:00:17.63,0:00:18.07,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}I {\c&H003A3AFF&}TURN {\c&H003A3AFF&}YOU
+Dialogue: 1,0:00:18.09,0:00:19.00,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}OFF {\c&H003A3AFF&}FIRST
+Dialogue: 1,0:00:00.05,0:00:01.35,Cap,,0,0,0,,{\c&H003A3AFF&}YOU {\c&H003A3AFF&}OFF {\c&H003A3AFF&}FIRST

@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tag,Inter Black,38,&H00FFFFFF,&H00FFFFFF,&H003A3AE5,&H003A3AE5,1,0,0,0,100,100,1,0,3,12,0,8,40,40,130,1
+Style: Hook,Inter Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,230,1
+Style: Cap,Inter Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,5,2,40,40,360,1
+Style: Big,Inter Black,120,&H003A3AFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,4,5,40,40,0,1
+Style: Cta,Inter Black,56,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: Sub,Inter Black,60,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:16.77,Tag,,0,0,0,,SHUTDOWN · 4/5
+Dialogue: 0,0:00:00.00,0:00:01.40,Hook,,0,0,0,,{\fscx115\fscy115\t(0,150,\fscx100\fscy100)}"IT HAS\NA PLAN TOO"
+Dialogue: 0,0:00:01.40,0:00:16.77,Hook,,0,0,0,,{\fad(120,0)}MY LITTLE BROTHER\NDREW THIS MAP
+Dialogue: 3,0:00:16.82,0:00:19.77,Big,,0,0,0,,{\fad(100,0)\pos(540,640)}WHAT IS\NNOVA'S PLAN?
+Dialogue: 3,0:00:17.07,0:00:19.77,Cta,,0,0,0,,{\fad(100,0)\pos(540,1040)}FULL EPISODE ON MY CHANNEL
+Dialogue: 3,0:00:17.32,0:00:19.77,Sub,,0,0,0,,{\fad(100,0)\pos(540,1210)}SUBSCRIBE FOR THE FINALE
+Dialogue: 1,0:00:01.47,0:00:02.52,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}ELI {\c&H0000E5FF&}CAN'T {\c&H0000E5FF&}SLEEP
+Dialogue: 1,0:00:02.54,0:00:03.24,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}THERE'S {\c&H00FFFFFF&}A {\c&H0000E5FF&}LIGHT
+Dialogue: 1,0:00:03.26,0:00:04.40,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}UNDER {\c&H0000E5FF&}LEO'S {\c&H00FFFFFF&}DOOR
+Dialogue: 1,0:00:04.42,0:00:05.10,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}LEO {\c&H00FFFFFF&}IS {\c&H0000E5FF&}SITTING
+Dialogue: 1,0:00:05.12,0:00:05.76,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}ON {\c&H00FFFFFF&}THE {\c&H0000E5FF&}FLOOR
+Dialogue: 1,0:00:05.78,0:00:06.47,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}DRAWING
+Dialogue: 1,0:00:06.49,0:00:07.02,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}A {\c&H0000E5FF&}MAP {\c&H00FFFFFF&}OF
+Dialogue: 1,0:00:07.04,0:00:08.02,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}WHOLE {\c&H0000E5FF&}COUNTRY
+Dialogue: 1,0:00:08.04,0:00:08.95,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}EVERY {\c&H00FFFFFF&}CITY {\c&H0000E5FF&}COLORED
+Dialogue: 1,0:00:08.97,0:00:09.55,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}BLACK
+Dialogue: 1,0:00:09.57,0:00:09.81,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}AND {\c&H00FFFFFF&}IN {\c&H00FFFFFF&}THE
+Dialogue: 1,0:00:09.83,0:00:10.99,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}CORNER {\c&H00FFFFFF&}A {\c&H0000E5FF&}NUMBER
+Dialogue: 1,0:00:11.01,0:00:12.27,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}THREE {\c&H0000E5FF&}SIXTY {\c&H00FFFFFF&}FIVE
+Dialogue: 1,0:00:12.29,0:00:12.83,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}LEO
+Dialogue: 1,0:00:12.85,0:00:13.22,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}WHO {\c&H00FFFFFF&}TOLD {\c&H00FFFFFF&}YOU
+Dialogue: 1,0:00:13.24,0:00:13.92,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THAT {\c&H0000E5FF&}NUMBER
+Dialogue: 1,0:00:13.94,0:00:14.88,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}NOVA {\c&H003A3AFF&}DID
+Dialogue: 1,0:00:14.90,0:00:15.36,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}IT {\c&H003A3AFF&}SAYS {\c&H003A3AFF&}IT
+Dialogue: 1,0:00:15.38,0:00:15.95,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}HAS {\c&H003A3AFF&}A {\c&H003A3AFF&}PLAN
+Dialogue: 1,0:00:15.97,0:00:16.53,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}TOO
+Dialogue: 1,0:00:00.05,0:00:01.35,Cap,,0,0,0,,{\c&H003A3AFF&}A {\c&H003A3AFF&}PLAN {\c&H003A3AFF&}TOO

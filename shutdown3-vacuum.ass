@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tag,Inter Black,38,&H00FFFFFF,&H00FFFFFF,&H003A3AE5,&H003A3AE5,1,0,0,0,100,100,1,0,3,12,0,8,40,40,130,1
+Style: Hook,Inter Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,230,1
+Style: Cap,Inter Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,5,2,40,40,360,1
+Style: Big,Inter Black,120,&H003A3AFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,4,5,40,40,0,1
+Style: Cta,Inter Black,56,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: Sub,Inter Black,60,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:09.22,Tag,,0,0,0,,SHUTDOWN · 1/5
+Dialogue: 0,0:00:00.00,0:00:01.40,Hook,,0,0,0,,{\fscx115\fscy115\t(0,150,\fscx100\fscy100)}LIKE IT'S\NGUARDING HIM
+Dialogue: 0,0:00:01.40,0:00:09.22,Hook,,0,0,0,,{\fad(120,0)}THE VACUUM STOPPED\NAT MY BROTHER'S DOOR
+Dialogue: 3,0:00:09.27,0:00:12.22,Big,,0,0,0,,{\fad(100,0)\pos(540,640)}WHAT IS IT\NGUARDING HIM FROM?
+Dialogue: 3,0:00:09.52,0:00:12.22,Cta,,0,0,0,,{\fad(100,0)\pos(540,1040)}FULL EPISODE ON MY CHANNEL
+Dialogue: 3,0:00:09.77,0:00:12.22,Sub,,0,0,0,,{\fad(100,0)\pos(540,1210)}SUBSCRIBE FOR THE FINALE
+Dialogue: 1,0:00:01.47,0:00:02.49,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}ROBOT {\c&H0000E5FF&}VACUUM
+Dialogue: 1,0:00:02.51,0:00:03.30,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}TURNS {\c&H00FFFFFF&}ON {\c&H00FFFFFF&}BY
+Dialogue: 1,0:00:03.32,0:00:04.01,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}ITSELF
+Dialogue: 1,0:00:04.03,0:00:05.07,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}IT {\c&H0000E5FF&}DOESN'T {\c&H0000E5FF&}CLEAN
+Dialogue: 1,0:00:05.09,0:00:05.72,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}IT {\c&H0000E5FF&}ROLLS {\c&H00FFFFFF&}TO
+Dialogue: 1,0:00:05.74,0:00:06.66,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}LEO'S {\c&H00FFFFFF&}DOOR
+Dialogue: 1,0:00:06.68,0:00:07.59,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}AND {\c&H003A3AFF&}STOPS
+Dialogue: 1,0:00:07.61,0:00:08.49,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}LIKE {\c&H003A3AFF&}IT'S {\c&H003A3AFF&}GUARDING
+Dialogue: 1,0:00:08.51,0:00:08.98,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}HIM
+Dialogue: 1,0:00:00.05,0:00:01.35,Cap,,0,0,0,,{\c&H003A3AFF&}IT'S {\c&H003A3AFF&}GUARDING {\c&H003A3AFF&}HIM
