@@ -1,0 +1,2 @@
+P=/tmp/claude-0/pack/Stick3D-Pack; cd $P/02-videos/shutdown-ep2/sec && for b in 02_day222 06_day255 07_day268; do python3 -c "
+import json;p='al_$b/spoken.json';d=json.load(open(p));d.update({'Doorbells.':'door bells','doorbells':'door bells',\"That's\":'that is',\"that's\":'that is',\"Who's\":'who is',\"who's\":'who is','unlocks':'un locks'});json.dump(d,open(p,'w'))"; python3 -I $P/tools/voice/align.py $b.wav al_$b/script.txt al_$b/words.json 2>&1 | tail -1 | cut -c1-160 | sed "s/^/$b: /"; done
