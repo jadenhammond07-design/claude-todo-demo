@@ -1,0 +1,74 @@
+# Midnight Static: lessons from past projects
+
+Newest rules win. Format: `- date: what happened → RULE`.
+
+## How to work with the user
+- Plain, simple English. Never ask technical questions; pick a sensible default and go.
+- Every delivery: the mp4 (sent as a file), title(s) with the best one marked, description, hashtags, post time.
+- "best 2" / "best one" / "2 best" → send only those.
+- "send when done" → send the file the moment it is finished, no extra questions.
+- Commit and push everything (a stop hook checks for untracked files).
+- 2026-12: the user declined credential forms and network changes. Don't propose them again; work with what runs here.
+
+## Story
+- 2026-11 Imposters ep1: started at Day 60 with no background → user: "story is all wrong". RULE: hook first (cold open of the scariest later moment), then start from Day 1 and build the background up to the cliffhanger.
+- 2026-12 AI series Part 1: "story is just flat… just like reading". RULE: jump scares, tone shifts, background details, something new every 40–60 s; never a straight read.
+- Every episode: cold open ≤10 s → short recap (10–15 s) → something tense inside 30 s → 2–3 comment-debate questions → big cliffhanger → end question → "subscribe for the next part".
+- Later parts must answer the previous cliffhanger, connect smoothly, and include a twist nobody expects. Near the end of a series, start solving mysteries but keep one big one open.
+- Long videos: no more than 12 minutes (user's cap for Imposters).
+- No real AI product names (SHUTDOWN). Real facts are fine; list them in the description.
+
+## Picture and animation
+- 2026-11 Imposters ep2: "only the eyes move". RULE: characters breathe, sway, lean, react with mood; body language matches the moment.
+- Camera: cinematic and motivated. Shock = fast dramatic push-in + hit sound. Calm = slow. Never random or constant motion.
+- 2026-11 Imposters ep3: check crawl/jump/arm poses look right in every shot.
+- 2026-11 Imposters ep5: "don't have blank scenes". RULE: fill backgrounds with story details (wrecked car, flickering light), small jump scares (a car alarm out of nowhere).
+- 2026-12 SHUTDOWN ep2 bugs. RULE: picture must match narration exactly:
+  - someone "not seen" / gone is NOT on screen (not even darkened)
+  - cars at real size next to people (scale ~1.6–2.0)
+  - nobody stands on furniture (fake sitting with a low table)
+  - on-screen text stays above the caption area
+- 2026-12 SHUTDOWN ep3 protest: "people bunched with signs, like a debate, not a riot". RULE: crowds = two packed groups facing each other, many different signs, fists on the chant beat.
+- Make a contact sheet of every shot BEFORE the full render and a frame sheet after; look at both.
+- The user disliked a "different style editing" once (Imposters): keep the approved dark cinematic stick-figure look.
+
+## Voice
+- 2026-11: narrator with pitch/echo was "wavy, I don't like it" → natural, a bit deeper voices only. User picked voice #2 (am_michael) for stories; Adam for explainers/Shorts ("more expressive").
+- 2026-12 AI series: NOVA should build tension: warm → uneasy → deep robotic suspense ("oh my gosh what is that"), not a monster.
+- 2026-12 SHUTDOWN ep2: "Who's the monster": regular voice first, artificial voice only on the punch line.
+- 2026-12 SHUTDOWN ep3: Leo sounded like a girl (af_sky) and Eli was "not good". RULE: kids are built from a male voice with the boy filter; Eli = am_liam; keep the same character voices for every part. (Tool: voice-cast skill.)
+
+## Sound
+- 2026-12 AI series: "I don't like the extra sound in the background". RULE: no ambience beds. Subtle suspense music only.
+- SFX must match the story: phones going off when phones are mentioned, a little bark for dogs, doors for doors.
+- 2026-12 SHUTDOWN ep2: doorbells were "tiny beeps". RULE: real ding-dongs, staggered and building, then a hard cut.
+- 2026-12 SHUTDOWN ep3: wanted real chanting voices, not stomping/clapping. RULE: two groups chanting their side in call-and-response, cheer/boo under, ducked under the narrator.
+- 2026-12 SHUTDOWN ep3: the static under "I heard that" was too loud. RULE: a creepy line is always the loudest thing; static/glitch ≈ −8 dB.
+- Mix ≈ −16 LUFS, voice on top, music sidechained.
+
+## Thumbnails and titles
+- 2026-12 SHUTDOWN: thumbnails "look too much alike". RULE: same format (red badge "SHUTDOWN · PART N", scary background, big face), different look per part: P1 red/face left, P2 cyan/face right, P3 amber.
+- Titles: standalone hooks that hint at the takeover without saying it. No "Part N" in the title.
+- Title and thumbnail tell different halves of the hook. Give A and B thumbnails for Test & Compare.
+- Imposters numbers: 13,000 impressions but 2.4% CTR, viewers left in 1–2 min. That is why cold opens and bigger faces became rules.
+
+## Shorts
+- ≤ 25 s. Start at the beginning of something dramatic, cut on a cliffhanger, end card "FULL EPISODE ON MY CHANNEL" + subscribe, with the question voiced by NOVA3 (SHUTDOWN). Captions on.
+- The flash-forward caption must match the line you hear; the hook text must not claim anything the story doesn't (no invented "3 AM").
+
+## What worked / what flopped
+- 2026-12 Shorts that did well: "2 AM every doorbell rang", "The AI took my brother", "They tried to turn the AI off". Why: everyday object turning against you + a person in danger + payoff in the first second.
+- 2026-12 Flop: "4 AM his webcam turned on". Why: the first 8 s were calm test scores before the webcam showed up; no one in danger. RULE: open on the creepy moment in the first second.
+- A long video once got 0 views (money explainer). Shorts are the main way new viewers find the channel.
+
+## Pre-delivery checklist
+1. Hook in the first second (Shorts) / cold open ≤10 s (long). Something new every 40–60 s.
+2. Every shot matches its narration: nobody on screen who is "gone", real sizes, nobody on furniture, no empty backgrounds.
+3. Characters move with mood; camera moves only when the moment calls for it.
+4. Voices: same cast as earlier parts; boys sound like boys; narrator natural; NOVA stage fits the line.
+5. Sound: no ambience bed; every mentioned sound is there and real-sounding; creepy lines loudest; mix ≈ −16 LUFS.
+6. Captions on, colored by speaker, not covering on-screen text.
+7. Ending: cliffhanger → end question → subscribe for the next part.
+8. Title (no "Part N"), description, hashtags, pinned comment, post time; thumbnails A/B with this part's own colour.
+9. Shorts ≤ 25 s, flash-forward caption matches the audio, no invented facts in hooks.
+10. Commit and push.
