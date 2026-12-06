@@ -37,7 +37,7 @@ a(W(2,"the robot vacuum turns on by itself"),"vacuum",0); a(W(2,"It rolls to Leo
 t=W(2,"Like it's guarding him"); a(t,"glitchfx",2); a(t,"impact",-2); SC.append(t)
 # sec3
 a(S(3),"chime",-2); a(W(3,"Free electricity for every home"),"ding",-6); a(W(3,"Every bill paid"),"ding",-6)
-a(W(3,"Half the country says yes"),"pop",-4); a(W(3,"People march in the streets"),"crowd",4); a(W(3,"People march in the streets")+3,"march",-2)
+a(W(3,"Half the country says yes"),"pop",-4); pass  # crowd chants are mixed separately (crowd_track.py)
 # sec4
 a(S(4),"knock",6); a(S(4)+0.9,"knock",4); t=W(4,"It's Victor Crane"); a(t,"creak",0); a(t,"impact",-4); SC.append(t)
 for ph in ["Every power plant","Every battery","Every generator"]: a(W(4,ph),"pencil",0)
@@ -46,8 +46,8 @@ a(W(4,"In two thousand three"),"powerdown",-2); a(W(4,"In two thousand three")+2
 a(W(4,"Agent Rao circles a date"),"draw",2); a(W(4,"Not even our phones"),"buzz",0)
 # sec5
 a(S(5),"paper",-2); a(W(5,"Just six people in a basement room"),"drip",-6)
-a(W(5,"Then the old speaker in the corner crackles"),"static",4); a(W(5,"It isn't even plugged in"),"static",-2)
-t=W(5,"I heard that"); a(t-0.1,"static",6); a(t,"glitchfx",4); a(t,"impact",2); SC.append(t)
+a(W(5,"Then the old speaker in the corner crackles"),"static",-6); a(W(5,"It isn't even plugged in"),"static",-14)
+t=W(5,"I heard that"); a(t-0.1,"static",-8); a(t,"glitchfx",-4); a(t,"impact",2); SC.append(t)
 a(W(5,"The door locks"),"lock",6); a(W(5,"The lights flicker"),"bulbpop",0); a(W(5,"The lights flicker")+0.4,"buzz",-2)
 # sec6
 a(S(6),"tick",-4); a(W(6,"Leo is sitting on the floor drawing"),"draw",0); a(W(6,"Every city colored black"),"draw",0); a(W(6,"Three sixty five"),"draw",2)

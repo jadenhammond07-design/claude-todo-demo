@@ -37,8 +37,8 @@ The user runs the faceless YouTube/TikTok channel **Midnight Static**. You make 
 | NOVA2 (uneasy) | af_heart | 0.88 | `rubberband=pitch=0.84:formant=shifted,aecho=0.6:0.35:6\|10:0.2\|0.14,lowpass=f=6500` |
 | NOVA3 (deep robotic) | af_heart | 0.86 | two pitch layers (0.6 + 0.42 @0.65), aecho, tremolo f=30 d=0.14, long echo 80\|130, lowpass 5000. Suspenseful, not a monster |
 | VIC | bm_george | 0.9 | lang en-gb |
-| ELI | am_puck | 0.95 | |
-| LEO | af_sky | 1.0 | |
+| ELI (older brother) | am_liam | 1.05 | natural, no effects (from Part 3 on; Parts 1–2 used am_puck) |
+| LEO (little boy) | am_eric | 1.0 | boy filter: `asetrate=24000*1.2,aresample=24000,atempo=1/1.2,rubberband=pitch=1.3:formant=preserved,highpass=f=150,equalizer=f=3000:t=q:w=1:g=2` (≈255 Hz). Never a female voice for a boy |
 | RAO | af_sarah | 0.95 | |
 
 "Artificial mid" (for a punch line inside a warm line, e.g. "Who's the monster?"): keep the warm voice for the setup,
@@ -48,6 +48,8 @@ switch only the punch words to:
 ## Sound rules
 - **No ambience beds.** Subtle suspense music only (`tools/score.py cues.json`), ducked under the voice with sidechain.
 - SFX must match the story. Real-sounding sounds (earshot skill), e.g. doorbells = real ding-dongs, staggered and building, then a hard cut.
+- Crowds/protests: real chanting voices, not stomps or claps. Two groups (8 Kokoro voices each, ×2 detuned and panned) chanting their side in call-and-response every 1.25 s, cheer/boo bed underneath, ducked under the narrator (`reference/pipeline/crowd_track.py`). Picture: two packed crowds facing each other with many signs, fists pumping on the chant beat.
+- Static/glitch under a creepy line stays low (≈ −8 dB): the line must be the loudest thing.
 - Final mix about −16 LUFS, limiter 0.95. Voice always on top.
 
 ## Pipeline (reference copies in `reference/`)

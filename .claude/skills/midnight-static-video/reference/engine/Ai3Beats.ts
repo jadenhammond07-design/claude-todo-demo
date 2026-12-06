@@ -413,7 +413,26 @@ function vacuumCU(c: C, t: number) { bgPlain(c, "#14121a", "#050408"); c.save();
 function offer(c: C, t: number, lines: string[]) { bgPlain(c, "#0a1a26", "#02060a"); nova(c, 960, 380, 160, t); c.fillStyle = "#e8fbff"; c.font = "900 76px Inter, Arial"; c.textAlign = "center"; lines.forEach((l, i) => c.fillText(l, 960, 760 + i * 96)); }
 function splitPoll(c: C, k: number) { bgPlain(c, "#14182a", "#05060c"); c.fillStyle = "#e8fbff"; c.font = "900 60px Inter, Arial"; c.textAlign = "center"; c.fillText("TAKE NOVA'S DEAL?", 960, 230); const v = 50 * clamp(k); rr(c, 960 - 800 * v / 50, 420, 800 * v / 50, 160, 12, "#2f9a6a", 0); rr(c, 960, 420, 800 * v / 50, 160, 12, "#c43a46", 0); c.font = "900 64px Inter, Arial"; c.fillText("YES", 560, 700); c.fillText("NO", 1360, 700); c.fillText(`${Math.round(v)}%`, 560, 520); c.fillText(`${Math.round(v)}%`, 1360, 520); }
 function sign(c: C, x: number, y: number, txt: string, col: string) { line(c, [[x, y], [x, y + 220]], "#6a4a30", 10); rr(c, x - 130, y - 80, 260, 100, 8, "#f4ecd8", 6); c.fillStyle = col; c.font = "900 34px Inter, Arial"; c.textAlign = "center"; txt.split("|").forEach((s, i, a) => c.fillText(s, x, y - 30 + i * 38 - (a.length - 1) * 12)); }
-function protest(c: C, t: number, f: number) { cityNight3(c, t, 1); dark(c, 0.25); c.fillStyle = "#1a1c24"; c.fillRect(0, GROUND, WIDTH, H); for (let i = 0; i < 10; i++) { const x = 100 + i * 190, left = i < 5; const bob = Math.sin(t * 4 + i) * 10; person(c, HUM[i % 6], { mood: "angry", t: f + i * 11, flip: !left } as any, x, GROUND + 60, 360); if (i % 2 === 0) sign(c, x + 40, GROUND - 420 + bob, left ? "KEEP|NOVA" : "SHUT IT|DOWN", left ? "#1f8ab0" : "#c43a46"); } line(c, [[960, GROUND - 500], [960, H]], "rgba(255,255,255,.15)", 4); }
+function protest(c: C, t: number, f: number) {
+  cityNight3(c, t, 1); dark(c, 0.12); c.fillStyle = "#1a1c24"; c.fillRect(0, GROUND, WIDTH, H);
+  for (const [gx, gc] of [[460, "rgba(40,170,230,"], [1460, "rgba(220,50,60,"]] as [number, string][]) { const g = c.createRadialGradient(gx, GROUND - 200, 40, gx, GROUND - 200, 620); g.addColorStop(0, gc + "0.32)"); g.addColorStop(1, gc + "0)"); c.fillStyle = g; c.fillRect(0, 0, WIDTH, H); }
+  const beat = (ph: number) => Math.max(0, Math.sin((t / 1.25 + ph) * Math.PI * 2));
+  const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  const KEEP = ["KEEP|NOVA", "LET IT|LIVE", "FREE|POWER", "KEEP|NOVA", "NOVA|SAVES US"], SHUT = ["SHUT IT|DOWN", "TURN IT|OFF", "NO|DEAL", "SHUT IT|DOWN", "IT'S A|TRAP"];
+  const rows = [{ n: 8, s: 0.62, y: GROUND - 30, dk: 0.45 }, { n: 7, s: 0.8, y: GROUND + 25, dk: 0.2 }, { n: 5, s: 1, y: GROUND + 80, dk: 0 }];
+  rows.forEach((r, ri) => {
+    for (const left of [true, false]) {
+      for (let i = 0; i < r.n; i++) {
+        const id = ri * 40 + i + (left ? 0 : 20), span = 760, x0 = left ? 70 : 1090;
+        const x = x0 + (i + 0.5) * span / r.n + (rnd(id) - 0.5) * 50, h = 330 * r.s * (0.9 + rnd(id + 7) * 0.2);
+        const b = beat(left ? 0 : 0.5), holder = (i + ri) % 2 === 0, bob = -b * 18 * r.s;
+        if (holder) { c.save(); const sc = 0.75 * r.s + 0.15; c.translate(x + (left ? 10 : -10), r.y - h - 120 * sc + bob); c.scale(sc, sc); sign(c, 0, 0, (left ? KEEP : SHUT)[id % 5], left ? "#1f8ab0" : "#c43a46"); c.restore(); }
+        person(c, HUM[(id * 7) % 6], { mood: "angry", t: f + id * 13, flip: !left, arms: "up", armK: holder ? 0.95 : 0.35 + b * 0.65 } as any, x, r.y + bob * 0.3, h);
+      }
+    }
+    if (r.dk > 0) { c.save(); c.globalAlpha = r.dk * 0.35; c.fillStyle = "#05060c"; c.fillRect(0, 0, WIDTH, H); c.restore(); }
+  });
+}
 function doorStep(c: C, t: number, f: number, vicIn = 1) { sky(c, 1); c.fillStyle = "#2a2a34"; c.fillRect(0, GROUND, WIDTH, H); rr(c, 200, 120, 1520, GROUND - 120, 0, "#3a3e4a", 8); rr(c, 1100, GROUND - 600, 320, 600, 8, "#5a4030", 8); circ(c, 1140, GROUND - 300, 12, "#c8a040", 3); circ(c, 1260, GROUND - 680, 22, "#ffe8a0", 0); glowScreenLight(c, 1260, GROUND - 600, 520, 0, 0.0); c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = "rgba(255,232,160,.18)"; c.beginPath(); c.moveTo(1240, GROUND - 670); c.lineTo(1500, GROUND); c.lineTo(900, GROUND); c.closePath(); c.fill(); c.restore(); if (vicIn) vic(c, 1000, 420, { mood: "worry", nerv: true }, f); }
 function paperList(c: C, items: string[], n: number) { bgPlain(c, "#3a3024", "#140e08"); c.save(); c.translate(960, 540); c.rotate(-0.02); rr(c, -520, -420, 1040, 840, 6, "#fbf8ee"); c.fillStyle = "#1a1a24"; c.font = "800 64px 'Comic Sans MS', Caveat, cursive"; c.textAlign = "left"; items.slice(0, n).forEach((s, i) => { c.fillText(s, -440, -280 + i * 150); if (i < n) { c.strokeStyle = "#c43a46"; c.lineWidth = 10; c.beginPath(); c.moveTo(-480, -300 + i * 150); c.lineTo(-460, -270 + i * 150); c.lineTo(-420, -330 + i * 150); c.stroke(); } }); c.restore(); }
 function blackout2003(c: C, t: number, k: number) { sky(c, 1); for (let i = 0; i < 12; i++) { const x = i * 170 - 20, h = 320 + ((i * 137) % 5) * 70, on = i / 12 > clamp(k); c.fillStyle = "#141a36"; c.fillRect(x, GROUND - h, 150, h); c.strokeStyle = INK; c.lineWidth = 5; c.strokeRect(x, GROUND - h, 150, h); if (on) for (let r = 0; r < h / 50 - 1; r++) for (let q = 0; q < 3; q++) if ((i + r * 3 + q * 7) % 4) { c.fillStyle = "#ffd86a"; c.fillRect(x + 18 + q * 44, GROUND - h + 24 + r * 50, 26, 22); } } c.fillStyle = "#14161e"; c.fillRect(0, GROUND, WIDTH, H);
