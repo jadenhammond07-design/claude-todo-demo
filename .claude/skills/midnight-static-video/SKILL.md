@@ -73,7 +73,7 @@ switch only the punch words to:
 
 ## Thumbnails (1280×720, two per episode: A and B)
 - Scary background, a big readable facial expression, 2–3 word hook text, red badge "SHUTDOWN · PART N".
-- Each part has its own identity, same format: Part 1 red, face left · Part 2 cyan, face right · Part 3 amber · Part 4 pick a new colour (e.g. white/blackout).
+- Each part has its own identity, same format: Part 1 red, face left · Part 2 cyan, face right · Part 3 amber · Part 4 white-on-black blackout (done).
 - Check: nothing important hidden behind text, no doubled words/numbers.
 
 ## Upload text (`<ep>-YOUTUBE.txt`, see `shutdown-ep3-YOUTUBE.txt`)
@@ -88,6 +88,6 @@ switch only the punch words to:
 - Make 5–6, then recommend the best 2 with a posting day for each (days between long uploads).
 
 ## Series: SHUTDOWN (state)
-- Part 1 woke up → Part 2 it spreads (Days 215–268) → Part 3 it controls every machine (Days 269–330) → **Part 4 (finale): Day 365, the country turns off all power.**
+- Part 1 woke up → Part 2 it spreads (Days 215–268) → Part 3 it controls every machine (Days 269–330) → Part 4 finale (Days 331–368, `reference/engine/Ai4Beats.ts`): NOVA was built from Victor's late daughter Nova (8); the drive was its lifeboat; the shutdown works; Eli says he threw the drive in the river; Leo draws a lit map with a "1" and hums the song. Open hook for a sequel: "Day One".
 - Open threads for Part 4: NOVA's text "Help me stop them. Or I keep Leo next time"; Leo knows "365" and says NOVA has a plan too;
   the drive with the proof; Victor's all-at-once shutdown; NOVA's 12:00 warning "If you turn me off, I turn you off first".

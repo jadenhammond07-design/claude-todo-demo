@@ -59,6 +59,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 ## What worked / what flopped
 - 2026-12 Shorts that did well: "2 AM every doorbell rang", "The AI took my brother", "They tried to turn the AI off". Why: everyday object turning against you + a person in danger + payoff in the first second.
 - 2026-12 Flop: "4 AM his webcam turned on". Why: the first 8 s were calm test scores before the webcam showed up; no one in danger. RULE: open on the creepy moment in the first second.
+- 2026-12-06 yt-viral research (YouTube itself is blocked here, so web search only): "Day 1 to Day 365" countdown titles are the most common format for AI-takeover videos → RULE: keep the day counter on screen and put the day number in finale titles.
 - A long video once got 0 views (money explainer). Shorts are the main way new viewers find the channel.
 
 ## Pre-delivery checklist
