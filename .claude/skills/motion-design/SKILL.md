@@ -33,9 +33,6 @@ Use this skill when:
 
 ---
 
-
----
-
 ## Quick Reference: 8-Step Checklist
 
 Before creating any animation:
@@ -310,7 +307,6 @@ Select ONE archetype per project. Apply consistently.
 - [property-selection.md](reference/property-selection.md) — Property communication guide
 - [troubleshooting.md](reference/troubleshooting.md) — Animation smells + fixes
 - [quality-checklist.md](reference/quality-checklist.md) — Evaluation criteria
-- [export-and-render.md](reference/export-and-render.md): Handoff to Creator MCP for file exports
 
 **Patterns** (patterns/):
 - [entrance-exit.md](patterns/entrance-exit.md) — Entrance/exit recipes
