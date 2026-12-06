@@ -6,7 +6,9 @@ const FPS = 30, XF = 0.22;
 const sm = (u: number) => u * u * (3 - 2 * u);
 const nz = (x: number) => Math.sin(x) * 0.6 + Math.sin(x * 2.3 + 1.7) * 0.3 + Math.sin(x * 5.1 + 0.4) * 0.1;
 function drawBeat(c: CanvasRenderingContext2D, i: number, t: number, f: number) {
-  const b = IMP[i], end = IMP[i + 1]?.s ?? b.s + 8, u = clamp((t - b.s) / Math.max(1, end - b.s));
+  const b = IMP[i];
+  if ((b as any).chop) { t = Math.floor(t * 8) / 8; f = Math.floor(f / 4) * 4; }
+  const end = IMP[i + 1]?.s ?? b.s + 8; const u = clamp((t - b.s) / Math.max(1, end - b.s));
   c.save();
   if (!b.card) {
     const cam = b.cam ?? { k: "push", amt: 0.04, dx: i % 2 ? 30 : -30 };

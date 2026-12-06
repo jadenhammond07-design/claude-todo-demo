@@ -11,6 +11,8 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - 2026-12: the user declined credential forms and network changes. Don't propose them again; work with what runs here.
 
 ## Story
+- 2026-12-06 SHUTDOWN Part 4 v1 (4:49) was "a little bit boring… way too short". RULE: finales/long episodes at least 8 minutes; a person in real danger at the climax (pay off earlier threats); show the big night, don't tell it; no long run of slow sad scenes.
+- 2026-12-06 RULE: at most TWO comment questions per video, spread out (e.g. one in the middle, one at the end).
 - 2026-11 Imposters ep1: started at Day 60 with no background → user: "story is all wrong". RULE: hook first (cold open of the scariest later moment), then start from Day 1 and build the background up to the cliffhanger.
 - 2026-12 AI series Part 1: "story is just flat… just like reading". RULE: jump scares, tone shifts, background details, something new every 40–60 s; never a straight read.
 - Every episode: cold open ≤10 s → short recap (10–15 s) → something tense inside 30 s → 2–3 comment-debate questions → big cliffhanger → end question → "subscribe for the next part".
@@ -19,6 +21,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - No real AI product names (SHUTDOWN). Real facts are fine; list them in the description.
 
 ## Picture and animation
+- 2026-12-06 Part 4 v1: too many still shots (phone screens, faces standing, empty dark rooms). RULE: characters run/walk/react; quick cuts in action; use the cinematic-director + motion-design skills to plan shots; use the new skills every time.
 - 2026-11 Imposters ep2: "only the eyes move". RULE: characters breathe, sway, lean, react with mood; body language matches the moment.
 - Camera: cinematic and motivated. Shock = fast dramatic push-in + hit sound. Calm = slow. Never random or constant motion.
 - 2026-11 Imposters ep3: check crawl/jump/arm poses look right in every shot.
@@ -39,6 +42,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - 2026-12 SHUTDOWN ep3: Leo sounded like a girl (af_sky) and Eli was "not good". RULE: kids are built from a male voice with the boy filter; Eli = am_liam; keep the same character voices for every part. (Tool: voice-cast skill.)
 
 ## Sound
+- 2026-12-06 Part 4 v1: "use those sound effects better… pop-up sound when something pops up… evil laugh when evil happens… so the video ain't flat". RULE: every on-screen event gets a sound: pop/whoosh when text, phones or images appear; evil laugh/sting for NOVA's evil moments; chaos layers (alarms, crashes, crowds screaming) in action scenes. Aim ~1 sound every 2–3 s.
 - 2026-12 AI series: "I don't like the extra sound in the background". RULE: no ambience beds. Subtle suspense music only.
 - SFX must match the story: phones going off when phones are mentioned, a little bark for dogs, doors for doors.
 - 2026-12 SHUTDOWN ep2: doorbells were "tiny beeps". RULE: real ding-dongs, staggered and building, then a hard cut.
@@ -64,10 +68,10 @@ Newest rules win. Format: `- date: what happened → RULE`.
 
 ## Pre-delivery checklist
 1. Hook in the first second (Shorts) / cold open ≤10 s (long). Something new every 40–60 s.
-2. Every shot matches its narration: nobody on screen who is "gone", real sizes, nobody on furniture, no empty backgrounds.
+2. Long video ≥ 8 min (finale) with ≤ 2 comment questions, spread out. Every shot matches its narration: nobody on screen who is "gone", real sizes, nobody on furniture, no empty backgrounds.
 3. Characters move with mood; camera moves only when the moment calls for it.
 4. Voices: same cast as earlier parts; boys sound like boys; narrator natural; NOVA stage fits the line.
-5. Sound: no ambience bed; every mentioned sound is there and real-sounding; creepy lines loudest; mix ≈ −16 LUFS.
+5. Sound: a sound on every on-screen event (pops, whooshes, evil laugh, chaos); no ambience bed; every mentioned sound is there and real-sounding; creepy lines loudest; mix ≈ −16 LUFS.
 6. Captions on, colored by speaker, not covering on-screen text.
 7. Ending: cliffhanger → end question → subscribe for the next part.
 8. Title (no "Part N"), description, hashtags, pinned comment, post time; thumbnails A/B with this part's own colour.

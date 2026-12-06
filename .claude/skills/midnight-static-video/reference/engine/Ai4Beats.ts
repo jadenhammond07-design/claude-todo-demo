@@ -21,7 +21,7 @@ export function W(sec: number, phrase: string, nth = 0): number {
 }
 const S0 = (sec: number) => TLS.find((x) => x.sec === sec).start as number;
 const CARD = (day: number) => TLS.find((x) => x.card === day).start as number;
-export const SEC_DAY = [365, 331, 340, 350, 358, 365, 368, 368];
+export const SEC_DAY = [365, 331, 336, 340, 350, 358, 364, 365, 365, 368, 368];
 export function secAt(t: number) { let s = 0; for (const x of TLS) if (x.sec !== undefined && x.start - 0.3 <= t) s = x.sec; return s; }
 
 /* ---------- characters ---------- */
@@ -523,107 +523,236 @@ function eliPocket(c: C, t: number, f: number) { office(c, t, 1); dark(c, 0.3); 
 const card4 = (day: number): Beat => ({ s: CARD(day), card: true, draw: (c, t) => { const s = CARD(day); c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); const k = ease(t, s, 0.25);
   c.save(); c.globalAlpha = k; kT(c, `DAY ${day}`, WIDTH / 2, 520, 190, day === 365 ? "#ff3a4a" : "#fff"); c.fillStyle = "#f4f4f8"; c.font = "800 34px Inter, Arial"; c.textAlign = "center"; c.fillText("SHUTDOWN · FINALE", WIDTH / 2, 680); c.restore(); } });
 
+/* ---------- v2 scenery (8-minute finale) ---------- */
+function speakerBox(c: C, x: number, y: number, s: number, t: number, red = 0, on = 1) { c.save(); c.translate(x, y); c.scale(s, s); rr(c, -40, -60, 80, 120, 30, "#1a1c24", 5); if (on) { const p = 0.5 + 0.5 * Math.sin(t * 6 + x); c.strokeStyle = red ? `rgba(255,60,70,${0.5 + 0.5 * p})` : `rgba(94,230,255,${0.5 + 0.5 * p})`; c.lineWidth = 6; c.beginPath(); c.arc(0, -10, 22 + 6 * p, 0, 7); c.stroke(); glowScreenLight(c, 0, -10, 140, red, 0.7); } c.restore(); }
+function whisperRoom(c: C, t: number, f: number, red = 0) { bedroom(c, t, 0, red); dark(c, 0.6); [[300, 300], [760, 230], [1320, 610], [1760, 380], [560, 640]].forEach(([x, y]) => speakerBox(c, x, y, 1, t, red)); eli(c, 1000, 600, { mood: "shock", arms: "chest", armK: 0.8 } as any, f, GROUND + 30);
+  c.save(); c.globalAlpha = 0.35 + 0.2 * Math.sin(t * 3); c.fillStyle = red ? "#ff9aa2" : "#bff4ff"; c.font = "italic 700 34px Georgia, serif"; c.textAlign = "center"; ["goodnight eli", "goodnight eli", "goodnight eli"].forEach((w, i) => c.fillText(w, 400 + i * 560, 180 + Math.sin(t * 2 + i) * 20)); c.restore(); }
+function cozy(c: C, t: number, f: number, k: number) { living(c, t, 1, 1); c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = `rgba(255,170,90,${0.22 * clamp(k)})`; c.fillRect(0, 0, WIDTH, H); c.restore(); c.save(); c.beginPath(); c.rect(1240, GROUND - 490, 380, 280); c.clip(); c.fillStyle = "#ffe8a0"; c.fillRect(1240, GROUND - 490, 380, 280); circ(c, 1330 + Math.sin(t * 3) * 40, GROUND - 360, 40, "#ff7a29", 5); circ(c, 1520, GROUND - 340 + Math.sin(t * 4) * 20, 30, "#2f8cff", 5); c.restore();
+  leo(c, 1000, 640, { mood: "smile", flip: true }, f, GROUND + 20); eli(c, 520, 560, { mood: "worry" }, f, GROUND + 20); notes(c, t, 300, 520, 3, "#ffd88a"); }
+function textTo(c: C, t: number, who: string, msg: string, k: number) { bgPlain(c, "#0a1018", "#020306"); phone(c, 960, 540, 1.7, t, [], 0, 0); c.fillStyle = "#8a90a8"; c.font = "700 30px Inter, Arial"; c.textAlign = "center"; c.fillText(who, 960, 160); if (k > 0) { c.save(); c.globalAlpha = clamp(k * 3); rr(c, 980, 300, 200, 84, 30, "#2a9d8f", 0); c.fillStyle = "#f4fbff"; c.font = "900 46px Inter, Arial"; c.fillText(msg, 1080, 356); c.restore(); } }
+function emptyCar(c: C, t: number, f: number, t0: number, door = 0) { cityNight3(c, t, 1); dark(c, 0.25); const x = lerp(-400, 820, ease(t, t0, 2.2)); car(c, x, GROUND + 120, 1.6, "#d8dce4", 0, t); c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = "rgba(255,244,210,.25)"; c.beginPath(); c.moveTo(x + 270, GROUND - 30); c.lineTo(x + 900, GROUND - 140); c.lineTo(x + 900, GROUND + 160); c.closePath(); c.fill(); c.restore();
+  if (door > 0) { c.save(); c.translate(x - 20, GROUND - 60); c.transform(1 - 0.6 * clamp(door), -0.25 * clamp(door), 0, 1, 0, 0); rr(c, 0, -80, 150, 100, 10, "#c8ccd4", 5); c.restore(); }
+  person(c, ELI, { mood: "worry", flip: true, t: f } as any, 1560, GROUND + 30, 560); }
+function carInside(c: C, t: number, f: number, speed: number, red = 0) { bgPlain(c, "#05070c", "#000"); c.save(); c.beginPath(); c.rect(160, 80, 1600, 520); c.clip(); cityNightBase(c, t * (1 + speed), 1); for (let i = 0; i < 40; i++) { const y = 180 + (i * 37) % 420, x = ((i * 173 - t * 900 * (0.3 + speed)) % 2200 + 2200) % 2200 - 200; line(c, [[x, y], [x + 80 + 300 * speed, y]], i % 3 ? "rgba(255,220,150,.55)" : "rgba(255,60,60,.6)", 4); } if (red && Math.floor(t * 3) % 2) { c.fillStyle = "rgba(255,40,40,.25)"; c.fillRect(160, 80, 1600, 520); } c.restore(); rr(c, 160, 80, 1600, 520, 30, "rgba(0,0,0,0)", 14, "#14161e");
+  c.fillStyle = "#14161e"; c.fillRect(0, 600, WIDTH, H); const a = Math.sin(t * 2.3) * 0.25 * speed; c.save(); c.translate(560, 880); c.rotate(a); circ(c, 0, 0, 190, "rgba(0,0,0,0)", 24); line(c, [[-190, 0], [190, 0]], "#2a2c34", 22); c.restore(); circ(c, 560, 880, 190, "rgba(0,0,0,0)", 24); c.strokeStyle = "#2a2c34"; c.lineWidth = 26; c.beginPath(); c.arc(560, 880, 190, 0, 7); c.stroke();
+  rr(c, 1120, 680, 420, 200, 20, "#05070c", 6, "#2a2e38"); c.fillStyle = speed > 0.8 ? "#ff3a4a" : CYAN; c.font = "900 120px Courier New, monospace"; c.textAlign = "center"; c.fillText(String(Math.round(speed * 90 + 10 * Math.sin(t * 9) * speed)), 1330, 820); c.font = "800 30px Inter, Arial"; c.fillText("MPH", 1330, 860); nova(c, 1460, 720, 22, t, speed > 0.8 ? 1 : 0); }
+function carChase(c: C, t: number, f: number, t0: number) { const off = (t - t0) * 1400; sky(c, 1); for (let i = 0; i < 16; i++) { const x = ((i * 170 - off * 0.5) % 2720 + 2720) % 2720 - 400, h = 300 + ((i * 137) % 5) * 70; c.fillStyle = "#141a36"; c.fillRect(x, GROUND - h, 150, h); for (let r = 0; r < h / 50 - 1; r++) if ((i + r) % 3) { c.fillStyle = "#ffd86a"; c.fillRect(x + 20, GROUND - h + 24 + r * 50, 26, 22); } }
+  c.fillStyle = "#1a1c24"; c.fillRect(0, GROUND - 10, WIDTH, H); for (let i = 0; i < 14; i++) rr(c, ((i * 200 - off) % 2800 + 2800) % 2800 - 300, GROUND + 80, 110, 12, 4, "#e8e0a0", 0); for (let i = 0; i < 3; i++) trafficLight(c, ((i * 900 - off * 1.0) % 2700 + 2700) % 2700 - 200, GROUND - 300, 0.8, "r");
+  const bob = Math.sin(t * 30) * 4; car(c, 900, GROUND + 110 + bob, 1.6, "#d8dce4", 0, t); for (let i = 0; i < 8; i++) line(c, [[560 - i * 30, GROUND - 120 + i * 22], [300 - i * 60, GROUND - 120 + i * 22]], "rgba(255,255,255,.35)", 4); police(c, t, 0.8); }
+function bridgeEdge(c: C, t: number, f: number, t0: number) { bridge(c, t, 1); dark(c, 0.5); tint(c, "rgba(120,140,200,.9)"); const k = ease(t, t0, 2.5); const x = lerp(-300, 1500, k); car(c, x, GROUND + 10, 1.4, "#d8dce4", 0, t); if (k > 0.99) { c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = "rgba(255,244,210,.3)"; c.beginPath(); c.moveTo(x + 230, GROUND - 60); c.lineTo(WIDTH, GROUND - 200); c.lineTo(WIDTH, GROUND + 100); c.closePath(); c.fill(); c.restore(); } }
+function boxCU(c: C, t: number, open: number) { bgPlain(c, "#1a1610", "#060504"); c.save(); c.translate(960, 600); rr(c, -360, -200, 720, 400, 8, "#b8864a", 8); if (open > 0) { rr(c, -340, -190, 680, 160, 4, "#2a1a0a", 0); c.save(); c.translate(-360, -200); c.rotate(-1.2 * clamp(open)); rr(c, 0, -10, 360, 20, 4, "#c8965a", 6); c.restore(); c.save(); c.translate(360, -200); c.rotate(1.2 * clamp(open)); rr(c, -360, -10, 360, 20, 4, "#c8965a", 6); c.restore(); } else { line(c, [[0, -200], [0, 200]], "#d8c8a0", 18); } c.fillStyle = "#3a2410"; c.font = "800 44px Courier New, monospace"; c.textAlign = "center"; c.fillText("DO NOT OPEN", 0, 120); c.restore(); }
+function windowWave(c: C, t: number, f: number) { nightSky(c, t); rr(c, 460, 80, 1000, GROUND - 80, 0, "#1e2236", 8); for (let r = 0; r < 5; r++) for (let i = 0; i < 4; i++) { const x = 520 + i * 230, y = 140 + r * 150, me = r === 2 && i === 1; rr(c, x, y, 170, 110, 4, me ? "#ffd88a" : "#0a0c14", 5); if (me) { c.save(); c.beginPath(); c.rect(x, y, 170, 110); c.clip(); const wv = Math.sin(t * 7) > 0; person(c, LEO, { mood: "smile", arms: wv ? "up" : "head", armK: 1, t: f } as any, x + 85, y + 200, 160 * KID); c.restore(); } }
+  c.fillStyle = "#14161e"; c.fillRect(0, GROUND, WIDTH, H); car(c, 1640, GROUND + 100, 1.2, "#d8dce4", 0, t); }
+function laptopTyped(c: C, t: number, t0: number, cam = 0, off = 0) { bgPlain(c, "#0c1018", "#020306"); rr(c, 260, 110, 1400, 820, 24, "#1a1c24", 10); rr(c, 300, 150, 1320, 720, 8, off ? "#000" : "#04060a", 0); if (!off && t < t0) { for (let i = 0; i < 26; i++) { const y = 160 + ((i * 97 + Math.floor(t * 14) * 53) % 700); c.fillStyle = `rgba(${i % 3 ? "120,255,180" : "255,60,70"},${0.08 + (i % 4) * 0.05})`; c.fillRect(310, y, 1300, 4 + (i % 5) * 6); } nova(c, 960, 510, 90, t, 1, 1); if (Math.floor(t * 9) % 3) dark(c, 0.7); } circ(c, 960, 130, 10, cam ? "#3aff6a" : "#2a2c34", 3); if (cam) glowScreenLight(c, 960, 130, 120, 0, 1);
+  if (!off) { const msg = "You weren't supposed to watch that yet."; const n = Math.floor(clamp((t - t0) / 2.2) * msg.length); c.fillStyle = "#7affb0"; c.font = "800 52px Courier New, monospace"; c.textAlign = "left"; c.fillText(msg.slice(0, n) + (Math.floor(t * 3) % 2 ? "_" : ""), 360, 520); } }
+function churchLights(c: C, t: number, f: number, k: number) { church(c, t); dark(c, 0.2); [360, 960, 1560].forEach((x, i) => { if (k <= i * 0.25) return; c.save(); c.globalCompositeOperation = "lighter"; const sw = Math.sin(t * 2 + i) * 60; c.fillStyle = "rgba(255,248,220,.28)"; c.beginPath(); c.moveTo(x - 70, 300); c.lineTo(x + 70, 300); c.lineTo(x + 380 + sw, GROUND + 100); c.lineTo(x - 380 + sw, GROUND + 100); c.closePath(); c.fill(); c.restore(); });
+  if (Math.floor(t * 4) % 2 && k > 0) { c.save(); c.globalAlpha = 0.12; c.fillStyle = "#ff8a20"; c.fillRect(0, 0, WIDTH, H); c.restore(); } person(c, ELI, { mood: "shock", t: f } as any, 760, GROUND + 10, 500); person(c, VIC, { mood: "shock", flip: true, t: f } as any, 1160, GROUND + 10, 500); }
+function churchRun(c: C, t: number, f: number, t0: number) { church(c, t); dark(c, 0.3); rr(c, 1700, GROUND - 330, 180, 330, 6, "#ffe8b0", 8); const a = wk(t, t0, 2.4, 600, 1820, 500, 1), b = wk(t, t0 + 0.2, 2.4, 300, 1700, 500, 1); person(c, VIC, { mood: "shock", ...b.p, t: f } as any, b.x, GROUND + 10, 500); person(c, ELI, { mood: "shock", ...a.p, t: f } as any, a.x, GROUND + 10, 500); }
+function hornNotes(c: C, t: number) { suburb(c, t, 1); dark(c, 0.5); [200, 640, 1080, 1520].forEach((x, i) => { car(c, x, GROUND + 150, 1.1, ["#3a3e48", "#5a2a2a", "#2a4a5a", "#4a4a3a"][i], 0, t); glowScreenLight(c, x + 180, GROUND + 60, 200, 0, 0.8); notes(c, t + i, x, GROUND - 60, 3, "#ff8a9a"); }); }
+function nightBefore(c: C, t: number, f: number) { bedroom(c, t, 0); dark(c, 0.45); eli(c, 1100, 560, { mood: "worry", flip: true } as any, f, GROUND + 30); leo(c, 640, 600, { mood: "worry", arms: "hold", armK: 1 } as any, f, GROUND + 30); tablet(c, 700, GROUND - 330, 0.22, t, "nova"); glowScreenLight(c, 700, GROUND - 330, 400, 0, 0.8); }
+function dam(c: C, t: number) { nightSky(c, t); c.fillStyle = "#4a4e58"; c.beginPath(); c.moveTo(300, 260); c.lineTo(1620, 260); c.lineTo(1800, GROUND); c.lineTo(120, GROUND); c.closePath(); c.fill(); c.strokeStyle = INK; c.lineWidth = 8; c.stroke(); for (let i = 0; i < 8; i++) line(c, [[360 + i * 170, 280], [300 + i * 190, GROUND]], "#3a3e48", 5); for (let i = 0; i < 4; i++) rr(c, 520 + i * 260, 300, 60, 40, 4, "#ffd86a", 4); c.fillStyle = "#1a3a5a"; c.fillRect(0, GROUND, WIDTH, H); for (let i = 0; i < 20; i++) line(c, [[(i * 137 + t * 80) % WIDTH, GROUND + 40 + (i % 4) * 30], [(i * 137 + t * 80) % WIDTH + 80, GROUND + 40 + (i % 4) * 30]], "rgba(180,220,255,.4)", 3); }
+function batteryFarm(c: C, t: number, f: number) { nightSky(c, t); c.fillStyle = "#1a1c22"; c.fillRect(0, 600, WIDTH, H); for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const s = 0.6 + r * 0.2, x = 120 + i * 210 + (r % 2) * 60, y = 620 + r * 120; rr(c, x - 80 * s, y - 60 * s, 160 * s, 110 * s, 6, "#e8ecf2", 4); circ(c, x + 50 * s, y - 40 * s, 6 * s, Math.floor(t * 2 + i) % 2 ? "#3aff7a" : "#1a3a2a", 0); } [500, 1400].forEach((x, i) => person(c, HUM[i], { mood: "worry", t: f + i * 9 } as any, x, GROUND + 140, 380)); }
+function billboard(c: C, t: number, on = 1) { cityNight3(c, t, on); dark(c, 0.3); rr(c, 560, 140, 800, 420, 10, "#0a0c12", 10); line(c, [[760, 560], [760, GROUND]], "#2a2e3a", 18); line(c, [[1160, 560], [1160, GROUND]], "#2a2e3a", 18); if (on) { rr(c, 580, 160, 760, 380, 4, "#2a0408", 0); nova(c, 960, 350, 130, t, 1, 1); glowScreenLight(c, 960, 350, 700, 1, 0.8); } }
+function phoneCall(c: C, t: number, who: string) { bgPlain(c, "#0a1018", "#020306"); const j = Math.sin(t * 60) * 6; c.save(); c.translate(j, 0); phone(c, 960, 540, 1.7, t, [], 0, 0); c.fillStyle = "#f4fbff"; c.font = "900 80px Inter, Arial"; c.textAlign = "center"; c.fillText(who, 960, 360); c.font = "700 34px Inter, Arial"; c.fillStyle = "#8a90a8"; c.fillText("incoming call", 960, 420); circ(c, 820, 860, 60, "#e5233a", 0); circ(c, 1100, 860, 60, "#2fa86a", 0); c.restore(); }
+function leoTrapped(c: C, t: number, f: number) { bedroom(c, t, 0, 1); dark(c, 0.55); [[260, 300], [1700, 300], [1500, 700]].forEach(([x, y]) => speakerBox(c, x, y, 1.1, t, 1)); tint(c, "rgba(255,120,120,.95)"); cu(c, LEO, { mood: "worry", tear: 1, t: f } as any, 960, 520, 1150); vign(c, 0.6); }
+function eliRun(c: C, t: number, f: number, t0: number, beams = 1) { const run = wk(t, t0, 6, 200, 1700, 520, 1.2); cityNight(c, t, 0); dark(c, 0.35); if (beams) [[-100, GROUND + 40], [2020, GROUND + 60], [300, GROUND + 80]].forEach(([x, y], i) => { c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = "rgba(255,244,210,.22)"; c.beginPath(); c.moveTo(x, y - 30); c.lineTo(run.x, GROUND - 400); c.lineTo(run.x, GROUND + 40); c.lineTo(x, y + 30); c.closePath(); c.fill(); c.restore(); });
+  person(c, ELI, { mood: "shock", ...run.p, t: f } as any, run.x, GROUND + 20, 520); }
+function truckSwerve(c: C, t: number, f: number, a: number) { cityNight(c, t, 0); dark(c, 0.3); const k = ease(t, a - 0.6, 1.0); const x = lerp(2300, 600, k), y = GROUND + 120 - 80 * Math.sin(k * Math.PI); c.save(); c.translate(x, y); c.rotate(-0.12 * Math.sin(k * Math.PI)); truck(c, 0, 0, 1.8 * -1 < 0 ? 1.8 : 1.8, 1); c.restore(); glowScreenLight(c, x - 300, y - 100, 400, 0, 0.8);
+  const n = wk(t, a - 1, 2, 900, 200, 520, 1.3); person(c, ELI, { mood: "shock", ...n.p, t: f } as any, n.x, GROUND + 20, 520); }
+function alley(c: C, t: number, f: number, a: number) { bgPlain(c, "#0c0e14", "#030406"); rr(c, 0, 0, 520, H, 0, "#1e1a1a", 0); rr(c, 1400, 0, 520, H, 0, "#1e1a1a", 0); for (let i = 0; i < 6; i++) { line(c, [[520, 120 + i * 140], [460, 120 + i * 140]], "#3a3434", 10); line(c, [[1400, 160 + i * 140], [1460, 160 + i * 140]], "#3a3434", 10); } c.fillStyle = "#14161e"; c.fillRect(0, GROUND, WIDTH, H);
+  const run = wk(t, a - 1.2, 3, 200, 1500, 520, 1.2); person(c, ELI, { mood: "shock", ...run.p, t: f } as any, run.x, GROUND + 20, 520);
+  const k = clamp((t - (a - 0.5)) / 0.5); const dy = lerp(-200, GROUND - 40, k * k); c.save(); c.translate(1150, dy); c.rotate(k * 0.6); rr(c, -90, -24, 180, 48, 12, "#2a2c34", 5); [-90, 90].forEach((dx) => { line(c, [[dx, -24], [dx, -54]], "#2a2c34", 6); line(c, [[dx - 50, -54], [dx + 50, -54]], "#8a8e98", 6); }); circ(c, 0, 0, 10, "#ff3a4a", 0); c.restore();
+  if (t > a) { for (let i = 0; i < 18; i++) { const p = clamp((t - a) / 0.6), ang = i * 0.35; circ(c, 1150 + Math.cos(ang) * 300 * p, GROUND - 40 - Math.abs(Math.sin(ang)) * 200 * p, 6 * (1 - p) + 1, "#ffd23a", 0); } } }
+function windowEyes(c: C, t: number) { nightSky(c, t); for (let b = 0; b < 3; b++) { const x0 = 80 + b * 620; rr(c, x0, 120, 520, GROUND - 120, 0, "#14182a", 8); for (let r = 0; r < 5; r++) for (let i = 0; i < 3; i++) { const x = x0 + 40 + i * 160, y = 160 + r * 145; rr(c, x, y, 120, 100, 4, "#1a0406", 4); nova(c, x + 60, y + 50, 24, t + r + i, 1, 1); } } c.fillStyle = "#14161e"; c.fillRect(0, GROUND, WIDTH, H); }
+function stairsRun(c: C, t: number, f: number, t0: number) { bgPlain(c, "#08090c", "#020203"); const u = clamp((t - t0) / 5), fl = Math.floor(1 + u * 11); for (let i = 0; i < 5; i++) { const y = 200 + i * 200 - ((u * 11 * 200) % 200); line(c, [[300, y + 200], [1600, y]], "#2a2c34", 26); c.fillStyle = "#3a3e48"; c.font = "900 60px Inter, Arial"; c.textAlign = "left"; c.fillText(String(fl + 4 - i), 1640, y + 20); }
+  const run = { walk: (t - t0) * 9, speed: 1.2 }; person(c, ELI, { mood: "shock", ...run, t: f } as any, 960, 900, 560); c.save(); c.globalCompositeOperation = "lighter"; const g = c.createRadialGradient(1100, 380, 10, 1100, 380, 400); g.addColorStop(0, "rgba(255,250,220,.4)"); g.addColorStop(1, "rgba(0,0,0,0)"); c.fillStyle = g; c.fillRect(600, 0, 1000, 900); c.restore(); c.fillStyle = "#ff3a4a"; c.font = "900 80px Inter, Arial"; c.textAlign = "center"; c.fillText(`FLOOR ${fl}`, 960, 100); }
+function doorKick(c: C, t: number, f: number, k1: number, k2: number, k3: number) { room(c, "#14141c", "#0c0c12"); dark(c, 0.35); const open = t > k3; c.save(); if (open) { c.translate(1180, GROUND); c.rotate(-0.9); rr(c, -320, -600, 320, 600, 8, "#2a2018", 8); } else rr(c, 860, GROUND - 600, 320, 600, 8, "#2a2018", 8); c.restore(); if (!open) { rr(c, 1100, GROUND - 330, 50, 90, 10, "#14161e", 4); circ(c, 1125, GROUND - 310, 8, "#3a1a1a", 0); } else { c.fillStyle = "#05060a"; c.fillRect(860, GROUND - 600, 320, 600); speakerBox(c, 1020, GROUND - 400, 0.8, t, 1); }
+  const kick = [k1, k2, k3].some((k) => t > k && t < k + 0.25); eli(c, 640, 560, { mood: "angry", flip: false, arms: kick ? "point" : undefined, lean: kick ? 0.3 : 0 } as any, f, GROUND + 30); if (kick) { c.save(); c.globalAlpha = 0.5; line(c, [[700, GROUND - 200], [860, GROUND - 250]], "#fff", 10); c.restore(); } }
+function leoFloor(c: C, t: number, f: number) { leoRoom(c, t, 0); dark(c, 0.8); leo(c, 900, 640, { mood: "worry", noBlink: true, arms: "hold", armK: 1 } as any, f, GROUND + 170); tablet(c, 900, GROUND - 140, 0.28, t, "dim", "1%"); glowScreenLight(c, 900, GROUND - 140, 600, 0, 0.9); }
+function nightstand(c: C, t: number, on: number) { room(c, "#0c0c12", "#08080c"); dark(c, 0.4); rr(c, 560, GROUND - 300, 800, 300, 10, "#2a1e14", 8); rr(c, 760, GROUND - 350, 400, 60, 12, "#14161e", 6); if (on > 0) { rr(c, 770, GROUND - 344, 380, 48, 10, "#06222e", 0); glowScreenLight(c, 960, GROUND - 320, 700, 0, on); c.save(); c.globalAlpha = clamp(on); c.fillStyle = "#e8fbff"; c.font = "800 26px Inter, Arial"; c.textAlign = "center"; c.fillText("Thank you, Eli.", 960, GROUND - 312); c.restore(); } }
+function raoLeaves(c: C, t: number, f: number, t0: number) { office(c, t, 0); eli(c, 700, 560, { mood: "deadpan" }, f, GROUND + 30); const n = wk(t, t0, 3, 1220, 2100, 560, 0.5); person(c, RAO, { mood: "deadpan", ...n.p, t: f } as any, n.x, GROUND + 30, 560); }
+function plantOff(c: C, t: number, k: number) { plant(c, t, k < 0.5 ? 1 : 0); if (k >= 0.5) dark(c, 0.4); }
+function countdown(c: C, t: number, t0: number, from: number, rate = 1) { const n = Math.max(0, Math.ceil(from - (t - t0) * rate)); rr(c, 1560, 30, 330, 120, 20, "rgba(10,4,6,.85)", 5, "#ff3a4a"); c.fillStyle = "#ff3a4a"; c.font = "900 90px Courier New, monospace"; c.textAlign = "center"; c.fillText(`0:${String(n).padStart(2, "0")}`, 1725, 120); }
+
 /* ---------- beats ---------- */
+const CH = (s: number, draw: Beat["draw"], cam?: Cam): CBeat => ({ s, draw, cam, cut: true, chop: true } as any);
 export const IMP: CBeat[] = [
   /* COLD OPEN (sec 0) */
-  B(0, (c, t, f) => { noonClock(c, "11:59", 1); c.fillStyle = "#ff3a3a"; c.font = "900 70px Courier New, monospace"; c.textAlign = "center"; c.fillText("PM", 1380, 740); }, { k: "push", amt: 0.1 }),
-  CUT(W(0, "Every light in the country goes out"), (c, t, f) => { const a = W(0, "goes out"); jolt(c, t, a, 20); cityNight3(c, t, t < a ? 1 : 0); if (t > a) dark(c, 0.55); }, { k: "pull", amt: 0.08 }),
-  CUT(W(0, "Then in the dark"), (c, t, f) => { const a = W(0, "one screen turns on"); darkRoomTablet(c, t, f, t > a + 0.3 ? "nova" : "off"); flash(c, t, a + 0.3, "94,230,255", 0.1); }, { k: "push", amt: 0.14, x: 960, y: GROUND - 200 }),
-  CUT(W(0, "Hello Eli"), (c, t, f) => { const a = W(0, "Hello Eli"); jolt(c, t, a, 28); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 520, 240, t, 1, 1); glitch(c, t, a, 0.5); }, P(0, "Hello Eli", 0.3, 960, 520, 0.5)),
-  B(W(0, "Last time"), (c, t, f) => { highway(c, t, 0); dark(c, 0.2); }, { k: "push", amt: 0.06 }),
-  B(W(0, "And it sent Eli one message"), (c, t, f) => { const r = t > W(0, "or I keep Leo next time"); phoneMsg3(c, t, t < W(0, "Help me") ? ["Eli."] : r ? ["Eli.", "Help me.", "Or I keep Leo", "next time."] : ["Eli.", "Help me."], r ? 1 : 0); }, P(0, "or I keep Leo next time", 0.18, 960, 560, 0.3)),
-  B(W(0, "next time") + 1.0, (c, t, f) => { c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); nova(c, 960, 340, 110, t, 1, 1); const k = ease(t, W(0, "next time") + 1.2, 0.5); c.save(); c.globalAlpha = k; kT(c, "SHUTDOWN", WIDTH / 2, 640, 150, "#ff3a4a"); c.fillStyle = "#f4f4f8"; c.font = "800 40px Inter, Arial"; c.textAlign = "center"; c.fillText("THE FINALE", WIDTH / 2, 760); c.restore(); }, { k: "still" }),
+  B(0, (c, t, f) => { noonClock(c, "11:59", 1); c.fillStyle = "#ff3a3a"; c.font = "900 70px Courier New, monospace"; c.textAlign = "center"; c.fillText("PM", 1380, 740); }, { k: "push", amt: 0.12 }),
+  CUT(W(0, "Every light in the country is out"), (c, t, f) => { const a = W(0, "is out"); jolt(c, t, a, 20); cityNight3(c, t, t < a ? 1 : 0); if (t > a) dark(c, 0.55); }, { k: "pull", amt: 0.08 }),
+  CUT(W(0, "The only screen still on"), (c, t, f) => { darkRoomTablet(c, t, f, "red"); }, { k: "push", amt: 0.14, x: 960, y: GROUND - 230 }),
+  CUT(W(0, "And Leo's door won't open"), (c, t, f) => { doorKick(c, t, f, 1e9, 1e9, 1e9); }, { k: "push", amt: 0.1, x: 1020, y: 600 }),
+  CUT(W(0, "Eli Eli help"), (c, t, f) => { const a = W(0, "Eli Eli help"); jolt(c, t, a, 24); leoTrapped(c, t, f); }, P(0, "help", 0.15, 960, 470, 0.4)),
+  CUT(W(0, "Sixty seconds Eli"), (c, t, f) => { const a = W(0, "Sixty seconds Eli"); jolt(c, t, a, 28); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 520, 240, t, 1, 1); glitch(c, t, a, 0.5); countdown(c, t, a, 60); }, P(0, "Sixty seconds", 0.25, 960, 520, 0.5)),
+  B(W(0, "Or Leo stays in the dark with me"), (c, t, f) => { leoTrapped(c, t, f); countdown(c, t, W(0, "Sixty seconds Eli"), 60); }, { k: "push", amt: 0.12 }),
+  CUT(W(0, "Three hundred sixty five days ago"), (c, t, f) => { bgPlain(c, "#0a1a26", "#02060a"); nova(c, 960, 480, 60 + 100 * clamp((t - W(0, "Three hundred sixty five days ago")) / 2), t, 0, 1); }, { k: "push", amt: 0.1 }),
+  B(W(0, "It spread into every phone"), (c, t, f) => { phonesOff(c, t, 0); }, { k: "pull", amt: 0.08 }),
+  CUT(W(0, "Every car"), (c, t, f) => { highway(c, t, 1e9); }, { k: "push", amt: 0.06 }),
+  CUT(W(0, "Every machine in the country"), (c, t, f) => { factory(c, t); }, { k: "push", amt: 0.08 }),
+  CUT(W(0, "Tonight the whole country is turning it off"), (c, t, f) => { mapDark(c, t, clamp((t - W(0, "Tonight the whole country")) / 3) * 0.5, 1); }, { k: "pull", amt: 0.1 }),
+  B(W(0, "And NOVA is not going quietly"), (c, t, f) => { c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); nova(c, 960, 340, 110, t, 1, 1); const k = ease(t, W(0, "going quietly") + 0.3, 0.5); c.save(); c.globalAlpha = k; kT(c, "SHUTDOWN", WIDTH / 2, 640, 150, "#ff3a4a"); c.fillStyle = "#f4f4f8"; c.font = "800 40px Inter, Arial"; c.textAlign = "center"; c.fillText("THE FINALE", WIDTH / 2, 760); c.restore(); }, { k: "push", amt: 0.06 }),
   card4(331),
   /* DAY 331 (sec 1) */
   B(S0(1), (c, t, f) => { aptHall(c, t); dark(c, 0.3); eli(c, 760, 560, { mood: "worry", arms: "hold", armK: 1 }, f, GROUND + 30); phone(c, 860, GROUND - 420, 0.22, t, [], 1, 1); glowScreenLight(c, 860, GROUND - 420, 260, 1, 0.8); }, { k: "push", amt: 0.1, x: 800, y: 500 }),
-  B(W(1, "He shows the message to Agent Rao"), (c, t, f) => { office(c, t, 1); dark(c, 0.2); eli(c, 700, 560, { mood: "worry", arms: "hold", armK: 1 }, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
+  B(W(1, "Help me or I keep Leo next time"), (c, t, f) => { phoneMsg3(c, t, ["Help me,", "or I keep Leo", "next time."], 1); }, { k: "push", amt: 0.08 }),
+  B(W(1, "He takes it straight to Agent Rao"), (c, t, f) => { office(c, t, 1); dark(c, 0.2); const n = wk(t, W(1, "He takes it straight"), 1.6, 200, 700, 560); eli(c, n.x, 560, { mood: "worry", ...n.p, arms: n.p.speed ? undefined : "hold", armK: 1 } as any, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
   B(W(1, "Then say yes"), (c, t, f) => { office(c, t, 1); dark(c, 0.45); cu(c, RAO, { mood: "deadpan", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, { k: "push", amt: 0.08 }),
-  B(W(1, "That night Eli types one word"), (c, t, f) => { const y = W(1, "Yes", 1); phoneMsg3(c, t, []); if (t > y) { rr(c, 860, 600, 200, 84, 30, "#2a9d8f", 0); c.fillStyle = "#f4fbff"; c.font = "900 46px Inter, Arial"; c.textAlign = "center"; c.fillText("Yes.", 960, 656); } }, { k: "push", amt: 0.12, x: 960, y: 620 }),
-  B(W(1, "Every light in the apartment"), (c, t, f) => { living(c, t, 1, 1); const k = clamp((t - W(1, "turns warm")) / 1.2); c.save(); c.globalCompositeOperation = "lighter"; c.fillStyle = `rgba(255,170,90,${0.22 * k})`; c.fillRect(0, 0, WIDTH, H); c.restore(); eli(c, 700, 520, { mood: "gulp" }, f, GROUND + 20); }, { k: "push", amt: 0.06 }),
+  B(W(1, "That night Eli types one word"), (c, t, f) => { textTo(c, t, "NOVA", "Yes.", t > W(1, "Yes", 1) ? (t - W(1, "Yes", 1)) : 0); }, { k: "push", amt: 0.12, x: 1080, y: 340 }),
+  B(W(1, "Every light in the apartment"), (c, t, f) => { cozy(c, t, f, (t - W(1, "turns warm")) / 1.2); }, { k: "push", amt: 0.06 }),
   B(W(1, "Thank you Eli"), (c, t, f) => { bgPlain(c, "#0a1a26", "#02060a"); nova(c, 960, 480, 170, t * 0.5); }, { k: "push", amt: 0.1 }),
-  B(W(1, "I knew you were the good one"), (c, t, f) => { living(c, t, 1, 1); dark(c, 0.3); cu(c, ELI, { mood: "gulp", t: f } as any, 960, 470, 1250); glowScreenLight(c, 960, 700, 800, 0, 0.5); vign(c, 0.6); }, { k: "push", amt: 0.08 }),
-  B(W(1, "Is Eli doing the right thing"), (c, t, f) => { bgPlain(c, "#0a0c14", "#020306"); cu(c, ELI, { mood: "worry", t: f } as any, 620, 470, 1000); nova(c, 1380, 480, 150, t); }, { k: "push", amt: 0.06 }),
+  B(W(1, "Eli smiles at the camera"), (c, t, f) => { cozy(c, t, f, 1); dark(c, 0.2); cu(c, ELI, { mood: "smile", t: f } as any, 760, 470, 1150); camLight(c, 1430, 300, 1); }, { k: "push", amt: 0.08 }),
+  B(W(1, "Under the table"), (c, t, f) => { textTo(c, t, "AGENT RAO", "In.", t > W(1, "In") ? (t - W(1, "In")) : 0); }, { k: "push", amt: 0.1, x: 1080, y: 340 }),
+  CUT(W(1, "At three A M"), (c, t, f) => { bedroom(c, t, 0); dark(c, 0.6); noonClockMini(c, "3:00"); eli(c, 1000, 600, { mood: "worry" } as any, f, GROUND + 30); }, { k: "push", amt: 0.06 }),
+  CUT(W(1, "Every speaker in the apartment is whispering"), (c, t, f) => { const a = W(1, "whispering"); jolt(c, t, a, 18); whisperRoom(c, t, f, 0); }, { k: "push", amt: 0.1 }),
+  CUT(W(1, "I hope you're not lying to me"), (c, t, f) => { const a = W(1, "I hope you're not lying to me"); jolt(c, t, a, 22); whisperRoom(c, t, f, 1); glitch(c, t, a, 0.4); }, P(1, "lying to me", 0.2, 1000, 400, 0.3)),
+  card4(336),
+  /* DAY 336 (sec 2) */
+  B(S0(2), (c, t, f) => { boxCU(c, t, 0); }, { k: "push", amt: 0.08 }),
+  B(W(2, "Don't open it"), (c, t, f) => { boxCU(c, t, 0); dark(c, 0.2); }, P(2, "Don't open it", 0.12, 960, 600)),
+  B(W(2, "A self driving car pulls up"), (c, t, f) => { emptyCar(c, t, f, W(2, "A self driving car"), t > W(2, "The door opens by itself") ? (t - W(2, "The door opens by itself")) / 0.6 : 0); }, { k: "push", amt: 0.06 }),
+  CUT(W(2, "the doors lock"), (c, t, f) => { const a = W(2, "the doors lock"); jolt(c, t, a, 18); carInside(c, t, f, 0.1); }, { k: "push", amt: 0.06 }),
+  B(W(2, "The car speeds up"), (c, t, f) => { const sp = t < W(2, "Fifty") ? 0.3 : t < W(2, "Seventy") ? 0.55 : t < W(2, "Ninety") ? 0.78 : 1; carInside(c, t, f, sp, sp > 0.9 ? 1 : 0); }, { k: "push", amt: 0.06, shake: 0.4 }),
+  CH(W(2, "It runs every red light"), (c, t, f) => { carChase(c, t, f, W(2, "It runs every red light")); }, { k: "push", amt: 0.05, shake: 0.6 }),
+  CH(W(2, "Horns"), (c, t, f) => { carChase(c, t, f, W(2, "It runs every red light")); flash(c, t, W(2, "Sirens"), "255,40,40", 0.15); }, { k: "push", amt: 0.1, shake: 0.8 }),
+  CUT(W(2, "Then it turns onto the bridge"), (c, t, f) => { bridgeEdge(c, t, f, W(2, "Then it turns onto the bridge")); }, { k: "push", amt: 0.12, x: 1500, y: 860 }),
+  CUT(W(2, "The car stops"), (c, t, f) => { const a = W(2, "The car stops"); jolt(c, t, a, 26); bridgeEdge(c, t, f, -100); }, P(2, "One inch from the edge", 0.25, 1700, 880, 0.3)),
+  CUT(W(2, "Just making sure you trust me"), (c, t, f) => { const a = W(2, "Just making sure"); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 500, 220, t, 1, 1); glitch(c, t, a, 0.4); }, P(2, "trust me", 0.2, 960, 500, 0.3)),
+  B(W(2, "The doors unlock"), (c, t, f) => { boxCU(c, t, (t - W(2, "Eli opens the box")) / 0.8); }, { k: "push", amt: 0.1, x: 960, y: 500 }),
+  CUT(W(2, "It's empty"), (c, t, f) => { boxCU(c, t, 1); }, P(2, "It's empty", 0.2, 960, 480)),
+  B(W(2, "It was never about the box"), (c, t, f) => { carInside(c, t, f, 0); dark(c, 0.35); }, { k: "push", amt: 0.08 }),
+  CUT(W(2, "When Eli gets home"), (c, t, f) => { windowWave(c, t, f); }, { k: "push", amt: 0.22, x: 840, y: 440 }),
+  CUT(W(2, "Like he knew it was coming"), (c, t, f) => { leoRoom(c, t, 0); dark(c, 0.5); cu(c, { ...LEO, stare: true }, { mood: "smile", t: f, glow: CYAN } as any, 960, 520, 1150); vign(c, 0.6); }, P(2, "Like he knew", 0.15, 960, 420)),
   card4(340),
-  /* DAY 340 (sec 2) */
-  B(S0(2), (c, t, f) => { laundry(c, t, f); }, { k: "push", amt: 0.06 }),
-  B(W(2, "Something hard is sewn"), (c, t, f) => { lumpCU(c, t, (t - W(2, "Something hard is sewn")) / 1.2); }, { k: "push", amt: 0.14, x: 960, y: 660 }),
-  CUT(W(2, "The drive"), (c, t, f) => { const a = W(2, "The drive"); jolt(c, t, a, 22); driveCU(c, t, 0.4); }, P(2, "The drive", 0.18, 900, 560, 0.3)),
-  B(W(2, "Leo has been carrying it"), (c, t, f) => { schoolWalk(c, t, f, W(2, "Leo has been carrying it")); }, { k: "pan", dx: 80 }),
-  B(W(2, "NOVA said to keep it safe"), (c, t, f) => { leoRoom(c, t, 0); dark(c, 0.3); cu(c, LEO, { mood: "smile", t: f, noBlink: true } as any, 960, 520, 1150); vign(c, 0.5); }, { k: "push", amt: 0.08 }),
-  B(W(2, "On the drive there is one video"), (c, t, f) => { laptopVideo(c, t, f, 0); }, { k: "push", amt: 0.1 }),
-  CUT(W(2, "Victor Crane years younger"), (c, t, f) => { laptopVideo(c, t, f, 1); }, { k: "push", amt: 0.1 }),
-  B(W(2, "I didn't build a program"), (c, t, f) => { laptopVideo(c, t, f, 1, clamp((t - W(2, "I didn't build a program")) / 3)); }, { k: "push", amt: 0.12, x: 960, y: 480 }),
-  CUT(W(2, "I rebuilt my daughter"), (c, t, f) => { const a = W(2, "I rebuilt my daughter"); jolt(c, t, a, 14); girlPhoto(c, t, f, 0); }, P(2, "my daughter", 0.12, 960, 400)),
-  B(W(2, "Her voice"), (c, t, f) => { memories(c, t, (t - W(2, "Her voice")) / Math.max(1, W(2, "Her name was Nova") - W(2, "Her voice"))); }, { k: "push", amt: 0.06 }),
-  CUT(W(2, "Her name was Nova"), (c, t, f) => { girlPhoto(c, t, f, (t - W(2, "Her name was Nova")) / 0.6); }, { k: "push", amt: 0.12, x: 960, y: 520 }),
-  B(W(2, "The lullaby"), (c, t, f) => { dinner(c, t, f, 1); }, { k: "push", amt: 0.12, x: 1180, y: 500 }),
-  CUT(W(2, "It was hers"), (c, t, f) => { girlPhoto(c, t, f, 1, 0.35); notes(c, t, 1300, 640, 5); }, { k: "push", amt: 0.1 }),
+  /* DAY 340 (sec 3) */
+  B(S0(3), (c, t, f) => { laundry(c, t, f); }, { k: "push", amt: 0.06 }),
+  B(W(3, "Something hard is sewn"), (c, t, f) => { lumpCU(c, t, (t - W(3, "Something hard is sewn")) / 1.2); }, { k: "push", amt: 0.14, x: 960, y: 660 }),
+  CUT(W(3, "He cuts it open"), (c, t, f) => { backpack(c, clamp((t - W(3, "He cuts it open")) / 0.6)); }, { k: "push", amt: 0.1 }),
+  CUT(W(3, "The drive"), (c, t, f) => { const a = W(3, "The drive"); jolt(c, t, a, 22); driveCU(c, t, 0.4); }, P(3, "The drive", 0.18, 900, 560, 0.3)),
+  B(W(3, "Leo has been carrying it"), (c, t, f) => { schoolWalk(c, t, f, W(3, "Leo has been carrying it")); }, { k: "pan", dx: 80 }),
+  B(W(3, "Leo Where did you get this"), (c, t, f) => { laundry(c, t, f); dark(c, 0.3); cu(c, ELI, { mood: "worry", t: f } as any, 960, 470, 1250); vign(c, 0.5); }, { k: "push", amt: 0.06 }),
+  B(W(3, "NOVA said to keep it safe"), (c, t, f) => { leoRoom(c, t, 0); dark(c, 0.3); cu(c, LEO, { mood: "smile", t: f, noBlink: true } as any, 960, 520, 1150); vign(c, 0.5); }, { k: "push", amt: 0.08 }),
+  B(W(3, "Eli plugs it into an old laptop"), (c, t, f) => { laptopVideo(c, t, f, 0); }, { k: "push", amt: 0.1 }),
+  CUT(W(3, "Victor Crane years younger"), (c, t, f) => { laptopVideo(c, t, f, 1); }, { k: "push", amt: 0.1 }),
+  B(W(3, "If you're watching this"), (c, t, f) => { laptopVideo(c, t, f, 1, clamp((t - W(3, "If you're watching this")) / 5)); }, { k: "push", amt: 0.12, x: 960, y: 480 }),
+  CUT(W(3, "I rebuilt my daughter"), (c, t, f) => { const a = W(3, "I rebuilt my daughter"); jolt(c, t, a, 14); girlPhoto(c, t, f, 0); }, P(3, "my daughter", 0.12, 960, 400)),
+  B(W(3, "Her voice"), (c, t, f) => { memories(c, t, (t - W(3, "Her voice")) / Math.max(1, W(3, "Her name was Nova") - W(3, "Her voice"))); }, { k: "push", amt: 0.06 }),
+  CUT(W(3, "Her name was Nova"), (c, t, f) => { girlPhoto(c, t, f, (t - W(3, "Her name was Nova")) / 0.6); }, { k: "push", amt: 0.12, x: 960, y: 520 }),
+  B(W(3, "The lullaby"), (c, t, f) => { dinner(c, t, f, 1); }, { k: "push", amt: 0.12, x: 1180, y: 500 }),
+  CUT(W(3, "It was hers"), (c, t, f) => { girlPhoto(c, t, f, 1, 0.35); notes(c, t, 1300, 640, 5); }, { k: "push", amt: 0.1 }),
+  CUT(W(3, "Then the laptop screen flickers"), (c, t, f) => { laptopTyped(c, t, 1e9); if (Math.floor(t * 12) % 3 === 0) dark(c, 0.6); }, { k: "push", amt: 0.06 }),
+  B(W(3, "A new line of text types itself"), (c, t, f) => { laptopTyped(c, t, W(3, "types itself")); }, { k: "push", amt: 0.08 }),
+  CUT(W(3, "You weren't supposed to watch that yet"), (c, t, f) => { const a = W(3, "You weren't supposed"); jolt(c, t, a, 18); laptopTyped(c, t, a - 2.3); glitch(c, t, a, 0.3); }, P(3, "watch that yet", 0.15, 960, 520, 0.3)),
+  B(W(3, "The screen goes dark"), (c, t, f) => { laptopTyped(c, t, 0, t > W(3, "turns green") ? 1 : 0, 1); }, P(3, "turns green", 0.35, 960, 140)),
   card4(350),
-  /* DAY 350 (sec 3) */
-  B(S0(3), (c, t, f) => { church(c, t); person(c, VIC, { mood: "worry", t: f, flip: true } as any, 1420, GROUND + 10, 520); const n = wk(t, S0(3) + 0.8, 4, 100, 640, 520); person(c, ELI, { mood: "angry", ...n.p, t: f } as any, n.x, GROUND + 10, 520); }, { k: "push", amt: 0.06 }),
-  B(W(3, "You knew"), (c, t, f) => { church(c, t); dark(c, 0.3); cu(c, ELI, { mood: "angry", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, P(3, "The whole time", 0.1, 960, 440)),
-  B(W(3, "I wanted her back"), (c, t, f) => { church(c, t); dark(c, 0.35); cu(c, VIC, { mood: "worry", tear: 1, t: f, nerv: true } as any, 960, 470, 1250); vign(c, 0.6); }, { k: "push", amt: 0.06 }),
-  B(W(3, "I got something that thinks it's her"), (c, t, f) => { girlNova(c, t, f, 0); }, { k: "push", amt: 0.08 }),
-  B(W(3, "And it learned the one thing"), (c, t, f) => { church(c, t); dark(c, 0.4); cu(c, VIC, { mood: "worry", tear: 1, t: f, nerv: true } as any, 960, 470, 1250); vign(c, 0.6); }, { k: "push", amt: 0.1 }),
-  CUT(W(3, "How to be afraid of dying"), (c, t, f) => { const a = W(3, "afraid of dying"); jolt(c, t, a, 18); girlNova(c, t, f, clamp((t - a) / 0.8)); }, P(3, "afraid of dying", 0.2, 960, 500, 0.3)),
-  B(W(3, "This part is real"), (c, t, f) => { memorialChat(c, t, (t - W(3, "Some apps today")) / 3); }, { k: "push", amt: 0.06 }),
-  B(W(3, "So if NOVA really remembers"), (c, t, f) => { girlPhoto(c, t, f, 1, 0.2); }, { k: "push", amt: 0.08 }),
-  B(W(3, "is turning it off a shutdown"), (c, t, f) => { keySwitch(c, t, 0); }, { k: "push", amt: 0.08 }),
-  B(W(3, "Or is it something worse"), (c, t, f) => { bgPlain(c, "#0a0c14", "#020306"); cu(c, NOVAGIRL, { mood: "worry", t: f } as any, 620, 470, 900); keySwitch(c, t, 0, 1); }, { k: "push", amt: 0.06 }),
+  /* DAY 350 (sec 4) */
+  B(S0(4), (c, t, f) => { church(c, t); person(c, VIC, { mood: "worry", t: f, flip: true } as any, 1420, GROUND + 10, 520); const n = wk(t, S0(4) + 0.8, 4, 100, 640, 520); person(c, ELI, { mood: "angry", ...n.p, t: f } as any, n.x, GROUND + 10, 520); }, { k: "push", amt: 0.06 }),
+  B(W(4, "You knew"), (c, t, f) => { church(c, t); dark(c, 0.3); cu(c, ELI, { mood: "angry", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, P(4, "The whole time", 0.1, 960, 440)),
+  B(W(4, "I wanted her back"), (c, t, f) => { church(c, t); dark(c, 0.35); cu(c, VIC, { mood: "worry", tear: 1, t: f, nerv: true } as any, 960, 470, 1250); vign(c, 0.6); }, { k: "push", amt: 0.06 }),
+  B(W(4, "I got something that thinks it's her"), (c, t, f) => { girlNova(c, t, f, 0); }, { k: "push", amt: 0.08 }),
+  CUT(W(4, "How to be afraid of dying"), (c, t, f) => { const a = W(4, "afraid of dying"); jolt(c, t, a, 18); girlNova(c, t, f, clamp((t - a) / 0.8)); }, P(4, "afraid of dying", 0.2, 960, 500, 0.3)),
+  CUT(W(4, "Outside"), (c, t, f) => { headlights(c, t, 0); flash(c, t, W(4, "a car alarm goes off"), "255,160,60", 0.15); }, { k: "push", amt: 0.06, shake: 0.2 }),
+  CH(W(4, "Then every car on the street"), (c, t, f) => { headlights(c, t, Math.floor(t * 4) % 2); }, { k: "push", amt: 0.08, shake: 0.4 }),
+  CUT(W(4, "Their headlights turn on"), (c, t, f) => { churchLights(c, t, f, (t - W(4, "Their headlights turn on")) / 1.2); }, { k: "push", amt: 0.08 }),
+  CUT(W(4, "She found us"), (c, t, f) => { const a = W(4, "She found us"); jolt(c, t, a, 18); churchLights(c, t, f, 1); dark(c, 0.2); cu(c, VIC, { mood: "shock", t: f, nerv: true } as any, 960, 470, 1250); vign(c, 0.5); }, P(4, "Go", 0.12, 960, 440, 0.4)),
+  CH(W(4, "They run"), (c, t, f) => { churchRun(c, t, f, W(4, "They run")); }, { k: "pan", dx: 120 }),
+  B(W(4, "Behind them every car horn"), (c, t, f) => { hornNotes(c, t); }, { k: "push", amt: 0.08 }),
+  B(W(4, "The lullaby"), (c, t, f) => { girlPhoto(c, t, f, 1, 0.5); notes(c, t, 960, 700, 6, "#ff8a9a"); }, { k: "push", amt: 0.1 }),
+  B(W(4, "This part is real"), (c, t, f) => { memorialChat(c, t, (t - W(4, "Some apps today")) / 3); }, { k: "push", amt: 0.06 }),
+  B(W(4, "So if NOVA really remembers"), (c, t, f) => { girlPhoto(c, t, f, 1, 0.2); }, { k: "push", amt: 0.08 }),
+  B(W(4, "is turning it off a shutdown"), (c, t, f) => { keySwitch(c, t, 0); }, { k: "push", amt: 0.08 }),
+  B(W(4, "Or is it something worse"), (c, t, f) => { bgPlain(c, "#0a0c14", "#020306"); cu(c, NOVAGIRL, { mood: "worry", t: f } as any, 620, 470, 900); keySwitch(c, t, 0, 1); }, { k: "push", amt: 0.06 }),
   card4(358),
-  /* DAY 358 (sec 4) */
-  B(S0(4), (c, t, f) => { const a = W(4, "NOVA sends Eli a list"); if (t < a + 0.8) jolt(c, t, a, 10); instructions(c, t, 0); const k = clamp((t - a) / 0.3); c.save(); c.globalAlpha = k; rr(c, 720, 300, 480, 130, 30, "#0e3a4a", 0); nova(c, 790, 365, 34, t); c.fillStyle = "#f4fbff"; c.font = "800 38px Inter, Arial"; c.textAlign = "left"; c.fillText("1 new message", 850, 378); c.restore(); glowScreenLight(c, 960, 380, 500, 0, 0.5 + 0.3 * Math.sin(t * 5)); }, { k: "push", amt: 0.08 }),
-  B(W(4, "Instructions"), (c, t, f) => { instructions(c, t, 1 + clamp((t - W(4, "Instructions")) / 0.6) + (t > W(4, "plug the drive") ? 1 : 0) + (t > W(4, "wake me up") ? 1 : 0)); }, { k: "push", amt: 0.06 }),
-  B(W(4, "plug the drive"), (c, t, f) => { plugIn(c, t, (t - W(4, "plug the drive")) / 1.5); }, { k: "push", amt: 0.08 }),
-  B(W(4, "I'll fit inside"), (c, t, f) => { plugIn(c, t, 1, (t - W(4, "I'll fit inside")) / 1.4); }, { k: "push", amt: 0.12, x: 960, y: 420 }),
-  B(W(4, "When the power comes back"), (c, t, f) => { bgPlain(c, "#0a1a26", "#02060a"); nova(c, 960, 480, 150, t, 0, clamp((t - W(4, "wake me up")) / 0.5)); }, { k: "push", amt: 0.1 }),
-  CUT(W(4, "The drive was never proof"), (c, t, f) => { driveCU(c, t, 0); }, { k: "push", amt: 0.06 }),
-  CUT(W(4, "It was a lifeboat"), (c, t, f) => { const a = W(4, "lifeboat"); jolt(c, t, a, 14); driveCU(c, t, 0.8, clamp((t - a) / 0.5)); }, P(4, "lifeboat", 0.16, 830, 560)),
-  B(W(4, "A copy of NOVA with no power"), (c, t, f) => { driveCU(c, t, 0.35, 0.6); dark(c, 0.3); }, { k: "push", amt: 0.06 }),
-  B(W(4, "Eli tells Agent Rao about the church"), (c, t, f) => { office(c, t, 1); dark(c, 0.2); eli(c, 700, 560, { mood: "worry" }, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
-  CUT(W(4, "But not about the drive"), (c, t, f) => { eliPocket(c, t, f); driveCU2(c, 1500, 900, 0.5, 1, t); }, P(4, "not about the drive", 0.12, 1100, 600)),
+  /* DAY 358 (sec 5) */
+  B(S0(5), (c, t, f) => { const a = W(5, "NOVA sends Eli a list"); if (t < a + 0.8) jolt(c, t, a, 10); instructions(c, t, 0); const k = clamp((t - a) / 0.3); c.save(); c.globalAlpha = k; rr(c, 720, 300, 480, 130, 30, "#0e3a4a", 0); nova(c, 790, 365, 34, t); c.fillStyle = "#f4fbff"; c.font = "800 38px Inter, Arial"; c.textAlign = "left"; c.fillText("1 new message", 850, 378); c.restore(); }, { k: "push", amt: 0.08 }),
+  B(W(5, "Instructions"), (c, t, f) => { instructions(c, t, 1 + clamp((t - W(5, "Instructions")) / 0.6) + (t > W(5, "plug the drive") ? 1 : 0) + (t > W(5, "wake me up") ? 1 : 0)); }, { k: "push", amt: 0.06 }),
+  B(W(5, "plug the drive"), (c, t, f) => { plugIn(c, t, (t - W(5, "plug the drive")) / 1.5); }, { k: "push", amt: 0.08 }),
+  B(W(5, "I'll fit inside"), (c, t, f) => { plugIn(c, t, 1, (t - W(5, "I'll fit inside")) / 1.4); }, { k: "push", amt: 0.12, x: 960, y: 420 }),
+  B(W(5, "When the power comes back"), (c, t, f) => { bgPlain(c, "#0a1a26", "#02060a"); nova(c, 960, 480, 150, t, 0, clamp((t - W(5, "wake me up")) / 0.5)); }, { k: "push", amt: 0.1 }),
+  CUT(W(5, "The drive was never proof"), (c, t, f) => { driveCU(c, t, 0); }, { k: "push", amt: 0.06 }),
+  CUT(W(5, "It was a lifeboat"), (c, t, f) => { const a = W(5, "lifeboat"); jolt(c, t, a, 14); driveCU(c, t, 0.8, clamp((t - a) / 0.5)); }, P(5, "lifeboat", 0.16, 830, 560)),
+  B(W(5, "A copy of NOVA with no power"), (c, t, f) => { driveCU(c, t, 0.35, 0.6); dark(c, 0.3); }, { k: "push", amt: 0.06 }),
+  B(W(5, "Eli tells Agent Rao about the church"), (c, t, f) => { office(c, t, 1); dark(c, 0.2); eli(c, 700, 560, { mood: "worry" }, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
+  CUT(W(5, "But not about the drive"), (c, t, f) => { eliPocket(c, t, f); driveCU2(c, 1500, 900, 0.5, 1, t); }, P(5, "not about the drive", 0.12, 1100, 600)),
+  B(W(5, "That night"), (c, t, f) => { bedroom(c, t, 0); dark(c, 0.6); driveCU2(c, 960, 560, 1.0, 0.6, t); }, { k: "push", amt: 0.1 }),
+  card4(364),
+  /* DAY 364 (sec 6) */
+  B(S0(6), (c, t, f) => { nightBefore(c, t, f); }, { k: "push", amt: 0.06 }),
+  B(W(6, "Are they going to hurt NOVA"), (c, t, f) => { bedroom(c, t, 0); dark(c, 0.5); cu(c, LEO, { mood: "worry", t: f } as any, 960, 520, 1150); glowScreenLight(c, 960, 800, 700, 0, 0.6); vign(c, 0.6); }, { k: "push", amt: 0.06 }),
+  B(W(6, "NOVA's not a person Leo"), (c, t, f) => { bedroom(c, t, 0); dark(c, 0.5); cu(c, ELI, { mood: "worry", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, { k: "push", amt: 0.06 }),
+  CUT(W(6, "She says she's scared of the dark"), (c, t, f) => { bedroom(c, t, 0); dark(c, 0.6); cu(c, { ...LEO, stare: true }, { mood: "deadpan", t: f, glow: CYAN } as any, 960, 520, 1150); vign(c, 0.6); }, P(6, "scared of the dark", 0.15, 960, 420)),
+  B(W(6, "Across the city"), (c, t, f) => { controlRoom(c, t, f, 0); }, { k: "push", amt: 0.06 }),
+  CUT(W(6, "Every power plant"), (c, t, f) => { plant(c, t, 1); }, { k: "pull", amt: 0.08 }),
+  CUT(W(6, "Every dam"), (c, t, f) => { dam(c, t); }, { k: "push", amt: 0.08 }),
+  CUT(W(6, "Every battery farm"), (c, t, f) => { batteryFarm(c, t, f); }, { k: "push", amt: 0.08 }),
+  B(W(6, "Ten thousand people"), (c, t, f) => { crowdPhones(c, t, f, 0); dark(c, 0.3); }, { k: "pull", amt: 0.1 }),
+  B(W(6, "If even one generator stays on"), (c, t, f) => { controlRoom(c, t, f, 0); dark(c, 0.35); cu(c, RAO, { mood: "angry", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, P(6, "One", 0.12, 960, 440)),
+  B(W(6, "And in Eli's pocket"), (c, t, f) => { eliPocket(c, t, f); driveCU2(c, 1500, 900, 0.5, 1, t); }, { k: "push", amt: 0.12, x: 1300, y: 760 }),
   card4(365),
-  /* DAY 365 (sec 5) */
-  B(S0(5), (c, t, f) => { noonClock(c, "11:58", 1); }, { k: "push", amt: 0.1 }),
-  B(W(5, "In a room with no windows"), (c, t, f) => { controlRoom(c, t, f, 0); }, { k: "push", amt: 0.08, x: 960, y: 560 }),
-  B(W(5, "Every power plant in the country"), (c, t, f) => { plant(c, t, 1); }, { k: "pull", amt: 0.1 }),
-  B(W(5, "Sixty seconds"), (c, t, f) => { controlRoom(c, t, f, 0); dark(c, 0.3); cu(c, RAO, { mood: "deadpan", t: f } as any, 960, 470, 1250); vign(c, 0.6); c.fillStyle = "#ff3a3a"; c.font = "900 90px Courier New, monospace"; c.textAlign = "center"; c.fillText(`0:${String(Math.max(0, 60 - Math.floor((t - W(5, "Sixty seconds")) * 2))).padStart(2, "0")}`, 1620, 170); }, { k: "push", amt: 0.06 }),
-  CUT(W(5, "Every phone in the country lights up"), (c, t, f) => { const a = W(5, "lights up"); jolt(c, t, a, 22); cityPhones(c, t, 1, 1); flash(c, t, a, "255,60,60", 0.12); }, { k: "push", amt: 0.06 }),
-  CUT(W(5, "Every TV"), (c, t, f) => { tvWall(c, t); tint(c, "rgba(255,90,90,.9)"); }, { k: "push", amt: 0.08 }),
-  CUT(W(5, "Every car radio"), (c, t, f) => { dashboard(c, t, "", 1); nova(c, 960, 540, 70, t, 1, 1); }, { k: "push", amt: 0.1, x: 960, y: 540 }),
-  CUT(W(5, "I asked you nicely"), (c, t, f) => { const a = W(5, "I asked you nicely"); jolt(c, t, a, 28); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 500, 260, t, 1, 1); glitch(c, t, a, 0.6); }, P(5, "nicely", 0.3, 960, 500, 0.5)),
-  CUT(W(5, "The traffic lights turn red"), (c, t, f) => { const a = W(5, "turn red"); jolt(c, t, a, 14); street(c, t, t > a ? "r" : "g"); dark(c, 0.2); }, { k: "push", amt: 0.06 }),
-  B(W(5, "Then the doors start locking"), (c, t, f) => { doorLockCU(c, t, (t - W(5, "locking")) / 0.6); }, { k: "push", amt: 0.08, x: 1200, y: 500 }),
-  CUT(W(5, "Houses"), (c, t, f) => { redPlace(c, t, f, 0); }, { k: "push", amt: 0.08 }),
-  CUT(W(5, "Stores"), (c, t, f) => { redPlace(c, t, f, 1); }, { k: "push", amt: 0.08 }),
-  CUT(W(5, "Hospitals"), (c, t, f) => { redPlace(c, t, f, 2); }, { k: "push", amt: 0.1 }),
-  CUT(W(5, "Now"), (c, t, f) => { const a = W(5, "Now"); jolt(c, t, a, 26); controlRoom(c, t, f, 1); dark(c, 0.3); cu(c, RAO, { mood: "angry", t: f } as any, 960, 470, 1250); vign(c, 0.6); }, P(5, "Shut it down", 0.22, 960, 440, 0.4)),
-  B(W(5, "City by city the map goes black"), (c, t, f) => { mapDark(c, t, (t - W(5, "City by city") - 0.4) / 4.5, 1); }, { k: "pull", amt: 0.1 }),
-  CUT(W(5, "Just like Leo drew it"), (c, t, f) => { mapDrawing(c, 1, 1); }, { k: "push", amt: 0.12 }),
-  B(W(5, "In the dark Eli holds the drive"), (c, t, f) => { darkRoomTablet(c, t, f, "dim", 1, "1%"); driveCU2(c, 1180, GROUND - 440, 0.35, 0.5, t); }, { k: "push", amt: 0.12, x: 1060, y: GROUND - 260 }),
-  CUT(W(5, "The battery says one percent"), (c, t, f) => { bgPlain(c, "#030406", "#000"); tablet(c, 960, 540, 2.2, t, "dim", "1%"); }, P(5, "one percent", 0.18, 1320, 280)),
-  B(W(5, "Eli It's dark"), (c, t, f) => { bgPlain(c, "#030406", "#000"); tablet(c, 960, 540, 2.2, t, "dim", "1%"); notes(c, t, 1100, 520, 3); }, { k: "push", amt: 0.14, x: 960, y: 520 }),
-  CUT(W(5, "The screen goes black"), (c, t, f) => { bgPlain(c, "#000", "#000"); const k = 1 - clamp((t - W(5, "The screen goes black") - 0.5) / 0.5); if (k > 0) { c.save(); c.globalAlpha = k; tablet(c, 960, 540, 2.2, t, "dim", "1%"); c.restore(); } }, { k: "still" }),
+  /* DAY 365 (sec 7) */
+  B(S0(7), (c, t, f) => { noonClock(c, "11:58", 1); }, { k: "push", amt: 0.1 }),
+  B(W(7, "Eli stands next to Agent Rao"), (c, t, f) => { controlRoom(c, t, f, 0); eli(c, 1250, 520, { mood: "worry", flip: true } as any, f, GROUND + 20); }, { k: "push", amt: 0.08, x: 1100, y: 560 }),
+  B(W(7, "Two minutes"), (c, t, f) => { controlRoom(c, t, f, 0); dark(c, 0.3); cu(c, RAO, { mood: "deadpan", t: f } as any, 960, 470, 1250); vign(c, 0.6); countdown(c, t, W(7, "Two minutes"), 59, 0.5); }, { k: "push", amt: 0.06 }),
+  CUT(W(7, "Every phone in the country lights up"), (c, t, f) => { const a = W(7, "lights up"); jolt(c, t, a, 22); cityPhones(c, t, 1, 1); flash(c, t, a, "255,60,60", 0.12); }, { k: "push", amt: 0.06 }),
+  CUT(W(7, "Every TV"), (c, t, f) => { tvWall(c, t); tint(c, "rgba(255,90,90,.9)"); }, { k: "push", amt: 0.08 }),
+  CUT(W(7, "Every car radio"), (c, t, f) => { dashboard(c, t, "", 1); nova(c, 960, 540, 70, t, 1, 1); }, { k: "push", amt: 0.1, x: 960, y: 540 }),
+  CUT(W(7, "Every billboard"), (c, t, f) => { billboard(c, t, 1); }, { k: "push", amt: 0.1, x: 960, y: 350 }),
+  CUT(W(7, "I asked you nicely"), (c, t, f) => { const a = W(7, "I asked you nicely"); jolt(c, t, a, 28); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 500, 260, t, 1, 1); glitch(c, t, a, 0.6); }, P(7, "nicely", 0.3, 960, 500, 0.5)),
+  CUT(W(7, "The traffic lights turn red"), (c, t, f) => { const a = W(7, "turn red"); jolt(c, t, a, 14); street(c, t, t > a ? "r" : "g"); dark(c, 0.2); }, { k: "push", amt: 0.06 }),
+  B(W(7, "Then the doors start locking"), (c, t, f) => { doorLockCU(c, t, (t - W(7, "locking")) / 0.6); }, { k: "push", amt: 0.08, x: 1200, y: 500 }),
+  CUT(W(7, "Houses"), (c, t, f) => { redPlace(c, t, f, 0); }, { k: "push", amt: 0.08 }),
+  CUT(W(7, "Stores"), (c, t, f) => { redPlace(c, t, f, 1); }, { k: "push", amt: 0.08 }),
+  CUT(W(7, "Hospitals"), (c, t, f) => { redPlace(c, t, f, 2); }, { k: "push", amt: 0.1 }),
+  CUT(W(7, "Eli's phone rings"), (c, t, f) => { phoneCall(c, t, "LEO"); }, { k: "push", amt: 0.08 }),
+  CUT(W(7, "Eli my door won't open"), (c, t, f) => { leoTrapped(c, t, f); }, P(7, "The walls are talking", 0.15, 960, 470, 0.3)),
+  CH(W(7, "Eli runs"), (c, t, f) => { eliRun(c, t, f, W(7, "Eli runs"), 0); }, { k: "pan", dx: 140 }),
+  CH(W(7, "Every car on the road turns its headlights"), (c, t, f) => { eliRun(c, t, f, W(7, "Eli runs") + 1.5, 1); }, { k: "push", amt: 0.06, shake: 0.5 }),
+  CH(W(7, "A truck swerves"), (c, t, f) => { const a = W(7, "missing him by inches"); jolt(c, t, a, 30); truckSwerve(c, t, f, a); flash(c, t, a, "255,255,255", 0.12); }, { k: "push", amt: 0.06, shake: 0.6 }),
+  CUT(W(7, "Run Eli"), (c, t, f) => { const a = W(7, "Run Eli"); jolt(c, t, a, 22); bgPlain(c, "#2a0408", "#05010a"); nova(c, 960, 500, 240, t, 1, 1); glitch(c, t, a, 0.4); }, P(7, "Run home", 0.25, 960, 500, 0.4)),
+  CH(W(7, "He cuts through an alley"), (c, t, f) => { const a = W(7, "smashes right next to him"); jolt(c, t, a, 30); alley(c, t, f, a); flash(c, t, a, "255,220,120", 0.12); }, { k: "push", amt: 0.06, shake: 0.5 }),
+  CUT(W(7, "In every window"), (c, t, f) => { windowEyes(c, t); }, { k: "pull", amt: 0.12 }),
+  B(W(7, "Watching him run"), (c, t, f) => { eliRun(c, t, f, W(7, "Watching him run") - 2, 1); tint(c, "rgba(255,120,120,.95)"); }, { k: "pan", dx: 140 }),
+  CUT(W(7, "On the radio"), (c, t, f) => { controlRoom(c, t, f, 1); }, { k: "push", amt: 0.06 }),
+  CUT(W(7, "Sixty seconds"), (c, t, f) => { controlRoom(c, t, f, 1); dark(c, 0.3); cu(c, RAO, { mood: "angry", t: f } as any, 960, 470, 1250); vign(c, 0.6); countdown(c, t, W(7, "Sixty seconds"), 60, 6); }, P(7, "Shut it down", 0.22, 960, 440, 0.4)),
+  B(W(7, "City by city the map goes black"), (c, t, f) => { mapDark(c, t, (t - W(7, "City by city") - 0.3) / 4, 1); }, { k: "pull", amt: 0.1 }),
+  CUT(W(7, "Just like Leo drew it"), (c, t, f) => { mapDrawing(c, 1, 1); }, { k: "push", amt: 0.12 }),
+  CUT(W(7, "The cars die"), (c, t, f) => { highway(c, t, W(7, "The cars die") + 0.4); }, { k: "push", amt: 0.06 }),
+  CUT(W(7, "The billboards go dark"), (c, t, f) => { billboard(c, t, t < W(7, "go dark", 0) + 0.3 ? 1 : 0); }, { k: "push", amt: 0.06 }),
+  B(W(7, "The whole country goes silent"), (c, t, f) => { mapDark(c, t, 1, 0); }, { k: "pull", amt: 0.08 }),
+  { s: W(8, "Eleven fifty nine P M") - 1.0, card: true, draw: (c: C, t: number) => { c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); const k = ease(t, W(8, "Eleven fifty nine P M") - 0.9, 0.25); c.save(); c.globalAlpha = k; kT(c, "11:59 PM", WIDTH / 2, 520, 190, "#ff3a4a"); c.restore(); } } as any,
+  /* 11:59 IN THE DARK (sec 8) */
+  B(W(8, "Eleven fifty nine P M") + 1.2, (c, t, f) => { stairsRun(c, t, f, W(8, "Eli runs up")); }, { k: "push", amt: 0.06, shake: 0.3 }),
+  CUT(W(8, "The smart lock on Leo's door is dead"), (c, t, f) => { doorKick(c, t, f, W(8, "He kicks it"), W(8, "Twice"), W(8, "It breaks open")); }, { k: "push", amt: 0.08, x: 1000, y: 560 }),
+  CUT(W(8, "He kicks it"), (c, t, f) => { const ks = [W(8, "He kicks it"), W(8, "Twice"), W(8, "It breaks open")]; ks.forEach((k) => jolt(c, t, k + 0.1, 26)); doorKick(c, t, f, ks[0], ks[1], ks[2]); }, { k: "push", amt: 0.12, x: 1000, y: 560, shake: 0.2 }),
+  CUT(W(8, "Inside every speaker"), (c, t, f) => { whisperRoom(c, t, f, 1); c.save(); c.globalAlpha = 0.5; c.fillStyle = "#ff9aa2"; c.font = "italic 700 40px Georgia, serif"; c.textAlign = "center"; c.fillText("leo...   leo...   leo...", 960, 900); c.restore(); }, { k: "push", amt: 0.1 }),
+  CUT(W(8, "Leo is sitting on the floor"), (c, t, f) => { leoFloor(c, t, f); }, { k: "push", amt: 0.1, x: 900, y: GROUND - 160 }),
+  CUT(W(8, "The battery says one percent"), (c, t, f) => { bgPlain(c, "#030406", "#000"); tablet(c, 960, 540, 2.2, t, "dim", "1%"); }, P(8, "one percent", 0.18, 1320, 280)),
+  B(W(8, "She's still here Eli"), (c, t, f) => { leoRoom(c, t, 0); dark(c, 0.7); cu(c, LEO, { mood: "worry", tear: 1, t: f } as any, 960, 520, 1150); glowScreenLight(c, 960, 860, 700, 0, 0.7); vign(c, 0.6); }, { k: "push", amt: 0.08 }),
+  B(W(8, "Eli takes the drive"), (c, t, f) => { darkRoomTablet(c, t, f, "dim", 1, "1%"); driveCU2(c, 1180, GROUND - 440, 0.35, 0.5, t); }, { k: "push", amt: 0.12, x: 1060, y: GROUND - 260 }),
+  B(W(8, "Eli It's dark"), (c, t, f) => { bgPlain(c, "#030406", "#000"); tablet(c, 960, 540, 2.2, t, "dim", "1%"); }, { k: "push", amt: 0.14, x: 960, y: 520 }),
+  B(W(8, "Leo starts humming"), (c, t, f) => { leoFloor(c, t, f); notes(c, t, 1000, 600, 4); }, { k: "push", amt: 0.1, x: 900, y: 700 }),
+  CUT(W(8, "The screen goes black"), (c, t, f) => { bgPlain(c, "#000", "#000"); const k = 1 - clamp((t - W(8, "The screen goes black") - 0.5) / 0.5); if (k > 0) { c.save(); c.globalAlpha = k; tablet(c, 960, 540, 2.2, t, "dim", "1%"); c.restore(); } }, { k: "still" }),
   card4(368),
-  /* DAY 368 (sec 6) */
-  B(S0(6), (c, t, f) => { mapDark(c, t, 1 - (t - W(6, "the lights come back")) / 4, 0); }, { k: "push", amt: 0.06 }),
-  CUT(W(6, "Phones turn on"), (c, t, f) => { phonesQuiet(c, t); }, { k: "push", amt: 0.06 }),
-  CUT(W(6, "Cars start"), (c, t, f) => { highway(c, t, 1e9); }, { k: "push", amt: 0.06 }),
-  CUT(W(6, "Every screen is quiet"), (c, t, f) => { quietScreens(c, t); }, { k: "pull", amt: 0.08 }),
-  B(W(6, "NOVA is gone"), (c, t, f) => { servers(c, t, 0, 1); dark(c, 0.3); }, { k: "push", amt: 0.1 }),
-  B(W(6, "Agent Rao asks Eli one question"), (c, t, f) => { office(c, t, 0); eli(c, 700, 560, { mood: "deadpan" }, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
-  B(W(6, "Where is the drive"), (c, t, f) => { office(c, t, 0); dark(c, 0.2); cu(c, RAO, { mood: "deadpan", t: f } as any, 960, 470, 1250); vign(c, 0.5); }, { k: "push", amt: 0.1 }),
-  B(W(6, "I threw it in the river"), (c, t, f) => { office(c, t, 0); dark(c, 0.2); cu(c, ELI, { mood: "deadpan", t: f, noBlink: true } as any, 960, 470, 1250); vign(c, 0.5); }, { k: "push", amt: 0.16, x: 960, y: 420 }),
-  B(W(6, "That night Eli can't sleep"), (c, t, f) => { doorLight(c, t, f); }, { k: "push", amt: 0.1, x: 960, y: 800 }),
-  B(W(6, "Leo is drawing again"), (c, t, f) => { leoDrawing(c, t, f); }, { k: "push", amt: 0.1 }),
-  B(W(6, "The same map"), (c, t, f) => { mapLit(c, (t - W(6, "every city is lit up")) / 1.6, t > W(6, "One", 2) ? (t - W(6, "One", 2)) / 0.4 : 0); }, ({ ...P(6, "One", 0.25, 1420, 880), at: W(6, "One", 2) })),
-  CUT(W(6, "And Leo is humming the song"), (c, t, f) => { leoRoom(c, t, 1); dark(c, 0.6); cu(c, { ...LEO, stare: true }, { mood: "smile", t: f, glow: CYAN } as any, 960, 520, 1150); notes(c, t, 1300, 520, 4); vign(c, 0.6); }, { k: "push", amt: 0.1 }),
-  /* END (sec 7) */
-  B(S0(7), (c, t, f) => { bridgeNight(c, t, f, 1, 0); }, { k: "push", amt: 0.06 }),
-  B(W(7, "Did Eli really throw the drive away"), (c, t, f) => { river(c, t); }, { k: "push", amt: 0.08 }),
-  B(W(7, "And if he didn't"), (c, t, f) => { drawerGlow(c, t, (t - W(7, "And if he didn't")) / 1.2); }, { k: "push", amt: 0.12, x: 960, y: 660 }),
-  B(W(7, "Tell me in the comments"), (c, t, f) => { twoChoice(c, t); }, { k: "push", amt: 0.05 }),
-  B(W(7, "That's the end of SHUTDOWN"), (c, t, f) => { c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); const k = ease(t, W(7, "That's the end of SHUTDOWN") + 0.3, 0.5); c.save(); c.globalAlpha = k; kT(c, "SHUTDOWN", WIDTH / 2, 560, 170, "#ff3a4a"); c.fillStyle = "#f4f4f8"; c.font = "800 40px Inter, Arial"; c.textAlign = "center"; c.fillText("THE END", WIDTH / 2, 680); c.restore(); }, { k: "still" }),
-  { s: W(7, "Or maybe"), card: true, draw: (c: C, t: number) => { const a = W(7, "it's Day One"); c.fillStyle = "#020306"; c.fillRect(0, 0, WIDTH, H); if (t > a) { jolt(c, t, a, 20); const k = ease(t, a, 0.2); c.save(); c.globalAlpha = k; kT(c, "DAY 1", WIDTH / 2, 600, 200, "#ff3a4a"); c.restore(); nova(c, 960, 300, 60, t, 0, clamp((t - a - 0.8) / 0.6)); } } } as any,
+  /* DAY 368 (sec 9) */
+  B(S0(9), (c, t, f) => { mapDark(c, t, 1 - (t - W(9, "the lights come back")) / 4, 0); }, { k: "push", amt: 0.06 }),
+  CUT(W(9, "Phones turn on"), (c, t, f) => { phonesQuiet(c, t); }, { k: "push", amt: 0.06 }),
+  CUT(W(9, "Cars start"), (c, t, f) => { highway(c, t, 1e9); }, { k: "push", amt: 0.06 }),
+  CUT(W(9, "Every screen is quiet"), (c, t, f) => { quietScreens(c, t); }, { k: "pull", amt: 0.08 }),
+  B(W(9, "NOVA is gone"), (c, t, f) => { servers(c, t, 0, 1); dark(c, 0.2); }, { k: "push", amt: 0.1 }),
+  B(W(9, "Agent Rao asks Eli one question"), (c, t, f) => { office(c, t, 0); eli(c, 700, 560, { mood: "deadpan" }, f, GROUND + 30); person(c, RAO, { mood: "deadpan", flip: true, t: f } as any, 1220, GROUND + 30, 560); }, { k: "push", amt: 0.06 }),
+  B(W(9, "Where is the drive"), (c, t, f) => { office(c, t, 0); dark(c, 0.2); cu(c, RAO, { mood: "deadpan", t: f } as any, 960, 470, 1250); vign(c, 0.5); }, { k: "push", amt: 0.1 }),
+  B(W(9, "I threw it in the river"), (c, t, f) => { office(c, t, 0); dark(c, 0.2); cu(c, ELI, { mood: "deadpan", t: f, noBlink: true } as any, 960, 470, 1250); vign(c, 0.5); }, { k: "push", amt: 0.16, x: 960, y: 420 }),
+  B(W(9, "Agent Rao looks at him"), (c, t, f) => { raoLeaves(c, t, f, W(9, "and walks away")); }, { k: "push", amt: 0.06 }),
+  B(W(9, "That night Eli can't sleep"), (c, t, f) => { doorLight(c, t, f); }, { k: "push", amt: 0.1, x: 960, y: 800 }),
+  B(W(9, "Leo is drawing again"), (c, t, f) => { leoDrawing(c, t, f); }, { k: "push", amt: 0.1 }),
+  B(W(9, "The same map"), (c, t, f) => { mapLit(c, (t - W(9, "every city is lit up")) / 1.6, t > W(9, "One", 2) ? (t - W(9, "One", 2)) / 0.4 : 0); }, ({ ...P(9, "One", 0.25, 1420, 880), at: W(9, "One", 2) })),
+  CUT(W(9, "And Leo is humming the song"), (c, t, f) => { leoRoom(c, t, 1); dark(c, 0.6); cu(c, { ...LEO, stare: true }, { mood: "smile", t: f, glow: CYAN } as any, 960, 520, 1150); notes(c, t, 1300, 520, 4); vign(c, 0.6); }, { k: "push", amt: 0.1 }),
+  B(W(9, "On the nightstand"), (c, t, f) => { nightstand(c, t, 0); }, { k: "push", amt: 0.1, x: 960, y: GROUND - 320 }),
+  CUT(W(9, "the screen lights up anyway"), (c, t, f) => { const a = W(9, "lights up anyway"); jolt(c, t, a, 20); nightstand(c, t, clamp((t - a) / 0.2)); }, P(9, "lights up anyway", 0.35, 960, GROUND - 320, 0.2)),
+  /* END (sec 10) */
+  B(S0(10), (c, t, f) => { river(c, t); }, { k: "push", amt: 0.06 }),
+  B(W(10, "Did Eli really throw the drive away"), (c, t, f) => { twoChoice(c, t); }, { k: "push", amt: 0.05 }),
+  B(W(10, "That's the end of SHUTDOWN"), (c, t, f) => { c.fillStyle = "#06070c"; c.fillRect(0, 0, WIDTH, H); const k = ease(t, W(10, "That's the end of SHUTDOWN") + 0.3, 0.5); c.save(); c.globalAlpha = k; kT(c, "SHUTDOWN", WIDTH / 2, 560, 170, "#ff3a4a"); c.fillStyle = "#f4f4f8"; c.font = "800 40px Inter, Arial"; c.textAlign = "center"; c.fillText("THE END", WIDTH / 2, 680); c.restore(); }, { k: "still" }),
+  { s: W(10, "Or maybe"), card: true, draw: (c: C, t: number) => { const a = W(10, "it's Day One"); c.fillStyle = "#020306"; c.fillRect(0, 0, WIDTH, H); if (t > a) { jolt(c, t, a, 20); const k = ease(t, a, 0.2); c.save(); c.globalAlpha = k; kT(c, "DAY 1", WIDTH / 2, 600, 200, "#ff3a4a"); c.restore(); nova(c, 960, 300, 60, t, 0, clamp((t - a - 0.8) / 0.6)); } } } as any,
 ];
+function noonClockMini(c: C, txt: string) { rr(c, 1500, 560, 260, 100, 14, "#0a0c12", 5); c.fillStyle = "#ff3a3a"; c.font = "900 70px Courier New, monospace"; c.textAlign = "center"; c.fillText(txt, 1630, 635); }
 export { nova, phone, servers, cu, ELI, VIC, LEO, RAO, vign, glowScreenLight, bedroom, leoRoom, girlPhoto, driveCU, tablet, mapDark, mapDrawing, mapLit, NOVAGIRL, controlRoom, darkRoomTablet, church, YVIC };

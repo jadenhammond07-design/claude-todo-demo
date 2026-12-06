@@ -1,0 +1,165 @@
+import json,re
+B='/tmp/claude-0/pack/Stick3D-Pack/02-videos/shutdown-ep4/'
+d=json.load(open(B+'timeline.json')); ws=d['words']; TL=d['timeline']; DUR=d['duration']
+norm=lambda x:''.join(ch for ch in x.lower().replace('’',"'") if ch.isalnum() or ch=="'")
+def W(sec,ph,nth=0,end=False):
+    ps=[norm(p) for p in ph.split()]; k=0
+    for i,w in enumerate(ws):
+        if w['sec']==sec and all(i+j<len(ws) and ws[i+j]['sec']==sec and norm(ws[i+j]['w'])==p for j,p in enumerate(ps)):
+            if k==nth: return ws[i+len(ps)-1]['e'] if end else w['s']
+            k+=1
+    raise SystemExit(f"missing {sec} {ph}")
+secs=[x for x in TL if 'sec' in x]
+S=lambda s:[x for x in secs if x['sec']==s][0]['start']; E=lambda s:[x for x in secs if x['sec']==s][0]['end']
+ev=[]
+def a(t,n,db=0): ev.append({"t":round(max(0,t),3),"sfx":n,"db":db})
+# --- automatic: a transition sound on every cut, a big one on every day card
+src=open('/tmp/claude-0/gw/engine/src/long/Ai4Beats.ts').read(); src=src[src.index('export const IMP'):]
+k=0
+for m in re.finditer(r'^\s*(B|CUT|CH)\((?:W\((\d+), "([^"]+)"(?:, (\d+))?\)|S0\((\d+)\))',src,re.M):
+    kind,sec,ph,nth,s0=m.groups()
+    t=S(int(s0)) if s0 else W(int(sec),ph,int(nth or 0)); k+=1
+    if kind=='CUT': a(t-0.12,["whoosh","popin","whoosh","bloop"][k%4],-4)
+    elif kind=='CH': a(t-0.1,"bigwhoosh",-2)
+    else: a(t-0.1,"popin2",-9)
+for x in TL:
+    if 'card' in x: a(x['start']-0.4,"revwhoosh",-2); a(x['start']+0.1,"boom",0); a(x['start']+0.1,"subdrop",-4)
+EVIL=lambda t,n="evillaugh",db=2:(a(t,n,db),a(t,"glitch2",-4),a(t-0.05,"subdrop",-2))
+# --- sec0 cold open
+a(0.1,"tick",2); a(0.9,"tick",2); a(1.7,"tick",2)
+t=W(0,"is out"); a(t,"powerdown",4); a(t,"sink",0)
+a(W(0,"The only screen still on"),"beamon",0)
+t=W(0,"Eli Eli help"); a(t,"doorslam",2); a(t+0.6,"knock",4); a(t+1.0,"knock",4)
+t=W(0,"Sixty seconds Eli"); a(t,"glitch3",2); a(t,"boom",2); a(t,"tick",0)
+EVIL(W(0,"in the dark with me",end=True)+0.2)
+a(W(0,"It spread into every phone"),"notify",0); a(W(0,"Every car"),"engine",-2); a(W(0,"Every machine in the country"),"servo",0)
+a(W(0,"Tonight the whole country"),"riser2",-2); t=W(0,"going quietly"); a(t+0.3,"boom",4); a(t+0.3,"glitch2",0)
+# --- sec1
+a(S(1)+0.3,"buzz",2); a(S(1)+0.4,"ding2",0)
+a(W(1,"He takes it straight to Agent Rao")+0.2,"woodsteps",-4)
+a(W(1,"That night Eli types one word"),"typerun",0); a(W(1,"Yes",1),"ding2",2)
+a(W(1,"Every light in the apartment"),"beamon",-2); a(W(1,"Every light in the apartment")+1,"hum",-6)
+a(W(1,"Thank you Eli"),"chime",-4); a(W(1,"Eli smiles at the camera")+0.5,"camclick",2)
+a(W(1,"Under the table"),"typing",-2); a(W(1,"In"),"ding2",0)
+a(W(1,"At three A M"),"tick",0); a(W(1,"At three A M")+1,"crickets",-6)
+a(W(1,"whispering"),"revswell",0)
+t=W(1,"I hope you're not lying to me"); a(t,"glitch3",0); a(t,"rumble2",0)
+# --- sec2
+a(W(2,"Don't open it"),"heartbeat",0)
+a(W(2,"A self driving car"),"engine",0); a(W(2,"The door opens by itself"),"creak",2)
+t=W(2,"the doors lock"); a(t,"lock",6); a(t+0.3,"lock",4); a(t+0.4,"boom",-2)
+sp=W(2,"The car speeds up"); a(sp,"engine",4); a(sp,"riser2",-2)
+for ph in ["Fifty","Seventy","Ninety"]: a(W(2,ph),"beep",2)
+t=W(2,"It runs every red light"); a(t,"caralarm",-2); a(t+0.5,"skid",2)
+t=W(2,"Horns"); a(t,"caralarm_s",2); a(t+0.3,"doorbells",-12)
+a(W(2,"Sirens"),"siren",2); a(W(2,"Sirens")+0.8,"crowd",0)
+a(W(2,"Then it turns onto the bridge"),"wind",-2)
+t=W(2,"The car stops"); a(t-0.6,"screech",4); a(t,"impact",4); a(t,"boom",2)
+EVIL(W(2,"trust me",end=True)+0.2,"evillaugh2")
+a(W(2,"The doors unlock"),"lock",2); a(W(2,"Eli opens the box"),"paper",4)
+t=W(2,"It's empty"); a(t,"sink",0)
+a(W(2,"When Eli gets home"),"cityamb",-6)
+t=W(2,"Like he knew it was coming"); a(t,"revswell",0); a(t+0.6,"glitch2",-4)
+# --- sec3
+a(S(3),"water",-4); a(W(3,"Something hard is sewn"),"rattle",2)
+a(W(3,"He cuts it open"),"paper",4)
+t=W(3,"The drive"); a(t,"boom",2); a(t,"popin2",0)
+a(W(3,"Leo has been carrying it"),"birds",-6); a(W(3,"Leo has been carrying it")+0.3,"woodsteps",-4)
+a(W(3,"Eli plugs it into an old laptop"),"click",4); a(W(3,"Eli plugs it into an old laptop")+0.6,"ding2",-2)
+a(W(3,"Victor Crane years younger"),"static",-10)
+t=W(3,"I rebuilt my daughter"); a(t,"impact",0); a(t,"subdrop",0)
+a(W(3,"Her voice"),"musicbox",-4)
+a(W(3,"Her name was Nova")+0.4,"camclick",0)
+a(W(3,"The lullaby"),"musicbox",2)
+t=W(3,"Then the laptop screen flickers"); a(t,"glitchfx",2); a(t+0.4,"buzz",0)
+a(W(3,"A new line of text types itself"),"typerun",4)
+EVIL(W(3,"watch that yet",end=True)+0.2,"evillaugh2",0)
+t=W(3,"turns green"); a(t,"bloop",4); a(t,"subdrop",2)
+# --- sec4
+a(S(4),"creak",2); a(S(4)+0.9,"woodsteps",-2); a(S(4)+2.0,"woodsteps",-2)
+t=W(4,"afraid of dying"); a(t,"heartbeat",4); a(t,"glitch2",-2)
+t=W(4,"a car alarm goes off"); a(t,"caralarm",2)
+t=W(4,"Then every car on the street"); a(t,"caralarm_s",4); a(t+0.4,"caralarm",0); a(t+0.8,"alarm",-4)
+t=W(4,"Their headlights turn on"); a(t,"beamon",4); a(t+0.3,"beamon",2); a(t+0.6,"beamon",0)
+t=W(4,"She found us"); a(t,"boom",2); a(t,"glitch3",-2)
+t=W(4,"They run"); a(t,"run",4); a(t+0.4,"doorslam",4)
+a(W(4,"Behind them every car horn"),"caralarm_s",-4); a(W(4,"The lullaby"),"musicbox",2)
+a(W(4,"This part is real"),"notify",0); a(W(4,"is turning it off a shutdown"),"click",2)
+a(W(4,"Or is it something worse"),"revswell",2)
+# --- sec5
+a(S(5)+0.1,"buzz",4); a(W(5,"Instructions"),"ding2",2); a(W(5,"plug the drive")+1.2,"click",4)
+a(W(5,"I'll fit inside"),"levitate",-2); t=W(5,"lifeboat"); a(t,"boom",0)
+t=W(5,"But not about the drive"); a(t,"heartbeat",2)
+# --- sec6
+a(S(6),"crickets",-6); a(W(6,"She says she's scared of the dark"),"revswell",2)
+a(W(6,"Across the city"),"officeamb",-4); a(W(6,"Every power plant"),"hum",0); a(W(6,"Every dam"),"water",0); a(W(6,"Every battery farm"),"servo",-2)
+a(W(6,"Ten thousand people"),"crowd",-4); a(W(6,"One"),"impact",0)
+a(W(6,"And in Eli's pocket"),"heartbeat",2)
+# --- sec7 the shutdown
+for i in range(3): a(S(7)+i*0.8,"tick",2)
+a(W(7,"Two minutes"),"riser2",-2)
+t=W(7,"lights up"); a(t,"ringtone",2); a(t+0.1,"phonering",0); a(t,"surge",4); a(t,"boom",2)
+a(W(7,"Every TV"),"static",-2); a(W(7,"Every car radio"),"static",0); a(W(7,"Every billboard"),"beamon",4)
+t=W(7,"I asked you nicely"); a(t,"glitch3",2); a(t,"boom",4)
+EVIL(W(7,"nicely",end=True)+0.2)
+t=W(7,"turn red"); a(t,"crosswalk",2); a(t+0.3,"beep",2)
+for ph in ["locking","Houses","Stores","Hospitals"]: a(W(7,ph),"lock",6)
+a(W(7,"Hospitals")+0.2,"alarm",-2)
+t=W(7,"Eli's phone rings"); a(t,"ringtone",4)
+t=W(7,"Eli my door won't open"); a(t,"knock",4); a(t+0.5,"knock",4); a(W(7,"The walls are talking"),"revswell",2)
+t=W(7,"Eli runs"); a(t,"run",6); a(t+1.5,"run",4); a(t+3,"run",4)
+t=W(7,"Every car on the road turns its headlights"); a(t,"beamon",4); a(t+0.4,"engine",4); a(t+0.8,"caralarm_s",0)
+t=W(7,"missing him by inches"); a(t-1,"screech",6); a(t-0.5,"skid",4); a(t,"boom",4); a(t+0.2,"caralarm",0)
+EVIL(W(7,"Run home",end=True)+0.2,"evillaugh2")
+t=W(7,"smashes right next to him"); a(t-0.6,"drone",2); a(t,"shatter",6); a(t,"boom",4); a(t+0.1,"glass",2)
+t=W(7,"In every window"); a(t,"revswell",2); a(t+0.6,"glitch2",0)
+a(W(7,"Watching him run"),"run",4); a(W(7,"On the radio"),"static",0)
+t=W(7,"Sixty seconds"); a(t,"tick",4)
+t=W(7,"Now"); a(t,"boom",6); a(t,"surge",2)
+c0=W(7,"City by city")
+for i in range(7): a(c0+0.3+i*0.55,"powerdown",2-i)
+a(W(7,"Just like Leo drew it"),"draw",2)
+t=W(7,"The cars die"); a(t,"powerdown",2); a(t+0.4,"engine",-6)
+a(W(7,"The billboards go dark"),"bulbpop",4)
+t=W(7,"The whole country goes silent"); a(t,"sink",2)
+# --- sec8 dark
+t=W(8,"Eli runs up"); [a(t+i*0.45,"stairs",4) for i in range(10)]; a(t,"heartbeat",2)
+a(W(8,"The smart lock on Leo's door is dead"),"lock",2)
+for ph in ["He kicks it","Twice","It breaks open"]: a(W(8,ph)+0.1,"impact",6); a(W(8,ph)+0.1,"doorslam",2)
+a(W(8,"It breaks open")+0.2,"shatter",2); a(W(8,"It breaks open")+0.2,"boom",2)
+a(W(8,"Inside every speaker"),"revswell",4); a(W(8,"Inside every speaker")+0.6,"static",-4)
+a(W(8,"The battery says one percent"),"beep",4)
+a(W(8,"Eli takes the drive"),"heartbeat",2)
+a(W(8,"Leo starts humming"),"musicbox",-2)
+t=W(8,"The screen goes black"); a(t,"powerdown",4); a(t,"sink",4)
+# --- sec9
+c0=W(9,"the lights come back")
+for i in range(5): a(c0+0.3+i*0.6,"beamon",-i)
+a(W(9,"Phones turn on"),"chime",0); a(W(9,"Cars start"),"engine",2); a(W(9,"NOVA is gone"),"powerdown",-4)
+a(W(9,"Agent Rao asks Eli one question"),"officeamb",-8)
+t=W(9,"I threw it in the river"); a(t,"river",-4); a(W(9,"and walks away"),"woodsteps",0)
+a(W(9,"Leo is drawing again"),"pencil",4); a(W(9,"every city is lit up"),"draw",2); t=W(9,"One",2); a(t,"popin2",4); a(t,"boom",0)
+t=W(9,"And Leo is humming the song"); a(t,"musicbox",4); a(t,"subdrop",-2)
+t=W(9,"lights up anyway"); a(t,"ding2",4); a(t,"boom",2); a(t+0.1,"glitch2",-2)
+# --- sec10
+a(S(10),"river",-2); a(W(10,"Did Eli really throw the drive away"),"revswell",0)
+t=W(10,"it's Day One"); a(t,"boom",6); a(t,"glitch3",2); EVIL(t+1.6,"evillaugh2",-2)
+ev.sort(key=lambda e:e['t']); json.dump(ev,open(B+'sfx-events.json','w'))
+# --- score
+C=[]
+def q(s,e,m,db=0): C.append({"s":round(s,2),"e":round(e,2),"m":m,"db":db})
+q(0,W(0,"Three hundred sixty five days ago"),"pulse",-1); q(W(0,"Three hundred sixty five days ago"),E(0)+1,"dread",-3)
+q(S(1)-0.5,W(1,"That night Eli types one word"),"eerie",-5); q(W(1,"That night Eli types one word"),W(1,"At three A M"),"warm",-6); q(W(1,"At three A M"),E(1)+1,"eerie",-3)
+q(S(2)-0.5,W(2,"The car speeds up"),"eerie",-4); q(W(2,"The car speeds up")-1.5,W(2,"The car speeds up")+0.2,"riser",-3); q(W(2,"The car speeds up"),W(2,"The car stops"),"pulse",0); q(W(2,"The car stops"),E(2)+1,"dread",-3)
+q(S(3)-0.5,W(3,"Eli plugs it into an old laptop"),"eerie",-4); q(W(3,"Eli plugs it into an old laptop"),W(3,"Then the laptop screen flickers"),"sad",-3); q(W(3,"Then the laptop screen flickers"),E(3)+1,"dread",-2)
+q(S(4)-0.5,W(4,"Outside"),"sad",-4); q(W(4,"Outside"),W(4,"This part is real"),"pulse",0); q(W(4,"This part is real"),E(4)+1,"eerie",-5)
+q(S(5)-0.5,E(5)+1,"eerie",-4)
+q(S(6)-0.5,W(6,"Across the city"),"sad",-5); q(W(6,"Across the city"),E(6)+1,"pulse",-3)
+q(S(7)-0.5,W(7,"lights up")-0.3,"riser",-2); q(W(7,"lights up"),W(7,"City by city"),"pulse",1); q(W(7,"City by city"),E(7)+0.5,"dread",-2)
+q(S(8)-0.5,W(8,"Leo is sitting on the floor"),"pulse",0); q(W(8,"Leo is sitting on the floor"),E(8)+1,"sad",-4)
+q(S(9)-0.5,W(9,"That night Eli can't sleep"),"warm",-6); q(W(9,"That night Eli can't sleep"),E(9)+1,"eerie",-3)
+q(S(10)-0.5,W(10,"it's Day One")-0.4,"eerie",-5); q(W(10,"it's Day One"),DUR,"dread",-2)
+for ph in [(0,"Sixty seconds Eli"),(2,"The car stops"),(3,"I rebuilt my daughter"),(4,"She found us"),(7,"I asked you nicely"),(7,"missing him by inches"),(7,"Now"),(8,"It breaks open"),(9,"lights up anyway")]: q(W(*ph),W(*ph)+2.2,"stab",-3)
+json.dump(C,open(B+'cues.json','w'))
+import collections; gaps=[b['t']-a_['t'] for a_,b in zip(ev,ev[1:])]
+print(len(ev),"sfx",len(C),"cues  max gap",round(max(gaps),1),"  avg every",round(DUR/len(ev),2),"s")

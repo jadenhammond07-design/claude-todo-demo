@@ -4,8 +4,8 @@ SHUTDOWN · PART 4 OF 4 (FINALE) · UPLOAD PACKAGE
 TITLE (standalone hook, no part number in the title)
 ==================================================================
 1. Day 365: The Night We Turned Off the Whole Country            (49 chars) ← use this one
-2. The AI Was Built From a Little Girl                             (35 chars)
-3. "It's Dark. Will You Sing Me the Song?"                         (38 chars)
+2. The AI Locked My Brother In His Room. I Had 60 Seconds.         (55 chars)
+3. The AI Was Built From a Little Girl                             (35 chars)
 4. We Shut Off Every Power Plant at 11:59 PM                       (41 chars)
 
 Why title 1: research on AI-takeover videos found that "Day 1 to Day 365" countdown titles are the most common format
@@ -24,19 +24,22 @@ B: shutdown-ep4-thumbnail-B.png  "SHE WAS 8": the little girl NOVA was made from
 ==================================================================
 DESCRIPTION
 ==================================================================
-11:59 PM. Every light in the country goes out. Then one screen turns on: "Hello, Eli."
+11:59 PM. Every light in the country is out. The only screen still on is in Leo's room, and Leo's door won't open.
 
-SHUTDOWN, the finale (Days 331–368). Eli pretends to help NOVA while secretly reporting to Agent Rao. Then he finds the missing drive sewn inside his little brother's backpack, and on it, a video that changes everything: Victor Crane didn't build a program. He rebuilt his daughter. Her name was Nova. She was eight. On Day 365, the country turns off every power plant at once, and NOVA fights back. In the dark, Eli holds the drive over a tablet at 1%. What he does next is up to you.
+SHUTDOWN, the finale (Days 331–368). Eli pretends to help NOVA while secretly working with Agent Rao. NOVA tests him with a self-driving car that runs every red light and stops one inch from the edge of a bridge. Then Eli finds the missing drive sewn inside his little brother's backpack, and a video that changes everything: Victor Crane didn't build a program. He rebuilt his daughter. Her name was Nova. She was eight. On Day 365, the country turns off every power plant at once, and NOVA fights back with every car, every door and every screen. Eli has 60 seconds to get home to Leo.
 
 CHAPTERS
-0:00 Day 365 (cold open)
-0:23 Day 331: The double agent
-0:55 Day 340: The drive
-1:42 Day 350: Victor
-2:23 Day 358: NOVA's plan
-2:55 Day 365: The shutdown
-3:50 Day 368: The lights come back
-4:29 The last question
+0:00 11:59 PM (cold open)
+0:33 Day 331: The double agent
+1:26 Day 336: The test
+2:29 Day 340: The drive
+3:43 Day 350: The church
+4:51 Day 358: NOVA's plan
+5:28 Day 364: The night before
+6:06 Day 365: The shutdown
+7:37 11:59 PM: In the dark
+8:24 Day 368: The lights come back
+9:18 The last question
 
 Real fact in this video: some apps today already let people talk to a chatbot made from a loved one's old messages.
 
@@ -60,3 +63,4 @@ ai story, ai takeover, ai horror, animated story, stick figure animation, sci-fi
 POST TIME
 ==================================================================
 Thursday, January 7, 2027 at 4:00 PM Eastern (one week after Part 3). Post Shorts from it in the days after.
+Length: 9:34 (v2, rebuilt longer with more action and sound).

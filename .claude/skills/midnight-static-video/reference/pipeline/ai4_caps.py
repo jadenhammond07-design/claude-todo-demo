@@ -15,9 +15,10 @@ def words(n):
     if n>=20: s.append(T[n//10]); n%=10; 
     if n: s.append(U[n])
     return s
-REP=[(["day"]+words(n),f"Day {n}") for n in (269,280,291,302,315,322,330,365)]
+REP=[(["day"]+words(n),f"Day {n}") for n in (269,280,291,302,315,322,330,331,336,340,350,358,364,365,368)]
 REP+=[(["eleven","fortyeight"],"11:48"),(["eleven","fortyseven"],"11:47"),(["eleven","fortynine"],"11:49"),(["three","hundred","sixty","five","days"],"365 days"),(["day","twelve"],"Day 12"),(["fifteen","to","twenty"],"15 to 20"),(["forty","seconds"],"40 seconds"),(["sixty","seconds"],"60 seconds"),(["part","six"],"Part 6"),(["lasts","twelve"],"lasts 12")]
 REP+=[(["twelve","o'clock"],"12 o'clock"),(["fifty","tiny"],"50 tiny"),(["two","thousand","three"],"2003"),(["fifty","million"],"50 million"),(["three","sixty","five"],"365"),(["thirty","five","days"],"35 days"),(["fifteen","billion"],"15 billion"),(["seven","out","of","ten"],"7 out of 10"),(["ninety","seven","days"],"97 days"),(["part","three"],"Part 3"),(["two","in","the","morning"],"2 in the morning"),(["three","oh","seven"],"3:07"),(["two","fifty","nine"],"2:59"),(["three","o'clock"],"3:00"),(["nineteen","sixty","six"],"1966"),(["nineteen","eighty","eight"],"1988"),(["one","billion"],"1 billion"),(["twenty","four"],"24"),(["two","hundred","fourteen","days"],"214 days"),(["one","hundred","fifty","one","days"],"151 days"),(["ten","times"],"10 times"),(["four","minutes"],"4 minutes"),(["part","two"],"Part 2"),(["four","in","the","morning"],"4 in the morning"),(["three","in","the","morning"],"3 in the morning"),(["seven","minutes"],"7 minutes")]
+REP+=[(["eleven","fifty","nine","p","m"],"11:59 PM"),(["eleven","fifty","eight","p","m"],"11:58 PM"),(["eleven","fifty","nine"],"11:59"),(["three","a","m"],"3 AM"),(["one","percent"],"1%"),(["ten","thousand"],"10,000"),(["two","minutes"],"2 minutes"),(["three","days"],"3 days"),(["fifty"],"50"),(["seventy"],"70"),(["ninety"],"90"),(["twelve","floors"],"12 floors")]
 REP.sort(key=lambda r:-len(r[0]))
 toks=[]; i=0
 while i<len(ws):

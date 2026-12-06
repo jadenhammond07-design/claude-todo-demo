@@ -5,7 +5,7 @@ k=Kokoro("/root/.tts-models/kokoro-v1.0.onnx","/root/.tts-models/voices-v1.0.bin
 VO={"N":("am_michael",0.95),"NOVA":("af_heart",0.9),"NOVA2":("af_heart",0.88),"NOVA3":("af_heart",0.86),"VIC":("bm_george",0.9),"ELI":("am_liam",1.05),"LEO":("am_eric",1.0),"RAO":("af_sarah",0.95)}
 s=open('/home/user/claude-todo-demo/shutdown-ep4-SCRIPT.txt').read()
 parts=re.split(r'=+\nPART \d+: ([^\n]+)\n=+\n', s)[1:]
-names=["00_hook","01_day331","02_day340","03_day350","04_day358","05_day365","06_day368","07_end"]
+names=["00_hook","01_day331","02_day336","03_day340","04_day350","05_day358","06_day364","07_day365","08_dark","09_day368","10_end"]
 assert len(parts)//2==len(names),len(parts)//2
 spk={}
 for i in range(0,len(parts),2):
