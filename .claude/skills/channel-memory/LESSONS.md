@@ -21,7 +21,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - No real AI product names (SHUTDOWN). Real facts are fine; list them in the description.
 
 ## Picture and animation
-- 2026-12-07 new series THE LOOP (first called "The Day That Refused to End"): "put some effort into the settings… the street with more definition". RULE: detailed, layered backgrounds (depth, perspective, light, shadows, small props: sidewalks, curbs, mailboxes, power lines, trees, parked cars, window details). No plain flat rooms.
+- 2026-12-07 new series THE DAY THAT REFUSED TO END: "put some effort into the settings… the street with more definition". RULE: detailed, layered backgrounds (depth, perspective, light, shadows, small props: sidewalks, curbs, mailboxes, power lines, trees, parked cars, window details). No plain flat rooms.
 - 2026-12-07 RULE: sleep-paralysis/monster scenes are FIRST PERSON (through the main character's eyes: blanket at the bottom, blurry edges, blinking, can't move). Everything else third person. The monster must be very creepy and unclear from a distance (you can't tell what it is, you just know it's scary).
 - 2026-12-06 Part 4 v1: too many still shots (phone screens, faces standing, empty dark rooms). RULE: characters run/walk/react; quick cuts in action; use the cinematic-director + motion-design skills to plan shots; use the new skills every time.
 - 2026-11 Imposters ep2: "only the eyes move". RULE: characters breathe, sway, lean, react with mood; body language matches the moment.
