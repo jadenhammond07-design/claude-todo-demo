@@ -1,4 +1,4 @@
-// THE DAY THAT REFUSED TO END · Episode 1. Detailed painted plates (public/loop-ep1/*.png) + live characters.
+// THE LOOP · Episode 1. Detailed painted plates (public/loop-ep1/*.png) + live characters.
 // Sleep-paralysis scenes are FIRST PERSON (pov()): blanket, tunnel blur, eyelids, breathing, the figure in the corner.
 import { W as WIDTH, H, INK, clamp, lerp, ease, rr, circ, line } from "./kit2d";
 import { stick, SL } from "./stick";
@@ -236,7 +236,7 @@ export const IMP: CBeat[] = [
   CUT(BL(0, "Too tall"), (c, t) => pov(c, t, { vis: 0.9, lids: lids(t, 0.12), twitch: t > BL(0, "Too thin") ? 1 : 0 }), { k: "push", amt: 0.25, x: CX, y: 300 }),
   B(BL(0, "It lifts one long finger"), (c, t) => pov(c, t, { vis: 1, arm: "me", armK: ease(t, BL(0, "It lifts one long finger"), 2.2), lids: lids(t, 0.12) }), { k: "push", amt: 0.22, x: CX - 60, y: 520 }),
   CUT(BL(0, "Not again"), (c, t) => { const a = BL(0, "Not again"); jolt(c, t, a, 14); pov(c, t, { vis: 1, arm: "me", armK: 1, lean: ease(t, a, 2), lids: lids(t, 0.14), shake: 1 }); glitch(c, t, a + 1.2, 0.3, 0.6); }, { k: "push", amt: 0.5, x: CX + 40, y: 260 }),
-  { s: (TLS.find((x: any) => x.card === "title").start as number) - 0.6, card: true, draw: (c: C, t: number) => { const t0 = (TLS.find((x: any) => x.card === "title").start as number) - 0.6; card(c, t, t0, "THE DAY THAT REFUSED TO END", "EPISODE 1  ·  SOMETHING ISN'T RIGHT"); glitch(c, t, t0, 0.25, 0.5); } } as any,
+  { s: (TLS.find((x: any) => x.card === "title").start as number) - 0.6, card: true, draw: (c: C, t: number) => { const t0 = (TLS.find((x: any) => x.card === "title").start as number) - 0.6; card(c, t, t0, "THE LOOP", "EPISODE 1  ·  SOMETHING ISN'T RIGHT"); glitch(c, t, t0, 0.25, 0.5); } } as any,
   /* TUESDAY MORNING */
   B(S0(1), (c, t, f) => { c.fillStyle = "#040407"; c.fillRect(0, 0, WIDTH, H); txt(c, "12 HOURS EARLIER", 960, 540, 70, "#f2f2f6", "Inter, Arial", 900, ease(t, S0(1), 0.4)); }, { k: "still" }),
   CUT(BL(1, "Ethan Cole is sixteen"), (c, t, f) => bedroomDay(c, t, f, { mood: "smile", arms: t < BL(1, "And his life") + 1 ? "up" : undefined, armK: 1 }), { k: "push", amt: 0.06 }),
