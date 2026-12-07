@@ -1,0 +1,6 @@
+{"timeline": "/tmp/claude-0/lp1/v/timeline.json", "src": "/tmp/claude-0/lp1/clean.mp4", "sfx": "/tmp/claude-0/pack/Stick3D-Pack/sfx", "outdir": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp1", "tag": "THE DAY THAT REFUSED TO END", "sub": "SUBSCRIBE FOR MORE", "end": 4.6,
+"hot": ["ethan","him","truck","empty","hoodie","corner","ceiling","face","points","door","again"],
+"clips": [
+ {"name": "loop1-double", "start": [2, "Then Ethan stops."], "end": [2, "the sidewalk is empty."], "cliff": [2, "When it passes,"], "ffhook": "THE SIDEWALK\\NIS EMPTY", "hook": "I SAW MYSELF\\NACROSS THE STREET", "q": "WHO WAS\\NSTANDING THERE?", "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp1/q1.wav"},
+ {"name": "loop1-corner", "start": [5, "No face."], "end": [5, "again.\""], "cliff": [5, "\"Not..."], "ffhook": "\"NOT... AGAIN.\"", "hook": "IT WAS STANDING\\NIN MY ROOM", "q": "WOULD YOU\\NHAVE SCREAMED?", "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp1/q2.wav"}
+]}

@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Tag,Inter Black,38,&H00FFFFFF,&H00FFFFFF,&H003A3AE5,&H003A3AE5,1,0,0,0,100,100,1,0,3,12,0,8,40,40,130,1
+Style: Hook,Inter Black,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,9,4,8,40,40,230,1
+Style: Cap,Inter Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,5,2,40,40,360,1
+Style: Big,Inter Black,120,&H003A3AFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,10,4,5,40,40,0,1
+Style: Cta,Inter Black,56,&H00000000,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: Sub,Inter Black,60,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,7,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:18.99,Tag,,0,0,0,,THE DAY THAT REFUSED TO END
+Dialogue: 0,0:00:00.00,0:00:01.40,Hook,,0,0,0,,{\fscx115\fscy115\t(0,150,\fscx100\fscy100)}THE SIDEWALK\NIS EMPTY
+Dialogue: 0,0:00:01.40,0:00:18.99,Hook,,0,0,0,,{\fad(120,0)}I SAW MYSELF\NACROSS THE STREET
+Dialogue: 3,0:00:19.04,0:00:23.59,Big,,0,0,0,,{\fad(100,0)\pos(540,640)}WHO WAS\NSTANDING THERE?
+Dialogue: 3,0:00:19.29,0:00:23.59,Cta,,0,0,0,,{\fad(100,0)\pos(540,1040)}FULL EPISODE ON MY CHANNEL
+Dialogue: 3,0:00:19.54,0:00:23.59,Sub,,0,0,0,,{\fad(100,0)\pos(540,1210)}SUBSCRIBE FOR MORE
+Dialogue: 1,0:00:01.47,0:00:02.82,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THEN {\c&H0000E5FF&}ETHAN {\c&H0000E5FF&}STOPS
+Dialogue: 1,0:00:02.84,0:00:03.96,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}SOMEONE {\c&H00FFFFFF&}IS {\c&H0000E5FF&}STANDING
+Dialogue: 1,0:00:03.98,0:00:04.45,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}ON {\c&H00FFFFFF&}THE {\c&H0000E5FF&}OTHER
+Dialogue: 1,0:00:04.47,0:00:04.91,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}SIDE {\c&H00FFFFFF&}OF {\c&H00FFFFFF&}THE
+Dialogue: 1,0:00:04.93,0:00:05.40,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}STREET
+Dialogue: 1,0:00:05.42,0:00:06.33,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}BLUE {\c&H0000E5FF&}HOODIE
+Dialogue: 1,0:00:06.46,0:00:07.47,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}GRAY {\c&H0000E5FF&}BACKPACK
+Dialogue: 1,0:00:07.49,0:00:08.20,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H00FFFFFF&}SAME {\c&H0000E5FF&}MESSY
+Dialogue: 1,0:00:08.22,0:00:09.04,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}BROWN {\c&H00FFFFFF&}HAIR
+Dialogue: 1,0:00:09.06,0:00:09.79,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}IT'S {\c&H0000E5FF&}HIM
+Dialogue: 1,0:00:09.81,0:00:10.74,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THE {\c&H0000E5FF&}OTHER {\c&H0000E5FF&}ETHAN
+Dialogue: 1,0:00:10.76,0:00:11.65,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}ISN'T {\c&H0000E5FF&}MOVING
+Dialogue: 1,0:00:11.67,0:00:12.57,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}HE'S {\c&H00FFFFFF&}JUST {\c&H0000E5FF&}STANDING
+Dialogue: 1,0:00:12.59,0:00:13.03,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}THERE
+Dialogue: 1,0:00:13.16,0:00:13.70,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}STARING {\c&H00FFFFFF&}AT {\c&H00FFFFFF&}THE
+Dialogue: 1,0:00:13.72,0:00:14.36,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H0000E5FF&}GROUND
+Dialogue: 1,0:00:14.38,0:00:15.15,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}A {\c&H0000E5FF&}TRUCK {\c&H0000E5FF&}ROLLS
+Dialogue: 1,0:00:15.17,0:00:16.12,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H00FFFFFF&}BY {\c&H0000E5FF&}BETWEEN {\c&H00FFFFFF&}THEM
+Dialogue: 1,0:00:16.14,0:00:17.19,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}WHEN {\c&H003A3AFF&}IT {\c&H003A3AFF&}PASSES
+Dialogue: 1,0:00:17.21,0:00:18.03,Cap,,0,0,0,,{\frz-2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}THE {\c&H003A3AFF&}SIDEWALK {\c&H003A3AFF&}IS
+Dialogue: 1,0:00:18.05,0:00:18.75,Cap,,0,0,0,,{\frz2\fscx70\fscy70\t(0,80,\fscx108\fscy108)\t(80,140,\fscx100\fscy100)}{\c&H003A3AFF&}EMPTY
+Dialogue: 1,0:00:00.05,0:00:01.35,Cap,,0,0,0,,{\c&H003A3AFF&}SIDEWALK {\c&H003A3AFF&}IS {\c&H003A3AFF&}EMPTY
