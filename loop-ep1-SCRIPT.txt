@@ -1,0 +1,101 @@
+THE DAY THAT REFUSED TO END · EPISODE 1 OF 4: SOMETHING ISN'T RIGHT
+Voices: narrator = Michael · <v ETHAN> = Ethan (16, teen boy) · <v MOM> = Mom · <v LILY> = Lily (8, little sister)
+<v MAYA> = Maya (16, best friend, girl) · <v TV> = TV weatherman · <v THING> = the figure (broken whisper)
+Picture: everything third person EXCEPT the sleep-paralysis scenes (PART 1 and PART 6), which are first person, through Ethan's eyes.
+On-screen stamp in the corner: "TUESDAY · OCT 14" every morning (the same date, on purpose).
+
+==================================================================
+PART 1: COLD OPEN (FIRST PERSON)
+==================================================================
+Ethan can't move. <break time="0.5s" /> His eyes are open. <break time="0.4s" /> His body won't listen. <break time="0.8s" />
+Something is standing in the corner of his room. <break time="0.6s" /> Too tall. <break time="0.3s" /> Too thin. <break time="1.0s" />
+It lifts one long finger. <break time="0.5s" /> And points at him. <break time="1.0s" />
+<v THING>"Not... <break time="0.6s" /> again."</v>
+
+==================================================================
+PART 2: TUESDAY MORNING
+==================================================================
+Twelve hours earlier. <break time="0.6s" />
+Ethan Cole is sixteen. <break time="0.3s" /> And his life is completely normal. <break time="0.8s" />
+His alarm goes off at seven. <break time="0.4s" /> He hits snooze. <break time="0.3s" /> Twice. <break time="0.6s" />
+Downstairs, his mom is making pancakes, and his little sister Lily is drawing at the table. <break time="0.8s" />
+<v MOM>"Morning, sleepyhead. <break time="0.3s" /> Eat something before you go."</v> <break time="0.6s" />
+<v LILY>"Ethan, look! <break time="0.3s" /> I drew you two times!"</v> <break time="0.6s" />
+She holds up the drawing. <break time="0.4s" /> Two stick figures in the same blue hoodie. <break time="0.5s" /> Ethan laughs, grabs a pancake, and heads out the door.
+
+==================================================================
+PART 3: ACROSS THE STREET
+==================================================================
+It's a quiet morning on Maple Street. <break time="0.4s" /> Sprinklers. <break time="0.3s" /> A dog barking somewhere. <break time="0.3s" /> The same walk he takes every day. <break time="1.0s" />
+Then Ethan stops. <break time="0.8s" />
+Someone is standing on the other side of the street. <break time="0.5s" /> Blue hoodie. <break time="0.3s" /> Gray backpack. <break time="0.5s" /> The same white headphones around his neck. <break time="1.0s" />
+It's him. <break time="1.2s" />
+The other Ethan isn't moving. <break time="0.4s" /> He's just standing there, <break time="0.3s" /> staring at the ground. <break time="0.8s" />
+A truck rolls by between them. <break time="1.0s" />
+When it passes, <break time="0.4s" /> the sidewalk is empty. <break time="1.2s" />
+Ethan looks up and down the street. <break time="0.4s" /> Nobody. <break time="0.6s" /> He tells himself it was just some kid with the same hoodie. <break time="0.5s" /> And he keeps walking. <break time="0.4s" /> A little faster than before.
+
+==================================================================
+PART 4: SMALL THINGS
+==================================================================
+At school, his best friend Maya catches up with him at the lockers. <break time="0.8s" />
+<v MAYA>"So did you ever figure it out? <break time="0.3s" /> The thing you told me about last night?"</v> <break time="0.6s" />
+<v ETHAN>"What thing?"</v> <break time="0.5s" />
+<v MAYA>"Ethan. <break time="0.3s" /> You called me at midnight. <break time="0.4s" /> You were freaking out."</v> <break time="0.8s" />
+Ethan didn't call anyone last night. <break time="0.4s" /> He checks his phone. <break time="0.5s" /> No calls. <break time="1.0s" />
+At lunch, he watches a man in a yellow raincoat walk into the corner store across the street. <break time="0.8s" />
+Ethan takes one bite of his sandwich. <break time="0.6s" />
+The same man walks out of the store. <break time="0.4s" /> Already holding a bag. <break time="0.5s" /> Three seconds later. <break time="1.0s" />
+Then, in sixth period, the classroom clock stops. <break time="0.6s" /> The second hand just hangs there. <break time="0.5s" /> Nobody else notices. <break time="0.8s" /> Then it starts ticking again, like nothing happened. <break time="1.0s" />
+Sleep scientists say the brain can glitch when we're tired. <break time="0.3s" /> It can make us feel like we've lived a moment before. <break time="0.4s" /> That's déjà vu. <break time="1.0s" />
+So is Ethan just tired? <break time="0.4s" /> Or is something wrong with his day? <break time="0.4s" /> Tell me what you think in the comments.
+
+==================================================================
+PART 5: THE HEADPHONES
+==================================================================
+At dinner, the news is on in the kitchen. <break time="0.5s" /> A weatherman points at a map. <break time="0.6s" />
+<v TV>"Tomorrow, sunny, with a high of sixty eight."</v> <break time="0.6s" />
+Lily says it with him. <break time="0.3s" /> Every word. <break time="0.3s" /> At the exact same time. <break time="1.0s" />
+<v ETHAN>"Lily. <break time="0.3s" /> How did you know he was going to say that?"</v> <break time="0.5s" />
+<v LILY>"He says it every night, silly."</v> <break time="1.0s" />
+Mom just keeps eating. <break time="0.4s" /> Like she didn't hear a thing. <break time="1.2s" />
+That night, Ethan finds his white headphones on his pillow. <break time="0.8s" />
+He left them in his backpack. <break time="0.4s" /> He's sure of it. <break time="0.5s" /> His backpack is still zipped. <break time="1.0s" />
+<v ETHAN>"Lily? <break time="0.3s" /> Were you in my room?"</v> <break time="0.6s" />
+<v LILY>"No. <break time="0.4s" /> You were. <break time="0.4s" /> You came in twice."</v> <break time="1.2s" />
+Ethan decides he's too tired to think about it. <break time="0.5s" /> He turns off the light. <break time="0.4s" /> The clock on his nightstand says eleven fifty eight.
+
+==================================================================
+PART 6: THE FIGURE (FIRST PERSON)
+==================================================================
+Ethan wakes up. <break time="0.6s" /> At least, his eyes do. <break time="1.0s" />
+He can't move his arms. <break time="0.4s" /> He can't turn his head. <break time="0.4s" /> He tries to yell. <break time="0.5s" /> Nothing comes out. <break time="1.0s" />
+This has a name. <break time="0.4s" /> Sleep paralysis. <break time="0.4s" /> Your mind wakes up before your body does. <break time="0.5s" /> About eight out of a hundred people will feel it at least once. <break time="0.5s" /> And a lot of them say the same thing. <break time="0.5s" /> They see someone in the room. <break time="1.2s" />
+The clock still says eleven fifty nine. <break time="1.0s" />
+In the corner, the dark is shaped wrong. <break time="0.8s" />
+Something is standing there. <break time="0.4s" /> Tall enough that its head bends against the ceiling. <break time="0.5s" /> Arms that hang past its knees. <break time="0.5s" /> No face. <break time="0.4s" /> Just darkness where a face should be. <break time="1.2s" />
+It doesn't come closer. <break time="0.8s" />
+It slowly lifts one arm, <break time="0.4s" /> and points at the bedroom door. <break time="1.2s" />
+Then it turns. <break time="0.5s" /> And points at Ethan. <break time="1.2s" />
+It shakes its head. <break time="0.4s" /> Slowly. <break time="0.4s" /> Like it's sad. <break time="1.0s" />
+<v THING>"Not... <break time="0.6s" /> again."</v> <break time="1.4s" />
+Ethan blinks. <break time="1.0s" />
+The corner is empty.
+
+==================================================================
+PART 7: TUESDAY MORNING
+==================================================================
+Ethan's alarm goes off at seven. <break time="0.8s" />
+Sunlight. <break time="0.3s" /> Birds. <break time="0.3s" /> The smell of pancakes. <break time="0.6s" /> Just a bad dream, he tells himself. <break time="1.0s" />
+<v MOM>"Morning, sleepyhead. <break time="0.3s" /> Eat something before you go."</v> <break time="1.0s" />
+On the walk to school, his phone buzzes. <break time="0.5s" /> A message from a number with no name. <break time="0.8s" />
+No words. <break time="0.4s" /> Just a photo. <break time="1.0s" />
+It's Ethan, walking down Maple Street. <break time="0.4s" /> Taken from behind. <break time="0.8s" />
+And across the street, in the background, <break time="0.5s" /> stands the other Ethan. <break time="1.2s" />
+This time, he isn't looking at the ground. <break time="0.8s" />
+He's looking straight at the camera.
+
+==================================================================
+PART 8: ENDING
+==================================================================
+So who took the picture? <break time="0.4s" /> And why does every morning start the exact same way? <break time="0.5s" /> Tell me in the comments. <break time="0.5s" /> And subscribe for Episode Two. <break time="0.4s" /> Because tomorrow, <break time="0.3s" /> Ethan is going to remember.
