@@ -53,14 +53,8 @@ const RAIN: SL = { item: "jacket", col: "#f0c020", cap: "#e0b010", pants: "#2a2e
 const STUD: SL[] = [{ item: "shirt", col: "#5a7a9a", hair: "#111" }, { item: "jacket", col: "#7a6a4a", hair: "#5a3a1a" }, { item: "shirt", col: "#9a5ad8", tail: "#c0702a" }, { item: "shirt", col: "#3a8a5a", hair: "#2a1a10" }, { item: "hoodie", col: "#8a3a3a", tail: "#2a1a10" }];
 const KID = 0.62;
 function wk(t: number, t0: number, d: number, x0: number, x1: number, h: number, amp = 0.5) { const u = clamp((t - t0) / d), x = lerp(x0, x1, u), moving = t >= t0 && t < t0 + d; return { x, p: { walk: Math.abs(x - x0) / (0.07 * h * HH * amp), speed: moving ? amp : 0, flip: x1 < x0 } }; }
-// white headphones around the neck (sits on the stick figure's neck)
-function phones(c: C, x: number, fy: number, h: number) { const hh = h * HH, y = fy - hh * 0.752, cx = hh * 0.06, lw = Math.max(2, hh * 0.006);
-  c.save(); c.lineCap = "round";
-  // band: goes from each ear cup up and behind the neck (it disappears under the chin)
-  for (const s of [-1, 1]) { c.strokeStyle = INK; c.lineWidth = Math.max(4, hh * 0.016); c.beginPath(); c.moveTo(x + s * cx, y - hh * 0.02); c.quadraticCurveTo(x + s * cx * 0.95, y - hh * 0.045, x + s * hh * 0.03, y - hh * 0.05); c.stroke(); c.strokeStyle = "#f4f4f4"; c.lineWidth = Math.max(2.5, hh * 0.01); c.stroke(); }
-  // ear cups resting on the collar, turned a little outward
-  for (const s of [-1, 1]) { c.save(); c.translate(x + s * cx, y); c.rotate(s * 0.35); c.fillStyle = "#f4f4f4"; c.strokeStyle = INK; c.lineWidth = lw; c.beginPath(); c.ellipse(0, 0, hh * 0.019, hh * 0.027, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = "#c9ccd2"; c.beginPath(); c.ellipse(s * hh * 0.004, 0, hh * 0.009, hh * 0.016, 0, 0, 7); c.fill(); c.restore(); }
-  c.restore(); }
+// (headphones removed at the user's request: no-op kept so calls stay harmless)
+function phones(_c: C, _x: number, _fy: number, _h: number) { }
 function ethan(c: C, x: number, fy: number, h: number, p: any, f: number, other = false) { person(c, other ? OTHER : ETHAN, { t: f, ...p }, x, fy, h); phones(c, x + (p.walk !== undefined && p.speed ? 0 : 0), fy, h); }
 const cu = (c: C, L: SL, pose: any, x: number, y0: number, h: number) => person(c, L, pose, x, y0 + 0.895 * h * HH, h);
 
@@ -81,7 +75,10 @@ function rainMan(c: C, f: number, x: number, fy: number, h: number, p: any, bag 
 function drawingCU(c: C, t: number) { c.fillStyle = "#2a2018"; c.fillRect(0, 0, WIDTH, H); c.save(); c.translate(960, 540); c.rotate(-0.04); rr(c, -560, -380, 1120, 760, 8, "#fbf8ee", 6);
   for (const [dx, sc] of [[-200, 1], [200, 1]] as [number, number][]) { c.save(); c.translate(dx, 0); c.strokeStyle = "#2a5ad8"; c.lineWidth = 10; c.lineCap = "round"; c.beginPath(); c.arc(0, -170, 56, 0, 7); c.stroke(); c.fillStyle = "#3a6ae8"; c.beginPath(); c.moveTo(-70, -100); c.lineTo(70, -100); c.lineTo(80, 80); c.lineTo(-80, 80); c.closePath(); c.fill(); c.beginPath(); c.moveTo(-30, 80); c.lineTo(-40, 230); c.moveTo(30, 80); c.lineTo(40, 230); c.stroke(); c.fillStyle = "#1a1a1a"; c.beginPath(); c.arc(-18, -175, 6, 0, 7); c.arc(18, -175, 6, 0, 7); c.fill(); c.restore(); }
   c.fillStyle = "#e85a8a"; c.font = "700 48px Comic Sans MS, Arial"; c.textAlign = "center"; c.fillText("ETHAN + ETHAN", 0, 320); c.restore(); }
-function pillowCU(c: C, t: number) { plate(c, "bedroom_night"); c.save(); c.translate(960, 600); c.scale(2.6, 2.6); c.translate(-175, -670); c.drawImage(IMG.bedroom_night, 0, 0, WIDTH, H); c.restore(); c.save(); c.translate(960, 560); c.strokeStyle = "#f4f4f4"; c.lineWidth = 16; c.beginPath(); c.arc(0, 0, 120, Math.PI * 1.1, Math.PI * 1.9); c.stroke(); circ(c, -112, 50, 40, "#f4f4f4", 5); circ(c, 112, 50, 40, "#f4f4f4", 5); c.restore(); glow(c, 960, 560, 400, "rgba(170,190,255,A)", 0.15); vign(c, 0.6); }
+function pillowCU(c: C, t: number) { plate(c, "bedroom_night"); c.save(); c.translate(960, 600); c.scale(2.6, 2.6); c.translate(-175, -670); c.drawImage(IMG.bedroom_night, 0, 0, WIDTH, H); c.restore(); c.save(); c.translate(960, 580); c.rotate(-0.25);
+  c.strokeStyle = "#b8bcc4"; c.lineWidth = 12; c.beginPath(); c.arc(0, 0, 70, 0, 7); c.stroke(); c.strokeStyle = "#1a1c22"; c.lineWidth = 3; c.beginPath(); c.arc(0, 0, 77, 0, 7); c.stroke(); c.beginPath(); c.arc(0, 0, 63, 0, 7); c.stroke();
+  const key = (ang: number, len: number, col: string) => { c.save(); c.rotate(ang); c.translate(0, 70); rr(c, -38, 0, 76, 70, 22, col, 5); circ(c, 0, 24, 13, "#2a2c34", 3); rr(c, -13, 66, 26, len, 4, col, 5); for (let i = 0; i < 4; i++) rr(c, 9, 90 + i * (len - 40) / 4, 18, 12, 2, col, 3); c.restore(); };
+  key(0.35, 170, "#d9b35a"); key(-0.3, 150, "#c8ccd4"); key(0.95, 120, "#a8acb4"); c.restore(); glow(c, 960, 560, 400, "rgba(170,190,255,A)", 0.15); vign(c, 0.6); }
 function backpackCU(c: C) { c.fillStyle = "#0c0e14"; c.fillRect(0, 0, WIDTH, H); rr(c, 660, 220, 600, 720, 120, "#4a4e58", 8); rr(c, 740, 560, 440, 300, 50, "#3e424c", 6); line(c, [[700, 330], [1220, 330]], "#c8c8cc", 8); rr(c, 1170, 316, 30, 54, 6, "#d8d8dc", 4); glow(c, 960, 500, 600, "rgba(140,160,220,A)", 0.12); vign(c, 0.7); }
 function tv(c: C, t: number, x: number, y: number, s: number, f: number) { c.save(); c.translate(x, y); c.scale(s, s); rr(c, -200, -130, 400, 250, 14, "#111317", 6); c.save(); c.beginPath(); c.rect(-184, -114, 368, 218); c.clip(); const g = c.createLinearGradient(0, -114, 0, 104); g.addColorStop(0, "#2a5aa8"); g.addColorStop(1, "#1a3a78"); c.fillStyle = g; c.fillRect(-184, -114, 368, 218);
   c.fillStyle = "#4aa060"; c.beginPath(); c.moveTo(-20, -60); c.lineTo(140, -80); c.lineTo(170, 40); c.lineTo(10, 70); c.closePath(); c.fill(); circ(c, 80, -20, 26, "#ffd23a", 3); txt(c, "68°", 80, 40, 34, "#fff");

@@ -28,7 +28,7 @@ PART 3: ACROSS THE STREET
 ==================================================================
 It's a quiet morning on Maple Street. <break time="0.4s" /> Sprinklers. <break time="0.3s" /> A dog barking somewhere. <break time="0.3s" /> The same walk he takes every day. <break time="1.0s" />
 Then Ethan stops. <break time="0.8s" />
-Someone is standing on the other side of the street. <break time="0.5s" /> Blue hoodie. <break time="0.3s" /> Gray backpack. <break time="0.5s" /> The same white headphones around his neck. <break time="1.0s" />
+Someone is standing on the other side of the street. <break time="0.5s" /> Blue hoodie. <break time="0.3s" /> Gray backpack. <break time="0.5s" /> The same messy brown hair. <break time="1.0s" />
 It's him. <break time="1.2s" />
 The other Ethan isn't moving. <break time="0.4s" /> He's just standing there, <break time="0.3s" /> staring at the ground. <break time="0.8s" />
 A truck rolls by between them. <break time="1.0s" />
@@ -51,7 +51,7 @@ Sleep scientists say the brain can glitch when we're tired. <break time="0.3s" /
 So is Ethan just tired? <break time="0.4s" /> Or is something wrong with his day? <break time="0.4s" /> Tell me what you think in the comments.
 
 ==================================================================
-PART 5: THE HEADPHONES
+PART 5: THE KEYS
 ==================================================================
 At dinner, the news is on in the kitchen. <break time="0.5s" /> A weatherman points at a map. <break time="0.6s" />
 <v TV>"Tomorrow, sunny, with a high of sixty eight."</v> <break time="0.6s" />
@@ -59,7 +59,7 @@ Lily says it with him. <break time="0.3s" /> Every word. <break time="0.3s" /> A
 <v ETHAN>"Lily. <break time="0.3s" /> How did you know he was going to say that?"</v> <break time="0.5s" />
 <v LILY>"He says it every night, silly."</v> <break time="1.0s" />
 Mom just keeps eating. <break time="0.4s" /> Like she didn't hear a thing. <break time="1.2s" />
-That night, Ethan finds his white headphones on his pillow. <break time="0.8s" />
+That night, Ethan finds his house keys on his pillow. <break time="0.8s" />
 He left them in his backpack. <break time="0.4s" /> He's sure of it. <break time="0.5s" /> His backpack is still zipped. <break time="1.0s" />
 <v ETHAN>"Lily? <break time="0.3s" /> Were you in my room?"</v> <break time="0.6s" />
 <v LILY>"No. <break time="0.4s" /> You were. <break time="0.4s" /> You came in twice."</v> <break time="1.2s" />
