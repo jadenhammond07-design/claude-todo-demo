@@ -92,3 +92,10 @@ Newest rules win. Format: `- date: what happened → RULE`.
 8. Title (no "Part N"), description, hashtags, pinned comment, post time; thumbnails A/B with this part's own colour.
 9. Shorts ≤ 25 s, flash-forward caption matches the audio, no invented facts in hooks.
 10. Commit and push.
+
+## THE DAY THAT REFUSED TO END · Episode 2 notes (Jan 2027)
+- Ep2 "I'VE SEEN THIS BEFORE": Lily raised to r 1.34 (≈268 Hz) so she sounds 8, not teen. All 8 voices pass the 3-pass check.
+- "Closer" monster: same design, moved to the foot of the bed (scale 1.15, centred). Keep its head below y≈330 on screen or the eyelid effect hides it; don't push the camera above the head.
+- New places: corner of Maple & Fifth (afternoon shops, traffic light, crosswalk) and the school lunchroom (reference/loop-ep2/plates.html).
+- Handwritten notes use the Caveat font (public/loop-ep2/caveat.woff2).
+- Thumbnail script writes to a fixed file name: change it per episode before running (it once overwrote Ep1's thumbnails; restored from git).
