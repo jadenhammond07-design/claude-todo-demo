@@ -56,6 +56,9 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Title and thumbnail tell different halves of the hook. Give A and B thumbnails for Test & Compare.
 - Imposters numbers: 13,000 impressions but 2.4% CTR, viewers left in 1–2 min. That is why cold opens and bigger faces became rules.
 
+## Sign-off (every video)
+- 2026-12-07 user picked the sign-off: NOVA3 says "See you tonight. At midnight." (assets/signoff-nova3-see-you-tonight.wav). Long videos: 4 s tail after the last scene, NOVA eye + white "SEE YOU TONIGHT." / red "AT MIDNIGHT.", static burst in and out. Shorts: said on the end card right after the question.
+
 ## Shorts
 - ≤ 25 s. Start at the beginning of something dramatic, cut on a cliffhanger, end card "FULL EPISODE ON MY CHANNEL" + subscribe, with the question voiced by NOVA3 (SHUTDOWN). Captions on.
 - The flash-forward caption must match the line you hear; the hook text must not claim anything the story doesn't (no invented "3 AM").
