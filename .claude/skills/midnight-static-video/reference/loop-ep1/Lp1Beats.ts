@@ -54,7 +54,13 @@ const STUD: SL[] = [{ item: "shirt", col: "#5a7a9a", hair: "#111" }, { item: "ja
 const KID = 0.62;
 function wk(t: number, t0: number, d: number, x0: number, x1: number, h: number, amp = 0.5) { const u = clamp((t - t0) / d), x = lerp(x0, x1, u), moving = t >= t0 && t < t0 + d; return { x, p: { walk: Math.abs(x - x0) / (0.07 * h * HH * amp), speed: moving ? amp : 0, flip: x1 < x0 } }; }
 // white headphones around the neck (sits on the stick figure's neck)
-function phones(c: C, x: number, fy: number, h: number) { const hh = h * HH, y = fy - hh * 0.8, r = hh * 0.05; c.save(); c.strokeStyle = "#f4f4f4"; c.lineWidth = Math.max(3, hh * 0.012); c.beginPath(); c.arc(x, y, r, 0.15 * Math.PI, 0.85 * Math.PI); c.stroke(); circ(c, x - r * 0.95, y + r * 0.25, r * 0.32, "#f4f4f4", 2); circ(c, x + r * 0.95, y + r * 0.25, r * 0.32, "#f4f4f4", 2); c.restore(); }
+function phones(c: C, x: number, fy: number, h: number) { const hh = h * HH, y = fy - hh * 0.752, cx = hh * 0.06, lw = Math.max(2, hh * 0.006);
+  c.save(); c.lineCap = "round";
+  // band: goes from each ear cup up and behind the neck (it disappears under the chin)
+  for (const s of [-1, 1]) { c.strokeStyle = INK; c.lineWidth = Math.max(4, hh * 0.016); c.beginPath(); c.moveTo(x + s * cx, y - hh * 0.02); c.quadraticCurveTo(x + s * cx * 0.95, y - hh * 0.045, x + s * hh * 0.03, y - hh * 0.05); c.stroke(); c.strokeStyle = "#f4f4f4"; c.lineWidth = Math.max(2.5, hh * 0.01); c.stroke(); }
+  // ear cups resting on the collar, turned a little outward
+  for (const s of [-1, 1]) { c.save(); c.translate(x + s * cx, y); c.rotate(s * 0.35); c.fillStyle = "#f4f4f4"; c.strokeStyle = INK; c.lineWidth = lw; c.beginPath(); c.ellipse(0, 0, hh * 0.019, hh * 0.027, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = "#c9ccd2"; c.beginPath(); c.ellipse(s * hh * 0.004, 0, hh * 0.009, hh * 0.016, 0, 0, 7); c.fill(); c.restore(); }
+  c.restore(); }
 function ethan(c: C, x: number, fy: number, h: number, p: any, f: number, other = false) { person(c, other ? OTHER : ETHAN, { t: f, ...p }, x, fy, h); phones(c, x + (p.walk !== undefined && p.speed ? 0 : 0), fy, h); }
 const cu = (c: C, L: SL, pose: any, x: number, y0: number, h: number) => person(c, L, pose, x, y0 + 0.895 * h * HH, h);
 
@@ -89,35 +95,52 @@ const CX = 1180, FLOOR = 800, CEIL = 150;
 const OFF: { a?: HTMLCanvasElement; b?: HTMLCanvasElement } = {};
 function cv(k: "a" | "b") { if (!OFF[k]) { OFF[k] = document.createElement("canvas"); OFF[k]!.width = WIDTH; OFF[k]!.height = H; } const x = OFF[k]!; const g = x.getContext("2d")!; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, WIDTH, H); g.filter = "none"; g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; return { cnv: x, g }; }
 type Fig = { wisps?: boolean; vis: number; arm?: "hang" | "door" | "me"; armK?: number; shake?: number; lean?: number; twitch?: number };
-function figureShape(g: C, t: number, o: Fig) {
+function figPose(t: number, o: Fig) {
   const tw = o.twitch ?? 0, sh = o.shake ?? 0, ln = o.lean ?? 0;
   const jx = (rnd(Math.floor(t * 12)) - 0.5) * 3, bx = CX + jx;
-  const shY = 212 + ln * 40, hipY = 488, kneeY = 650;
-  g.fillStyle = "#010103"; g.strokeStyle = "#010103"; g.lineCap = "round"; g.lineJoin = "round";
-  // legs: long, slightly bowed outward
-  for (const s of [-1, 1]) { g.lineWidth = 15; g.beginPath(); g.moveTo(bx + s * 12, hipY); g.quadraticCurveTo(bx + s * 30, kneeY, bx + s * 22, FLOOR); g.stroke(); g.lineWidth = 9; g.beginPath(); g.moveTo(bx + s * 22, FLOOR); g.lineTo(bx + s * 46, FLOOR + 6); g.stroke(); }
-  // torso: thin, hunched under the ceiling
-  g.beginPath(); g.moveTo(bx - 38, shY); g.quadraticCurveTo(bx - 30, 350, bx - 16, hipY); g.lineTo(bx + 18, hipY); g.quadraticCurveTo(bx + 34, 340, bx + 40, shY - 6); g.quadraticCurveTo(bx, shY - 30, bx - 38, shY); g.fill();
-  // ribs showing through the dark (barely)
-  // neck bent sideways along the ceiling, head pressed against it
-  const nx = bx + 26 + ln * 30, ny = shY - 24; const hr = 0.25 * Math.sin(t * 0.7) * sh + tw * Math.sin(t * 40) * 0.08;
-  g.lineWidth = 16; g.beginPath(); g.moveTo(bx + 6, shY - 10); g.quadraticCurveTo(nx + 10, ny - 14, nx + 34, ny - 4); g.stroke();
-  g.save(); g.translate(nx + 58, ny + 6 + ln * 60); g.rotate(1.15 + hr - ln * 0.9); g.beginPath(); g.ellipse(0, 0, 40, 58, 0, 0, 7); g.fill();
-  g.restore();
-  // bony shoulders / shoulder blades poking up
-  g.beginPath(); g.moveTo(bx - 44, shY + 4); g.lineTo(bx - 30, shY - 26); g.lineTo(bx - 12, shY - 4); g.closePath(); g.fill(); g.beginPath(); g.moveTo(bx + 46, shY - 2); g.lineTo(bx + 34, shY - 30); g.lineTo(bx + 16, shY - 8); g.closePath(); g.fill();
-  // long stringy hair hanging straight down from the bent head, swaying a little
-  { const hx = nx + 58, hy = ny + 6 + ln * 60; for (let i = 0; i < 14; i++) { g.lineWidth = 1.5 + rnd(i * 3.1) * 5; const x0 = hx - 34 + rnd(i * 7.7) * 66, L2 = 90 + rnd(i) * 190, sw = Math.sin(t * 0.7 + i * 1.3) * 10 + (rnd(i * 2.2) - 0.5) * 30; g.beginPath(); g.moveTo(x0, hy + 10); g.quadraticCurveTo(x0 + sw, hy + L2 * 0.5, x0 + sw * 1.8 - 6, hy + L2); g.stroke(); } }
-  // arms: past the knees, long fingers
-  const arm = (s: number, ex: number, ey: number, wx: number, wy: number, fl = 70) => { g.lineWidth = 11; g.beginPath(); g.moveTo(bx + s * 36, shY + 6); g.quadraticCurveTo(ex, ey, wx, wy); g.stroke(); const ang = Math.atan2(wy - ey, wx - ex); g.lineWidth = 4.5; for (let i = -2; i <= 2; i++) { const a = ang + i * 0.12; g.beginPath(); g.moveTo(wx, wy); g.quadraticCurveTo(wx + Math.cos(a) * fl * 0.6, wy + Math.sin(a) * fl * 0.6, wx + Math.cos(a + 0.15) * fl * (i === 0 ? 1.25 : 1), wy + Math.sin(a + 0.15) * fl * (i === 0 ? 1.25 : 1)); g.stroke(); } };
-  arm(-1, bx - 58, 460, bx - 52, 715);
+  // shoulders uneven: left high, right dropped; whole upper body hunched forward under the ceiling
+  const lS = [bx - 30, 250 + ln * 30], rS = [bx + 34, 292 + ln * 30], hipY = 470;
+  // head: small, on a long neck bent forward and to the side, tilted at a wrong angle
+  const jerk = rnd(Math.floor(t * 0.9)) > 0.8 ? (rnd(Math.floor(t * 9)) - 0.5) * 0.5 : 0;
+  const hx = bx + 40 + ln * 40 + Math.sin(t * 0.7) * 22 * sh, hy = 246 + ln * 70 + tw * Math.sin(t * 37) * 3;
+  const tilt = 1.05 + jerk + Math.sin(t * 0.7) * 0.25 * sh + tw * Math.sin(t * 40) * 0.08 - ln * 0.5;
+  return { bx, lS, rS, hipY, hx, hy, tilt, ln };
+}
+function figureShape(g: C, t: number, o: Fig) {
+  const P = figPose(t, o), { bx, lS, rS, hipY, hx, hy, tilt } = P;
+  g.fillStyle = "#000"; g.strokeStyle = "#000"; g.lineCap = "round"; g.lineJoin = "round";
+  // legs: very long and narrow; the right knee bends the wrong way
+  g.lineWidth = 9; g.beginPath(); g.moveTo(bx - 10, hipY); g.lineTo(bx - 20, 640); g.lineTo(bx - 14, FLOOR); g.stroke();
+  g.beginPath(); g.moveTo(bx + 12, hipY); g.lineTo(bx + 40, 628); g.lineTo(bx + 22, FLOOR); g.stroke();
+  g.lineWidth = 6; g.beginPath(); g.moveTo(bx - 14, FLOOR); g.lineTo(bx - 52, FLOOR + 4); g.stroke(); g.beginPath(); g.moveTo(bx + 22, FLOOR); g.lineTo(bx + 60, FLOOR + 8); g.stroke();
+  // knee joints, bony
+  g.beginPath(); g.arc(bx - 20, 640, 7, 0, 7); g.fill(); g.beginPath(); g.arc(bx + 40, 628, 7, 0, 7); g.fill();
+  // torso: thin, crooked, hunched; spine bumps on the back
+  g.beginPath(); g.moveTo(lS[0] - 8, lS[1]); g.quadraticCurveTo(bx - 34, 330, bx - 22, 400); g.quadraticCurveTo(bx - 10, 440, bx - 14, hipY); g.lineTo(bx + 16, hipY); g.quadraticCurveTo(bx + 30, 400, rS[0] + 6, rS[1]); g.quadraticCurveTo(bx + 10, 240, lS[0] - 8, lS[1]); g.fill();
+  for (let i = 0; i < 6; i++) { g.beginPath(); g.arc(bx - 30 + i * 2, 280 + i * 30, 6, 0, 7); g.fill(); }
+  // shoulder points
+  g.beginPath(); g.moveTo(lS[0] - 16, lS[1] + 6); g.lineTo(lS[0] - 4, lS[1] - 20); g.lineTo(lS[0] + 14, lS[1]); g.fill();
+  g.beginPath(); g.moveTo(rS[0] - 10, rS[1] - 2); g.lineTo(rS[0] + 6, rS[1] - 14); g.lineTo(rS[0] + 18, rS[1] + 8); g.fill();
+  // long thin neck bending forward
+  g.lineWidth = 12; g.beginPath(); g.moveTo(bx - 2, 266); g.quadraticCurveTo(bx + 14, 222, hx - 6, hy - 4); g.stroke(); g.beginPath(); g.arc(bx - 20, 262, 22, 0, 7); g.fill(); g.beginPath(); g.arc(bx - 4, 250, 16, 0, 7); g.fill();
+  // small irregular head (lumpy, not round)
+  g.save(); g.translate(hx, hy); g.rotate(tilt); g.beginPath();
+  const n = 11; for (let i = 0; i <= n; i++) { const a = (i / n) * Math.PI * 2, rr2 = 21 * (0.82 + rnd(i * 3.7) * 0.36) * (i % 5 === 2 ? 1.18 : 1); const px = Math.cos(a) * rr2 * 0.85, py = Math.sin(a) * rr2 * 1.25; i ? g.lineTo(px, py) : g.moveTo(px, py); } g.closePath(); g.fill(); g.restore();
+  // arms: very long, thin, elbows sharp, fingers long
+  const arm = (S: number[], ex: number, ey: number, wx: number, wy: number, fl = 64) => { g.lineWidth = 7; g.beginPath(); g.moveTo(S[0], S[1]); g.lineTo(ex, ey); g.lineTo(wx, wy); g.stroke(); g.beginPath(); g.arc(ex, ey, 5, 0, 7); g.fill(); const ang = Math.atan2(wy - ey, wx - ex); g.lineWidth = 3.2; for (let i = -2; i <= 2; i++) { const a2 = ang + i * 0.13; g.beginPath(); g.moveTo(wx, wy); g.quadraticCurveTo(wx + Math.cos(a2) * fl * 0.55, wy + Math.sin(a2) * fl * 0.55, wx + Math.cos(a2 + 0.2) * fl * (i === 0 ? 1.25 : 1), wy + Math.sin(a2 + 0.2) * fl * (i === 0 ? 1.25 : 1)); g.stroke(); } };
+  arm(lS, bx - 66, 450, bx - 58, 700);
   const k = clamp(o.armK ?? 0);
-  if (o.arm === "door") arm(1, lerp(bx + 60, bx + 160, k), lerp(460, 300, k), lerp(bx + 52, bx + 330, k), lerp(715, 330, k), 70 + 40 * k);
-  else if (o.arm === "me") { g.save(); arm(1, lerp(bx + 60, bx - 40, k), lerp(460, 470, k), lerp(bx + 52, bx - 230, k), lerp(715, 610, k), 70 + 90 * k); g.lineWidth = 6 + 10 * k; g.beginPath(); g.moveTo(bx - 230 * k + 52 * (1 - k), lerp(715, 610, k)); g.lineTo(lerp(bx + 52, bx - 420, k), lerp(715, 680, k)); g.stroke(); g.restore(); }
-  else arm(1, bx + 58, 460, bx + 52, 715);
+  if (o.arm === "door") arm(rS, lerp(bx + 70, bx + 170, k), lerp(480, 320, k), lerp(bx + 60, bx + 340, k), lerp(735, 330, k), 64 + 40 * k);
+  else if (o.arm === "me") { arm(rS, lerp(bx + 70, bx - 30, k), lerp(480, 470, k), lerp(bx + 60, bx - 240, k), lerp(735, 615, k), 64 + 90 * k); }
+  else arm(rS, bx + 70, 480, bx + 60, 735);
   if (!o.wisps) return;
-  // smoke: wisps drifting off its edges, so the outline never settles
-  for (let i = 0; i < 22; i++) { const yy = 230 + rnd(i * 5.3) * 560, side = i % 2 ? 1 : -1, ph = (t * 0.25 + rnd(i)) % 1; const x0 = bx + side * (14 + (yy > hipY ? 22 : 30)); g.globalAlpha = 0.85 * (1 - ph); g.lineWidth = 3 + rnd(i * 2) * 5; g.beginPath(); g.moveTo(x0, yy); g.bezierCurveTo(x0 + side * 30 * ph + Math.sin(t + i) * 10, yy - 40 * ph, x0 + side * 70 * ph, yy - 90 * ph, x0 + side * (50 + 60 * ph), yy - 140 * ph); g.stroke(); } g.globalAlpha = 1;
+  for (let i = 0; i < 22; i++) { const yy = 230 + rnd(i * 5.3) * 560, side = i % 2 ? 1 : -1, ph = (t * 0.25 + rnd(i)) % 1; const x0 = bx + side * 26; g.globalAlpha = 0.85 * (1 - ph); g.lineWidth = 3 + rnd(i * 2) * 5; g.beginPath(); g.moveTo(x0, yy); g.bezierCurveTo(x0 + side * 30 * ph + Math.sin(t + i) * 10, yy - 40 * ph, x0 + side * 70 * ph, yy - 90 * ph, x0 + side * (50 + 60 * ph), yy - 140 * ph); g.stroke(); } g.globalAlpha = 1;
+}
+function figEyes(c: C, t: number, o: Fig) {
+  const P = figPose(t, o); const blink = (t % 5.3) < 0.12 ? 0.15 : 1;
+  c.save(); c.translate(P.hx, P.hy); c.rotate(P.tilt - Math.PI / 2);
+  for (const [ex, er] of [[-7, 2.6], [7, 2.0]] as [number, number][]) { const x = ex, y = 2; glow(c, x, y, 7, "rgba(230,240,255,A)", 0.3 * o.vis); c.fillStyle = `rgba(255,255,255,${o.vis})`; c.beginPath(); c.ellipse(x, y, er, er * blink, 0, 0, 7); c.fill(); }
+  c.restore();
 }
 function figure(c: C, t: number, o: Fig) {
   if (o.vis <= 0.01) return;
@@ -128,7 +151,8 @@ function figure(c: C, t: number, o: Fig) {
   c.save(); c.filter = "blur(2px)"; c.globalAlpha = o.vis; c.drawImage(Bd.cnv, 0, 0); c.restore();
   // faint cold moonlight on its left edge only
   const R2 = cv("a"); R2.g.drawImage(Bd.cnv, -3, 0); R2.g.globalCompositeOperation = "destination-out"; R2.g.drawImage(Bd.cnv, 0, 0); R2.g.globalCompositeOperation = "source-in"; R2.g.fillStyle = "rgb(110,140,220)"; R2.g.fillRect(0, 0, WIDTH, H);
-  c.save(); c.globalAlpha = 0.45 * o.vis; c.filter = "blur(1px)"; c.drawImage(R2.cnv, 0, 0); c.restore();
+  c.save(); c.globalAlpha = 0.3 * o.vis; c.filter = "blur(1px)"; c.drawImage(R2.cnv, 0, 0); c.restore();
+  figEyes(c, t, o);
 }
 /* first-person frame: plate, figure, nightstand clock, blanket, breathing; then screen-space eye effects */
 type Pov = Fig & { clock?: string; lids?: number; blur?: number; struggle?: number; door?: number };
@@ -184,8 +208,8 @@ function kitchen(c: C, t: number, f: number, o: { ethanX?: number; ethanP?: any;
 const SY = 945, FY = 640; // street: near and far sidewalk feet
 function street(c: C, t: number, f: number, o: { me?: { x: number; p: any }; other?: number; truckX?: number; dim?: number; other_h?: number } = {}) {
   plate(c, "street"); sprinkler(c, t, 640, 600, 1); sprinkler(c, t + 0.5, 1560, 604, 0.9);
-  if (o.other !== undefined) ethan(c, o.other, FY, o.other_h ?? 230, { mood: "deadpan", noBlink: true, flip: true }, f, true);
-  if (o.truckX !== undefined) truck(c, o.truckX, 860, 1.15);
+  if (o.other !== undefined) { c.save(); c.filter = "brightness(0.62) saturate(0.6)"; c.globalAlpha = 0.92; ethan(c, o.other, FY - 28, o.other_h ?? 195, { mood: "deadpan", noBlink: true, flip: true }, f, true); c.restore(); }
+  if (o.truckX !== undefined) truck(c, o.truckX, 880, 1.75);
   if (o.me) ethan(c, o.me.x, SY, 500, o.me.p, f);
   dark(c, o.dim ?? 0);
 }
@@ -197,12 +221,13 @@ function bedroomNight(c: C, t: number, f: number, lamp = 1) { plate(c, "bedroom_
 function photo(c: C, t: number, k: number, stareK: number) { c.fillStyle = "#07080b"; c.fillRect(0, 0, WIDTH, H);
   c.save(); c.translate(960, 540); const s = lerp(0.62, 1, ease(k, 0, 1)); c.scale(s, s); c.translate(-960, -540); c.drawImage(IMG.street, 0, 0, WIDTH, H);
   ethan(c, 600, SY, 500, { walk: 2, speed: 0, flip: false, mood: "deadpan" }, 0);
-  ethan(c, 1380, FY, 230, { mood: "deadpan", noBlink: true }, 0, true);
-  if (stareK > 0) { c.save(); c.globalAlpha = stareK; glow(c, 1380, FY - 255, 50, "rgba(255,255,255,A)", 0.7); c.restore(); }
+  c.save(); c.filter = "brightness(0.62) saturate(0.6)"; ethan(c, 1380, FY - 28, 195, { mood: "deadpan", noBlink: true }, 0, true); c.restore();
+  if (stareK > 0) { c.save(); c.globalAlpha = stareK; glow(c, 1380, FY - 241, 40, "rgba(255,255,255,A)", 0.7); c.restore(); }
   c.save(); c.globalCompositeOperation = "saturation"; c.fillStyle = "rgba(128,128,128,.45)"; c.fillRect(0, 0, WIDTH, H); c.restore(); c.restore();
   if (k < 0.99) { rr(c, 960 - 960 * s - 10, 540 - 540 * s - 10, 1920 * s + 20, 1080 * s + 20, 20, "rgba(0,0,0,0)", 10, "#d8dce4"); }
 }
-function otherFaceCU(c: C, t: number, f: number, look: number) { c.save(); c.translate(1380, FY - 200); c.scale(3.4, 3.4); c.translate(-1380, -(FY - 200)); c.drawImage(IMG.street, 0, 0, WIDTH, H); c.restore(); c.save(); c.filter = "blur(2px)"; c.restore(); cu(c, OTHER, { t: f, mood: "deadpan", noBlink: true, ...(look ? {} : { flip: true }) }, 960, 470, 1200); phones(c, 960, 470 + 0.895 * 1200 * HH, 1200); vign(c, 0.6); }
+function otherFaceCU(c: C, t: number, f: number, look: number) { const z = look ? 2.6 : 2.0, cy = FY - 150; c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-1380, -cy); c.drawImage(IMG.street, 0, 0, WIDTH, H); sprinkler(c, t, 1560, 604, 0.9);
+  c.filter = "brightness(0.62) saturate(0.6)"; ethan(c, 1380, FY - 28, 195, { mood: "deadpan", noBlink: true, ...(look ? {} : { flip: true }) }, f, true); c.filter = "none"; if (look) glow(c, 1380, FY - 241, 40, "rgba(255,255,255,A)", 0.5); c.restore(); vign(c, 0.7); }
 function card(c: C, t: number, t0: number, big: string, small: string) { c.fillStyle = "#040407"; c.fillRect(0, 0, WIDTH, H); const k = ease(t, t0 + 0.2, 0.6); txt(c, big, 960, 500, 96, "#f2f2f6", "Inter, Arial", 900, k); txt(c, small, 960, 610, 38, "#e5233a", "Inter, Arial", 800, ease(t, t0 + 0.8, 0.5)); }
 
 /* ---------- beats ---------- */
@@ -228,10 +253,10 @@ export const IMP: CBeat[] = [
   CUT(S0(2), (c, t, f) => { const n = wk(t, S0(2), 11, 120, 860, 500, 0.5); street(c, t, f, { me: n }); }, { k: "pan", dx: -60 }),
   B(BL(2, "Then Ethan stops"), (c, t, f) => street(c, t, f, { me: { x: 860, p: { mood: "worry" } } }), { k: "push", amt: 0.12, x: 860, y: 600 }),
   CUT(BL(2, "Someone is standing on the other side"), (c, t, f) => street(c, t, f, { me: { x: 560, p: { mood: "shock" } }, other: 1380 }), { k: "push", amt: 0.18, x: 1100, y: 520 }),
-  CUT(BL(2, "Blue hoodie"), (c, t, f) => street(c, t, f, { other: 1380 }), { k: "push", amt: 1.5, x: 1380, y: 520 }),
+  CUT(BL(2, "Blue hoodie"), (c, t, f) => street(c, t, f, { other: 1380 }), { k: "push", amt: 1.0, x: 1380, y: 480 }),
   CUT(BL(2, "Its him"), (c, t, f) => { plate(c, "street"); c.save(); c.filter = "blur(5px)"; c.drawImage(IMG.street, 0, 0); c.restore(); cu(c, ETHAN, { t: f, mood: "shock" }, 960, 470, 1250); phones(c, 960, 470 + 0.895 * 1250 * HH, 1250); vign(c, 0.55); }, P(2, "Its him", 0.2, 960, 420, 0.3)),
   CUT(BL(2, "The other Ethan isnt moving"), (c, t, f) => otherFaceCU(c, t, f, 0), { k: "push", amt: 0.1 }),
-  CUT(BL(2, "A truck rolls by"), (c, t, f) => { const a = BL(2, "A truck rolls by"); const x = lerp(-700, 2700, clamp((t - a) / 3.4)); street(c, t, f, { me: { x: 560, p: { mood: "worry" } }, other: x < 1100 || x > 2000 ? (x > 2000 ? undefined : 1380) : 1380, truckX: x }); }, { k: "push", amt: 0.06 }),
+  CUT(BL(2, "A truck rolls by"), (c, t, f) => { const a = BL(2, "A truck rolls by"); const x = lerp(-1100, 3300, clamp((t - a) / 3.8)); street(c, t, f, { me: { x: 560, p: { mood: "worry" } }, other: x > 1550 ? undefined : 1380, truckX: x }); }, { k: "push", amt: 0.06 }),
   B(BL(2, "the sidewalk is empty"), (c, t, f) => street(c, t, f, { me: { x: 560, p: { mood: "shock" } } }), { k: "push", amt: 0.3, x: 1380, y: 520 }),
   CUT(BL(2, "Ethan looks up and down the street"), (c, t, f) => street(c, t, f, { me: { x: 860, p: { mood: "worry", flip: Math.floor((t - BL(2, "Ethan looks up")) / 0.9) % 2 === 0 } } }), { k: "push", amt: 0.08 }),
   B(BL(2, "He tells himself"), (c, t, f) => { plate(c, "street"); c.save(); c.filter = "blur(5px)"; c.drawImage(IMG.street, 0, 0); c.restore(); cu(c, ETHAN, { t: f, mood: "gulp" }, 960, 470, 1250); phones(c, 960, 470 + 0.895 * 1250 * HH, 1250); vign(c, 0.55); }, { k: "push", amt: 0.06 }),

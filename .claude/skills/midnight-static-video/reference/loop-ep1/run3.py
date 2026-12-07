@@ -16,8 +16,8 @@ for i,b in enumerate(secs):
     for w,tok,sp in zip(ws,src,spk[b]): words.append({"w":tok,"s":round(t+w["start"],3),"e":round(t+w["end"],3),"sec":i,"spk":sp})
     out.append(a); t+=len(a)/sr; out.append(np.zeros(int(sr*0.5),dtype=np.float32)); t+=0.5
 v=np.concatenate(out); sf.write("voice_orig.wav",v,sr); dur=round(t+1.5,3)
-F={'ETHAN':"[0:a]rubberband=pitch=1.12:formant=preserved,highpass=f=120[o]",
-   'LILY':"[0:a]rubberband=pitch=1.22:formant=preserved,highpass=f=170,equalizer=f=3000:t=q:w=1:g=2[o]",
+F={'ETHAN':"[0:a]highpass=f=80[o]",
+   'LILY':"[0:a]highpass=f=120[o]",
    'TV':"[0:a]highpass=f=320,lowpass=f=3400,acompressor=threshold=0.1:ratio=4,aecho=0.6:0.3:14:0.2[o]",
    'THING':"WHISPER"}
 def whisper(x):
