@@ -1,7 +1,7 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame, delayRender, continueRender } from "remotion";
 import { W, H, resetPool, clamp, rr } from "./kit2d";
-import { IMP, IMG, PLATES, secAt, STAMP_SECS } from "./Lp2Beats";
+import { IMP, IMG, PLATES, secAt, STAMP_SECS, setNow } from "./Lp2Beats";
 const FPS = 30, XF = 0.22;
 const sm = (u: number) => u * u * (3 - 2 * u);
 const nz = (x: number) => Math.sin(x) * 0.6 + Math.sin(x * 2.3 + 1.7) * 0.3 + Math.sin(x * 5.1 + 0.4) * 0.1;
@@ -33,7 +33,7 @@ export const Lp2Main: React.FC = () => {
   useLayoutEffect(() => {
     if (!ready) return;
     const c = ref.current!.getContext("2d")!; resetPool(); c.setTransform(1, 0, 0, 1, 0, 0); c.filter = "none"; c.globalAlpha = 1;
-    let i = 0; while (i + 1 < IMP.length && IMP[i + 1].s <= t) i++;
+    setNow(t); let i = 0; while (i + 1 < IMP.length && IMP[i + 1].s <= t) i++;
     const into = t - IMP[i].s;
     if (i > 0 && into < XF && !(IMP[i] as any).cut) { drawBeat(c, i - 1, IMP[i].s - 0.001, f); c.globalAlpha = into / XF; drawBeat(c, i, t, f); c.globalAlpha = 1; }
     else drawBeat(c, i, t, f);

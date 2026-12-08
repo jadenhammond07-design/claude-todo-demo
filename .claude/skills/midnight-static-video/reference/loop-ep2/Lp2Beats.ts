@@ -43,7 +43,12 @@ function txt(c: C, s: string, x: number, y: number, size: number, col = "#fff", 
 
 /* ---------- cast ---------- */
 const HH = 1.22;
-const person = (c: C, L: SL, p: any, x: number, fy: number, h = 520) => stick(c, L, p, x, fy, h * HH);
+/* lip sync: mouth opening per frame for each speaking character (from the voice track) */
+const MOUTH = ((TL as any).mouth ?? {}) as Record<string, Record<string, number>>;
+let NOW = 0; export function setNow(t: number) { NOW = t; }
+const talkOf = (spk: string) => MOUTH[spk]?.[String(Math.round(NOW * 30))] ?? 0;
+const SPK = new Map<SL, string>();
+const person = (c: C, L: SL, p: any, x: number, fy: number, h = 520) => { const sp = SPK.get(L); stick(c, L, sp ? { talk: talkOf(sp), ...p } : p, x, fy, h * HH); };
 const ETHAN: SL = { item: "hoodie", col: "#2f5fa8", hair: "#3a2614", pants: "#2a2e3a" };
 const OTHER: SL = { ...ETHAN, stare: true };
 const MOM: SL = { item: "cardigan", col: "#a8546a", tail: "#5a3a24", pants: "#3a3440" };
@@ -52,6 +57,7 @@ const MAYA: SL = { item: "jacket", col: "#d89a30", tail: "#1a120c", pants: "#2a3
 const RAIN: SL = { item: "jacket", col: "#f0c020", cap: "#e0b010", pants: "#2a2e36" };
 const STUD: SL[] = [{ item: "shirt", col: "#5a7a9a", hair: "#111" }, { item: "jacket", col: "#7a6a4a", hair: "#5a3a1a" }, { item: "shirt", col: "#9a5ad8", tail: "#c0702a" }, { item: "shirt", col: "#3a8a5a", hair: "#2a1a10" }, { item: "hoodie", col: "#8a3a3a", tail: "#2a1a10" }];
 const KID = 0.62;
+SPK.set(ETHAN, "ETHAN"); SPK.set(MOM, "MOM"); SPK.set(LILY, "LILY"); SPK.set(MAYA, "MAYA");
 function wk(t: number, t0: number, d: number, x0: number, x1: number, h: number, amp = 0.5) { const u = clamp((t - t0) / d), x = lerp(x0, x1, u), moving = t >= t0 && t < t0 + d; return { x, p: { walk: Math.abs(x - x0) / (0.07 * h * HH * amp), speed: moving ? amp : 0, flip: x1 < x0 } }; }
 // (headphones removed at the user's request: no-op kept so calls stay harmless)
 function phones(_c: C, _x: number, _fy: number, _h: number) { }
@@ -84,7 +90,7 @@ function pillowCU(c: C, t: number) { plate(c, "bedroom_night"); c.save(); c.tran
 function backpackCU(c: C) { c.fillStyle = "#0c0e14"; c.fillRect(0, 0, WIDTH, H); rr(c, 660, 220, 600, 720, 120, "#4a4e58", 8); rr(c, 740, 560, 440, 300, 50, "#3e424c", 6); line(c, [[700, 330], [1220, 330]], "#c8c8cc", 8); rr(c, 1170, 316, 30, 54, 6, "#d8d8dc", 4); glow(c, 960, 500, 600, "rgba(140,160,220,A)", 0.12); vign(c, 0.7); }
 function tv(c: C, t: number, x: number, y: number, s: number, f: number) { c.save(); c.translate(x, y); c.scale(s, s); rr(c, -200, -130, 400, 250, 14, "#111317", 6); c.save(); c.beginPath(); c.rect(-184, -114, 368, 218); c.clip(); const g = c.createLinearGradient(0, -114, 0, 104); g.addColorStop(0, "#2a5aa8"); g.addColorStop(1, "#1a3a78"); c.fillStyle = g; c.fillRect(-184, -114, 368, 218);
   c.fillStyle = "#4aa060"; c.beginPath(); c.moveTo(-20, -60); c.lineTo(140, -80); c.lineTo(170, 40); c.lineTo(10, 70); c.closePath(); c.fill(); circ(c, 80, -20, 26, "#ffd23a", 3); txt(c, "68°", 80, 40, 34, "#fff");
-  stick(c, { item: "jacket", col: "#3a3e48", hair: "#222" }, { t: f, arms: "point", mood: "smile" }, -110, 150, 220); c.restore(); c.restore(); glow(c, x, y, 320 * s, "rgba(120,170,255,A)", 0.25); }
+  stick(c, { item: "jacket", col: "#3a3e48", hair: "#222" }, { t: f, arms: "point", mood: "smile", talk: talkOf("TV") }, -110, 150, 220); c.restore(); c.restore(); glow(c, x, y, 320 * s, "rgba(120,170,255,A)", 0.25); }
 function wallClock(c: C, x: number, y: number, r: number, t: number, frozen: number) { circ(c, x, y, r, "#fbfbf8", r * 0.08); for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; line(c, [[x + Math.cos(a) * r * 0.78, y + Math.sin(a) * r * 0.78], [x + Math.cos(a) * r * 0.9, y + Math.sin(a) * r * 0.9]], INK, r * 0.05); }
   const sec = frozen >= 0 ? frozen : Math.floor(t); const sa = sec / 60 * Math.PI * 2 - Math.PI / 2; line(c, [[x, y], [x + Math.cos(-Math.PI / 2 + 0.5) * r * 0.5, y + Math.sin(-Math.PI / 2 + 0.5) * r * 0.5]], INK, r * 0.07); line(c, [[x, y], [x + Math.cos(-0.3) * r * 0.72, y + Math.sin(-0.3) * r * 0.72]], INK, r * 0.05); line(c, [[x, y], [x + Math.cos(sa) * r * 0.82, y + Math.sin(sa) * r * 0.82]], "#e5233a", r * 0.025); circ(c, x, y, r * 0.06, "#e5233a", 0); }
 function doubleExposure(c: C, t: number, pl = "hallway", n = 1) { c.fillStyle = "#000"; c.fillRect(0, 0, WIDTH, H); c.save(); c.globalAlpha = 0.75; c.drawImage(IMG[pl], 0, 0, WIDTH, H); c.globalAlpha = 0.35; const o = 40 + Math.sin(t * 2) * 30; c.drawImage(IMG[pl], o, -o * 0.4, WIDTH, H); c.restore(); ethan(c, 820, 1040, 600, { mood: "worry" }, t * 30); for (let i = 1; i <= n; i++) { c.save(); c.globalAlpha = 0.35 / Math.sqrt(i); const oo = o * i * (i % 2 ? 1 : -1); ethan(c, 820 + oo, 1040 - Math.abs(oo) * 0.4, 600, { mood: "worry" }, t * 30 + i * 7); c.restore(); } vign(c, 0.6); }
@@ -236,6 +242,7 @@ function card(c: C, t: number, t0: number, big: string, small: string) { c.fillS
 const HAND = "Caveat, 'Comic Sans MS', cursive";
 const WOMAN: SL = { item: "cardigan", col: "#3a8a8a", tail: "#2a1a10", pants: "#2a2a36" };
 const DOGMAN: SL = { item: "jacket", col: "#5a6a3a", hair: "#4a3a2a", pants: "#2a2e3a" };
+SPK.set(DOGMAN, "MAN");
 const CW = 1010; // corner: near sidewalk feet
 function car(c: C, x: number, gy: number, s: number, col: string, dent = 0, hz = 0) { c.save(); c.translate(x, gy); c.scale(s, s);
   c.save(); c.globalAlpha = 0.35; c.fillStyle = "#000"; c.beginPath(); c.ellipse(0, 6, 300, 18, 0, 0, 7); c.fill(); c.restore();
@@ -313,6 +320,22 @@ function shelfCU(c: C, t: number, o: { out?: number; noteIn?: number; day?: bool
 function ghosts(c: C, t: number, n: number) { c.fillStyle = "#050508"; c.fillRect(0, 0, WIDTH, H); c.save(); c.globalAlpha = 0.35; c.drawImage(IMG.bedroom_day, 0, 0, WIDTH, H); c.restore(); dark(c, 0.4);
   for (let i = n; i >= 0; i--) { c.save(); c.globalAlpha = i === 0 ? 1 : 0.5 / (1 + i * 0.4); const x = 960 + (i % 2 ? 1 : -1) * Math.ceil(i / 2) * 150; ethan(c, x, 1000 - i * 6, 520 - i * 14, { mood: "worry" }, t * 30 + i * 11); c.restore(); } vign(c, 0.7); }
 
+
+function phoneFrame(c: C, clock = "11:40") { c.fillStyle = "#07080b"; c.fillRect(0, 0, WIDTH, H); glow(c, 960, 540, 700, "rgba(120,170,255,A)", 0.18); rr(c, 700, 40, 520, 1000, 60, "#14161c", 8); rr(c, 724, 70, 472, 940, 40, "#f4f5f7", 0); c.fillStyle = "#111"; c.font = "700 26px Inter, Arial"; c.textAlign = "center"; c.fillText(clock, 960, 110); }
+function searchCU(c: C, t: number, t0: number) { phoneFrame(c); rr(c, 750, 150, 420, 70, 35, "#e4e6ea", 0); const q = "can you live the same day twice?"; const n = Math.floor(clamp((t - t0) / 2) * q.length); c.save(); c.fillStyle = "#111"; c.font = "600 22px Inter, Arial"; c.textAlign = "left"; c.fillText(q.slice(0, n) + ((t * 2) % 1 < 0.5 ? "|" : ""), 775, 193); c.restore();
+  if (t > t0 + 2.3) { const R2 = ["Time Loop Movies: Top 10", "Groundhog Day (1993)", "Is a time loop possible?", "Movies like Groundhog Day", "forum: it happened to me"]; R2.forEach((r, i) => { const k = ease(t, t0 + 2.3 + i * 0.15, 0.3); c.save(); c.globalAlpha = k; rr(c, 750, 260 + i * 130, 420, 110, 16, i === 4 ? "#fde8ea" : "#fff", 2, i === 4 ? "#e5233a" : "#d8dae0"); c.fillStyle = i === 4 ? "#b0201a" : "#1a3a8a"; c.font = "700 24px Inter, Arial"; c.textAlign = "left"; c.fillText(r, 775, 305 + i * 130); c.fillStyle = "#8a8e98"; c.font = "500 18px Inter, Arial"; c.fillText(i === 4 ? "3 years ago · 1 post" : "movies · reviews", 775, 340 + i * 130); c.restore(); }); } }
+function postCU(c: C, t: number, a1: number, a2: number, a3: number) { c.fillStyle = "#0c0d12"; c.fillRect(0, 0, WIDTH, H); rr(c, 360, 140, 1200, 800, 24, "#16181f", 4, "#2a2d38");
+  circ(c, 450, 230, 40, "#3a3d48", 3); txt(c, "?", 450, 232, 44, "#8a8e98"); c.save(); c.textAlign = "left"; c.fillStyle = "#c8ccd8"; c.font = "800 34px Inter, Arial"; c.fillText("lost_on_tuesday", 510, 222); c.fillStyle = "#6a6e7a"; c.font = "500 24px Inter, Arial"; c.fillText("posted 3 years ago", 510, 258); c.restore();
+  const ln = (s2: string, y: number, at: number, col = "#f2f2f6") => { const k = ease(t, at, 0.5); if (k <= 0) return; c.save(); c.globalAlpha = k; c.fillStyle = col; c.font = "700 60px Inter, Arial"; c.textAlign = "left"; c.fillText(s2, 430, y); c.restore(); };
+  ln("it holds up fingers.", 460, a1); ln("when it runs out, you stay.", 580, a2, "#ff3b4e");
+  if (t > a3) { const k = ease(t, a3, 0.5); c.save(); c.globalAlpha = k; rr(c, 430, 760, 640, 70, 12, "rgba(229,35,58,.15)", 3, "#e5233a"); c.fillStyle = "#ff6a78"; c.font = "800 30px Inter, Arial"; c.textAlign = "left"; c.fillText("Last active: 3 years ago", 460, 806); c.restore(); } vign(c, 0.6); }
+function callCU(c: C, t: number) { phoneFrame(c, "11:40"); circ(c, 960, 360, 110, "#d89a30", 0); txt(c, "M", 960, 365, 110, "#fff"); txt(c, "Maya", 960, 540, 56, "#111"); txt(c, "mobile", 960, 600, 28, "#8a8e98", "Inter, Arial", 600); circ(c, 960, 840, 70, "#2fb84a", 0); c.save(); c.translate(960, 840); c.rotate(-0.6); rr(c, -34, -12, 68, 24, 12, "#fff", 0); c.restore(); txt(c, "Call", 960, 945, 28, "#2a2e38", "Inter, Arial", 700); }
+function alarmsCU(c: C, t: number, ats: number[]) { phoneFrame(c, "11:42"); txt(c, "Alarms", 960, 190, 48, "#111"); ["11:50", "11:55", "11:58"].forEach((a, i) => { const k = ease(t, ats[i], 0.35); if (k <= 0) return; c.save(); c.globalAlpha = k; rr(c, 750, 260 + i * 170, 420, 140, 20, "#fff", 2, "#d8dae0"); c.fillStyle = "#111"; c.font = "300 72px Inter, Arial"; c.textAlign = "left"; c.fillText(a, 780, 355 + i * 170); c.fillStyle = "#2fb84a"; rr(c, 1060, 310 + i * 170, 80, 44, 22, "#2fb84a", 0); circ(c, 1118, 332 + i * 170, 18, "#fff", 0); c.restore(); }); }
+function bigNum(c: C, t: number, nums: [string, number][]) { for (const [n, at] of nums) { if (t < at || t > at + 0.7) continue; const k = (t - at) / 0.7; c.save(); c.globalAlpha = 1 - k * 0.6; txt(c, n, 1560, 360, 220 + 60 * k, "#ffffff"); c.restore(); } }
+function wallTick(fz: number, go: number, t: number) { return t < fz ? 30 - Math.ceil(fz - t) : t < go ? 30 : 30 + Math.floor(t - go) + 1; }
+function ghostsIn(c: C, t: number, pl: string, n: number) { c.fillStyle = "#050508"; c.fillRect(0, 0, WIDTH, H); c.save(); c.globalAlpha = 0.45; c.drawImage(IMG[pl], 0, 0, WIDTH, H); c.restore(); dark(c, 0.35);
+  for (let i = n; i >= 0; i--) { c.save(); c.globalAlpha = i === 0 ? 1 : 0.5 / (1 + i * 0.4); const x = 960 + (i % 2 ? 1 : -1) * Math.ceil(i / 2) * 150; ethan(c, x, 1000 - i * 6, 520 - i * 14, { mood: "worry", arms: "hold", armK: 1 }, t * 30 + i * 11); c.restore(); } vign(c, 0.7); }
+
 /* ---------- beats ---------- */
 const BL = (sec: number, ph: string, nth = 0) => W(sec, ph, nth);
 const TT = (TLS.find((x: any) => x.card === "title").start as number) - 0.6;
@@ -347,7 +370,14 @@ export const IMP: CBeat[] = [
   CUT(BL(1, "Ethan stops chewing"), (c, t, f) => bgCU(c, "kitchen_day", ETHAN, { mood: "worry" }, f), P(1, "Ethan stops chewing", 0.1, 960, 420)),
   CUT(BL(1, "She said that yesterday"), (c, t, f) => { plate(c, "kitchen_day"); c.save(); c.filter = "blur(5px)"; c.drawImage(IMG.kitchen_day, 0, 0); c.restore(); cu(c, MOM, { t: f, mood: "smile", flip: true }, 960, 470, 1250); c.save(); c.globalAlpha = 0.3; const o = 30 + Math.sin(t * 2) * 20; cu(c, MOM, { t: f, mood: "smile", flip: true }, 960 + o, 470 - o * 0.3, 1250); c.restore(); vign(c, 0.55); }, { k: "push", amt: 0.1 }),
   CUT(BL(1, "Moms say the same"), (c, t, f) => bgCU(c, "kitchen_day", ETHAN, { mood: "smile" }, f), { k: "push", amt: 0.05 }),
-  CUT(BL(1, "And he goes to school"), (c, t, f) => { const n = wk(t, BL(1, "And he goes to school"), 3.5, 200, 1400, 500, 0.6); street(c, t, f, { me: n }); }, { k: "pan", dx: -60 }),
+  CUT(BL(1, "And he goes to school"), (c, t, f) => { const n = wk(t, BL(1, "And he goes to school"), 3.5, 200, 700, 500, 0.6); street(c, t, f, { me: n }); }, { k: "pan", dx: -60 }),
+  CUT(BL(1, "On the way he passes"), (c, t, f) => { const n = wk(t, BL(1, "On the way he passes"), 4, 300, 900, 500, 0.5); street(c, t, f, { me: n }); }, { k: "push", amt: 0.15, x: 1200, y: 560 }),
+  CUT(BL(1, "The sidewalk is empty"), (c, t, f) => street(c, t, f, { me: { x: 900, p: { mood: "worry" } } }), { k: "push", amt: 0.6, x: 1380, y: 560 }),
+  CUT(BL(1, "The sprinklers come on"), (c, t, f) => street(c, t, f, { me: { x: 900, p: { mood: "worry" } } }), { k: "push", amt: 0.5, x: 640, y: 600 }),
+  CUT(BL(1, "A dog barks two houses"), (c, t, f) => { street(c, t, f, { me: { x: 900, p: { mood: "worry", flip: false } } }); dog(c, 1760, FY - 4, 0.5, t, t < BL(1, "A dog barks two houses") + 1.4 ? 1 : 0); }, { k: "push", amt: 0.5, x: 1600, y: 560 }),
+  CUT(BL(1, "Ethan counts"), (c, t, f) => { bgCU(c, "street", ETHAN, { mood: "worry", noBlink: true }, f); bigNum(c, t, [["1", BL(1, "One")], ["2", BL(1, "Two", 1)], ["3", BL(1, "Three")]]); }, { k: "push", amt: 0.12, x: 960, y: 420 }),
+  CUT(BL(1, "The dog barks again"), (c, t, f) => { const a = BL(1, "The dog barks again"); street(c, t, f, { me: { x: 900, p: { mood: "shock" } } }); dog(c, 1760, FY - 4, 0.5, t, 1); flash(c, t, a, "255,255,255", 0.08); }, P(1, "The dog barks again", 0.8, 1700, 560)),
+  CUT(BL(1, "Exactly like yesterday"), (c, t, f) => bgCU(c, "street", ETHAN, { mood: "gulp" }, f), { k: "push", amt: 0.1 }),
   /* THE STORY: lunch with Maya */
   CUT(S0(2), (c, t, f) => { const n = wk(t, S0(2) + 0.6, 2.2, 2100, 1240, 550, 0.55); cafe(c, t, f, { mayaX: n.x, mayaP: n.p }); }, { k: "push", amt: 0.06 }),
   CUT(BL(2, "Okay you have to hear this"), (c, t, f) => bgCU(c, "cafeteria", MAYA, { mood: "laugh", flip: true, arms: "shrug", armK: 0.7 }, f), { k: "push", amt: 0.06 }),
@@ -361,6 +391,10 @@ export const IMP: CBeat[] = [
   CUT(BL(2, "That feeling has a name"), (c, t) => dejaCard(c, t, BL(2, "That feeling has a name") + 1.0, BL(2, "About two out of three")), { k: "push", amt: 0.05 }),
   CUT(BL(2, "Ethans doesnt go away"), (c, t) => doubleExposure(c, t, "cafeteria", 4), P(2, "doesnt go away", 0.12, 960, 450)),
   CUT(BL(2, "Have you ever known"), (c, t, f) => { cafe(c, t, f, { ethP: { mood: "worry" }, mayaP: { mood: "worry" } }); dark(c, 0.35); }, { k: "push", amt: 0.1 }),
+  CUT(BL(2, "In sixth period"), (c, t, f) => classroom(c, t, f, -1), { k: "push", amt: 0.15, x: 1350, y: 300 }),
+  CUT(BL(2, "Yesterday it stopped"), (c, t, f) => bgCU(c, "classroom", ETHAN, { mood: "worry", lookUp: 1 }, f), { k: "push", amt: 0.08 }),
+  CUT(BL(2, "He waits"), (c, t) => { const fz = BL(2, "And freezes"), go = BL(2, "Then it starts ticking"); plate(c, "classroom"); c.save(); c.filter = "blur(4px)"; c.drawImage(IMG.classroom, 0, 0); c.restore(); wallClock(c, 960, 520, 330, t, wallTick(fz, go, t)); bigNum(c, t, [["1", BL(2, "One")], ["2", BL(2, "Two", 1)], ["3", BL(2, "Three", 1)]]); vign(c, 0.55); }, { k: "push", amt: 0.12, x: 960, y: 520 }),
+  CUT(BL(2, "Nobody else looks up"), (c, t, f) => classroom(c, t, f, -1), { k: "push", amt: 0.2, x: 1620, y: 600 }),
   /* THE CORNER OF MAPLE AND FIFTH */
   CUT(S0(3), (c, t, f) => { const n = wk(t, S0(3), 3.5, 2100, 1620, 430, 0.5); corner(c, t, f, { eth: n }); }, { k: "push", amt: 0.05 }),
   CUT(BL(3, "A red car waits"), (c, t, f) => { corner(c, t, f, { eth: { x: 1620, p: { mood: "smile", flip: true } } }); glow(c, 1635, 300, 160, "rgba(255,60,40,A)", 0.5); }, { k: "push", amt: 0.25, x: 800, y: 700 }),
@@ -368,6 +402,10 @@ export const IMP: CBeat[] = [
   CUT(BL(3, "A man walks a little"), (c, t, f) => { const n = wk(t, BL(3, "A man walks") - 1, 4, 420, 600, 410, 0.4); corner(c, t, f, { manX: n.x, man: n.p, eth: { x: 1620, p: { flip: true } } }); }, { k: "push", amt: 0.5, x: 480, y: 760 }),
   CUT(BL(3, "And Ethan knows"), (c, t, f) => cornerCU(c, ETHAN, { mood: "worry", flip: true }, 960, 470, 1250, f), { k: "push", amt: 0.1 }),
   CUT(BL(3, "The van isnt going to stop"), (c, t, f) => cornerCU(c, ETHAN, { mood: "shock", flip: true }, 960, 470, 1250, f), P(3, "The van isnt going to stop", 0.18, 960, 420, 0.3)),
+  CUT(BL(3, "He tries to warn them"), (c, t, f) => corner(c, t, f, { eth: { x: 1620, p: { mood: "shock", flip: true, arms: "up", armK: 0.8 } } }), { k: "push", amt: 0.15, x: 1400, y: 620 }),
+  CUT(BL(3, "Hey"), (c, t, f) => cornerCU(c, ETHAN, { mood: "angry", flip: true, arms: "up", armK: 0.9 }, 960, 470, 1250, f), P(3, "Hey", 0.12, 960, 420, 0.3)),
+  CUT(BL(3, "The woman with the coffee"), (c, t, f) => { cornerCU(c, WOMAN, { mood: "angry", flip: false, arms: "hold", armK: 0.5 }, 960, 470, 1250, f); cup(c, 1130, 980, 3.2); }, { k: "push", amt: 0.1 }),
+  CUT(BL(3, "She doesnt move"), (c, t, f) => corner(c, t, f, { eth: { x: 1620, p: { mood: "worry", flip: true } } }), { k: "push", amt: 0.5, x: 1130, y: 700 }),
   CUT(vanIn, (c, t, f) => { corner(c, t, f, { ...crashState(t), eth: { x: 1620, p: { mood: "shock", flip: true } } }); }, { k: "still", shake: 0.3 }),
   CUT(slam, (c, t, f) => { jolt(c, t, slam, 34); corner(c, t, f, { ...crashState(t), eth: { x: 1620, p: { mood: "shock", flip: true, arms: "head", armK: 1 } } }); flash(c, t, slam, "255,255,255", 0.15); for (let i = 0; i < 14; i++) { const k = t - slam; if (k > 0 && k < 1) circ(c, 420 + rnd(i) * 80 + Math.cos(i) * 400 * k, 720 + Math.sin(i * 1.7) * 200 * k + 500 * k * k, 6, "rgba(200,220,240,.9)", 0); } glitch(c, t, slam + 0.05, 0.25, 0.6); }, P(3, "slams into the back", 0.2, 500, 700, 0.6)),
   CUT(dropT, (c, t, f) => corner(c, t, f, { ...crashState(t), eth: { x: 1620, p: { mood: "shock", flip: true } } }), { k: "push", amt: 0.8, x: 1110, y: 820 }),
@@ -382,6 +420,8 @@ export const IMP: CBeat[] = [
   CUT(BL(3, "The same coffee"), (c, t, f) => corner(c, t, f, { ...crashState(t), tint: 0.2 }), { k: "push", amt: 1.4, x: 1100, y: 980 }),
   CUT(BL(3, "These arent coincidences"), (c, t, f) => cornerCU(c, ETHAN, { mood: "angry", flip: true }, 960, 470, 1250, f), { k: "push", amt: 0.14, x: 960, y: 400 }),
   CUT(BL(3, "He has lived this moment"), (c, t, f) => corner(c, t, f, { ...crashState(t), eth: { x: 1620, p: { mood: "worry", flip: true } }, tint: 0.3 }), { k: "push", amt: 0.2, x: 1620, y: 640 }),
+  CUT(BL(3, "Ethan runs the whole way"), (c, t, f) => { const n = wk(t, BL(3, "Ethan runs the whole way"), 1.6, 1620, 2300, 430, 1.1); corner(c, t, f, { ...crashState(t), eth: n }); }, { k: "push", amt: 0.06 }),
+  CUT(BL(3, "He doesnt look back"), (c, t, f) => { const n = wk(t, BL(3, "He doesnt look back"), 3.2, -200, 2100, 500, 1.1); c.save(); c.filter = "sepia(0.35) brightness(0.85)"; street(c, t, f, { me: { x: n.x, p: { ...n.p, mood: "worry" } } }); c.restore(); }, { k: "pan", dx: 60 }),
   /* PAYING ATTENTION */
   CUT(S0(4), (c, t, f) => kitchen(c, t, f, { night: true, ethanX: 980, ethanP: { mood: "worry", noBlink: true }, mom: { mood: "smile" } }), { k: "push", amt: 0.1, x: 980, y: 520 }),
   CUT(BL(4, "At dinner the weatherman"), (c, t, f) => { c.fillStyle = "#0a0b10"; c.fillRect(0, 0, WIDTH, H); tv(c, t, 960, 520, 2.6, f); vign(c, 0.6); }, { k: "push", amt: 0.06 }),
@@ -390,6 +430,10 @@ export const IMP: CBeat[] = [
   CUT(BL(4, "Ethan Youre copying me"), (c, t, f) => bgCU(c, "kitchen_night", LILY, { mood: "laugh", arms: "point", armK: 1 }, f, 960, 520, 1000), P(4, "Youre copying me", 0.12, 960, 460)),
   CUT(BL(4, "Mom laughs"), (c, t, f) => kitchen(c, t, f, { night: true, ethanX: 980, ethanP: { mood: "worry" }, mom: { mood: "laugh" }, lily: { mood: "laugh" } }), { k: "push", amt: 0.1, x: 1340, y: 560 }),
   CUT(BL(4, "Ethan doesnt"), (c, t, f) => bgCU(c, "kitchen_night", ETHAN, { mood: "worry", noBlink: true }, f), { k: "push", amt: 0.1 }),
+  CUT(BL(4, "Mom Whats tomorrow"), (c, t, f) => bgCU(c, "kitchen_night", ETHAN, { mood: "worry" }, f), { k: "push", amt: 0.08 }),
+  CUT(BL(4, "Wednesday honey"), (c, t, f) => bgCU(c, "kitchen_night", MOM, { mood: "smile", flip: true }, f), { k: "push", amt: 0.08 }),
+  CUT(BL(4, "Taco day"), (c, t, f) => bgCU(c, "kitchen_night", LILY, { mood: "laugh", arms: "up", armK: 1 }, f, 960, 520, 1000), { k: "push", amt: 0.1 }),
+  CUT(BL(4, "Ethan nods"), (c, t, f) => { bgCU(c, "kitchen_night", ETHAN, { mood: "worry", noBlink: true }, f); dark(c, 0.15); }, { k: "push", amt: 0.14, x: 960, y: 420 }),
   CUT(BL(4, "He checks the calendar"), (c, t) => calendarCU(c, t, BL(4, "Tuesday October fourteenth")), { k: "push", amt: 0.2, x: 1110, y: 590 }),
   CUT(BL(4, "He checks his phone"), (c, t) => phoneCU(c, t, "date"), { k: "push", amt: 0.25, x: 960, y: 400 }),
   CUT(BL(4, "That night"), (c, t, f) => { bedroomNight(c, t, f, 1); ethan(c, 760, RF, 520, { mood: "worry" }, f); dark(c, 0.2); }, { k: "push", amt: 0.06 }),
@@ -419,6 +463,14 @@ export const IMP: CBeat[] = [
   CUT(BL(6, "It isnt"), (c, t) => listCU(c, t, L6, BL(6, "Its the same day")), P(6, "Its the same day", 0.12, 960, 880)),
   CUT(BL(6, "And the thing in his room"), (c, t, f) => { bgCU(c, "bedroom_night", ETHAN, { mood: "worry" }, f); glow(c, 400, 600, 600, "rgba(255,190,110,A)", 0.3); }, { k: "push", amt: 0.1 }),
   CUT(BL(6, "Its counting"), (c, t) => listCU(c, t, L6, 0, BL(6, "Two fingers")), { k: "push", amt: 0.5, x: 1390, y: 400 }),
+  CUT(BL(6, "He searches online"), (c, t) => searchCU(c, t, BL(6, "He searches online") + 0.3), { k: "push", amt: 0.75, x: 960, y: 330 }),
+  CUT(BL(6, "But one old post"), (c, t) => postCU(c, t, BL(6, "It holds up fingers"), BL(6, "When it runs out"), BL(6, "The kid never posted")), { k: "push", amt: 0.1, x: 900, y: 520 }),
+  CUT(BL(6, "When it runs out"), (c, t) => { const a = BL(6, "When it runs out"); jolt(c, t, a, 10); postCU(c, t, 0, a, BL(6, "The kid never posted")); }, P(6, "When it runs out", 0.15, 900, 560)),
+  CUT(BL(6, "The post is three years old"), (c, t) => postCU(c, t, 0, 0, BL(6, "The kid never posted")), { k: "push", amt: 0.25, x: 760, y: 780 }),
+  CUT(BL(6, "The clock on his phone"), (c, t) => callCU(c, t), { k: "push", amt: 0.1, x: 960, y: 500 }),
+  CUT(BL(6, "Then he remembers"), (c, t, f) => { c.save(); c.filter = "sepia(0.55) brightness(0.85)"; bgCU(c, "hallway", MAYA, { mood: "worry", flip: true }, f); c.restore(); glitch(c, t, BL(6, "Then he remembers"), 0.25, 0.4); }, { k: "push", amt: 0.1 }),
+  CUT(BL(6, "Ethan puts the phone down"), (c, t, f) => { bgCU(c, "bedroom_night", ETHAN, { mood: "worry" }, f); glow(c, 400, 600, 600, "rgba(255,190,110,A)", 0.3); }, { k: "push", amt: 0.1 }),
+  CUT(BL(6, "Maybe he has made it"), (c, t) => ghostsIn(c, t, "bedroom_night", Math.min(8, 1 + Math.floor((t - BL(6, "Maybe he has made it")) * 3))), { k: "pull", amt: 0.2 }),
   CUT(BL(6, "What do you think"), (c, t) => { listCU(c, t, L6, 0, 0); dark(c, 0.35); }, { k: "push", amt: 0.1 }),
   /* THE TEST */
   CUT(S0(7), (c, t, f) => { bgCU(c, "bedroom_night", ETHAN, { mood: "angry" }, f); glow(c, 400, 600, 600, "rgba(255,190,110,A)", 0.3); }, { k: "push", amt: 0.1 }),
@@ -426,6 +478,8 @@ export const IMP: CBeat[] = [
   CUT(BL(7, "If you find this"), (c, t) => noteCU(c, t, { l1: (t - BL(7, "If you find this")) / 2.6 }), { k: "push", amt: 0.15, x: 860, y: 440 }),
   CUT(BL(7, "He folds it"), (c, t) => shelfCU(c, t, { noteIn: (t - BL(7, "inside his old math book")) / 0.8 }), { k: "push", amt: 0.12, x: 1000, y: 500 }),
   CUT(BL(7, "Nobody ever touches"), (c, t) => { shelfCU(c, t, { noteIn: 1 }); c.save(); c.globalAlpha = 0.25; for (let i = 0; i < 80; i++) circ(c, 820 + rnd(i) * 400, 300 + rnd(i * 3) * 30, 2, "#ddd", 0); c.restore(); }, { k: "push", amt: 0.2, x: 1020, y: 520 }),
+  CUT(BL(7, "Then he sets three alarms"), (c, t) => alarmsCU(c, t, [BL(7, "Eleven fifty"), BL(7, "Eleven fifty five"), BL(7, "Eleven fifty eight")]), { k: "push", amt: 0.45, x: 960, y: 480 }),
+  CUT(BL(7, "This time he is going"), (c, t, f) => { bgCU(c, "bedroom_night", ETHAN, { mood: "angry", noBlink: true }, f); glow(c, 400, 600, 600, "rgba(255,190,110,A)", 0.3); }, { k: "push", amt: 0.14, x: 960, y: 420 }),
   CUT(BL(7, "If tomorrow is really"), (c, t, f) => { bedroomNight(c, t, f, 1); ethan(c, 1000, RF, 520, { mood: "worry", flip: true }, f); dark(c, 0.3); }, { k: "push", amt: 0.08 }),
   CUT(BL(7, "But if its still Tuesday"), (c, t, f) => { bgCU(c, "bedroom_night", ETHAN, { mood: "gulp" }, f); dark(c, 0.2); }, { k: "push", amt: 0.14, x: 960, y: 420 }),
   CUT(BL(7, "The clock turns"), (c, t) => { bedroomNight(c, t, 0, 0); dark(c, 0.6); digital(c, 960, 540, 2.4, t < BL(7, "eleven fifty nine") + 0.4 ? "11:58" : "11:59"); }, P(7, "eleven fifty nine", 0.1, 960, 540)),

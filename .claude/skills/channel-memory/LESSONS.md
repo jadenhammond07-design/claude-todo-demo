@@ -99,3 +99,5 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - New places: corner of Maple & Fifth (afternoon shops, traffic light, crosswalk) and the school lunchroom (reference/loop-ep2/plates.html).
 - Handwritten notes use the Caveat font (public/loop-ep2/caveat.woff2).
 - Thumbnail script writes to a fixed file name: change it per episode before running (it once overwrote Ep1's thumbnails; restored from git).
+- USER FEEDBACK (Ep2 v1): "the voices are misaligned... characters not opening and closing their mouth". RULE for every video: characters' mouths must move with their own voice lines. How: run3.py writes a per-frame `mouth` map (voice loudness per speaker) into the timeline json; beats map each character look to its speaker (SPK map) and pass `talk` to stick(); stick.ts draws an open mouth sized by `talk`. Check talking frames on the contact sheet before rendering.
+- USER FEEDBACK: long episodes must be at least 8 minutes. Ep2 extended to ~8:08 by adding real story beats (dog bark count, clock freeze, warning at the crash, "What's tomorrow?", the old forum post, the midnight call, three alarms), not padding.

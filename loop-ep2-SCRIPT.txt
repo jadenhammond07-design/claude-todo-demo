@@ -1,6 +1,6 @@
 THE DAY THAT REFUSED TO END · EPISODE 2 OF 4: I'VE SEEN THIS BEFORE
 Voices: narrator = Michael · <v ETHAN> = Ethan (16, teen boy) · <v MOM> = Mom · <v LILY> = Lily (8, little sister)
-<v MAYA> = Maya (16, best friend, girl) · <v TV> = TV weatherman · <v MAN> = man at the crash · <v THING> = the figure (broken whisper)
+<v MAYA> = Maya (16, best friend, girl) · <v TV> = TV weatherman · <v MAN> = man at the crash (with the dog) · <v THING> = the figure (broken whisper)
 Picture: everything third person EXCEPT the sleep-paralysis scenes (PART 1 and PART 6), which are first person, through Ethan's eyes.
 On-screen stamp in the corner: "TUESDAY · OCT 14" every morning (the same date, on purpose). No headphones.
 
@@ -21,6 +21,8 @@ His alarm goes off at seven. <break time="0.4s" /> Pancakes. <break time="0.3s" 
 <v MOM>"Morning, sleepyhead. <break time="0.3s" /> Eat something before you go."</v> <break time="0.8s" />
 Ethan stops chewing. <break time="0.5s" /> She said that yesterday. <break time="0.4s" /> The exact same way. <break time="1.0s" />
 Moms say the same things all the time, he tells himself. <break time="0.4s" /> And he goes to school.
+On the way, he passes the spot across the street. <break time="0.5s" /> The place where the other Ethan stood. <break time="0.6s" /> The sidewalk is empty. <break time="0.4s" /> The sprinklers come on. <break time="0.3s" /> A dog barks, two houses down. <break time="0.8s" />
+Ethan counts. <break time="0.4s" /> One. <break time="0.3s" /> Two. <break time="0.3s" /> Three. <break time="0.6s" /> The dog barks again. <break time="0.4s" /> Right on three. <break time="0.4s" /> Exactly like yesterday.
 
 ==================================================================
 PART 3: THE STORY
@@ -34,6 +36,7 @@ Ethan doesn't know. <break time="0.5s" /> The words were just already there. <br
 That feeling has a name. <break time="0.3s" /> Déjà vu. <break time="0.4s" /> About two out of three people say they've felt it at least once. <break time="0.4s" /> It usually lasts a few seconds. <break time="1.0s" />
 Ethan's doesn't go away. <break time="0.6s" />
 Have you ever known what someone was about to say? <break time="0.4s" /> Tell me in the comments.
+In sixth period, Ethan stares at the clock above the board. <break time="0.5s" /> Yesterday, it stopped. <break time="0.4s" /> Just for a few seconds. <break time="0.8s" /> He waits. <break time="0.6s" /> The second hand reaches the six. <break time="0.5s" /> And freezes. <break time="1.0s" /> One. <break time="0.3s" /> Two. <break time="0.3s" /> Three. <break time="0.8s" /> Then it starts ticking again. <break time="0.5s" /> Nobody else looks up.
 
 ==================================================================
 PART 4: THE CORNER OF MAPLE AND FIFTH
@@ -42,13 +45,15 @@ On the walk home, Ethan stops at the corner of Maple and Fifth. <break time="0.8
 A red car waits at the light. <break time="0.4s" /> A woman holds a coffee cup. <break time="0.4s" /> A man walks a little brown dog. <break time="1.0s" />
 And Ethan knows what happens next. <break time="1.0s" />
 <v ETHAN>"The van isn't going to stop."</v> <break time="1.0s" />
+He tries to warn them. <break time="0.3s" /> <v ETHAN>"Hey! <break time="0.2s" /> Get back from the curb!"</v> <break time="0.6s" /> The woman with the coffee looks at him like he's crazy. <break time="0.5s" /> She doesn't move. <break time="0.8s" />
 A white van comes around the corner. <break time="0.4s" /> Too fast. <break time="1.2s" />
 It slams into the back of the red car. <break time="1.2s" />
 The woman drops her coffee. <break time="0.4s" /> The dog barks. <break time="0.4s" /> The van's horn gets stuck. <break time="0.8s" />
 <v MAN>"Is everyone okay?"</v> <break time="1.0s" />
 Nobody is hurt. <break time="0.4s" /> But Ethan can't breathe. <break time="0.8s" />
 He's seen this before. <break time="0.5s" /> The same cars. <break time="0.3s" /> The same corner. <break time="0.3s" /> The same coffee on the sidewalk. <break time="1.2s" />
-These aren't coincidences. <break time="0.6s" /> He has lived this moment before.
+These aren't coincidences. <break time="0.6s" /> He has lived this moment before. <break time="1.0s" />
+Ethan runs the whole way home. <break time="0.5s" /> He doesn't look back at the corner. <break time="0.5s" /> He already knows what it looks like.
 
 ==================================================================
 PART 5: PAYING ATTENTION
@@ -59,6 +64,7 @@ At dinner, the weatherman points at the map. <break time="0.6s" />
 This time, Ethan says it too. <break time="0.3s" /> Every word. <break time="0.3s" /> At the exact same time as Lily. <break time="1.0s" />
 <v LILY>"Ethan! <break time="0.3s" /> You're copying me!"</v> <break time="0.8s" />
 Mom laughs. <break time="0.4s" /> Ethan doesn't. <break time="1.0s" />
+<v ETHAN>"Mom? <break time="0.2s" /> What's tomorrow?"</v> <break time="0.5s" /> <v MOM>"Wednesday, honey. <break time="0.2s" /> Why?"</v> <break time="0.5s" /> <v LILY>"Taco day!"</v> <break time="0.6s" /> Ethan nods. <break time="0.4s" /> But he isn't sure tomorrow is coming. <break time="1.0s" />
 He checks the calendar on the fridge. <break time="0.4s" /> Tuesday, October fourteenth. <break time="0.6s" /> He checks his phone. <break time="0.4s" /> Tuesday, October fourteenth. <break time="1.0s" />
 That night, he doesn't want to fall asleep. <break time="0.5s" /> He watches the clock. <break time="0.5s" /> Eleven fifty seven. <break time="0.5s" /> Eleven fifty eight. <break time="0.8s" /> His eyes close.
 
@@ -84,6 +90,8 @@ He turns on the lamp and writes everything down. <break time="0.8s" />
 The other Ethan across the street. <break time="0.4s" /> The call he never made. <break time="0.4s" /> The man in the yellow raincoat. <break time="0.4s" /> The clock that stopped. <break time="0.4s" /> The keys on his pillow. <break time="0.4s" /> The weatherman. <break time="0.4s" /> The crash. <break time="1.2s" />
 It isn't déjà vu. <break time="0.8s" /> It's the same day. <break time="0.6s" /> Over and over. <break time="1.2s" />
 And the thing in his room isn't just showing up. <break time="0.5s" /> It's counting. <break time="0.5s" /> Two fingers. <break time="0.4s" /> Like this is the second time it's had to tell him. <break time="1.0s" />
+He searches online. <break time="0.3s" /> Can you live the same day twice? <break time="0.6s" /> It's mostly movies. <break time="0.4s" /> But one old post, from a kid in another state, says only this. <break time="0.6s" /> It holds up fingers. <break time="0.4s" /> When it runs out, you stay. <break time="1.0s" /> The post is three years old. <break time="0.4s" /> The kid never posted again. <break time="1.2s" />
+The clock on his phone says eleven forty. <break time="0.4s" /> He could call Maya. <break time="0.4s" /> Tell her everything. <break time="0.8s" /> Then he remembers what Maya told him yesterday. <break time="0.5s" /> <v MAYA>"You called me at midnight. <break time="0.3s" /> You were freaking out."</v> <break time="0.8s" /> Ethan puts the phone down. <break time="0.5s" /> Maybe he already made that call. <break time="0.4s" /> Maybe he has made it a hundred times. <break time="1.0s" />
 What do you think it's counting? <break time="0.4s" /> Tell me in the comments.
 
 ==================================================================
@@ -93,6 +101,7 @@ Ethan needs proof. <break time="0.6s" />
 He tears a page out of his notebook and writes one line. <break time="0.8s" />
 If you find this, it's real. <break time="0.5s" /> Ethan. <break time="1.0s" />
 He folds it, and hides it inside his old math book, on the bottom shelf. <break time="0.5s" /> Nobody ever touches that book. <break time="1.0s" />
+Then he sets three alarms. <break time="0.3s" /> Eleven fifty. <break time="0.3s" /> Eleven fifty five. <break time="0.3s" /> Eleven fifty eight. <break time="0.6s" /> This time, he is going to stay awake. <break time="0.5s" /> He is going to watch it happen. <break time="1.0s" />
 If tomorrow is really tomorrow, the note will be gone with the trash. <break time="0.5s" /> But if it's still Tuesday... <break time="1.0s" />
 The clock turns eleven fifty nine. <break time="1.0s" />
 Then everything goes black.

@@ -49,5 +49,17 @@ for s in segs:
     print('processed',s['spk'],round(s['s'],1))
 sf.write("voice.wav",o,sr)
 json.dump({"timeline":tl,"words":words,"duration":dur},open("timeline.json","w"))
-json.dump({"timeline":tl,"words":[{"w":w["w"],"s":w["s"],"sec":w["sec"]} for w in words],"duration":dur},open("/tmp/claude-0/gw/engine/src/long/lp2_tl.json","w"))
+# lip sync: per-frame mouth opening (0..1) for each on-screen speaker, from the voice loudness
+FPS=30; hop=sr//FPS; env={}
+for w in words:
+    if w['spk'] in ('N','THING'): continue
+    for fr in range(int((w['s']-0.03)*FPS), int((w['e']+0.03)*FPS)+1):
+        seg=o[fr*hop:(fr+1)*hop]
+        if len(seg): env.setdefault(w['spk'],{})[fr]=float(np.sqrt(np.mean(seg**2)))
+mouth={}
+for k_,d_ in env.items():
+    ref=np.percentile(list(d_.values()),90) or 1
+    mouth[k_]={str(fr):round(min(1.0,v_/ref)**0.7,2) for fr,v_ in d_.items() if v_/ref>0.08}
+json.dump({"timeline":tl,"words":[{"w":w["w"],"s":w["s"],"e":w["e"],"sec":w["sec"],"spk":w["spk"]} for w in words],"duration":dur,"mouth":mouth},open("/tmp/claude-0/gw/engine/src/long/lp2_tl.json","w"))
+print("mouth frames",{k_:len(v_) for k_,v_ in mouth.items()})
 print("duration",dur,"frames",int(dur*30)+1); print([(x['name'],x['start']) for x in tl if 'sec' in x])

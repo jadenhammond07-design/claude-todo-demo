@@ -9,7 +9,7 @@ def words(n):
     if n>=20: s.append(T[n//10]); n%=10; 
     if n: s.append(U[n])
     return s
-REP=[(["eleven","fifty","seven"],"11:57"),(["eleven","fifty","eight"],"11:58"),(["eleven","fifty","nine"],"11:59"),(["sixty","eight"],"68"),(["at","seven"],"at 7"),(["two","out","of","three"],"2 out of 3"),(["october","fourteenth"],"October 14th"),(["episode","three"],"Episode 3"),(["two","long","fingers"],"2 long fingers"),(["two","fingers"],"2 fingers"),(["two"],"Two")]
+REP=[(["eleven","forty"],"11:40"),(["eleven","fifty","five"],"11:55"),(["eleven","fifty","seven"],"11:57"),(["eleven","fifty"],"11:50"),(["three","years"],"3 years"),(["a","hundred","times"],"a hundred times"),(["eleven","fifty","eight"],"11:58"),(["eleven","fifty","nine"],"11:59"),(["sixty","eight"],"68"),(["at","seven"],"at 7"),(["two","out","of","three"],"2 out of 3"),(["october","fourteenth"],"October 14th"),(["episode","three"],"Episode 3"),(["two","long","fingers"],"2 long fingers"),(["two","fingers"],"2 fingers")]
 REP.sort(key=lambda r:-len(r[0]))
 toks=[]; i=0
 while i<len(ws):
