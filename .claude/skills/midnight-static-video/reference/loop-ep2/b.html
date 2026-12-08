@@ -1,7 +1,29 @@
 <html><body style="margin:0;width:1280px;height:720px;overflow:hidden;background:#000;font-family:Inter,Arial,sans-serif">
-<div style="position:absolute;inset:0;background:url(note.png) no-repeat;background-size:1500px auto;background-position:-80px 20px;filter:contrast(1.15)"></div>
-<div style="position:absolute;left:0;right:0;top:0;height:200px;background:linear-gradient(#000 55%,rgba(0,0,0,0))"></div>
-<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 45% 80%,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 90%)"></div>
-<div style="position:absolute;right:30px;bottom:30px;background:#e5233a;color:#fff;font-weight:900;font-size:28px;padding:8px 18px;border-radius:8px">THE DAY THAT REFUSED TO END · EP 2</div>
-<div style="position:absolute;left:0;right:0;top:24px;text-align:center;color:#fff;font-weight:900;font-size:104px;line-height:1;text-shadow:0 6px 0 #000,0 0 30px #000">WHO WROTE <span style="color:#ff2b45">THIS?</span></div>
+<canvas id="c" width="1280" height="720"></canvas>
+<script>
+const CX2=555,CY2=628;const c=document.getElementById('c').getContext('2d'),im=new Image();im.onload=()=>{
+ // note, tilted, whole message visible
+ c.save();c.translate(600,470);c.rotate(-0.05);const s=0.8;c.drawImage(im,-960*s,-540*s,1920*s,1080*s);c.restore();
+ c.fillStyle='rgba(10,0,4,.35)';c.fillRect(0,0,1280,720);
+ let g=c.createRadialGradient(560,480,80,560,480,760);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.55,'rgba(0,0,0,.5)');g.addColorStop(1,'rgba(0,0,0,.97)');c.fillStyle=g;c.fillRect(0,0,1280,720);
+ c.globalCompositeOperation='soft-light';c.fillStyle='rgba(200,20,30,.55)';c.fillRect(0,0,1280,720);c.globalCompositeOperation='source-over';
+ g=c.createLinearGradient(880,0,1280,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,'rgba(0,0,0,.92)');g.addColorStop(1,'#000');c.fillStyle=g;c.fillRect(0,0,1280,720);
+ g=c.createLinearGradient(0,0,0,240);g.addColorStop(0,'rgba(0,0,0,.85)');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(0,0,1280,240);c.fillStyle='rgba(0,0,0,.7)';c.fillRect(0,60,90,60);
+ // the hand: long bony arm out of the dark, fingers reaching down at the second line
+ const hand=()=>{c.fillStyle='#000';c.strokeStyle='#000';c.lineCap='round';c.lineJoin='round';
+  c.beginPath();c.moveTo(1320,120);c.quadraticCurveTo(1150,190,1000,300);c.lineTo(1018,336);c.quadraticCurveTo(1170,240,1320,200);c.fill();
+  c.beginPath();c.ellipse(992,332,40,30,-0.7,0,7);c.fill();
+  const fin=(a,L,bend,w)=>{const bx=992+Math.cos(a)*18,by=332+Math.sin(a)*18;const kx=bx+Math.cos(a)*L*0.5,ky=by+Math.sin(a)*L*0.5;const tx=kx+Math.cos(a+bend)*L*0.55,ty=ky+Math.sin(a+bend)*L*0.55;
+   const seg=(x0,y0,x1,y1,w0,w1)=>{const an=Math.atan2(y1-y0,x1-x0),nx=-Math.sin(an),ny=Math.cos(an);c.beginPath();c.moveTo(x0+nx*w0,y0+ny*w0);c.lineTo(x1+nx*w1,y1+ny*w1);c.lineTo(x1-nx*w1,y1-ny*w1);c.lineTo(x0-nx*w0,y0-ny*w0);c.fill();};
+   seg(bx,by,kx,ky,w,w*0.75);c.beginPath();c.arc(kx,ky,w*0.9,0,7);c.fill();seg(kx,ky,tx,ty,w*0.75,1.5);};
+  fin(2.05,210,0.35,8.5);fin(2.3,250,0.3,9);fin(2.55,240,0.25,9);fin(2.8,200,0.2,8);fin(1.55,120,0.5,8);};
+ c.save();c.filter='blur(10px)';c.globalAlpha=.55;hand();c.restore();hand();
+ // two tiny eyes in the dark, top right
+ for(const [x,y] of [[1150,150],[1176,156]]){const e=c.createRadialGradient(x,y,1,x,y,22);e.addColorStop(0,'rgba(255,255,255,.95)');e.addColorStop(.25,'rgba(220,235,255,.5)');e.addColorStop(1,'rgba(220,235,255,0)');c.fillStyle=e;c.fillRect(x-22,y-22,44,44);c.fillStyle='#fff';c.beginPath();c.ellipse(x,y,4,3,0.15,0,7);c.fill();}
+ // red circle around the second line + scribble arrow
+ c.strokeStyle='#ff1f35';c.lineWidth=7;c.shadowColor='#ff0020';c.shadowBlur=18;c.beginPath();c.ellipse(CX2,CY2,400,60,-0.05,0.2,Math.PI*2+0.05);c.stroke();c.shadowBlur=0;
+ document.documentElement.dataset.ready='1';};im.src='note.png';
+</script>
+<div style="position:absolute;left:34px;top:26px;color:#fff;font-weight:900;font-size:96px;line-height:.95;text-shadow:0 6px 0 #000,0 0 34px #000">I DIDN'T<br><span style="color:#ff2b45">WRITE THIS</span></div>
+<div style="position:absolute;right:28px;top:24px;background:#e5233a;color:#fff;font-weight:900;font-size:24px;padding:6px 14px;border-radius:7px">THE DAY THAT REFUSED TO END · EP 2</div>
 </body></html>

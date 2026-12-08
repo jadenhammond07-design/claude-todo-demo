@@ -8,8 +8,8 @@ TITLES (pick one)
 4. My Best Friend Asked How I Knew. I Didn't Have an Answer.
 
 THUMBNAILS
-A: loop-ep2-thumb-A.png  "IT'S CLOSER" (the figure holding up two fingers, 11:59)  ← start with this one
-B: loop-ep2-thumb-B.png  "WHO WROTE THIS?" (the note, with the second line underneath)
+B: loop-ep2-thumb-B.png  "I DIDN'T WRITE THIS" (the note, red circle on the second line, a black hand reaching out of the dark, two tiny eyes)  ← start with this one
+A: loop-ep2-thumb-A.png  "IT'S CLOSER" (the figure holding up two fingers, 11:59)
 
 DESCRIPTION
 "You've... been... here..."
