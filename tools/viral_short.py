@@ -78,7 +78,11 @@ for c in cfg["clips"]:
         # flash-forward caption of the same line
     ffwords = [x for x in toks if x["s"] >= ffs - 0.02]
     if ffwords: ass.append(f"Dialogue: 1,{ts(0.05)},{ts(FF - 0.05)},Cap,,0,0,0,,{fmt(ffwords[-c.get("ffn", 3):], True)}")
-    open(f"{c['name']}.ass", "w").write("\n".join(ass))
+    import re as _re
+    NUM = {"FIFTY": "5", "FORTY": "4"}; DIG = {"SEVEN": "7", "EIGHT": "8", "NINE": "9", "FIVE": "5"}
+    txt_ = "\n".join(ass)
+    txt_ = _re.sub(r"\{\\c&H[0-9A-F]+&\}ELEVEN \{(\\c&H[0-9A-F]+&)\}(FIFTY|FORTY) \{\\c&H[0-9A-F]+&\}(SEVEN|EIGHT|NINE|FIVE)", lambda m: "{" + m.group(1) + "}11:" + NUM[m.group(2)] + DIG[m.group(3)], txt_)
+    open(f"{c['name']}.ass", "w").write(txt_)
     # filter graph
     parts = []; vlab = []; alab = []
     def seg(i, s0, e0):

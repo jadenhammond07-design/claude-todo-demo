@@ -1,0 +1,6 @@
+{"timeline": "/tmp/claude-0/lp2/v/timeline.json", "src": "/tmp/claude-0/lp2/clean.mp4", "sfx": "/tmp/claude-0/pack/Stick3D-Pack/sfx-ep5", "outdir": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp2", "tag": "THE DAY THAT REFUSED TO END", "sub": "THE MONSTER IS WATCHING", "end": 7.0,
+"hot": ["ethan","foot","bed","fingers","clock","points","note","handwriting","again","underneath"],
+"clips": [
+ {"name": "loop2-foot", "x": 775, "start": [5, "It isn't in the corner anymore."], "end": [5, "here...\""], "cliff": [5, "\"You've..."], "ffhook": "\"YOU'VE...\\NBEEN... HERE...\"", "hook": "IT WAS AT THE\\NFOOT OF MY BED", "q": "SUBSCRIBE...\\NOR IT'S AT THE\\NFOOT OF YOUR BED", "sub": "TONIGHT. 11:59.", "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp2/q1.wav"},
+ {"name": "loop2-note", "start": [8, "He runs to the shelf."], "end": [8, "You figured it out again."], "cliff": [8, "You figured it out again."], "ffhook": "SOMEONE\\NWROTE BACK", "ffn": 5, "hook": "I LEFT MYSELF\\NA NOTE", "q": "SUBSCRIBE...\\NOR YOU'LL FIND\\NA NOTE TOO", "sub": "IN YOUR OWN HANDWRITING", "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp2/q2.wav"}
+]}
