@@ -1,0 +1,1 @@
+cd sec && for f in *.txt; do b=${f%.txt}; mkdir -p al_$b && cp $f al_$b/script.txt && cp /tmp/claude-0/lp3/spE.json al_$b/spoken.json; python3 -I $P/tools/voice/align.py $b.wav al_$b/script.txt al_$b/words.json 2>&1 | tail -1 | cut -c1-200 | sed "s/^/$b: /"; done

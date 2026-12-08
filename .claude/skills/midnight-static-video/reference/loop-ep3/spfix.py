@@ -1,0 +1,4 @@
+import json
+d=json.load(open('/tmp/claude-0/spD.json'))
+d.update({'déjà':'day','déjà vu':'day zhah voo','vu.':'voo','sleepyhead.':'sleepy head','Maple':'maple','sixteen.':'sixteen',"That's":'that is','sleepyhead,':'sleepy head',"Ethan's":'ethan s','sleepyhead':'sleepy head',"You've":'you have','Fifth.':'fifth','fourteenth.':'fourteenth','fourteenth':'fourteenth','Moms':'moms',"van's":'vans',"What's":'what is',"he's":'he is',"isn't":'is not',"doesn't":'does not',"It's":'it is',"Grove.":'grove',"Grove":'grove',"one's":'ones',"you've":'you have',"I'd":'i would',"I've":'i have',"We're":'we are',"we're":'we are',"They're":'they are',"someone's":'someones',"it's":'it is',"He's":'he is',"Ethan's":'ethan s',"Who's":'who is',"who's":'who is','hoodie.':'hood e','hoodies.':'hood ease','hoodie':'hood e',"o'clock.":'a clock',"o'clock":'a clock','streetlights':'street lights',"Maya's.":'mayas',"Maya's":'mayas'})
+json.dump(d,open('/tmp/claude-0/lp3/spE.json','w'))

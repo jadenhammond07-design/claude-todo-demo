@@ -102,3 +102,12 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - USER FEEDBACK (Ep2 v1): "the voices are misaligned... characters not opening and closing their mouth". RULE for every video: characters' mouths must move with their own voice lines. How: run3.py writes a per-frame `mouth` map (voice loudness per speaker) into the timeline json; beats map each character look to its speaker (SPK map) and pass `talk` to stick(); stick.ts draws an open mouth sized by `talk`. Check talking frames on the contact sheet before rendering.
 - USER FEEDBACK: long episodes must be at least 8 minutes. Ep2 extended to ~8:08 by adding real story beats (dog bark count, clock freeze, warning at the crash, "What's tomorrow?", the old forum post, the midnight call, three alarms), not padding.
 - USER REQUEST (Ep2 Shorts): end every Short on a scary "subscribe or..." threat that fits the story, e.g. "Subscribe... or tonight... it's at the foot of YOUR bed" / "...or you'll find a note too. In your own handwriting." Voiced in the monster's whisper with the duuu braam under it, loud enough (same level as the story). Times in Short captions as digits (11:59).
+
+## THE DAY THAT REFUSED TO END · Episode 3 notes (Jan 2027)
+- Ep3 "THE WRONG WAY OUT": 8:12 of story + forest tail. New voices: DRIVER = am_adam 0.95 (man, 124 Hz), OTHER = am_echo 0.92 at Ethan's rate + hollow echo filter (same pitch as Ethan on purpose: he IS Ethan; the 3-pass check flags this pair, accepted).
+- The other Ethan talks in Ep3, but only in wide / medium shots in shadow (otherMed zoom ≤ 2.1, brightness 0.45), never a face close-up. His mouth moves (stick.ts now allows talk on stare characters).
+- New plates (reference/loop-ep3/plates.html): bus_station (closed depot + bench), bus_side (windows clip a live outside layer: trees, lights, rain, highway signs), bus_aisle (windshield shows corner_night), corner_night (streetlight pool, bank clock digits drawn live at 1810,400), stairs (landing left, kitchen doorway right).
+- Zooming into a plate (bank clock, doorway): clamp the zoom center so the frame never shows past the plate edge (black strip). Check on the contact sheet.
+- Seated characters: a solid table front (tablecloth panel) hides the legs; a thin table top alone reads as "standing behind a table".
+- Fact cards start with a "REAL FACT" header so the first second is never a black screen.
+- Captions: "try" lowercase mid-sentence, numbers as digits (Try 46, 9:40, 10:30, 11:00, 11:30, 17 hours, 30 seconds).
