@@ -7,11 +7,10 @@ TITLES (under 60 characters, each asks a question, never repeats the thumbnail w
 3. What Happens When You Only Have One Try Left?
 4. Is the Thing at the Foot of My Bed Counting Down?
 
-THUMBNAILS (3 versions for YouTube "Test & Compare", all follow the channel rules:
-one big scared face with eye whites, glowing outline, 3 words max, EP 3 badge, bottom-right empty)
-- C (experimental): loop-ep3-thumb-C.png  Ethan terrified, the other Ethan sitting at the kitchen table far away in the shadows, "NOT ME?"  <- post with Title 1
-- A (safe): loop-ep3-thumb-A.png  Ethan's terrified face with a red glow, "ONE TRY LEFT"
-- B (creepy detail): loop-ep3-thumb-B.png  the thing behind him holding up ONE finger, a red 11:59 clock, "IT'S COUNTING"
+THUMBNAILS (3 versions for YouTube "Test & Compare". Dark theme, real shots from the episode, the characters exactly as they look in the show)
+- C: loop-ep3-thumb-C.png  the other Ethan at the kitchen table next to Mom, the stairs in the dark, "NOT ME?"  <- post with Title 1
+- A: loop-ep3-thumb-A.png  Ethan's scared face under the streetlight at night, "ONE TRY LEFT"
+- B: loop-ep3-thumb-B.png  the thing in his room holding up one finger, "IT'S COUNTING"
 
 DESCRIPTION
 "Last... one..."
