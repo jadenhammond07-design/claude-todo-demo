@@ -20,13 +20,13 @@ def shadow(im,draw_fn,off=(10,14),blur=18,a=140):
     l=Image.new('RGBA',(W,H),(0,0,0,0)); draw_fn(ImageDraw.Draw(l),(0,0,0,255))
     sh=Image.new('RGBA',(W,H),(0,0,0,0)); sh.paste(l,(off[0]*S,off[1]*S),l)
     a_=sh.split()[3].filter(ImageFilter.GaussianBlur(blur*S)).point(lambda v:v*a//255); im.paste((0,0,0),(0,0),a_)
-def host(im,cx,cy,R,look=(0,0),mood='shock'):
+def host(im,cx,cy,R,look=(0,0),mood='shock',sh=True):
     """cartoon host: white round head, red cap, black hoodie, hands on cheeks, big eyes with whites"""
     d=ImageDraw.Draw(im); o=int(R*0.075); K=(12,12,16)
     def body(d,col=None):
         d.polygon([(cx-R*1.05,cy+R*0.75),(cx+R*1.05,cy+R*0.75),(cx+R*1.5,cy+R*3.2),(cx-R*1.5,cy+R*3.2)],fill=col or (38,38,48),outline=K,width=o)
         d.ellipse([cx-R*1.15,cy+R*0.45,cx+R*1.15,cy+R*1.25],fill=col or (30,30,40),outline=K,width=o)
-    shadow(im,lambda dd,c:(dd.ellipse([cx-R*1.1,cy-R*1.25,cx+R*1.25,cy+R*1.05],fill=c),body(dd,c)))
+    if sh: shadow(im,lambda dd,c:(dd.ellipse([cx-R*1.1,cy-R*1.25,cx+R*1.25,cy+R*1.05],fill=c),body(dd,c)))
     body(d)
     for sx in (-0.2,0.2): d.line([(cx+R*sx,cy+R*1.05),(cx+R*sx,cy+R*1.75)],fill=(240,240,240),width=int(R*0.08))
     # arms up to cheeks
@@ -78,6 +78,24 @@ def monster(im,fx,fy,h,glow=None,eyes=(255,255,255)):
     hx,hy=fx-h*0.01,fy-h*0.93; r=h*0.05
     for (ox,oy,rr) in ((0,0,1),(-0.6,-0.5,0.6),(0.55,-0.4,0.7),(0.2,0.5,0.6)): d.ellipse([hx+ox*r-rr*r,hy+oy*r-rr*r,hx+ox*r+rr*r,hy+oy*r+rr*r],fill=K)
     for ex in (-0.35,0.3): d.ellipse([hx+ex*r-r*0.13,hy-r*0.13,hx+ex*r+r*0.13,hy+r*0.13],fill=eyes)
+def cutout(im,*a,ow=10,**k):
+    t=Image.new('RGB',(W,H),(255,0,255)); host(t,*a,sh=False,**k)
+    m=Image.eval(t.convert('RGB').split()[1],lambda v:255 if v>0 else 0)
+    r,g,b=t.split(); key=Image.eval(Image.merge('RGB',(r,g,b)).convert('L'),lambda v:0)
+    import numpy as np
+    A=np.array(t); m=Image.fromarray((~((A[:,:,0]==255)&(A[:,:,1]==0)&(A[:,:,2]==255))).astype('uint8')*255)
+    big=m.filter(ImageFilter.GaussianBlur(ow*S)).point(lambda v:255 if v>8 else 0)
+    shd=big.filter(ImageFilter.GaussianBlur(22*S)).point(lambda v:v*150//255)
+    im.paste((0,0,0),(14*S,18*S),shd); im.paste((255,255,255),(0,0),big.filter(ImageFilter.GaussianBlur(1.5*S))); im.paste(t,(0,0),m)
+def claw(im,pts,w=16,fingers=True):
+    d=ImageDraw.Draw(im); K=(5,5,8); p=[(x*S,y*S) for x,y in pts]
+    d.line(p,fill=K,width=w*S,joint='curve')
+    if fingers:
+        (x1,y1),(x2,y2)=p[-2],p[-1]; a=math.atan2(y2-y1,x2-x1)
+        for da in (-0.6,-0.15,0.35,0.8):
+            L=95*S; mx,my=x2+math.cos(a+da*0.8)*L*0.6,y2+math.sin(a+da*0.8)*L*0.6; ex,ey=mx+math.cos(a+da*0.8+1.1)*L*0.6,my+math.sin(a+da*0.8+1.1)*L*0.6
+            d.line([(x2,y2),(mx,my),(ex,ey)],fill=K,width=int(w*0.42*S),joint='curve'); d.ellipse([ex-w*0.3*S,ey-w*0.3*S,ex+w*0.3*S,ey+w*0.3*S],fill=K)
+        d.ellipse([x2-w*0.9*S,y2-w*0.9*S,x2+w*0.9*S,y2+w*0.9*S],fill=K)
 def text(im,s,cx,cy,size,fill,rot=0,stroke=None,sc=(0,0,0)):
     f=fnt(size); sw=int((stroke or size*0.09)*S)
     l=Image.new('RGBA',(W,H),(0,0,0,0)); dd=ImageDraw.Draw(l)
@@ -102,8 +120,10 @@ def save(im,n):
 # ---------- A: YELLOW + ELECTRIC BLUE  ("20" -> "20M?")  monster peeking behind ----------
 im=radial((255,226,60),(255,170,0),0.32,0.5,0.9); rays(im,380,380,(255,255,255),20,55)
 d=ImageDraw.Draw(im)
-monster(im,600*S,690*S,520*S)                      # creepy detail standing behind him
-host(im,370*S,330*S,175*S,look=(0.9,-0.1))
+dd=ImageDraw.Draw(im); dd.rectangle(P(520,60,720,720),fill=(25,20,30)); dd.rectangle(P(505,45,735,720),outline=(120,70,0),width=14*S)
+monster(im,615*S,720*S,560*S,eyes=(255,255,255))
+cutout(im,370*S,330*S,175*S,look=(0.9,-0.1))
+claw(im,[(655,290),(640,400),(570,470)],22)
 # view counter card
 d.rounded_rectangle(P(780,90,1240,230),24*S,fill='white',outline=(0,0,0),width=6*S)
 d.rounded_rectangle(P(812,125,882,195),14*S,fill=(229,35,58)); d.polygon(P(836,140,836,180,868,160),fill='white'); d.text(P(905,105),'20 views',font=fnt(80),fill=(90,90,100))
@@ -117,7 +137,7 @@ im=radial((10,70,85),(2,10,16),0.7,0.45,0.8)
 monster(im,930*S,690*S,620*S,glow=(255,120,30))
 ring(im,925,113,80,80,(255,140,0),12)
 arrow(im,[(760,140),(800,130),(830,124)],(255,140,0),20)
-host(im,360*S,350*S,185*S,look=(1,-0.2))
+cutout(im,360*S,350*S,185*S,look=(1,-0.2))
 text(im,'IT MADE',780,330,110,(255,255,255),-4)
 text(im,'THIS',800,450,140,(255,140,0),-4)
 badge(im,'FREE PROMPT',(255,140,0),(0,0,0)); save(im,'B')
@@ -133,7 +153,8 @@ im.paste(sc,(int(px0+20*S),int(py0+60*S)))
 monster(im,890*S,560*S,420*S)
 d.rounded_rectangle(P(745,565,1035,670),18*S,fill=(198,255,0),outline=(0,0,0),width=5*S)
 d.text(P(890,617),'20,000,000 views',font=fnt(40),fill=(0,0,0),anchor='mm')
-host(im,330*S,350*S,180*S,look=(1,0))
+gl=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(gl).ellipse(P(520,150,900,650),fill=(198,255,0,120)); gl=gl.filter(ImageFilter.GaussianBlur(70*S)); im.paste(gl,(0,0),gl)
+cutout(im,330*S,350*S,180*S,look=(1,0))
+claw(im,[(800,360),(700,430),(600,500),(545,510)],24)
 text(im,'ONE',590,110,110,(198,255,0),-6); text(im,'PROMPT?',590,215,100,(198,255,0),-6)
-arrow(im,[(610,300),(660,360),(705,390)],(198,255,0),22)
 badge(im,'FREE PROMPT',(198,255,0),(0,0,0)); save(im,'C')
