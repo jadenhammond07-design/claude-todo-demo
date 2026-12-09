@@ -40,7 +40,7 @@ for c in cfg["clips"]:
         return FF + acc / SPEED
     main = sum(e - s for s, e in segs) / SPEED; tot = FF + main + END
     if DRY: print(c["name"], "total", round(tot, 1), "main", round(main, 1)); continue
-    if tot > 25.0:
+    if tot > c.get("maxlen", 25.0):
         raise SystemExit(f"{c['name']} too long: {tot:.1f}s")
     # captions
     groups = []; cur = []
