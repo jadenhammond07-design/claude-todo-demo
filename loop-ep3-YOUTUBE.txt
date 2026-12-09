@@ -1,15 +1,17 @@
 THE DAY THAT REFUSED TO END · EPISODE 3: THE WRONG WAY OUT
 Post: Thursday, January 28 2027, 4 PM ET
 
-TITLES (pick one)
-1. ⭐ I Heard My Own Voice Downstairs. I Was Still on the Stairs.
-2. I Found a Notebook in My Handwriting. I've Lived This Day 46 Times.
-3. I Took the Last Bus Out of Town. It Brought Me Back.
-4. The Thing in My Room Held Up One Finger. "Last... One..."
+TITLES (under 60 characters, each asks a question, never repeats the thumbnail words)
+1. ⭐ Who's Answering My Mom in My Voice?
+2. Why Did the Last Bus Bring Me Back Home?
+3. What Happens When You Only Have One Try Left?
+4. Is the Thing at the Foot of My Bed Counting Down?
 
-THUMBNAILS
-B: loop-ep3-thumb-B.png  "THAT'S NOT ME" (the other Ethan at the kitchen table, glowing white eyes)  ← start with this one
-A: loop-ep3-thumb-A.png  "LAST ONE" (the figure holding up one finger, 11:59)
+THUMBNAILS (3 versions for YouTube "Test & Compare", all follow the channel rules:
+one big scared face with eye whites, glowing outline, 3 words max, EP 3 badge, bottom-right empty)
+- C (experimental): loop-ep3-thumb-C.png  Ethan terrified, the other Ethan sitting at the kitchen table far away in the shadows, "NOT ME?"  <- post with Title 1
+- A (safe): loop-ep3-thumb-A.png  Ethan's terrified face with a red glow, "ONE TRY LEFT"
+- B (creepy detail): loop-ep3-thumb-B.png  the thing behind him holding up ONE finger, a red 11:59 clock, "IT'S COUNTING"
 
 DESCRIPTION
 "Last... one..."
