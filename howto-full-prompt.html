@@ -59,7 +59,7 @@ foot{display:block;color:var(--soft);font-size:14px;margin-top:36px}
 FOR EVERY VIDEO, GIVE ME:
 1. The finished video file (1920x1080, 30 fps), at least [LENGTH, e.g. 8] minutes long.
 2. Four title ideas, with the best one marked.
-3. Two thumbnail options (1280x720): a big scary face, 2 or 3 words of text, a colored badge with the series name.
+3. Three thumbnail options (1280x720, A safe / B creepy detail / C experimental): one big scared face, 3 words max with a black outline, bottom-right corner empty, a small badge top-left.
 4. A description with a hook line, a short summary, chapters with times, 1 or 2 real facts, a "this is a fictional story" note, and one question for the comments.
 5. Three hashtags, a tag list, a pinned comment, and the best day and time to post.
 
@@ -120,7 +120,7 @@ const S=[
  ["Step 4","Voices","Make it sound real.","Every character gets a natural voice that matches their age and gender. No sped-up or pitched-up voices for kids. Narrator: calm, deep male voice. Lip sync every line so each mouth moves only with that character's own voice. Check all voices three times before the final video and tell me the result."],
  ["Step 5","Sound","Sound is half the scare.","Add real sound effects that match each scene. Quiet scary music under the whole video, and lower it whenever anyone speaks. Put a deep hit on every big reveal. Make the final mix loud and clear (about -16 LUFS) with the voice always on top."],
  ["Step 6","Fixing bugs","Tell it like you'd tell a person.","At [TIME, e.g. 2:10], [WHAT IS WRONG, e.g. the voices are out of sync / Ethan's mouth keeps moving after he stops]. I want [WHAT YOU WANT INSTEAD]. Fix it, save the lesson to LESSONS.md, then check every scene with still frames before you render again."],
- ["Step 7","Packaging","Titles, thumbnails, Shorts.","Give me 4 titles and mark the best one (no 'Part 1' in the title). Two thumbnails: a big scary face, 2 or 3 words, a colored series badge. A description with chapters, 1 or 2 real facts and a fiction note. Three hashtags and a post time. Then cut 5 Shorts under 25 seconds that stop right before the answer and end with 'full episode on my channel'."],
+ ["Step 7","Packaging","Titles, thumbnails, Shorts.","Give me 4 titles and mark the best one (no 'Part 1' in the title). Three thumbnails (A safe, B creepy detail, C experimental): one big scared face, 3 words max, bottom-right corner empty. A description with chapters, 1 or 2 real facts and a fiction note. Three hashtags and a post time. Then cut 5 Shorts under 25 seconds that stop right before the answer and end with 'full episode on my channel'."],
  ["Step 8","Memory","Never fix the same thing twice.","Save every correction I give you to LESSONS.md, with the date and what to do instead. Read LESSONS.md before every new video, and go through its checklist before you send me anything."]
 ];
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

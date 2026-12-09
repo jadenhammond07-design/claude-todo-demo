@@ -6,38 +6,41 @@ https://claude.ai/artifact/E1gT6DEmKPmS3oGPfNFixy
 IMPORTANT: the page starts PRIVATE. Open it, tap Share, and set it so anyone with the link can view it.
 Otherwise viewers can't open it.
 
-TITLES (best one marked ⭐)
-⭐ 1. I Don't Draw, Voice or Edit My Videos. Claude Does. (Free Prompt)
-2. How I Make Faceless Stick Figure Videos With AI (Full Prompt)
-3. The Exact AI Prompt Behind My Horror Channel
-4. Make Faceless YouTube Videos With Claude: Step by Step
+TITLES (best one marked ⭐, all under 60 characters, none repeat the thumbnail words)
+⭐ 1. Can One AI Prompt Run a Whole Horror Channel?
+2. How Do Faceless Stick Figure Channels Get So Many Views?
+3. I Let AI Make My Videos. Plot Twist: It Actually Works
+4. The Free Prompt Behind Every Video on My Channel?
 
-THUMBNAILS
-- Use first: howto-thumb-A.png ("AI MAKES MY VIDEOS" + prompt window + FREE PROMPT badge)
-- Backup: howto-thumb-B.png (monster frame, "I DON'T DRAW THIS. CLAUDE DOES.")
+THUMBNAILS (3 versions, test them with YouTube's "Test & Compare")
+- A (safe): howto-thumb-A.png  shocked face + green line from "20" up to "1M?"
+- B (creepy detail): howto-thumb-B.png  shocked face, the monster standing in the dark behind him, "IT MADE THIS"
+- C (experimental): howto-thumb-C.png  split screen "0" vs "1M", face in the middle, "STEAL THIS"
+All 1280x720, under 2 MB, bottom-right corner left empty for the time stamp.
 
 DESCRIPTION (copy everything between the lines)
 ------------------------------------------------
-Every video on this channel is made by talking to an AI. No camera, no drawing, no voice actor.
+Some stick figure channels went from 20 views to millions. Every video on this channel is made by talking to an AI. No camera, no drawing, no voice actor. Here's the exact system.
 
 👉 FREE FULL PROMPT (the exact one I use): https://claude.ai/artifact/E1gT6DEmKPmS3oGPfNFixy
 The prompts on screen are just the summed-up versions. The full one is at that link. Copy it, change the channel name, and make it yours.
 
-In this video I show my whole system for making stick figure story videos with Claude Code: the one big prompt, how I come up with ideas, keeping characters the same, natural voices with lip sync, creepy sound, fixing bugs, packaging titles, thumbnails and Shorts, and the memory file that stops the same mistake from happening twice.
+In this video I show my whole system for making stick figure story videos with Claude Code: the one big prompt, how I come up with ideas, keeping characters the same, natural voices with lip sync, creepy sound, fixing bugs, packaging titles, thumbnails and Shorts, 5 bonus rules that keep people watching, and the memory file that stops the same mistake from happening twice.
 
 CHAPTERS
-0:00 Made by AI
-0:48 The money (real numbers)
-2:14 What you need
-3:00 Step 1: The prompt
-3:59 Step 2: Ideas
-5:15 Step 3: Characters and places
-6:19 Step 4: Voices
-7:29 Step 5: Sound
-8:12 Step 6: Fixing bugs
-9:17 Step 7: Packaging
-10:14 Step 8: Memory
-10:54 The whole system
+0:00 20 views to millions?
+0:21 The money (real numbers)
+0:58 What you need
+1:19 Step 1: The prompt
+1:57 Step 2: Ideas
+2:41 Step 3: Characters
+3:18 Step 4: Voices
+3:58 Step 5: Sound
+4:26 Step 6: Fixing bugs
+5:04 Step 7: Packaging
+5:34 Bonus: 5 rules to keep people watching
+6:15 Step 8: Memory
+6:42 The whole system
 
 NUMBERS IN THIS VIDEO (sources)
 - YouTube Shorts gets about 200 billion views a day on average (YouTube CEO Neal Mohan, Cannes Lions, June 2025).
@@ -54,7 +57,7 @@ Watch the series made with this system: The Day That Refused To End, Episode 1 i
 ------------------------------------------------
 
 PINNED COMMENT
-What would YOU make with this prompt? Horror, comedy, or true stories? 👇
+Which step are you trying first tonight? Drop the number 👇 (1–8)
 (Full prompt link is in the description.)
 
 HASHTAGS
@@ -67,3 +70,9 @@ POST TIME
 Sunday, January 31, 2027 at 2:00 PM ET.
 That falls between Episode 3 (Thu Jan 28) and Episode 4 (Thu Feb 4), so it doesn't land on the same day as a story episode.
 It also sends new viewers to the series. If you'd rather post it sooner, any Sunday at 2 PM ET works.
+
+COMMUNITY POLL IDEA (post 2 days after)
+"What should the next how-to video be?"  Thumbnails / Shorts / Writing scary hooks / Growing from 0
+
+RETENTION CHECK (after 48 hours)
+Look at the retention graph: if people leave before 0:21, the hook needs to be shorter. If there's a big drop at a step, tell me which one and I'll tighten it for next time.

@@ -131,3 +131,12 @@ Newest rules win. Format: `- date: what happened → RULE`.
   - Shorts loop and end on "full story on my channel"
   - titles under 60 characters with no episode number
 - Applies to regular story videos. The how-to explainer (12 min) was already in progress under the old request.
+
+## Explainer v2 (snappier rebuild, Dec 2026)
+- User wanted MORE energy: "not so flat", "no boring parts", "sell some dreams". What worked:
+  - Host voice am_puck at speed 1.1 (melody 4.4 vs am_michael 3.5) + presence EQ/compressor. Passed 3-pass check.
+  - Tighter script (~1,470 words, 7:08) with a teaser line ending every part ("the next step could change your channel"), a "COMING UP" card before each step, and a BONUS section (5 rules) before the last step.
+  - Motion: gesture + hop/squash on every sentence, jump-cut zoom per sentence, whip-slide transitions with speed lines, word slams (with a dark band behind so they never clash with titles), step progress bar on top.
+  - Sound: whoosh on every cut, impact on slams, riser + boom on each step intro, typing under terminals, camera click on "Screenshot this", duuu on the reveal, upbeat "pulse" music.
+- Keep hype honest: "could", real stats with sources.
+- Explainers have no episode number: thumbnail badge says "FREE PROMPT" instead of "EP X".
