@@ -143,3 +143,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Thumbnails (user asked for "colors that pop, more clickable"): draw them from scratch in PIL (thumbs2.py) instead of cropping video frames.
   Opposite-color pairs (yellow/blue, teal/orange, pink/lime), sun rays, a big shocked face with eye whites + hands on cheeks + sweat drop,
   arrows + rings, the monster as a hidden creepy detail, and a mild tease number with "?" ("20M?").
+
+## Look change (Dec 2026)
+- User saw the 8 s three.js test (dark hallway, monster walk, lights popping out, eyes close-up) and said: edit all videos that way from now on, unless told otherwise.
+- Weak spot to fix next time: the monster's body looks like simple tubes in close-ups. Give it a smoother, thinner body.

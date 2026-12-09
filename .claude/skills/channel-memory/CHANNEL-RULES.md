@@ -4,6 +4,13 @@ Apply these to EVERY regular video (scripts, titles, Shorts, thumbnails) from no
 Where they clash with older notes in LESSONS.md, THESE WIN.
 The other saved rules still apply: voices, the monster look, lip sync, first-person paralysis, the braam, and the forest sign-off tail.
 
+## NEW DEFAULT LOOK: real 3D (three.js) — user, Dec 2026
+- From now on, make every video in the 3D three.js style of `monster-3d-test.mp4` unless the user says otherwise.
+- Starting point: `.claude/skills/midnight-static-video/reference/threejs-test/` (hallway, monster rig, film-grade shader, frame capture, sound).
+- Look: real depth, fog, cold ceiling lights, film grain, slight colour shift, slow handheld camera, silhouettes against a lit background.
+- Build each character as a 3D version that keeps its known look (Ethan blue hoodie, Lily pink dress, the monster: all black, small lumpy head, tiny white eyes, very long legs, wrong-way knees, uneven shoulders). Keep lip sync and the voice rules.
+- Encode with crf 20 + maxrate 14M (grain makes files huge otherwise). Check stills before the full render.
+
 ## Where the channel is now (Dec 2026)
 - Shorts carry the channel: ~95% of Shorts views come from the Shorts feed. ~49% stay and 51% swipe away. Goal: 60%+ stay.
 - Long videos (8–12 min) get shown a lot, but only ~2.4% click. Goal: 5%+.

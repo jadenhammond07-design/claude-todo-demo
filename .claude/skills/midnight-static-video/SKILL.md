@@ -55,7 +55,8 @@ switch only the punch words to:
 - Final mix about −16 LUFS, limiter 0.95. Voice always on top.
 
 ## Pipeline (reference copies in `reference/`)
-1. **Engine**: Stick3D pack (newest `Stick3D-Pack-v*.zip` in the repo, see `NEXT-SESSION.md`) → Remotion engine,
+1. **Engine (NEW DEFAULT, Dec 2026): real 3D with three.js**, see `reference/threejs-test/` and CHANNEL-RULES.md. Use the old 2D engine below only if the user asks.
+   Old 2D engine: Stick3D pack (newest `Stick3D-Pack-v*.zip` in the repo, see `NEXT-SESSION.md`) → Remotion engine,
    1920×1080, GROUND=900. SHUTDOWN scenes: `reference/engine/Ai3Beats.ts` (+ `Ai3.tsx`, `Ai3Thumb.tsx`, `stick.ts`).
    Copy them into `engine/src/long/` and register compositions in `Root.tsx`.
    Beat helpers: `W(sec, phrase)` (time of a word), `CARD`, `B`, `CUT`, `P` (punch), effects `jolt/flash/glitch/wk/cu`;
