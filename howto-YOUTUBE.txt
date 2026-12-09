@@ -17,8 +17,8 @@ TITLES (best one marked ⭐. All under 60 characters, tease a question, never re
       Why: a short, searchable question about something people already wonder about.
 
 BEST PAIRS (title + thumbnail that work together without repeating each other)
-- Title 1 + Thumbnail B (monster circled behind him, "IT MADE THIS")  <- post with this
-- Title 2 + Thumbnail A (yellow, "20 views" crossed out -> "20M?")
+- Title 1 + Thumbnail A (yellow, "20 views" crossed out -> "20M?")  <- post with this
+- Title 2 + Thumbnail B (monster circled behind him, "IT MADE THIS")
 - Title 4 + Thumbnail C (pink, phone with the monster + "20,000,000 views", "ONE PROMPT?")
 Test all 3 with YouTube "Test & Compare". After 48 hours keep the winner. If the click rate is under about 4%, swap to title 2.
 
