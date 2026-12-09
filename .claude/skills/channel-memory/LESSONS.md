@@ -150,3 +150,11 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Shorts feedback (Dec 2026): user did NOT like the jumpy flash-forward Shorts ("starts in the middle of a topic"). Make Shorts that start at the clear beginning of ONE interesting topic and play straight to its natural end (viral_short.py clip options: "noff": true, "speed": 1.0, "gap": 0.9), then the scary subscribe ending.
 - Ep3 thumbnails were remade (Dec 9) to follow CHANNEL-RULES: drawn big scared face (Ethan: brown messy hair, blue hoodie) with glow outline, EP badge, 3 versions A/B/C. Script: reference/thumbs/thumbs_ep3.py (uses thumbbase.py). ALWAYS check thumbnails against CHANNEL-RULES section 5 before sending.
 - Thumbnails feedback (Dec 9): user said the drawn bright versions were too vibrant and changed the characters. Keep the DARK theme and use REAL frames from the episode (characters exactly as in the show); only the words pop. Script: reference/thumbs/thumbs_ep3_dark.py.
+
+## Day-Loop Ep4 "THE LAST TUESDAY" (finale, Dec 2026)
+- Kept the original 2D look (user chose "Same look as Ep 1–3"). Files: reference/loop-ep4/ (run0.sh, run3.py, voicecheck.py) + engine src/long/Lp4Beats.ts / Lp4.tsx (Loop4).
+- New voice THINGE = the monster speaking in Ethan's voice: am_echo at Ethan's rate, two pitch layers (0.72 + 0.5), crusher, echo, tremolo. Passed the 3-pass check (104 Hz, no too-similar pairs).
+- New props: farFig() puts the POV monster anywhere in third person (bedroom, hall, under the streetlight); arm "fist" = closed hand (no fingers left); arm "door" reaches toward someone on the right (arm "me" reaches LEFT, don't use it when the target is on the right).
+- Upstairs hall is drawn in code (hall4: Ethan's door, Lily's door with an eye in the crack, Mom's door). The school "hallway" plate is NOT a house hall.
+- Payphone must be drawn BEFORE Ethan, or it hides him.
+- Thumbnails: dark real frames, script reference/thumbs/thumbs_ep4.py. thumbbase text() x/y are in 1280x720 units (not 1920).
