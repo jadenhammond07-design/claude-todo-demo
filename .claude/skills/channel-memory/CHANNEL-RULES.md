@@ -10,6 +10,7 @@ The other saved rules still apply: voices, the monster look, lip sync, first-per
 - Look: real depth, fog, cold ceiling lights, film grain, slight colour shift, slow handheld camera, silhouettes against a lit background.
 - Build each character as a 3D version that keeps its known look (Ethan blue hoodie, Lily pink dress, the monster: all black, small lumpy head, tiny white eyes, very long legs, wrong-way knees, uneven shoulders). Keep lip sync and the voice rules.
 - Encode with crf 20 + maxrate 14M (grain makes files huge otherwise). Check stills before the full render.
+- EXCEPTION (user, Dec 9): "The Day That Refused to End" keeps its original 2D look for every episode, so the series matches. The user also said: never change the style of the original characters.
 
 ## Where the channel is now (Dec 2026)
 - Shorts carry the channel: ~95% of Shorts views come from the Shorts feed. ~49% stay and 51% swipe away. Goal: 60%+ stay.

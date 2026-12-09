@@ -1,0 +1,99 @@
+THE DAY THAT REFUSED TO END · EPISODE 4 OF 4: THE LAST TUESDAY
+Voices: narrator = Michael · <v ETHAN> = Ethan (16) · <v OTHER> = the other Ethan (Ethan's voice, slower, a little hollow) · <v MOM> = Mom · <v LILY> = Lily (8)
+<v THING> = the figure (broken whisper) · <v THINGE> = the figure speaking in Ethan's voice (Ethan's voice, deep and broken)
+Picture: everything third person EXCEPT the sleep-paralysis scenes (PART 1), which are first person. The other Ethan stays at a distance or in shadow, never a big face close-up. No headphones.
+On-screen stamp: "TUESDAY · OCT 14" in the day scenes, "WEDNESDAY · OCT 15" in the last part. The figure's hand is now a closed fist: no fingers left.
+Target length: about 6 minutes. A new twist about every 60 seconds.
+
+==================================================================
+PART 1: COLD OPEN (FIRST PERSON)
+==================================================================
+It's standing at the foot of the bed. <break time="0.6s" /> Its hand is closed. <break time="0.5s" /> No fingers left. <break time="1.0s" />
+Then, for the first time, it speaks. <break time="0.6s" /> In Ethan's voice. <break time="0.8s" />
+<v THINGE>"My turn."</v>
+
+==================================================================
+PART 2: THE TABLE
+==================================================================
+Forty seven Tuesdays. <break time="0.3s" /> A thing in his room, counting down. <break time="0.3s" /> A boy with his face, who says he's Ethan from try forty six. <break time="0.4s" /> And this morning, someone answered Mom in Ethan's voice. <break time="1.0s" />
+Ethan walks down the stairs, one step at a time. <break time="0.8s" />
+Birds. <break time="0.3s" /> Pancakes. <break time="0.3s" /> And at the table, in a blue hoodie, eating his breakfast, <break time="0.4s" /> is Ethan. <break time="1.2s" />
+The other Ethan. <break time="0.4s" /> In daylight. <break time="0.4s" /> For the first time. <break time="1.0s" />
+<v ETHAN>"Mom?"</v> <break time="0.8s" />
+She doesn't look up. <break time="0.5s" /> She walks right past him, and puts a plate in front of the other boy. <break time="0.8s" />
+<v MOM>"Eat something before you go, sweetie."</v> <break time="0.6s" />
+<v OTHER>"Thanks, Mom."</v> <break time="1.0s" />
+The boy at the table looks up. <break time="0.5s" /> Right at Ethan. <break time="0.6s" /> And smiles.
+
+==================================================================
+PART 3: THE NIGHT ONE
+==================================================================
+Something pulls his sleeve. <break time="0.6s" /> Lily. <break time="0.4s" /> Under the table, holding her crayons. <break time="0.4s" /> Looking straight at him. <break time="1.0s" />
+She can see him. <break time="1.0s" />
+<v LILY>"I told you. <break time="0.3s" /> He lives at night. <break time="0.4s" /> But now you do."</v> <break time="1.0s" />
+She slides him a new drawing. <break time="0.6s" /> One boy at the kitchen table, colored in blue. <break time="0.5s" /> One boy outside the window, colored in black. <break time="0.6s" /> And behind the black one, something very tall. <break time="1.2s" />
+<v LILY>"It's waiting for you. <break time="0.4s" /> Tonight."</v>
+
+==================================================================
+PART 4: THE TORN PAGE
+==================================================================
+Ethan runs. <break time="0.5s" /> Out the door. <break time="0.3s" /> Past the sprinklers. <break time="0.3s" /> Past the dog. <break time="0.8s" />
+The dog doesn't bark. <break time="0.5s" /> It doesn't even look at him. <break time="1.0s" />
+On the porch is his backpack. <break time="0.4s" /> The one the other Ethan took. <break time="0.6s" /> And inside, the page that was torn out of the notebook. <break time="1.0s" />
+Try forty six. <break time="0.4s" /> In his own handwriting. <break time="0.8s" />
+It only lets one of us be real. <break time="0.4s" /> The one Mom hears first. <break time="0.6s" /> On the last Tuesday, the other one stays with it. <break time="0.5s" /> Forever. <break time="1.2s" />
+Under it, in fresh ink. <break time="0.6s" />
+Sorry. <break time="0.3s" /> I waited forty six tries for this. <break time="1.2s" />
+Go to sleep, he'd said. <break time="0.6s" /> Here's something real. <break time="0.4s" /> When you wake up, your brain stays slow and foggy for up to half an hour. <break time="0.4s" /> It's called sleep inertia. <break time="0.8s" />
+The other Ethan knew that. <break time="0.5s" /> He just needed to get downstairs first. <break time="1.0s" />
+Would you have trusted him? <break time="0.4s" /> Tell me in the comments.
+
+==================================================================
+PART 5: ETHAN'S BUSY
+==================================================================
+All day, Ethan tries. <break time="0.6s" /> He shouts in Mom's ear. <break time="0.4s" /> Nothing. <break time="0.5s" /> He knocks a cup off the counter. <break time="0.4s" /> Mom just picks it up and sighs. <break time="1.0s" />
+At nine, he walks to the corner of Maple and Fifth, and calls home from the payphone. <break time="1.0s" />
+It rings once. <break time="1.0s" />
+<v OTHER>"Ethan's busy."</v> <break time="1.0s" />
+Click. <break time="1.2s" />
+Across the street, the bank clock flickers. <break time="0.6s" /> Eleven fifty. <break time="0.8s" />
+And under the streetlight, where the other Ethan used to stand, <break time="0.5s" /> something very tall is standing now. <break time="1.0s" />
+Waiting for him.
+
+==================================================================
+PART 6: THE LAST TUESDAY
+==================================================================
+Ethan runs home. <break time="0.5s" /> The door is open. <break time="0.4s" /> It was always open. <break time="1.0s" />
+Up the stairs. <break time="0.3s" /> Into his room. <break time="0.8s" />
+The other Ethan is in his bed. <break time="0.4s" /> Asleep. <break time="0.4s" /> Like nothing is wrong. <break time="1.0s" />
+And at the foot of the bed, it's already there. <break time="0.6s" /> Its hand is closed. <break time="1.0s" />
+It turns its head. <break time="0.6s" /> Not to the bed. <break time="0.5s" /> To Ethan. <break time="1.2s" />
+It takes one step. <break time="0.5s" /> Its knee bends the wrong way. <break time="0.8s" />
+Ethan backs into the hall. <break time="0.4s" /> Eleven fifty eight. <break time="0.8s" />
+Then he sees Lily's door. <break time="0.4s" /> Open a crack. <break time="0.4s" /> One small eye, looking at him. <break time="1.0s" />
+<v ETHAN>"Lily! <break time="0.2s" /> Get Mom! <break time="0.2s" /> Tell her I'm in the hall!"</v> <break time="0.6s" />
+<v LILY>"Mom! <break time="0.2s" /> Mom! <break time="0.2s" /> Ethan's in the hall!"</v> <break time="1.0s" />
+A door opens. <break time="0.6s" /> Mom steps out, half asleep. <break time="0.5s" /> She looks down the hall. <break time="1.0s" />
+And for the first time all day, <break time="0.4s" /> she looks right at him. <break time="1.0s" />
+<v MOM>"Ethan? <break time="0.3s" /> Honey, why are you up?"</v> <break time="1.0s" />
+<v ETHAN>"I'm here, Mom. <break time="0.3s" /> I'm right here."</v> <break time="1.2s" />
+Eleven fifty nine. <break time="1.0s" />
+The thing stops. <break time="0.6s" /> Slowly, it turns back to the bedroom. <break time="0.6s" /> To the bed. <break time="0.8s" />
+To the other Ethan. <break time="1.0s" />
+He opens his eyes. <break time="0.8s" />
+<v OTHER>"No. <break time="0.3s" /> No, wait."</v> <break time="1.2s" />
+The door slams shut.
+
+==================================================================
+PART 7: WEDNESDAY
+==================================================================
+Seven o'clock. <break time="0.8s" />
+No birds. <break time="0.4s" /> No pancakes. <break time="0.4s" /> Rain. <break time="1.0s" />
+Ethan looks at his phone. <break time="0.6s" /> Wednesday, October fifteenth. <break time="1.4s" />
+He made it. <break time="1.0s" />
+His bed is made. <break time="0.4s" /> His room is empty. <break time="0.4s" /> No other Ethan. <break time="0.4s" /> No thing at the foot of the bed. <break time="1.0s" />
+Downstairs, Mom says good morning. <break time="0.4s" /> To him. <break time="1.0s" />
+But in his backpack, the notebook is back. <break time="0.6s" /> He turns to the last page. <break time="1.0s" />
+Someone has written something new. <break time="0.6s" /> In his handwriting. <break time="0.8s" />
+Try one. <break time="0.6s" /> Wednesday. <break time="1.4s" />
+So who wrote it? <break time="0.5s" /> Tell me in the comments, and subscribe. <break time="0.4s" /> Because tomorrow is Wednesday. <break time="0.5s" /> Again.
