@@ -140,3 +140,6 @@ Newest rules win. Format: `- date: what happened → RULE`.
   - Sound: whoosh on every cut, impact on slams, riser + boom on each step intro, typing under terminals, camera click on "Screenshot this", duuu on the reveal, upbeat "pulse" music.
 - Keep hype honest: "could", real stats with sources.
 - Explainers have no episode number: thumbnail badge says "FREE PROMPT" instead of "EP X".
+- Thumbnails (user asked for "colors that pop, more clickable"): draw them from scratch in PIL (thumbs2.py) instead of cropping video frames.
+  Opposite-color pairs (yellow/blue, teal/orange, pink/lime), sun rays, a big shocked face with eye whites + hands on cheeks + sweat drop,
+  arrows + rings, the monster as a hidden creepy detail, and a mild tease number with "?" ("20M?").

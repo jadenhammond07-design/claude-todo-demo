@@ -17,16 +17,19 @@ TITLES (best one marked ⭐. All under 60 characters, tease a question, never re
       Why: a short, searchable question about something people already wonder about.
 
 BEST PAIRS (title + thumbnail that work together without repeating each other)
-- Title 1 + Thumbnail B (monster + "IT MADE THIS")  <- post with this
-- Title 2 + Thumbnail A ("20" -> "1M?")
-- Title 3 + Thumbnail C ("0" vs "1M", "STEAL THIS")
-Test the 3 thumbnails with YouTube "Test & Compare". After 48 hours keep the winner; if the click rate is under about 4%, swap to title 2.
+- Title 1 + Thumbnail B (monster circled behind him, "IT MADE THIS")  <- post with this
+- Title 2 + Thumbnail A (yellow, "20 views" crossed out -> "20M?")
+- Title 4 + Thumbnail C (pink, phone with the monster + "20,000,000 views", "ONE PROMPT?")
+Test all 3 with YouTube "Test & Compare". After 48 hours keep the winner. If the click rate is under about 4%, swap to title 2.
 
-THUMBNAILS (3 versions, test them with YouTube's "Test & Compare")
-- A (safe): howto-thumb-A.png  shocked face + green line from "20" up to "1M?"
-- B (creepy detail): howto-thumb-B.png  shocked face, the monster standing in the dark behind him, "IT MADE THIS"
-- C (experimental): howto-thumb-C.png  split screen "0" vs "1M", face in the middle, "STEAL THIS"
-All 1280x720, under 2 MB, bottom-right corner left empty for the time stamp.
+THUMBNAILS (3 versions, 1280x720, under 2 MB, bottom-right corner empty for the time stamp)
+- A (safe, yellow + electric blue): shocked face with big eye whites, hands on cheeks, the monster peeking over his shoulder,
+  "20 views" crossed out, red arrow down to a giant "20M?"
+- B (creepy detail, dark teal + orange glow): shocked face looking back at the monster, monster circled in orange with an arrow, "IT MADE THIS"
+- C (experimental, hot pink + lime): shocked face, a giant phone showing the monster and "20,000,000 views", "ONE PROMPT?"
+Why these colors: each uses two opposite colors (yellow/blue, teal/orange, pink/lime), which is the strongest contrast,
+and bright backgrounds stand out against YouTube's white and dark pages. Big surprised faces with visible eye whites draw the eye first.
+"20M?" ends in a question mark: it's a tease, not a promise. The video says channels went from 20 views to millions.
 
 DESCRIPTION (copy everything between the lines)
 ------------------------------------------------
