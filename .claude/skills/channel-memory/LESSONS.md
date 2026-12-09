@@ -147,3 +147,4 @@ Newest rules win. Format: `- date: what happened → RULE`.
 ## Look change (Dec 2026)
 - User saw the 8 s three.js test (dark hallway, monster walk, lights popping out, eyes close-up) and said: edit all videos that way from now on, unless told otherwise.
 - Weak spot to fix next time: the monster's body looks like simple tubes in close-ups. Give it a smoother, thinner body.
+- Shorts feedback (Dec 2026): user did NOT like the jumpy flash-forward Shorts ("starts in the middle of a topic"). Make Shorts that start at the clear beginning of ONE interesting topic and play straight to its natural end (viral_short.py clip options: "noff": true, "speed": 1.0, "gap": 0.9), then the scary subscribe ending.

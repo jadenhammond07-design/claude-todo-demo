@@ -4,18 +4,24 @@ Every Short: hook line in the first second, pauses cut out, a creepy "Subscribe.
 "FULL VIDEO ON MY CHANNEL" + "PROMPT LINK: MY COMMUNITY TAB".
 IMPORTANT: on every Short, set "Related video" to the full explainer, so people can tap straight to it.
 
-BEST 2 (post these first)
-⭐ short-ai-scroll-stopper.mp4  (the "duuu" reveal sound hits in the first second)
-⭐ short-ai-get-paid.mp4        (money hook, "you don't need millions")
+BEST 2 (post these first) - these two play straight through one topic, start to finish, no jumping
+⭐ short-ai-20-to-millions.mp4  (the video's own opening: "Some stick figure channels went from 20 views to millions...")
+⭐ short-ai-scroll-stopper.mp4  (NEW clean version: starts at "Sound is half the scare", ends on the reveal)
 
 POST TIMES (2 a day, after the full video goes up Sun Jan 31, 2 PM ET)
-Mon Feb 1   12 PM ET  short-ai-scroll-stopper   |  7 PM ET  short-ai-get-paid
+Mon Feb 1   12 PM ET  short-ai-20-to-millions   |  7 PM ET  short-ai-scroll-stopper
+Thu Feb 4   (skip, story episode day)
+Fri Feb 5   12 PM ET  short-ai-get-paid
 Tue Feb 2   12 PM ET  short-ai-chipmunk         |  7 PM ET  short-ai-garbage-prompt
 Wed Feb 3   12 PM ET  short-ai-scare-first      |  7 PM ET  short-ai-never-twice
 
 TITLES + CAPTIONS (title / caption / hashtags)
+0. short-ai-20-to-millions
+   Title: How Do Stick Figure Channels Go From 20 Views to Millions?
+   Caption: No face. No camera. No drawing. Full video + free prompt on my channel.
+   #facelessyoutube #claudeai #shorts
 1. short-ai-scroll-stopper
-   Title: This One Sound Makes AI Horror Actually Scary?
+   Title: The Sound Trick That Makes AI Horror Scary?
    Caption: Wait for the reveal 👀 Full video + free prompt on my channel.
    #aihorror #claudeai #shorts
 2. short-ai-get-paid

@@ -1,0 +1,72 @@
+{
+"timeline": "/tmp/claude-0/hx2/v/timeline.json",
+"src": "/tmp/claude-0/hx2/clean.mp4",
+"sfx": "/tmp/claude-0/pack/Stick3D-Pack/sfx-ep5",
+"outdir": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx",
+"tag": "FREE AI PROMPT",
+"sub": "PROMPT LINK: MY COMMUNITY TAB",
+"cta": "FULL VIDEO ON MY CHANNEL",
+"end": 3.0,
+"hot": [
+"millions",
+"billion",
+"paying",
+"garbage",
+"chipmunk",
+"natural",
+"scroll",
+"reveal",
+"scariest",
+"million",
+"mistake",
+"better"
+],
+"clips": [
+{
+"name": "ai-20-to-millions",
+"noff": true,
+"speed": 1.0,
+"gap": 0.9,
+"start": [
+0,
+"Some stick figure channels"
+],
+"end": [
+0,
+"Even the thumbnail."
+],
+"cliff": [
+0,
+"Even the thumbnail."
+],
+"ffhook": "",
+"hook": "20 VIEWS TO\\NMILLIONS?",
+"q": "SUBSCRIBE...\\NOR STAY AT\\N20 VIEWS",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q3.wav"
+},
+{
+"name": "ai-scroll-stopper",
+"noff": true,
+"speed": 1.0,
+"gap": 0.9,
+"start": [
+7,
+"Sound is half the scare."
+],
+"end": [
+7,
+"stops the scroll."
+],
+"cliff": [
+7,
+"That's what stops the scroll."
+],
+"ffhook": "",
+"hook": "THE SOUND TRICK\\NTHAT STOPS THE SCROLL",
+"q": "SUBSCRIBE...\\NOR IT FINDS\\NYOU NEXT",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q1.wav"
+}
+],
+"fgw": 1240,
+"enddim": 0.85
+}

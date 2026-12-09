@@ -19,13 +19,14 @@ def W(sec, ph, end=False):
     raise SystemExit(f"missing {sec} {ph}")
 def ts(x): h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60; return f"{h}:{m:02d}:{s:05.2f}"
 for c in cfg["clips"]:
+    NOFF = c.get("noff", False); FF = 0.0 if NOFF else 1.4; SPEED = c.get("speed", 1.07); GAP = c.get("gap", 0.22)
     a = W(*c["start"]); b = W(*c["end"], True); cl0 = W(*c["cliff"])
     toks = [w for w in ws if w["s"] >= a - 0.05 and w["e"] <= b + 0.1]
     # speech segments with dead air removed
     segs = []
     for w in toks:
         s0, e0 = w["s"] - 0.07, w["e"] + 0.07
-        if segs and s0 - segs[-1][1] < 0.22: segs[-1][1] = e0
+        if segs and s0 - segs[-1][1] < GAP: segs[-1][1] = e0
         else: segs.append([s0, e0])
     segs[-1][1] = b + 0.45
     # flash-forward = the cliffhanger line
@@ -87,18 +88,21 @@ for c in cfg["clips"]:
     parts = []; vlab = []; alab = []
     def seg(i, s0, e0):
         parts.append(f"[0:v]trim={s0:.3f}:{e0:.3f},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={s0:.3f}:{e0:.3f},asetpts=PTS-STARTPTS[a{i}]"); vlab.append(f"[v{i}]"); alab.append(f"[a{i}]")
-    seg(0, ffs, ffe)
+    if not NOFF: seg(0, ffs, ffe)
     for i, (s0, e0) in enumerate(segs, 1): seg(i, s0, e0)
     n = len(vlab)
     parts.append("".join(v + a for v, a in zip(vlab, alab)) + f"concat=n={n}:v=1:a=1[cv][ca]")
     # FF part is not sped up; simple approach: speed everything after FF by splitting
-    parts.append(f"[cv]split=2[cvf][cvm];[cvf]trim=0:{ffe - ffs:.3f},setpts=PTS-STARTPTS[ffv];[cvm]trim={ffe - ffs:.3f},setpts=(PTS-STARTPTS)/{SPEED}[mv];[ffv][mv]concat=n=2:v=1:a=0,tpad=stop_mode=clone:stop_duration={END}[vv]")
-    parts.append(f"[ca]asplit=2[caf][cam];[caf]atrim=0:{ffe - ffs:.3f},asetpts=PTS-STARTPTS[ffa];[cam]atrim={ffe - ffs:.3f},asetpts=PTS-STARTPTS,atempo={SPEED}[ma];[ffa][ma]concat=n=2:v=0:a=1,apad[va]")
+    if NOFF:
+        parts.append(f"[cv]setpts=(PTS-STARTPTS)/{SPEED},tpad=stop_mode=clone:stop_duration={END}[vv]"); parts.append(f"[ca]asetpts=PTS-STARTPTS,atempo={SPEED},apad[va]")
+    else:
+     parts.append(f"[cv]split=2[cvf][cvm];[cvf]trim=0:{ffe - ffs:.3f},setpts=PTS-STARTPTS[ffv];[cvm]trim={ffe - ffs:.3f},setpts=(PTS-STARTPTS)/{SPEED}[mv];[ffv][mv]concat=n=2:v=1:a=0,tpad=stop_mode=clone:stop_duration={END}[vv]")
+     parts.append(f"[ca]asplit=2[caf][cam];[caf]atrim=0:{ffe - ffs:.3f},asetpts=PTS-STARTPTS[ffa];[cam]atrim={ffe - ffs:.3f},asetpts=PTS-STARTPTS,atempo={SPEED}[ma];[ffa][ma]concat=n=2:v=0:a=1,apad[va]")
     FW = c.get("fgw", cfg.get("fgw", 1600)); FH = min(900, int(FW * 1080 / 1920) // 2 * 2); X = c.get("x", FW // 2)
     parts.append(f"[vv]split=2[p][q];[p]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=26:2,eq=brightness=-0.25[bg];[q]scale={FW}:-2,crop=1080:{FH}:{X - 540}:0[fg];[bg][fg]overlay=0:{470 + (900 - FH) // 2},drawbox=x=0:y=0:w=iw:h=ih:color=black@{cfg.get('enddim', 0.62)}:t=fill:enable='gte(t,{FF + main:.2f})'[base]")
     parts.append(f"color=c=0xE5233A:s=1080x14:d={tot:.2f}[bar];[base][bar]overlay=x='-W+W*t/{FF + main:.2f}':y=H-14:enable='lte(t,{FF + main:.2f})',ass={c['name']}.ass[v]")
     # sfx: whoosh into rewind, riser to cliff, boom on cliff, ding on end card
-    sfx = [("whoosh", FF - 0.25, -4), ("riser", remap(cl0) - 2.2, -10), ("impact", remap(cl0), -2), ("impact", 0.05, -6), ("pop", FF + main + 0.05, -8)]
+    sfx = [("whoosh", FF - 0.25, -4), ("riser", remap(cl0) - 2.2, -10), ("impact", remap(cl0), -2), ("impact", 0.05, -6), ("pop", FF + main + 0.05, -8)] if not NOFF else [("impact", 0.02, -8), ("pop", FF + main + 0.05, -8)]
     ins = []; mixl = []
     if c.get("qvoice"): sfx.append((c["qvoice"], FF + main + 0.2, 2))
     for k, (nm, t0, db) in enumerate(sfx, 1):
