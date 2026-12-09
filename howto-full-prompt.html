@@ -1,0 +1,132 @@
+<title>Midnight Static Prompt</title>
+<meta name="claude:search" content="A free copy-paste prompt kit for making faceless stick figure story videos with Claude Code. It has one master prompt plus eight step prompts for ideas, characters, voices, sound, fixing bugs, packaging and memory, each with a copy button. It looks like a dark terminal window on a starry night background, like a script file.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a creator's free kit, friendly and exact
+   IDEA the SCRIPT.TXT terminal window from the video, one file per step
+   PICTURE the master prompt itself in a big terminal window under a night sky
+   COLOUR deep navy night, white ink, Midnight Static red accent, soft blue panel
+   TYPE Space Grotesk headings + Inter text + JetBrains Mono prompts
+   LAYOUT title and copy-all button on top, master terminal full width, then step files in one column (two at wide sizes) */
+:root{color-scheme:dark;--bg:#070b1c;--panel:#0d1430;--edge:#2a3768;--ink:#eef1fb;--soft:#aab3d6;--red:#ff3b4f;--blue:#7fa8ff;--ok:#5fe3a1}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 72% 9%,#fff9 50%,transparent 51%),radial-gradient(1.5px 1.5px at 88% 34%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 33% 62%,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 55% 28%,#fff5 50%,transparent 51%),radial-gradient(1.5px 1.5px at 6% 80%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 94% 74%,#fff8 50%,transparent 51%);z-index:-1}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;margin-bottom:24px}
+h1{font:700 clamp(32px,5vw,50px)/1.05 "Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--soft);max-width:60ch;margin:0}
+.lead b{color:var(--ink)}
+button{font:600 15px Inter,sans-serif;color:#fff;background:var(--red);border:0;border-radius:10px;padding:12px 18px;min-height:44px;cursor:pointer}
+button:hover{filter:brightness(1.1)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button.ghost{background:transparent;border:1px solid var(--edge);color:var(--ink);padding:8px 14px;min-height:36px;font-size:14px}
+button.done{background:var(--ok);color:#06210f}
+.term{background:var(--panel);border:1px solid var(--edge);border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #0004}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--edge);background:#0a1026}
+.dot{width:12px;height:12px;border-radius:50%}
+.bar .name{font:600 13px "JetBrains Mono",monospace;color:var(--soft);margin-left:6px;flex:1}
+pre{margin:0;padding:18px 20px;font:14px/1.6 "JetBrains Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#dfe6ff}
+.master pre{font-size:15px}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:28px}
+@media(min-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.step h2{font:700 20px/1.2 "Space Grotesk",sans-serif;margin:0 0 4px}
+.step p{color:var(--soft);margin:0 0 10px;font-size:15px}
+.badge{display:inline-block;font:700 13px Inter,sans-serif;color:#fff;background:var(--red);border-radius:6px;padding:3px 8px;margin-bottom:8px}
+.how{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+.how div{border-top:2px solid var(--edge);padding-top:12px}
+.how h3{font:700 17px "Space Grotesk",sans-serif;margin:0 0 4px}
+.how p{margin:0;color:var(--soft);font-size:15px}
+foot{display:block;color:var(--soft);font-size:14px;margin-top:36px}
+</style>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>The full prompt I use to make my videos</h1>
+      <p class="lead">From the <b>Midnight Static</b> video “How I make my AI videos with Claude.” Paste the master prompt into <b>Claude Code</b>, change the parts in [BRACKETS], then use the step prompts whenever you need them.</p>
+    </div>
+    <button id="all">Copy everything</button>
+  </div>
+
+  <div class="term master">
+    <div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="name">MASTER-PROMPT.TXT</span><button class="ghost" data-copy="m">Copy</button></div>
+    <pre id="m">I run a faceless YouTube and TikTok channel called [CHANNEL NAME]. It tells [GENRE, e.g. creepy horror] stories with simple stick figure characters. You are my whole video team. Make every video end to end, and never ask me technical questions. Talk to me in plain, simple English and pick sensible defaults yourself.
+
+FOR EVERY VIDEO, GIVE ME:
+1. The finished video file (1920x1080, 30 fps), at least [LENGTH, e.g. 8] minutes long.
+2. Four title ideas, with the best one marked.
+3. Two thumbnail options (1280x720): a big scary face, 2 or 3 words of text, a colored badge with the series name.
+4. A description with a hook line, a short summary, chapters with times, 1 or 2 real facts, a "this is a fictional story" note, and one question for the comments.
+5. Three hashtags, a tag list, a pinned comment, and the best day and time to post.
+
+STORY RULES:
+- Hook in the first 10 seconds: open on the scariest moment, then go back.
+- Something new every 40 to 60 seconds: a scare, a twist, or a small creepy detail.
+- Use 1 or 2 real facts, said plainly.
+- At most 2 questions to the viewer.
+- End on a cliffhanger and tell people to subscribe for the next part.
+- Write the script in parts, with every spoken line tagged by character.
+
+PICTURE RULES:
+- Same stick figure style in every scene. Each character keeps one look forever (for example: [HERO], blue hoodie).
+- Paint detailed backgrounds once, save them, and reuse them.
+- Use close-ups on big moments.
+- People, cars and props at real sizes. Nobody stands on furniture.
+- If the story says someone is gone, they are not on screen.
+- On-screen text stays above the caption area.
+- Before the full render, make still pictures of every scene, look at them, and fix problems first.
+
+VOICES:
+- Use a free text-to-speech voice for every character (Kokoro works well).
+- Every voice must match the character's age and gender. Never speed up or pitch up an adult to make a kid.
+- Narrator: a calm, deep, natural male voice.
+- Lip sync: each character's mouth moves only with their own lines.
+- Check every voice three times before the final (right gender, right age, sounds natural).
+
+SOUND:
+- Real sound effects that match each scene (footsteps, doors, phones, rain).
+- Quiet, creepy music that drops down whenever anyone speaks. The voice is always on top.
+- One deep hit on every big reveal.
+- Final mix about -16 LUFS, no clipping.
+
+CAPTIONS: burn in captions, write numbers and times as digits, color each speaker differently.
+
+MEMORY: keep a file called LESSONS.md. Every time I correct you, add the lesson to it. Read it before every new video and never repeat a mistake.
+
+When the video is done, send me the file right away, then the titles, description, hashtags and post time.</pre>
+  </div>
+
+  <div class="steps" id="steps"></div>
+
+  <div class="how">
+    <div><h3>Where to paste it</h3><p>Use Claude Code (the version that can make files and run programs), not only the chat. Paste the master prompt once at the start.</p></div>
+    <div><h3>Make it yours</h3><p>Change the channel name, genre, characters and post time. Keep the rules: they are what makes the videos look the same every week.</p></div>
+    <div><h3>Fixing bugs</h3><p>Say where (a time), what is wrong, and what you want instead. Send a screenshot if you can.</p></div>
+  </div>
+
+  <foot>Money numbers in the video are from YouTube and TikTok's own pages and news reports, late 2026. Rules change often, so always check each app's latest rules.</foot>
+</div></div>
+
+<script>
+{
+const S=[
+ ["Step 1","The prompt","Start a new video with one message.","Make episode [NUMBER] of [SERIES NAME]. Follow every rule in the master prompt and in LESSONS.md. Start with the script, then voices, scenes, sound, captions, render, thumbnails and upload text. Send me the video the moment it is done."],
+ ["Step 2","Ideas","Turn one line into a story.","Here is my idea in one line: [WHAT IF ...?]. Give me 10 hooks and pick the scariest one. Build the story in parts with 3 twists. Use one real fear (like sleep paralysis or being followed) and one real fact. End on a cliffhanger that sets up the next episode."],
+ ["Step 3","Characters and places","Keep every episode in the same world.","Keep the same stick figure style for every character. [HERO]: [LOOK, e.g. blue hoodie]. [SIDE CHARACTER]: [LOOK]. The monster: [LOOK, e.g. all black, small lumpy head, two tiny white eyes, very long legs]. Paint detailed backgrounds for [PLACES] once and reuse them. Use close-ups on every big moment."],
+ ["Step 4","Voices","Make it sound real.","Every character gets a natural voice that matches their age and gender. No sped-up or pitched-up voices for kids. Narrator: calm, deep male voice. Lip sync every line so each mouth moves only with that character's own voice. Check all voices three times before the final video and tell me the result."],
+ ["Step 5","Sound","Sound is half the scare.","Add real sound effects that match each scene. Quiet scary music under the whole video, and lower it whenever anyone speaks. Put a deep hit on every big reveal. Make the final mix loud and clear (about -16 LUFS) with the voice always on top."],
+ ["Step 6","Fixing bugs","Tell it like you'd tell a person.","At [TIME, e.g. 2:10], [WHAT IS WRONG, e.g. the voices are out of sync / Ethan's mouth keeps moving after he stops]. I want [WHAT YOU WANT INSTEAD]. Fix it, save the lesson to LESSONS.md, then check every scene with still frames before you render again."],
+ ["Step 7","Packaging","Titles, thumbnails, Shorts.","Give me 4 titles and mark the best one (no 'Part 1' in the title). Two thumbnails: a big scary face, 2 or 3 words, a colored series badge. A description with chapters, 1 or 2 real facts and a fiction note. Three hashtags and a post time. Then cut 5 Shorts under 25 seconds that stop right before the answer and end with 'full episode on my channel'."],
+ ["Step 8","Memory","Never fix the same thing twice.","Save every correction I give you to LESSONS.md, with the date and what to do instead. Read LESSONS.md before every new video, and go through its checklist before you send me anything."]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("steps").innerHTML=S.map((s,i)=>`<section class="step"><span class="badge">${s[0]}</span><h2>${esc(s[1])}</h2><p>${esc(s[2])}</p><div class="term"><div class="bar"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="name">STEP-${i+1}.TXT</span><button class="ghost" data-copy="s${i}">Copy</button></div><pre id="s${i}">${esc(s[3])}</pre></div></section>`).join("");
+const copy=async(text,btn)=>{const old=btn.textContent;try{await navigator.clipboard.writeText(text);btn.textContent="Copied";btn.classList.add("done")}catch(e){const r=document.createRange();const el=document.getElementById(btn.dataset.copy||"m");r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);btn.textContent="Selected, press copy"}setTimeout(()=>{btn.textContent=old;btn.classList.remove("done")},1800)};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(b)copy(document.getElementById(b.dataset.copy).textContent,b)});
+document.getElementById("all").addEventListener("click",e=>{const t=document.getElementById("m").textContent+"\n\n"+S.map(s=>s[0]+" – "+s[1]+"\n"+s[3]).join("\n\n");copy(t,e.currentTarget)});
+}
+</script>

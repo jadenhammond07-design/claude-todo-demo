@@ -111,3 +111,12 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Seated characters: a solid table front (tablecloth panel) hides the legs; a thin table top alone reads as "standing behind a table".
 - Fact cards start with a "REAL FACT" header so the first second is never a black screen.
 - Captions: "try" lowercase mid-sentence, numbers as digits (Try 46, 9:40, 10:30, 11:00, 11:30, 17 hours, 30 seconds).
+
+## How-I-make-my-videos explainer notes (Dec 2026)
+- User asked for a ~12 min explainer in the reference Short's style (STEP badge + SCRIPT.TXT terminal), but with the Loop stick-figure style and plates.
+- Built it: host = stick figure in a charcoal hoodie with a red cap, lip-synced to the narrator (am_michael 0.95); a dark navy starfield studio; Loop plates for the b-roll; real Loop clips inside a monitor frame (OffthreadVideo layer, `reference/howto-explainer/`).
+- Every step shows a typed "summed-up" prompt plus a yellow sticky: "this is just the summed-up version · full prompt in the description".
+- Full prompt page: https://claude.ai/artifact/E1gT6DEmKPmS3oGPfNFixy. It starts private, so remind the user to share it publicly before posting.
+- Stats must be real and sourced (Shorts 200B/day, YPP 1k + 4k hours or 10M Shorts views, 55/45 split, TikTok over 1 minute). Never invent creator earnings. Hedge subscriber counts.
+- The host faces away when pointing unless flipped; it is flipped automatically when it stands on the right.
+- Disk fills up: delete old /tmp/claude-0/*bundle* folders before a long render.

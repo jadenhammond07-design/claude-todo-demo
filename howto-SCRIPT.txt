@@ -1,0 +1,62 @@
+HOW I MAKE MY AI VIDEOS WITH CLAUDE (explainer, about 12 minutes)
+Narrator / host only (am_michael 0.95). On-screen prompts are the summed-up versions; the full prompt is linked in the description.
+
+==========
+PART 1: HOOK
+==========
+Every video on this channel was made by talking to an AI. No camera. No drawing. No voice actor. I don't even show my face. I just type what I want, and Claude builds it. The script. The stick figures. The voices. The creepy sounds. Even the thumbnail. <break time="0.5s" /> In this video, I'm going to show you exactly how I do it. Step by step. And I'll put the prompt on screen as we go. <break time="0.5s" /> Quick thing before we start. The prompts on screen are just the summed-up versions. The full prompt, the real one I use, is linked in the description. It's free. Go grab it. <break time="0.4s" /> And if this helps you even a little, hit like and subscribe. It tells me to keep making these.
+
+==========
+PART 2: THE MONEY
+==========
+First, why does this even matter? Because faceless story channels are blowing up. <break time="0.4s" /> YouTube Shorts alone gets about two hundred billion views. Every single day. That's not a typo. <break time="0.5s" /> And stick figure storytelling is a real niche. Look at My Story Animated. It turns people's real life stories into simple cartoons, and it has more than twenty five million subscribers. <break time="0.4s" /> Or Alan Becker, the most famous stick figure animator on the internet, with tens of millions of subscribers. Stick figures. That's it. <break time="0.5s" /> You don't need to be that big to get paid. To join the YouTube Partner Program, you need one thousand subscribers. Plus four thousand watch hours in a year, or ten million Shorts views in ninety days. <break time="0.4s" /> Once you're in, YouTube gives creators fifty five percent of the ad money on long videos, and forty five percent on Shorts. <break time="0.4s" /> TikTok pays too. Its Creator Rewards program pays for videos longer than one minute. And Instagram and Facebook have their own payout programs. <break time="0.4s" /> So one video, cut up the right way, can earn on four apps at once. That's how small creators turn stick figures into real money. <break time="0.4s" /> Just know, these rules change. Always check the latest rules on each app before you count on them.
+
+==========
+PART 3: THE TOOLS
+==========
+So what do you actually need? Honestly, less than you think. <break time="0.4s" /> I use Claude. Not just the chat. I use Claude Code, the version that can write code, make files, and run programs for you. <break time="0.4s" /> That matters. Because a video is just files. Pictures, sounds, and a script. Claude can make all of them. <break time="0.4s" /> The voices come from a free text to speech model that runs right on the computer. The scenes are drawn with code, frame by frame. And the final video gets put together automatically. <break time="0.4s" /> You don't need to know how any of it works. I don't type code. I type normal sentences. Like I'm texting a friend who happens to be a genius video editor.
+
+==========
+PART 4: STEP ONE, THE PROMPT
+==========
+Step one. The prompt. <break time="0.4s" /> Everything starts with one big message. I tell Claude who I am, what my channel is, and exactly what I want back. <break time="0.4s" /> Here's the summed-up version on screen. <break time="0.4s" /> I run a faceless horror story channel called Midnight Static. Make me a full video, start to finish. Write the script with a hook in the first ten seconds. Use stick figure characters. Give every character a voice that matches their age. Add sound effects and quiet scary music. Burn in captions. Then give me the video, titles, a description, hashtags, and the best time to post. <break time="0.6s" /> That's it. One message. <break time="0.4s" /> The secret is the last part. Don't just ask for a video. Ask for everything you need to post it. Then Claude does the whole job, not half of it. <break time="0.4s" /> And remember, this is just the summed-up version. The full prompt has every rule I use, and it's in the description.
+
+==========
+PART 5: STEP TWO, IDEAS
+==========
+Step two. Ideas. This is where most people get stuck. <break time="0.4s" /> Here's how I make my own. I ask one question. What if? <break time="0.5s" /> What if the same day kept repeating, and something else noticed too? That one line became my whole series, The Day That Refused To End. <break time="0.4s" /> Take a normal moment. Waking up. Riding the bus. Walking up the stairs. Then break one small rule. <break time="0.4s" /> Second trick. Use real fears. Sleep paralysis. Being followed. Hearing your own voice in another room. People already feel those. You just tell the story. <break time="0.4s" /> Third trick. Read your comments. Your viewers will literally tell you what they want next. <break time="0.4s" /> And fourth. Add one real fact. Staying awake for seventeen hours can affect you a lot like drinking. Real facts make made up stories feel real. <break time="0.4s" /> Then I hand the idea to Claude. Summed-up version on screen. Here is my idea in one line. Give me ten hooks. Pick the scariest one. Build three twists, and end on a cliffhanger. <break time="0.4s" /> Claude gives me options. I pick. I'm still the boss.
+
+==========
+PART 6: STEP THREE, CHARACTERS
+==========
+Step three. Characters and places. <break time="0.4s" /> Viewers come back for characters they know. So every character needs a look that never changes. <break time="0.4s" /> Ethan always wears the blue hoodie. His little sister Lily always wears pink. And the monster is always all black, with tiny white eyes and long legs that bend the wrong way. <break time="0.4s" /> I tell Claude these rules once, and it follows them in every scene. <break time="0.4s" /> The backgrounds are painted with code too. The bedroom. The kitchen. The bus station at night. Claude paints them once, saves them, and reuses them, so every episode feels like the same world. <break time="0.4s" /> And here's a big one. Use close-ups. When something scary happens, move the camera in on the face. It makes people feel it. <break time="0.4s" /> Summed-up prompt. Keep the same stick figure style for every character. Ethan, blue hoodie. Monster, all black, tiny white eyes. Use close-ups on big moments. Paint detailed backgrounds and reuse them.
+
+==========
+PART 7: STEP FOUR, VOICES
+==========
+Step four. Voices. <break time="0.4s" /> This is where most AI videos sound fake. So here's what I learned the hard way. <break time="0.4s" /> Rule one. The voice has to match the character. A kid sounds like a kid. A mom sounds like a mom. A man never gets a woman's voice. Sounds obvious, but AI gets it wrong all the time. <break time="0.4s" /> Rule two. Don't fake young voices by speeding up a grown up. It sounds like a chipmunk. Pick a natural voice instead. <break time="0.4s" /> Rule three. Make the mouths move. When a character talks, their mouth should move with their own words. Claude measures how loud each voice is, frame by frame, and opens the mouth to match. <break time="0.4s" /> And rule four. Check before you post. I tell Claude to check every voice three times. Is it the right gender? The right age? Does it sound natural? <break time="0.4s" /> Summed-up version. Every character gets a natural voice that matches their age and gender. No sped up voices. Lip sync every line. Check all voices three times before the final video.
+
+==========
+PART 8: STEP FIVE, SOUND
+==========
+Step five. Sound. Honestly, sound is half the scare. <break time="0.4s" /> I don't use loud music. I use quiet, creepy music that drops down whenever someone talks, so the voice is always on top. <break time="0.4s" /> Then sound effects that match the story. Footsteps on the stairs. A phone buzzing. Rain on the bus window. <break time="0.4s" /> And on the big reveal, one deep hit. <break time="2.2s" /> That's the sound that makes people stop scrolling. <break time="0.4s" /> Summed-up prompt. Add real sound effects that match each scene. Quiet scary music, and lower it when anyone speaks. A deep hit on every big reveal. Make the final mix loud and clear.
+
+==========
+PART 9: STEP SIX, FIXING BUGS
+==========
+Step six. Fixing mistakes. Because there will be mistakes. <break time="0.4s" /> The first version is almost never perfect. A character's head gets cut off. A voice comes in late. A clock covers a sign. <break time="0.4s" /> Here's the trick. Tell Claude exactly what you see, like you're talking to a person. Not code. Just words. <break time="0.4s" /> Say where it is. At two minutes ten seconds, the voices are out of sync. <break time="0.4s" /> Say what's wrong. Ethan's mouth keeps moving after he stops talking. <break time="0.4s" /> And say what you want instead. Make his mouth stop when his line ends. <break time="0.4s" /> If you can, send a screenshot. Claude can look at pictures. <break time="0.4s" /> Even better, ask it to check its own work. I make Claude take still pictures of every scene before the full video renders. It looks at them, finds problems, and fixes them first. <break time="0.4s" /> Summed-up version. At two ten, the voices are out of sync. Ethan's mouth keeps moving after he stops. Fix it, then check every scene with still frames before you render.
+
+==========
+PART 10: STEP SEVEN, PACKAGING
+==========
+Step seven. Packaging. A great video with a bad title gets zero views. <break time="0.4s" /> So I ask Claude for four titles, and have it mark the best one. Two thumbnails with a big scary face and two or three words. A description with chapters. Hashtags. And a post time. Mine go up on Thursdays at four PM. <break time="0.4s" /> Then I ask for Shorts. Short clips from the episode that stop right before the answer, and end with a reason to go watch the full thing. <break time="0.4s" /> Summed-up prompt. Give me four titles and mark the best one. Two thumbnails. A description with chapters. Three hashtags. A post time. Then cut five Shorts that end on a cliffhanger. <break time="0.4s" /> One long video. Five Shorts. Post them on YouTube, TikTok, Instagram, and Facebook. That's one idea working on every app.
+
+==========
+PART 11: STEP EIGHT, MEMORY
+==========
+Step eight. And this is the one nobody talks about. Memory. <break time="0.4s" /> Every time I correct Claude, I tell it to save the lesson. Mouths must move. No chipmunk voices. Keep the monster the same. <break time="0.4s" /> It writes these into a lessons file, and reads it before every new video. So the same mistake never happens twice. <break time="0.4s" /> That's why my videos get better every episode. I'm not starting over. I'm building on everything I learned. <break time="0.4s" /> Summed-up version. Save every correction I give you to a lessons file. Read it before every new video. Never repeat a mistake.
+
+==========
+PART 12: OUTRO
+==========
+So that's the whole system. One prompt. Your own idea. Characters that stay the same. Real voices. Creepy sound. Fix the bugs. Package it. And remember everything. <break time="0.5s" /> Everything you saw on screen was just the summed-up version. The full prompt, the exact one I use, is in the description. Copy it, change the channel name, and make it yours. <break time="0.4s" /> If you learned something, like this video. Subscribe so you don't miss the next one. And follow me on TikTok and Instagram too. <break time="0.4s" /> And if you want to see what this system makes, go watch The Day That Refused To End. Episode one is on my channel. <break time="0.4s" /> See you in the next one.
