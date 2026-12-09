@@ -5,7 +5,7 @@ description: Make a full Midnight Static video end to end - story script with ho
 
 # Midnight Static: video factory
 
-**First:** read `.claude/skills/channel-memory/LESSONS.md` (every past correction) and use its checklist before delivery. Voices: use the voice-cast skill.
+**First:** read `.claude/skills/channel-memory/CHANNEL-RULES.md` (the user's rules; they override anything below, e.g. 5–7 min long videos, 3 thumbnails A/B/C, Shorts that loop), then `.claude/skills/channel-memory/LESSONS.md` (every past correction) and use its checklist before delivery. Voices: use the voice-cast skill.
 
 The user runs the faceless YouTube/TikTok channel **Midnight Static**. You make every video end to end.
 

@@ -9,7 +9,7 @@ The goal: never make the user repeat a correction. Every complaint they have mad
 grouped by topic, with the rule it became.
 
 ## Every time
-1. **Before work:** read `LESSONS.md` (whole file, it is short) and the series section in the
+1. **Before work:** read `CHANNEL-RULES.md` (the user's channel rules, these win over older notes), then `LESSONS.md` (whole file, it is short) and the series section in the
    midnight-static-video skill. Plan against the checklist at the bottom of `LESSONS.md`.
 2. **Before delivery:** go through the checklist line by line against the contact sheet / frames / mix.
    Fix anything that fails before sending.

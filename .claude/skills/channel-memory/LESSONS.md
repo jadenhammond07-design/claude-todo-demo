@@ -120,3 +120,14 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Stats must be real and sourced (Shorts 200B/day, YPP 1k + 4k hours or 10M Shorts views, 55/45 split, TikTok over 1 minute). Never invent creator earnings. Hedge subscriber counts.
 - The host faces away when pointing unless flipped; it is flipped automatically when it stands on the right.
 - Disk fills up: delete old /tmp/claude-0/*bundle* folders before a long render.
+
+## Channel rules update (Dec 2026)
+- The user gave a full rulebook: see `CHANNEL-RULES.md`. It overrides older notes here. The main changes:
+  - long episodes are 5–7 min, not 8+
+  - a 10 s recap comes right after the cold open
+  - a new twist every ~60 s
+  - no everyday explanations
+  - 3 thumbnails (A safe / B creepy detail / C experimental) in Anton/Bebas/Impact, with the bottom-right corner empty and an "EP X" badge top-left
+  - Shorts loop and end on "full story on my channel"
+  - titles under 60 characters with no episode number
+- Applies to regular story videos. The how-to explainer (12 min) was already in progress under the old request.
