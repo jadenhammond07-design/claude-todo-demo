@@ -1,0 +1,123 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+const Wd=1080,Ht=1920, FPS=30;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); R.setSize(Wd,Ht); R.setPixelRatio(1);
+R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.5; document.body.appendChild(R.domElement);
+const S=new THREE.Scene(); S.background=new THREE.Color(0x05070c); S.fog=new THREE.FogExp2(0x162033,0.045);
+const cam=new THREE.PerspectiveCamera(52,Wd/Ht,0.05,80);
+// ---------- seeded hash ----------
+const hash=n=>{const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+// ---------- procedural textures ----------
+function tex(w,h,draw,rep=[1,1]){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(...rep);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+const floorT=tex(512,512,(g,w,h)=>{for(let i=0;i<8;i++){const y=i*h/8;const b=40+hash(i)*25;g.fillStyle=`rgb(${b+28},${b+12},${b})`;g.fillRect(0,y,w,h/8);for(let k=0;k<70;k++){g.strokeStyle=`rgba(0,0,0,${0.08+hash(i*99+k)*0.12})`;g.beginPath();const yy=y+hash(i*7+k)*h/8;g.moveTo(0,yy);g.bezierCurveTo(w*.3,yy+4,w*.6,yy-4,w,yy+2);g.stroke()}g.fillStyle='rgba(0,0,0,.6)';g.fillRect(0,y,w,3);g.fillRect(((i*37)%8)*w/8,y,3,h/8)}},[2,12]);
+const wallT=tex(512,512,(g,w,h)=>{g.fillStyle='#3d4a46';g.fillRect(0,0,w,h);for(let x=0;x<w;x+=64){g.fillStyle='rgba(255,255,255,.035)';g.fillRect(x,0,26,h)}for(let i=0;i<40;i++){const x=hash(i)*w,y=hash(i+50)*h,r=20+hash(i+9)*90;const gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,'rgba(20,15,5,.25)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(x-r,y-r,2*r,2*r)}g.fillStyle='#2a1e16';g.fillRect(0,h-40,w,40)},[6,1]);
+// ---------- hallway ----------
+const L=28, HW=1.7, HH=3.7;
+const mat=(o)=>new THREE.MeshStandardMaterial(Object.assign({roughness:.85,metalness:0},o));
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(HW*2,L),mat({map:floorT,roughness:.55})); floor.rotation.x=-Math.PI/2; floor.position.z=-L/2+6; floor.receiveShadow=true; S.add(floor);
+const ceil=new THREE.Mesh(new THREE.PlaneGeometry(HW*2,L),mat({color:0x1c1f22})); ceil.rotation.x=Math.PI/2; ceil.position.set(0,HH,-L/2+6); S.add(ceil);
+for(const s of [-1,1]){const w=new THREE.Mesh(new THREE.PlaneGeometry(L,HH),mat({map:wallT})); w.rotation.y=-s*Math.PI/2; w.position.set(s*HW,HH/2,-L/2+6); w.receiveShadow=true; S.add(w);}
+const back=new THREE.Mesh(new THREE.PlaneGeometry(HW*2,HH),mat({color:0x111})); back.position.set(0,HH/2,-L+6); S.add(back);
+const win=new THREE.Mesh(new THREE.PlaneGeometry(1.6,2.0),new THREE.MeshBasicMaterial({color:0x9fb6d8,fog:false})); win.position.set(0,1.6,-L+6.02); S.add(win);
+for(const [x,y,w,h] of [[0,1.6,0.06,2.0],[0,1.6,1.6,0.06]]){const b=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:0x05070c,fog:false})); b.position.set(x,y,-L+6.03); S.add(b);}
+const moon=new THREE.SpotLight(0x9fb6ff,22,30,0.45,0.7,1.2); moon.position.set(0,2,-L+6.5); moon.target.position.set(0,0.5,0); S.add(moon,moon.target);
+const rim=new THREE.DirectionalLight(0xa8c0ff,1.6); rim.position.set(0.5,3,-15); rim.target.position.set(0,1,5); S.add(rim,rim.target);
+const flashL=new THREE.PointLight(0xffffff,0,8,1.5); S.add(flashL);
+// doors
+const doors=[];
+for(let i=0;i<6;i++){const s=i%2?1:-1, z=-2-i*5.5; const g=new THREE.Group(); g.position.set(s*(HW-0.01),0,z); g.rotation.y=-s*Math.PI/2; S.add(g);
+  const fr=new THREE.Mesh(new THREE.BoxGeometry(1.25,2.45,0.08),mat({color:0x2a1a10})); fr.position.y=1.22; g.add(fr);
+  const hole=new THREE.Mesh(new THREE.PlaneGeometry(1.05,2.3),new THREE.MeshBasicMaterial({color:0x010102})); hole.position.set(0,1.15,0.045); g.add(hole);
+  const dr=new THREE.Mesh(new THREE.BoxGeometry(1.0,2.25,0.05),mat({color:0x3a2416,roughness:.6})); dr.geometry.translate(0.5,0,0); dr.position.set(-0.5,1.13,0.07); dr.castShadow=true; g.add(dr);
+  doors.push({g,dr,s,z});}
+// lights
+const lamps=[];
+for(let i=0;i<5;i++){const z=-1.5-i*5; const bulb=new THREE.Mesh(new THREE.BoxGeometry(0.7,0.06,0.25),new THREE.MeshStandardMaterial({color:0xffffff,emissive:0xcfe6ff,emissiveIntensity:1.6})); bulb.position.set(0,HH-0.03,z); S.add(bulb);
+  const sp=new THREE.SpotLight(0xcfe2ff,38,14,1.15,0.55,1.6); sp.position.set(0,HH-0.1,z); sp.target.position.set(0,0,z); S.add(sp,sp.target);
+  if(i<3){sp.castShadow=true; sp.shadow.mapSize.set(1024,1024); sp.shadow.bias=-0.0006;}
+  lamps.push({bulb,sp,z,i});}
+S.add(new THREE.AmbientLight(0x3a4a70,0.9));
+// dust
+const dg=new THREE.BufferGeometry(), N=900, dp=new Float32Array(N*3); for(let i=0;i<N;i++){dp[i*3]=(hash(i)-.5)*HW*2;dp[i*3+1]=hash(i+7)*HH;dp[i*3+2]=2-hash(i+3)*22} dg.setAttribute('position',new THREE.BufferAttribute(dp,3));
+const dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0xaabbdd,size:0.012,transparent:true,opacity:.55})); S.add(dust);
+// ---------- monster ----------
+const BLACK=new THREE.MeshStandardMaterial({color:0x060608,roughness:.6,metalness:0});
+const EYE=new THREE.MeshBasicMaterial({color:0xffffff});
+function limb(len,r0,r1){const g=new THREE.Group(); const m=new THREE.Mesh(new THREE.CapsuleGeometry((r0+r1)/2,len,4,10),BLACK); m.position.y=-len/2; m.scale.set(1,1,1); m.castShadow=true; g.add(m); const j=new THREE.Group(); j.position.y=-len; g.add(j); g.j=j; return g;}
+function monster(){
+  const root=new THREE.Group(), hips=new THREE.Group(); root.add(hips);
+  const torso=new THREE.Mesh(new THREE.CylinderGeometry(0.17,0.07,1.05,10),BLACK); torso.position.y=0.52; torso.castShadow=true; hips.add(torso);
+  const chest=new THREE.Group(); chest.position.y=1.02; chest.rotation.z=0.14; hips.add(chest);  // uneven shoulders
+  const sh=new THREE.Mesh(new THREE.CapsuleGeometry(0.06,0.42,4,8),BLACK); sh.rotation.z=Math.PI/2; sh.castShadow=true; chest.add(sh);
+  const neck=new THREE.Group(); neck.position.set(0.02,0.08,0); chest.add(neck);
+  const nk=new THREE.Mesh(new THREE.CylinderGeometry(0.035,0.045,0.2,8),BLACK); nk.position.y=0.1; neck.add(nk);
+  const head=new THREE.Group(); head.position.y=0.27; neck.add(head);
+  [[0,0,0,.11],[-.07,.06,-.02,.075],[.07,.05,.01,.08],[.01,.1,-.04,.07],[-.03,-.05,.04,.07]].forEach(([x,y,z,r])=>{const s=new THREE.Mesh(new THREE.SphereGeometry(r,14,10),BLACK);s.position.set(x,y,z);s.castShadow=true;head.add(s)});
+  const eyes=[]; for(const x of [-.04,.045]){const e=new THREE.Mesh(new THREE.SphereGeometry(0.013,10,8),EYE); e.position.set(x,0.01,0.105); head.add(e); eyes.push(e);}
+  const arms=[]; for(const s of [-1,1]){const a=limb(0.75,0.035,0.03); a.position.set(s*0.26,0,0); chest.add(a); const f=limb(0.8,0.03,0.02); a.j.add(f); arms.push([a,f]);
+    for(let k=0;k<3;k++){const fg=limb(0.2,0.01,0.008); fg.rotation.z=(k-1)*0.25; f.j.add(fg);} }
+  const legs=[]; for(const s of [-1,1]){const th=limb(0.95,0.05,0.04); th.position.set(s*0.1,0,0); hips.add(th); const sn=limb(1.05,0.04,0.03); th.j.add(sn); const ft=limb(0.18,0.03,0.03); sn.j.add(ft); ft.rotation.x=-1.2; legs.push([th,sn,ft]);}
+  root.userData={hips,chest,neck,head,arms,legs,eyes}; S.add(root); return root;
+}
+const LEGH=1.9;
+function pose(m,t,{walk=0,tilt=0,reach=0,crouch=0}={}){
+  const u=m.userData; const ph=t*Math.PI*2*0.9;
+  // jerky time: freeze-frames
+  u.hips.position.y=LEGH-crouch+Math.abs(Math.sin(ph))*0.05*walk;
+  u.hips.rotation.x=0.18+crouch*0.3; u.hips.rotation.z=Math.sin(ph)*0.06*walk;
+  u.legs.forEach(([th,sn,ft],i)=>{const p=ph+i*Math.PI; const sw=Math.sin(p)*0.42*walk; const lift=Math.max(0,Math.cos(p))*walk;
+    th.rotation.x=-0.45-sw-0.18-crouch*0.5;            // thigh forward
+    sn.rotation.x=0.95+lift*0.5+crouch*0.6;           // shin bends BACKWARD (wrong-way knee)
+    ft.rotation.x=-1.25-lift*0.3; });
+  u.arms.forEach(([a,f],i)=>{const p=ph+(i?0:Math.PI); a.rotation.x=Math.sin(p)*0.25*walk-0.35-reach*1.4; a.rotation.z=(i?-1:1)*0.1; f.rotation.x=-0.25-reach*0.4+Math.sin(p+1)*0.1*walk;});
+  u.neck.rotation.x=-0.35; u.head.rotation.z=tilt; u.head.rotation.y=Math.sin(t*1.3)*0.08;
+}
+const M1=monster(), M2=monster(); M1.scale.setScalar(0.95); M2.scale.setScalar(0.9);
+// ---------- post ----------
+const comp=new EffectComposer(R); comp.addPass(new RenderPass(S,cam));
+const bloom=new UnrealBloomPass(new THREE.Vector2(Wd,Ht),0.55,0.4,0.88); comp.addPass(bloom);
+const grade=new ShaderPass({uniforms:{tDiffuse:{value:null},time:{value:0},flash:{value:0},dark:{value:0}},vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:`uniform sampler2D tDiffuse;uniform float time,flash,dark;varying vec2 vUv;
+ float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233))+time*37.)*43758.5453);}
+ void main(){vec2 uv=vUv;float ab=0.0025+flash*0.01;vec3 c;c.r=texture2D(tDiffuse,uv+vec2(ab,0)).r;c.g=texture2D(tDiffuse,uv).g;c.b=texture2D(tDiffuse,uv-vec2(ab,0)).b;
+ c=mix(c,vec3(dot(c,vec3(.3,.59,.11))),0.35); c*=vec3(0.86,0.98,1.12);
+ float v=smoothstep(1.05,0.25,length((uv-.5)*vec2(1.,1.5)));c*=mix(0.25,1.,v);
+ c+=(h(uv*vec2(1080.,1920.))-.5)*0.07; c+=flash*vec3(.9,.95,1.); c*=1.-dark; gl_FragColor=vec4(c,1.);}`});
+comp.addPass(grade); comp.addPass(new OutputPass());
+// ---------- timeline (8 s) ----------
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x), cl=x=>Math.max(0,Math.min(1,x));
+window.renderFrame=(f)=>{const t=f/FPS;
+  // monster 1: walks toward camera with a stutter
+  let wt=t; const stut=[[1.6,2.0],[3.0,3.25]]; for(const [a,b] of stut) if(t>a) wt-=Math.min(t,b)-a;
+  let z1=-15+Math.min(wt,3.4)*2.6; let walk=t<4?1:0.0;
+  if(t>=4) z1=-15+3.4*2.6;
+  let tilt=t>4?ease((t-4)/0.25)*1.25:0;
+  // jump close in the dark
+  let vis1=true; if(t>5.45){ z1=0.2; walk=0; tilt=0.35+Math.sin(t*20)*0.03*(t<6.4?1:0);}
+  M1.position.set(0.05,0,z1); M1.rotation.y=0; pose(M1,wt,{walk,tilt,reach:t>6.35?ease((t-6.35)/0.2):0,crouch:t>5.45?0.9:0});
+  // monster 2 peeks from 2nd door (left side) then pulls back
+  const d=doors[1]; const peek=ease((t-1.2)/0.6)*(1-ease((t-4.2)/0.25));
+  M2.position.set(d.s*(HW+0.55-peek*0.75),0,d.z+0.1); M2.rotation.y=-d.s*Math.PI/2+d.s*0.9*peek; pose(M2,t,{tilt:-0.6*peek,crouch:0.25}); M2.visible=peek>0.01;
+  d.dr.rotation.y=-d.s*0.9*peek-0.1*d.s;
+  // lights: flicker, then die one by one far -> near
+  lamps.forEach(l=>{let on=1; const fl=hash(Math.floor(t*14)+l.i*31); if(l.i===1&&fl<0.35) on=0.15; if(l.i===3&&fl<0.2) on=0.3;
+    const off=5.0+(4-l.i)*0.12; if(t>off) on=0; 
+    l.sp.intensity=16*on; l.bulb.material.emissiveIntensity=1.6*on; });
+  M1.userData.eyes.forEach(e=>e.scale.setScalar(1));
+  // camera: slow push + handheld, shake on the reveal
+  const sh=t>6.55?(1-cl((t-6.55)/0.6))*0.06:0.004;
+  cam.position.set(Math.sin(t*1.7)*0.02+(hash(f)-.5)*sh, 1.55+Math.sin(t*2.3)*0.015+(hash(f+5)-.5)*sh, 4.2-ease(t/6.5)*1.6 - (t>6.55?ease((t-6.55)/0.3)*0.4:0));
+  M1.updateMatrixWorld(true); const hp=new THREE.Vector3(); M1.userData.head.getWorldPosition(hp); if(t>5.45) cam.lookAt(hp.x,hp.y-0.05,hp.z); else cam.lookAt(0,1.85,-10); cam.fov=t>5.45?22:52; cam.updateProjectionMatrix();
+  flashL.position.copy(cam.position); flashL.position.y+=0.2; flashL.intensity=(t>6.55&&t<7.0)?14*(1-(t-6.55)/0.6):0; moon.intensity=t>5.3&&t<6.55?3:22; win.material.color.setHex(t>5.3&&t<6.55?0x1a2230:0x9fb6d8);
+  dust.rotation.y=t*0.01; dust.position.y=Math.sin(t*0.4)*0.05;
+  grade.uniforms.time.value=t; grade.uniforms.flash.value=t>6.55&&t<6.65?0.6*(1-(t-6.55)/0.1):0; grade.uniforms.dark.value=t>7.05?cl((t-7.05)/0.08):0;
+  comp.render(); };
+window.ready=true;
+</script></body></html>
