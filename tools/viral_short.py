@@ -67,7 +67,7 @@ for c in cfg["clips"]:
            f"Dialogue: 0,{ts(0)},{ts(FF)},Hook,,0,0,0,,{{\\fscx115\\fscy115\\t(0,150,\\fscx100\\fscy100)}}{c['ffhook']}",
            f"Dialogue: 0,{ts(FF)},{ts(FF + main)},Hook,,0,0,0,,{{\\fad(120,0)}}{c['hook']}",
            f"Dialogue: 3,{ts(FF + main + 0.05)},{ts(tot)},Big,,0,0,0,,{{\\fad(100,0)\\pos(540,640)}}{c['q']}",
-           f"Dialogue: 3,{ts(FF + main + 0.3)},{ts(tot)},Cta,,0,0,0,,{{\\fad(100,0)\\pos(540,1040)}}FULL EPISODE ON MY CHANNEL",
+           f"Dialogue: 3,{ts(FF + main + 0.3)},{ts(tot)},Cta,,0,0,0,,{{\\fad(100,0)\\pos(540,1040)}}{cfg.get('cta', 'FULL EPISODE ON MY CHANNEL')}",
            f"Dialogue: 3,{ts(FF + main + 0.55)},{ts(tot)},Sub,,0,0,0,,{{\\fad(100,0)\\pos(540,1210)}}{c.get("sub", CTA2)}"]
     for gi, g in enumerate(groups):
         cliff = g[-1]["e"] > cl0 - 0.01 and g[0]["s"] >= cl0 - 0.6
@@ -94,8 +94,8 @@ for c in cfg["clips"]:
     # FF part is not sped up; simple approach: speed everything after FF by splitting
     parts.append(f"[cv]split=2[cvf][cvm];[cvf]trim=0:{ffe - ffs:.3f},setpts=PTS-STARTPTS[ffv];[cvm]trim={ffe - ffs:.3f},setpts=(PTS-STARTPTS)/{SPEED}[mv];[ffv][mv]concat=n=2:v=1:a=0,tpad=stop_mode=clone:stop_duration={END}[vv]")
     parts.append(f"[ca]asplit=2[caf][cam];[caf]atrim=0:{ffe - ffs:.3f},asetpts=PTS-STARTPTS[ffa];[cam]atrim={ffe - ffs:.3f},asetpts=PTS-STARTPTS,atempo={SPEED}[ma];[ffa][ma]concat=n=2:v=0:a=1,apad[va]")
-    X = c.get("x", 800)
-    parts.append(f"[vv]split=2[p][q];[p]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=26:2,eq=brightness=-0.25[bg];[q]scale=1600:-2,crop=1080:900:{X - 540}:0[fg];[bg][fg]overlay=0:470,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.62:t=fill:enable='gte(t,{FF + main:.2f})'[base]")
+    FW = c.get("fgw", cfg.get("fgw", 1600)); FH = min(900, int(FW * 1080 / 1920) // 2 * 2); X = c.get("x", FW // 2)
+    parts.append(f"[vv]split=2[p][q];[p]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=26:2,eq=brightness=-0.25[bg];[q]scale={FW}:-2,crop=1080:{FH}:{X - 540}:0[fg];[bg][fg]overlay=0:{470 + (900 - FH) // 2},drawbox=x=0:y=0:w=iw:h=ih:color=black@{cfg.get('enddim', 0.62)}:t=fill:enable='gte(t,{FF + main:.2f})'[base]")
     parts.append(f"color=c=0xE5233A:s=1080x14:d={tot:.2f}[bar];[base][bar]overlay=x='-W+W*t/{FF + main:.2f}':y=H-14:enable='lte(t,{FF + main:.2f})',ass={c['name']}.ass[v]")
     # sfx: whoosh into rewind, riser to cliff, boom on cliff, ding on end card
     sfx = [("whoosh", FF - 0.25, -4), ("riser", remap(cl0) - 2.2, -10), ("impact", remap(cl0), -2), ("impact", 0.05, -6), ("pop", FF + main + 0.05, -8)]

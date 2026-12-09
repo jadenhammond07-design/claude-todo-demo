@@ -1,0 +1,147 @@
+{
+"timeline": "/tmp/claude-0/hx2/v/timeline.json",
+"src": "/tmp/claude-0/hx2/clean.mp4",
+"sfx": "/tmp/claude-0/pack/Stick3D-Pack/sfx-ep5",
+"outdir": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx",
+"tag": "FREE AI PROMPT",
+"sub": "PROMPT LINK: MY COMMUNITY TAB",
+"cta": "FULL VIDEO ON MY CHANNEL",
+"end": 3.0,
+"hot": [
+"millions",
+"billion",
+"paying",
+"garbage",
+"chipmunk",
+"natural",
+"scroll",
+"reveal",
+"scariest",
+"million",
+"mistake",
+"better"
+],
+"clips": [
+{
+"name": "ai-scroll-stopper",
+"start": [
+7,
+"Sound is half the scare."
+],
+"end": [
+7,
+"stops the scroll."
+],
+"cliff": [
+7,
+"That."
+],
+"ffn": 1,
+"ffhook": "THIS SOUND\\NSTOPS THE SCROLL",
+"hook": "MAKE AI HORROR\\NSOUND SCARY",
+"q": "SUBSCRIBE...\\NOR IT FINDS\\NYOU NEXT",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q1.wav"
+},
+{
+"name": "ai-chipmunk",
+"start": [
+6,
+"Rule one."
+],
+"end": [
+6,
+"Pick a natural voice."
+],
+"cliff": [
+6,
+"That's a chipmunk."
+],
+"ffhook": "WHY AI VOICES\\NSOUND FAKE",
+"hook": "AI GETS THIS\\NWRONG ALL THE TIME",
+"q": "SUBSCRIBE...\\NOR YOUR VOICE\\NIS NEXT",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q2.wav"
+},
+{
+"name": "ai-get-paid",
+"start": [
+1,
+"And you don't need millions"
+],
+"end": [
+1,
+"YouTube starts paying you."
+],
+"cliff": [
+1,
+"That's it."
+],
+"ffn": 5,
+"ffhook": "YOUTUBE PAYS\\nYOU AFTER THIS",
+"hook": "YOU DON'T NEED\\NMILLIONS",
+"q": "SUBSCRIBE...\\NOR STAY AT\\N20 VIEWS",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q3.wav"
+},
+{
+"name": "ai-garbage-prompt",
+"start": [
+3,
+"Most people type"
+],
+"end": [
+3,
+"And exactly what I want back."
+],
+"cliff": [
+3,
+"And exactly what I want back."
+],
+"ffn": 5,
+"ffhook": "STOP TYPING\\N\"MAKE ME A VIDEO\"",
+"hook": "YOUR AI PROMPT\\NIS THE PROBLEM",
+"q": "SUBSCRIBE...\\NOR KEEP GETTING\\NGARBAGE",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q4.wav"
+},
+{
+"name": "ai-scare-first",
+"start": [
+10,
+"One. Start with"
+],
+"end": [
+10,
+"for fifteen seconds, cut it."
+],
+"cliff": [
+10,
+"cut it."
+],
+"ffn": 2,
+"ffhook": "15 SECONDS OF\\NNOTHING? CUT IT",
+"hook": "2 RULES THAT KEEP\\NPEOPLE WATCHING",
+"q": "SUBSCRIBE...\\NBEFORE IT\\NGETS CLOSER",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q5.wav"
+},
+{
+"name": "ai-never-twice",
+"start": [
+11,
+"Every time I correct Claude"
+],
+"end": [
+11,
+"gets better than the last."
+],
+"cliff": [
+11,
+"They blow up because"
+],
+"ffn": 4,
+"ffhook": "THIS IS WHY\\NCHANNELS BLOW UP",
+"hook": "MY AI NEVER MAKES\\NTHE SAME MISTAKE",
+"q": "SUBSCRIBE...\\NIT REMEMBERS\\NYOU",
+"qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-hx/q6.wav"
+}
+],
+"fgw": 1240,
+"enddim": 0.85
+}
