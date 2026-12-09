@@ -6,11 +6,21 @@ https://claude.ai/artifact/E1gT6DEmKPmS3oGPfNFixy
 IMPORTANT: the page starts PRIVATE. Open it, tap Share, and set it so anyone with the link can view it.
 Otherwise viewers can't open it.
 
-TITLES (best one marked ⭐, all under 60 characters, none repeat the thumbnail words)
-⭐ 1. Can One AI Prompt Run a Whole Horror Channel?
-2. How Do Faceless Stick Figure Channels Get So Many Views?
-3. I Let AI Make My Videos. Plot Twist: It Actually Works
-4. The Free Prompt Behind Every Video on My Channel?
+TITLES (best one marked ⭐. All under 60 characters, tease a question, never repeat the thumbnail words)
+⭐ 1. I Gave AI One Prompt. Plot Twist: It Runs My Channel   (52)
+      Why: a tiny story with a twist. People click to close the gap between "one prompt" and "a whole channel".
+   2. No Face, No Camera, No Drawing. So How Is This Possible?   (57)
+      Why: three quick "no"s build up, then a question the brain wants answered.
+   3. The 8-Step AI Prompt Faceless Channels Don't Share   (50)
+      Why: a specific number + "secret" feeling. Numbers in titles tend to get more clicks.
+   4. Why Do Stick Figure Horror Channels Blow Up?   (44)
+      Why: a short, searchable question about something people already wonder about.
+
+BEST PAIRS (title + thumbnail that work together without repeating each other)
+- Title 1 + Thumbnail B (monster + "IT MADE THIS")  <- post with this
+- Title 2 + Thumbnail A ("20" -> "1M?")
+- Title 3 + Thumbnail C ("0" vs "1M", "STEAL THIS")
+Test the 3 thumbnails with YouTube "Test & Compare". After 48 hours keep the winner; if the click rate is under about 4%, swap to title 2.
 
 THUMBNAILS (3 versions, test them with YouTube's "Test & Compare")
 - A (safe): howto-thumb-A.png  shocked face + green line from "20" up to "1M?"
@@ -20,7 +30,8 @@ All 1280x720, under 2 MB, bottom-right corner left empty for the time stamp.
 
 DESCRIPTION (copy everything between the lines)
 ------------------------------------------------
-Some stick figure channels went from 20 views to millions. Every video on this channel is made by talking to an AI. No camera, no drawing, no voice actor. Here's the exact system.
+I typed one prompt. Now AI writes, voices and animates every video on this channel. No face, no camera, no drawing.
+Here are the 8 steps, plus 5 bonus rules that keep people watching. The free full prompt is below 👇
 
 👉 FREE FULL PROMPT (the exact one I use): https://claude.ai/artifact/E1gT6DEmKPmS3oGPfNFixy
 The prompts on screen are just the summed-up versions. The full one is at that link. Copy it, change the channel name, and make it yours.
