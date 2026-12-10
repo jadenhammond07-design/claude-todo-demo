@@ -1,0 +1,118 @@
+{
+ "timeline": "/tmp/claude-0/lp4/v/timeline.json",
+ "src": "/tmp/claude-0/lp4/clean.mp4",
+ "sfx": "/tmp/claude-0/pack/Stick3D-Pack/sfx-ep5",
+ "outdir": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp4",
+ "tag": "THE DAY THAT REFUSED TO END",
+ "sub": "THE DAY RESETS AT 11:59",
+ "cta": "FULL STORY ON MY CHANNEL",
+ "end": 3.2,
+ "hot": [
+  "streetlight",
+  "closer",
+  "tall",
+  "run",
+  "roof",
+  "spider",
+  "eleven",
+  "wait",
+  "door",
+  "try",
+  "wednesday",
+  "front"
+ ],
+ "clips": [
+  {
+   "noff": true,
+   "speed": 1.0,
+   "gap": 1.4,
+   "ffhook": "",
+   "name": "loop4-bench",
+   "start": [
+    0,
+    "Eleven fifty."
+   ],
+   "end": [
+    0,
+    "It's right in front of him."
+   ],
+   "cliff": [
+    0,
+    "It's right in front of him."
+   ],
+   "hook": "THE STREETLIGHT\\NKEEPS FLICKERING",
+   "q": "SUBSCRIBE...\\NOR IT COMES\\NFOR YOU",
+   "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp4/q2.wav",
+   "maxlen": 45
+  },
+  {
+   "noff": true,
+   "speed": 1.0,
+   "gap": 1.4,
+   "ffhook": "",
+   "name": "loop4-roof",
+   "start": [
+    7,
+    "Ethan dives behind a parked car."
+   ],
+   "end": [
+    7,
+    "Looking down at him."
+   ],
+   "cliff": [
+    7,
+    "Looking down at him."
+   ],
+   "hook": "I HID BEHIND\\NA CAR. BAD IDEA",
+   "q": "SUBSCRIBE...\\NOR IT COMES\\NFOR YOU",
+   "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp4/q2.wav",
+   "maxlen": 40
+  },
+  {
+   "noff": true,
+   "speed": 1.0,
+   "gap": 1.4,
+   "ffhook": "",
+   "name": "loop4-1159",
+   "start": [
+    10,
+    "Eleven fifty nine."
+   ],
+   "end": [
+    10,
+    "The door slams shut."
+   ],
+   "cliff": [
+    10,
+    "The door slams shut."
+   ],
+   "hook": "11:59.\\NIT HAS TO\\NTAKE ONE OF US",
+   "q": "SUBSCRIBE...\\NOR HE TAKES\\NYOUR PLACE",
+   "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp4/q1.wav",
+   "maxlen": 35
+  },
+  {
+   "noff": true,
+   "speed": 1.0,
+   "gap": 1.4,
+   "ffhook": "",
+   "name": "loop4-try1",
+   "start": [
+    11,
+    "But in his backpack,"
+   ],
+   "end": [
+    11,
+    "Again."
+   ],
+   "cliff": [
+    11,
+    "Try one."
+   ],
+   "hook": "I SURVIVED THE LOOP.\\NTHEN I OPENED\\NMY NOTEBOOK",
+   "q": "SUBSCRIBE...\\NOR YOU'RE\\NTRY 1",
+   "qvoice": "/tmp/claude-0/-home-user-claude-todo-demo/e7dfaa4e-9e27-516a-93ee-6374e60d26a1/scratchpad/shorts-lp4/q3.wav",
+   "maxlen": 35
+  }
+ ]
+}
