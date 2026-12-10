@@ -2,9 +2,10 @@ import json, subprocess, numpy as np, soundfile as sf, glob, os
 L='/tmp/claude-0/lp4/v'; os.chdir(L)
 secs=sorted(os.path.basename(p)[:-4] for p in glob.glob("sec/*.txt")); spk=json.load(open('speakers.json'))
 sr=24000; t=0.3; out=[np.zeros(int(sr*0.3),dtype=np.float32)]; tl=[]; words=[]
-GAP={1:3.2,5:1.4,6:1.8}
+GAP={1:4.4,10:1.4,11:3.0}
+DEFGAP=1.9
 for i,b in enumerate(secs):
-    g=GAP.get(i,1.0) if i else 0
+    g=GAP.get(i,DEFGAP) if i else 0
     if i==1: tl.append({"card":"title","start":round(t,3)})
     out.append(np.zeros(int(sr*g),dtype=np.float32)); t+=g
     a,_=sf.read(f"sec/{b}.wav",dtype="float32")
@@ -20,6 +21,7 @@ F={'ETHAN':"[0:a]highpass=f=80[o]",
    'LILY':"[0:a]highpass=f=120[o]",
    'TV':"[0:a]highpass=f=320,lowpass=f=3400,acompressor=threshold=0.1:ratio=4,aecho=0.6:0.3:14:0.2[o]",
    'OTHER':"[0:a]highpass=f=90,lowpass=f=5200,aecho=0.75:0.4:45|85:0.22|0.12[o]",
+   'OTHERX':"[0:a]highpass=f=90,aecho=0.8:0.35:45|85:0.18|0.1[o]",
    'THING':"WHISPER",'THINGE':"[0:a]asplit=2[a][b];[a]rubberband=pitch=0.72:formant=shifted[a1];[b]rubberband=pitch=0.5:formant=shifted,volume=0.45[b1];[a1][b1]amix=inputs=2:normalize=0,acrusher=bits=10:mix=0.2,aecho=0.8:0.6:50|110:0.3|0.18,tremolo=f=6:d=0.25,lowpass=f=4500[o]"}
 def whisper(x):
     n=1024;h=256;win=np.hanning(n); rng=np.random.default_rng(7)
@@ -54,9 +56,10 @@ json.dump({"timeline":tl,"words":words,"duration":dur},open("timeline.json","w")
 FPS=30; hop=sr//FPS; env={}
 for w in words:
     if w['spk'] in ('N','THING','THINGE'): continue
+    base={'ETHANX':'ETHAN','OTHERX':'OTHER','LILYX':'LILY'}.get(w['spk'],w['spk'])
     for fr in range(int((w['s']-0.03)*FPS), int((w['e']+0.03)*FPS)+1):
         seg=o[fr*hop:(fr+1)*hop]
-        if len(seg): env.setdefault(w['spk'],{})[fr]=float(np.sqrt(np.mean(seg**2)))
+        if len(seg): env.setdefault(base,{})[fr]=float(np.sqrt(np.mean(seg**2)))
 mouth={}
 for k_,d_ in env.items():
     ref=np.percentile(list(d_.values()),90) or 1

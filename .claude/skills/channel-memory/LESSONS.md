@@ -158,3 +158,15 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Upstairs hall is drawn in code (hall4: Ethan's door, Lily's door with an eye in the crack, Mom's door). The school "hallway" plate is NOT a house hall.
 - Payphone must be drawn BEFORE Ethan, or it hides him.
 - Thumbnails: dark real frames, script reference/thumbs/thumbs_ep4.py. thumbbase text() x/y are in 1280x720 units (not 1920).
+
+### Ep4 v2 rebuild (user feedback on v1, Dec 2026)
+- User said v1 wasn't exciting enough. Rules from that feedback, for EVERY episode now:
+  - NEVER open in the bedroom with the monster at the bed again (Ep1–3 + Ep4 v1 all did). Open on a fresh, scary place (Ep4 v2 opens on the bench + flickering streetlight, the thing closer each time it comes back on).
+  - Recap is 1–2 lines max ("Twelve hours earlier. Try 47…"); viewers already saw the old episodes. Sum up build-ups fast and get back to the scary stuff.
+  - Long episodes must be at least 9 minutes now (Ep4 v2 = 9:05).
+  - Jump scares must be AGGRESSIVE, Insidious-style: screech + boom + scream (sfx-ep5/jumpscare.wav, jumpscare2.wav, screech_sting.wav, braam_screech.wav), with tension_rise.wav (7 s, ends abruptly) placed so it ENDS on the scare. Not soft drones.
+  - Add building horror music under every approach (score "pulse" + "riser" cues).
+  - A shouted line ("No, no, wait!") must be yelled and expressive but still clearly the same person: X voices (ETHANX/OTHERX/LILYX) = same Kokoro voice, faster, rubberband pitch up 1.14–1.3 with formants kept, presence boost, compressor, soft clip, light tremolo/vibrato. Align on the UNPROCESSED copy (pocketsphinx fails on shouted audio).
+  - Monster moves SNAPPY and inhuman, never smooth slow sliding: stepped time in figPose (holds, then snaps), jk() staircase moves, SN() snap with overshoot, head snaps on beats.
+- Faces in close jump scares: use headAt() to center the monster's head on screen (otherwise you only see its chest).
+- Hiding behind a car: draw the person first, then the car, and push them down so only the head shows.

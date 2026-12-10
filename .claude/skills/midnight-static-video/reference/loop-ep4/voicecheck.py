@@ -4,7 +4,7 @@ d=json.load(open('v/timeline.json')); ws=d['words']; v,sr=sf.read('v/voice.wav')
 if v.ndim>1: v=v.mean(1)
 seg={}
 for w in ws: seg.setdefault(w['spk'],[]).append(v[int(w['s']*sr):int(w['e']*sr)])
-EXP={"N":("man, narrator",85,150),"ETHAN":("boy 16",100,150),"MOM":("woman",160,260),"LILY":("girl 8",235,330),"MAYA":("girl 16",170,260),"TV":("man, TV",80,150),"THING":("whisper",0,9999),"OTHER":("boy 16 other",100,150),"THINGE":("thing as Ethan",40,130)}
+EXP={"N":("man, narrator",85,150),"ETHAN":("boy 16",100,150),"MOM":("woman",160,260),"LILY":("girl 8",235,330),"MAYA":("girl 16",170,260),"TV":("man, TV",80,150),"THING":("whisper",0,9999),"OTHER":("boy 16 other",100,150),"THINGE":("thing as Ethan",40,130),"OTHERX":("boy 16 screaming",120,260),"ETHANX":("boy 16 shouting",120,260),"LILYX":("girl 8 screaming",250,420),"TEACHER":("woman teacher",160,260)}
 R={}
 print("PASS 1: does each voice fit the character (pitch) and sound alive (melody, not robotic)?")
 for s,parts in seg.items():

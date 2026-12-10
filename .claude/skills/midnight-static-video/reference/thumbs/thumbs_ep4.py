@@ -12,15 +12,15 @@ def shot(f,box,dark=0.0,sat=0.9,br=1.0):
 def b4(im): badge(im,'EP 4',(200,30,45),'white')
 OUT='/home/user/claude-todo-demo/loop-ep4-thumb-'
 def sv(im,n): im.resize((1280,720),Image.LANCZOS).save(OUT+n+'.png',optimize=True)
-# A safe: Ethan in the dark hall, the thing reaching out of his bedroom
-im=shot('f7130.png',(0,40,1240,738),br=1.25)
-text(im,"IT'S MY",1010,170,120,(235,235,235),-2); text(im,'TURN',1010,310,160,(225,30,40),-2)
+# A: the thing right in front of Ethan (face scare frame)
+im=shot('f1084.png',(120,40,1800,985),br=1.5)
+text(im,"IT'S",330,190,130,(235,235,235),-2); text(im,'CLOSER',330,340,150,(225,30,40),-2)
 b4(im); sv(im,'A')
-# B creepy detail: the thing at the foot of the bed, hand closed in a fist
-im=shot('f170.png',(360,90,1560,765),br=1.35)
-text(im,'NO FINGERS',980,170,110,(235,235,235),-2); text(im,'LEFT',980,310,160,(225,30,40),-2)
+# B: the thing folded like a spider on the car roof
+im=shot('f10869.png',(100,200,1700,1100),br=1.05)
+text(im,'LOOK',300,170,130,(235,235,235),-2); text(im,'UP',300,320,170,(225,30,40),-2)
 b4(im); sv(im,'B')
-# C experimental: the notebook page "Try 1."
-im=shot('f9300.png',(250,130,988,545),sat=0.75,br=0.62)
+# C: the notebook page "Try 1."
+im=shot('f15934.png',(250,130,988,545),sat=0.75,br=0.62)
 text(im,'WHO WROTE',700,130,105,(240,240,240),-2); text(im,'THIS?',700,255,130,(225,30,40),-2)
 b4(im); sv(im,'C')
