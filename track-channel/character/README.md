@@ -28,3 +28,7 @@ Sprint cycle keyframes: TH/KN/AN (legs), SHK/ELK (arms), smooth body bounce (LF)
 - Reset `normal_cache` every frame, give every mesh a big poly budget (400000),
   and keep culling margins >= 0.12, or the kit flickers / cracks.
 - Volumes follow the body (`G.T(...)`), so any pose works.
+
+## Profile picture v7 (set position in the blocks)
+`node prof.js out.png "$(cat profile_pose_set.json)"` — `studio:1` switches to the clean
+studio look (dark backdrop with orange glow, starting blocks, front key light).
