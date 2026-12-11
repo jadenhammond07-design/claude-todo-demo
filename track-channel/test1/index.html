@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { MarchingCubes } from 'three/addons/objects/MarchingCubes.js';
+const Wd=1080,Ht=1920,FPS=30;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); R.setSize(Wd,Ht); R.setPixelRatio(1);
+R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.25; document.body.appendChild(R.domElement);
+const S=new THREE.Scene(); S.fog=new THREE.Fog(0x3a2230,30,160);
+const cam=new THREE.PerspectiveCamera(34,Wd/Ht,0.05,300);
+const hash=n=>{const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)};
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,t)=>a+(b-a)*t, eio=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, eo=t=>1-Math.pow(1-clamp(t),3);
+function tex(w,h,draw,rep=[1,1]){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(...rep);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+const ORANGE='#ff6a00', BLACK='#0b0b0e';
+// ---------- sky: dusk gradient (navy -> burnt orange) ----------
+const skyT=tex(16,512,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#05060d');gr.addColorStop(.45,'#141634');gr.addColorStop(.72,'#5a2a3a');gr.addColorStop(.86,'#d2582a');gr.addColorStop(1,'#ff9a4a');g.fillStyle=gr;g.fillRect(0,0,w,h)});
+const sky=new THREE.Mesh(new THREE.SphereGeometry(200,32,16),new THREE.MeshBasicMaterial({map:skyT,side:THREE.BackSide,fog:false})); sky.position.y=0; S.add(sky);
+// ---------- track: 8 lanes of red-orange rubber, white lines, lane numbers ----------
+const LANE=1.22, NL=8, TW=LANE*NL, TL=140;
+const trackT=tex(1024,2048,(g,w,h)=>{g.fillStyle='#a8361f';g.fillRect(0,0,w,h);for(let i=0;i<26000;i++){const v=hash(i)*.35;g.fillStyle=`rgba(${hash(i+1)>.5?60:255},${hash(i+2)>.5?20:140},0,${v*.18})`;g.fillRect(hash(i+3)*w,hash(i+4)*h,2,2)}
+  g.fillStyle='#f4f1ea';for(let l=0;l<=NL;l++){const x=l*w/NL;g.fillRect(x-(l%NL?3:5),0,l%NL?6:10,h)}},[1,1]);
+const track=new THREE.Mesh(new THREE.PlaneGeometry(TW,TL),new THREE.MeshStandardMaterial({map:trackT,roughness:.92}));
+track.rotation.x=-Math.PI/2; track.position.set(0,0,-TL/2+12); track.receiveShadow=true; S.add(track);
+// start line + lane numbers near the athlete
+const markT=tex(1024,256,(g,w,h)=>{g.clearRect(0,0,w,h);g.fillStyle='#f4f1ea';g.fillRect(0,0,w,14);g.font='900 120px Inter';g.textAlign='center';g.textBaseline='middle';for(let l=0;l<NL;l++)g.fillText(String(l+1),(l+.5)*w/NL,150)});
+const marks=new THREE.Mesh(new THREE.PlaneGeometry(TW,TW/4),new THREE.MeshStandardMaterial({map:markT,transparent:true,roughness:.9})); marks.rotation.x=-Math.PI/2; marks.position.set(0,0.003,1.8); S.add(marks);
+// infield grass (left) and apron (right)
+const grassT=tex(256,256,(g,w,h)=>{g.fillStyle='#1d4a22';g.fillRect(0,0,w,h);for(let i=0;i<4000;i++){g.fillStyle=`rgba(${hash(i)>.5?40:10},${80+hash(i+1)*60},${20},.4)`;g.fillRect(hash(i+2)*w,hash(i+3)*h,1,3)}for(let y=0;y<h;y+=64){g.fillStyle='rgba(255,255,255,.04)';g.fillRect(0,y,w,32)}},[20,60]);
+const grass=new THREE.Mesh(new THREE.PlaneGeometry(60,TL),new THREE.MeshStandardMaterial({map:grassT,roughness:1})); grass.rotation.x=-Math.PI/2; grass.position.set(-TW/2-30,-.01,-TL/2+12); grass.receiveShadow=true; S.add(grass);
+const apron=new THREE.Mesh(new THREE.PlaneGeometry(6,TL),new THREE.MeshStandardMaterial({color:0x2a2a30,roughness:1})); apron.rotation.x=-Math.PI/2; apron.position.set(TW/2+3,-.005,-TL/2+12); S.add(apron);
+// hurdles down the lanes
+const hurM=new THREE.MeshStandardMaterial({color:0xf2f2f2,roughness:.5}), hurB=new THREE.MeshStandardMaterial({color:0x111114,roughness:.6});
+for(let l=0;l<NL;l++)for(let k=0;k<5;k++){if(l===3||l===4)continue;const h=new THREE.Group();const bar=new THREE.Mesh(new THREE.BoxGeometry(1.0,.12,.03),hurM);bar.position.y=.84;h.add(bar);const st=new THREE.Mesh(new THREE.BoxGeometry(1.0,.04,.031),hurB);st.position.y=.84;h.add(st);
+  for(const s of[-.48,.48]){const leg=new THREE.Mesh(new THREE.BoxGeometry(.03,.84,.03),hurB);leg.position.set(s,.42,0);h.add(leg);const ft=new THREE.Mesh(new THREE.BoxGeometry(.03,.03,.7),hurB);ft.position.set(s,.015,.3);h.add(ft)}
+  h.position.set(-TW/2+(l+.5)*LANE,0,-8-k*9.2);h.traverse(o=>o.castShadow=true);S.add(h)}
+// grandstand (right): stepped rows with crowd dots, roof
+const stand=new THREE.Group(); const crowdT=tex(1024,256,(g,w,h)=>{g.fillStyle='#16141c';g.fillRect(0,0,w,h);for(let i=0;i<2600;i++){const c=hash(i);g.fillStyle=c>.85?'#ff6a00':c>.7?'#e8e2d8':c>.5?'#2b2c3a':'#3a2c2a';g.beginPath();g.arc(hash(i+7)*w,hash(i+9)*h,3+hash(i+3)*2,0,7);g.fill()}},[6,1]);
+for(let r=0;r<14;r++){const row=new THREE.Mesh(new THREE.BoxGeometry(1.2,0.55,TL),new THREE.MeshStandardMaterial({map:crowdT,roughness:1,color:0x9a90a0}));row.position.set(TW/2+9+r*1.1,0.3+r*0.55,-TL/2+12);stand.add(row)}
+const roof=new THREE.Mesh(new THREE.BoxGeometry(18,.4,TL),new THREE.MeshStandardMaterial({color:0x0c0c10}));roof.position.set(TW/2+16,12,-TL/2+12);stand.add(roof); S.add(stand);
+// light towers with glowing lamp banks
+const lampM=new THREE.MeshBasicMaterial({color:0xfff2d8}); const lamps=[];
+for(const [x,z] of [[-14,-26],[16,-34],[-18,-62],[20,-75]]){const pole=new THREE.Mesh(new THREE.CylinderGeometry(.22,.35,16,8),new THREE.MeshStandardMaterial({color:0x1a1a20}));pole.position.set(x,8,z);S.add(pole);
+  const bank=new THREE.Group();for(let i=0;i<4;i++)for(let j=0;j<3;j++){const m=new THREE.Mesh(new THREE.CircleGeometry(.42,16),lampM.clone());m.position.set((i-1.5)*1.0,(j-1)*1.0,0);bank.add(m);lamps.push(m)}bank.position.set(x,16.5,z);bank.lookAt(0,0,0);S.add(bank)}
+function logo(g,cx,cy,s,withText=true){g.save();g.translate(cx,cy);g.scale(s,s);
+  // three speed slashes + italic "SA" monogram
+  g.fillStyle=ORANGE;for(let i=0;i<3;i++){g.beginPath();g.moveTo(-150+i*26,40);g.lineTo(-120+i*26,40);g.lineTo(-70+i*26,-40);g.lineTo(-100+i*26,-40);g.closePath();g.globalAlpha=.45+i*.27;g.fill()}g.globalAlpha=1;
+  g.font='italic 900 110px Inter';g.textBaseline='middle';g.textAlign='left';g.fillStyle=ORANGE;g.fillText('S',-58,2);g.fillStyle='#ffffff';g.fillText('A',12,2);
+  g.fillStyle=ORANGE;g.fillRect(16,20,70,10);
+  if(withText){g.font='italic 900 34px Inter';g.textAlign='center';g.fillStyle='#ffffff';g.fillText('SLIDER A',0,86)}g.restore()}
+// ---------- athlete: one smooth sculpted body (signed distance field -> marching cubes) ----------
+// Original "Slider A" runner: deep graphite skin, glowing orange visor band, black/orange kit.
+const V=(x,y,z)=>[x,y,z];
+function rcone(px,py,pz,a,b,r1,r2){const bx=b[0]-a[0],by=b[1]-a[1],bz=b[2]-a[2],l2=bx*bx+by*by+bz*bz,rr=r1-r2,a2=l2-rr*rr,il2=1/l2;const qx=px-a[0],qy=py-a[1],qz=pz-a[2];const y=qx*bx+qy*by+qz*bz,z=y-l2;
+  const cx=qx*l2-bx*y,cy=qy*l2-by*y,cz=qz*l2-bz*y;const x2=cx*cx+cy*cy+cz*cz,y2=y*y*l2,z2=z*z*l2,k=Math.sign(rr)*rr*rr*x2;
+  if(Math.sign(z)*a2*z2>k)return Math.sqrt(x2+z2)*il2-r2; if(Math.sign(y)*a2*y2<k)return Math.sqrt(x2+y2)*il2-r1; return (Math.sqrt(x2*a2*il2)+y*rr)*il2-r1}
+function ellip(px,py,pz,c,r){const x=(px-c[0])/r[0],y=(py-c[1])/r[1],z=(pz-c[2])/r[2];const k0=Math.sqrt(x*x+y*y+z*z);const k1=Math.sqrt(x*x/(r[0]*r[0])+y*y/(r[1]*r[1])+z*z/(r[2]*r[2]));return k1<1e-9?-Math.min(...r):k0*(k0-1)/k1}
+const smin=(a,b,k)=>{const h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k*.25};
+// pose -> list of primitives {t:'c'|'e', ..., k, g: group}
+let PR=[];
+function buildPose(p){PR=[];const C=(a,b,r1,r2,k,g)=>PR.push({t:'c',a,b,r1,r2,k,g}),E=(c,r,k,g)=>PR.push({t:'e',c,r,k,g});
+  const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]], mix=(a,b,t)=>[lerp(a[0],b[0],t),lerp(a[1],b[1],t),lerp(a[2],b[2],t)];
+  const br=p.breath||0;
+  // trunk (group T = covered by singlet, P = covered by shorts)
+  E(V(0,.95,0),V(.155,.105,.105),.03,'P'); for(const s of[-1,1])E(V(s*.065,.93,-.055),V(.075,.085,.07),.03,'P');
+  E(V(0,1.13,.005),V(.135+br,.17,.095+br),.05,'T'); E(V(0,1.29,0),V(.165+br,.14,.11+br),.05,'T');
+  for(const s of[-1,1]){E(V(s*.125,1.24,-.02),V(.055,.13,.065),.04,'T');E(V(s*.072,1.335,.07+br),V(.08,.058,.042),.03,'T');E(V(s*.075,1.45,-.025),V(.075,.04,.05),.04,'T')}
+  for(const s of[-1,1])E(V(s*.05,1.08,.07),V(.04,.12,.03),.04,'T'); // obliques/abs mass under the singlet
+  // neck + head (head yaw/pitch)
+  C(V(0,1.45,-.005),V(0,1.6,.005),.062,.054,.03,'B');
+  const hy=p.headYaw||0, hp=p.headPitch||0, hc=V(0,1.68,.01);
+  const R=(o)=>{const x=o[0]*Math.cos(hy)+o[2]*Math.sin(hy),z=-o[0]*Math.sin(hy)+o[2]*Math.cos(hy);const y2=o[1]*Math.cos(hp)-z*Math.sin(hp),z2=o[1]*Math.sin(hp)+z*Math.cos(hp);return add(hc,[x,y2,z2])};
+  E(hc,V(.093,.108,.102),.02,'B'); E(R([0,-.055,.03]),V(.072,.05,.072),.035,'B'); E(R([0,-.01,.1]),V(.013,.022,.014),.012,'B');
+  for(const s of[-1,1])E(R([s*.09,-.005,-.005]),V(.014,.028,.018),.01,'B');
+  // arms (FK): shoulder -> elbow -> wrist
+  for(const s of[-1,1]){const A=p.arm[s<0?0:1];const sh=V(s*.205,1.425,-.01);
+    const ab=A.ab, fw=A.fw, ua=.29, fa=.26;
+    const el=add(sh,[s*Math.sin(ab)*ua,-Math.cos(ab)*Math.cos(fw)*ua,Math.sin(fw)*ua]);
+    const eb=A.eb, ang=ab*0.6, wr=add(el,[s*Math.sin(ang)*fa,-Math.cos(ang)*Math.cos(fw+eb)*fa,Math.sin(fw+eb)*fa]);
+    E(add(sh,[s*.008,-.04,0]),V(.06,.075,.062),.06,'B');
+    C(sh,el,.05,.038,.03,'B'); E(add(mix(sh,el,.45),[0,0,.022]),V(.038,.075,.036),.025,'B'); E(add(mix(sh,el,.5),[0,0,-.022]),V(.036,.085,.036),.025,'B');
+    C(el,wr,.04,.027,.025,'B'); E(add(mix(el,wr,.25),[s*.008,0,.006]),V(.036,.07,.034),.025,'B');
+    const hd=add(wr,[s*.004,-.065,.006]); E(hd,V(.027,.07,.042),.025,'B'); C(add(wr,[0,-.02,.03]),add(wr,[s*.0,-.065,.045]),.012,.01,.015,'B')}
+  // legs
+  for(const s of[-1,1]){const L=p.leg[s<0?0:1];const hip=V(s*.095,.9,0),kn=add(hip,[s*.008+L.kx,-.415,.012+L.kz]),an=add(kn,[s*.004,-.41,-.02]);
+    C(hip,kn,.088,.052,.04,'L'); E(add(mix(hip,kn,.35),[0,0,.03]),V(.06,.15,.055),.035,'L'); E(add(mix(hip,kn,.4),[0,0,-.035]),V(.055,.14,.05),.035,'L'); E(add(mix(hip,kn,.62),[-s*.03,0,.02]),V(.04,.07,.04),.03,'L');
+    C(kn,an,.05,.03,.03,'B'); E(add(mix(kn,an,.3),[0,0,-.035]),V(.045,.1,.045),.03,'B'); E(add(mix(kn,an,.25),[s*.012,0,.012]),V(.03,.11,.03),.03,'B');
+    E(add(an,[0,-.045,.055]),V(.038,.028,.11),.03,'S'); }
+  for(const q of PR){const m=[...Array(3)].map((_,i)=>q.t==='c'?Math.min(q.a[i],q.b[i])-Math.max(q.r1,q.r2):q.c[i]-q.r[i]);const M=[...Array(3)].map((_,i)=>q.t==='c'?Math.max(q.a[i],q.b[i])+Math.max(q.r1,q.r2):q.c[i]+q.r[i]);q.lo=m.map(v=>v-.06);q.hi=M.map(v=>v+.06)}
+}
+function sdf(x,y,z,groups,infl=0){let d=1;for(const q of PR){if(groups&&!groups.includes(q.g))continue;if(x<q.lo[0]||y<q.lo[1]||z<q.lo[2]||x>q.hi[0]||y>q.hi[1]||z>q.hi[2])continue;
+  const e=(q.t==='c'?rcone(x,y,z,q.a,q.b,q.r1,q.r2):ellip(x,y,z,q.c,q.r))-infl;d=d===1?e:smin(d,e,q.k)}return d}
+// marching-cubes volumes
+function vol(res,mat,center,half,fn,maxP){const m=new MarchingCubes(res,mat,false,false,maxP);m.isolation=0;m.position.set(...center);m.scale.setScalar(half);m.userData={res,center,half,fn};m.castShadow=m.receiveShadow=true;S.add(m);return m}
+function fillVol(m){const {res,center,half,fn}=m.userData,f=m.field,h=res/2;let q=0;for(let k=0;k<res;k++){const z=center[2]+(k-h)/h*half;for(let j=0;j<res;j++){const y=center[1]+(j-h)/h*half;for(let i=0;i<res;i++,q++){const x=center[0]+(i-h)/h*half;f[q]=-fn(x,y,z)*100}}}m.update()}
+const skin=new THREE.MeshPhysicalMaterial({color:0x4a4446,roughness:.38,metalness:0,clearcoat:.35,clearcoatRoughness:.35,sheen:.4,sheenColor:new THREE.Color(0xd09070),sheenRoughness:.6});
+// kit material: colours worked out in the shader from object-space position + normal (side panels, piping, chest logo)
+const logoT=tex(512,512,(g,w,h)=>{g.clearRect(0,0,w,h);logo(g,w/2,h*.42,1.55)});
+function kit(kind,center,half){const m=new THREE.MeshStandardMaterial({color:0x0b0b0e,roughness:.5,metalness:.05});
+  m.onBeforeCompile=sh=>{sh.uniforms.uLogo={value:logoT};sh.uniforms.uC={value:new THREE.Vector3(...center)};sh.uniforms.uH={value:half};
+    sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vPO; varying vec3 vNO;').replace('#include <begin_vertex>','#include <begin_vertex>\nvPO=position; vNO=normal;');
+    sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vPO; varying vec3 vNO; uniform sampler2D uLogo; uniform vec3 uC; uniform float uH;')
+     .replace('vec4 diffuseColor = vec4( diffuse, opacity );',`vec3 P=vPO*uH+uC; vec3 N=normalize(vNO); vec3 col=vec3(.012,.012,.016);
+       vec3 OR=vec3(1.0,.26,.0); float side=abs(N.x);
+       ${kind==='singlet'?`
+       float ang=atan(abs(P.x)/1.25,P.z); col=mix(col,OR,smoothstep(1.18,1.22,ang)*(1.-smoothstep(2.0,2.04,ang))); col=mix(col,vec3(.92),smoothstep(1.11,1.13,ang)*(1.-smoothstep(1.15,1.17,ang)));
+       float trim=smoothstep(.012,.0,abs(P.y-1.0)); col=mix(col,OR,trim);
+       if(N.z>.25){vec2 uv=vec2((P.x+.15)/.30,(P.y-1.11)/.30); if(uv.x>0.&&uv.x<1.&&uv.y>0.&&uv.y<1.){vec4 L=texture2D(uLogo,uv); col=mix(col,L.rgb,L.a);}}`
+       :`col=mix(col,OR,smoothstep(.86,.9,side)); float hem=smoothstep(.01,.0,abs(P.y-.73)); col=mix(col,OR,hem);
+       if(N.z>.3&&P.x<-.03){vec2 uv=vec2((P.x+.19)/.12,(P.y-.76)/.12); if(uv.x>0.&&uv.x<1.&&uv.y>0.&&uv.y<1.){vec4 L=texture2D(uLogo,uv); col=mix(col,L.rgb,L.a);}}`}
+       vec4 diffuseColor=vec4(col,opacity);`)};
+  return m}
+const bodyC=[0,.93,0], bodyH=1.0, sgC=[0,1.2,0], sgH=.36, shC=[0,.84,0], shH=.27;
+const region=(y,lo,hi)=>Math.max(lo-y,y-hi);
+const bodyM=vol(170,skin,bodyC,bodyH,(x,y,z)=>sdf(x,y,z,null),160000);
+const singM=vol(120,kit('singlet',sgC,sgH),sgC,sgH,(x,y,z)=>{const d=sdf(x,y,z,['T','P'],.009);const top=Math.min(y-1.39,Math.max(y-1.50,Math.abs(Math.abs(x)-.095)-.033));return Math.max(d,Math.max(.985-y,top))},80000);
+const shortM=vol(100,kit('shorts',shC,shH),shC,shH,(x,y,z)=>{const d=sdf(x,y,z,['P','L'],.011);return Math.max(d,region(y,.73,1.0))},60000);
+const shoeM=vol(64,new THREE.MeshStandardMaterial({color:0xff5a00,roughness:.4}),[0,.06,.03],.2,(x,y,z)=>Math.max(sdf(x,y,z,['S'],.005),-(y-.012)),30000);
+// soles + visor
+const soleM=new THREE.MeshStandardMaterial({color:0x0b0b0e,roughness:.7}); const soles=[-1,1].map(()=>{const m=new THREE.Mesh(new THREE.BoxGeometry(.08,.012,.235),soleM);m.castShadow=true;S.add(m);return m});
+const visorM=new THREE.MeshBasicMaterial({color:0xff7a18}); let visor=null;
+function placeVisor(p){if(visor){S.remove(visor);visor.geometry.dispose()}const pts=[];const hy=p.headYaw||0, hp=p.headPitch||0;
+  for(let i=0;i<=24;i++){const a=lerp(-1.15,1.15,i/24);let o=[Math.sin(a)*.099,.006,Math.cos(a)*.108];const x=o[0]*Math.cos(hy)+o[2]*Math.sin(hy),z=-o[0]*Math.sin(hy)+o[2]*Math.cos(hy);
+    pts.push(new THREE.Vector3(x,1.68+o[1]*Math.cos(hp)-z*Math.sin(hp),.01+o[1]*Math.sin(hp)+z*Math.cos(hp)))}
+  visor=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),40,.0105,8,false),visorM);S.add(visor)}
+const A=new THREE.Group(); A.position.set(0,0,0); S.add(A);
+function poseAthlete(p){buildPose(p);for(const m of[bodyM,singM,shortM,shoeM])fillVol(m);placeVisor(p);
+  PR.filter(q=>q.g==='S').forEach((q,i)=>soles[i].position.set(q.c[0],.006,q.c[2]))}
+// ---------- lights ----------
+S.add(new THREE.HemisphereLight(0x8090c0,0x3a1a10,.55));
+const key=new THREE.DirectionalLight(0xfff0dc,2.4); key.position.set(4,9,7); key.castShadow=true; key.shadow.mapSize.set(2048,2048); Object.assign(key.shadow.camera,{left:-4,right:4,top:4,bottom:-4,near:1,far:30}); key.target=A; S.add(key);
+const rimO=new THREE.SpotLight(0xff7a2a,22,14,.55,.6); rimO.position.set(-3.2,2.6,-3.0); rimO.target=A; S.add(rimO);
+const rimB=new THREE.SpotLight(0x7a9cff,26,14,.55,.6); rimB.position.set(3.2,2.8,-2.6); rimB.target=A; S.add(rimB);
+const fill=new THREE.PointLight(0xffe0c8,4,8); fill.position.set(0,1.6,3); S.add(fill);
+// ---------- post ----------
+const comp=new EffectComposer(R); comp.addPass(new RenderPass(S,cam)); const bloom=new UnrealBloomPass(new THREE.Vector2(Wd,Ht),.75,.55,.82); comp.addPass(bloom); comp.addPass(new OutputPass());
+// ad boards along the infield edge: black with orange SLIDER A
+const adT=tex(1024,128,(g,w,h)=>{g.fillStyle='#0b0b0e';g.fillRect(0,0,w,h);for(let i=0;i<4;i++){logo(g,128+i*256,52,.42,false);g.font='italic 900 40px Inter';g.fillStyle='#fff';g.textAlign='left';g.fillText('SLIDER A',128+i*256+44,66)}g.fillStyle='#ff6a00';g.fillRect(0,h-8,w,8)},[8,1]);
+const ads=new THREE.Mesh(new THREE.BoxGeometry(.08,.9,120),[0,0,0,0,0,0].map((_,i)=>i===0||i===1?new THREE.MeshStandardMaterial({map:adT,emissive:0xffffff,emissiveMap:adT,emissiveIntensity:.55}):new THREE.MeshStandardMaterial({color:0x0b0b0e})));
+adT.rotation=0; ads.position.set(-TW/2-1.2,.45,-48); S.add(ads);
+// shift the world so the athlete (x=0) stands in the middle of lane 4
+for(const o of[track,marks,grass,apron,stand,ads])o.position.x+=LANE*.5; S.children.filter(o=>o.isGroup&&o!==A&&o!==stand).forEach(o=>{if(o.position.z<-1)o.position.x+=LANE*.5});
+// ---------- animation (2 s) ----------
+window.renderFrame=(f)=>{const t=f/FPS, u=clamp(t/2);
+  lamps.forEach((m,i)=>{const on=t>(i%2?0.18:0.0)+hash(i)*.06;m.material.color.setScalar(on?1:0.05)});
+  const lightK=.25+.75*eo(t/0.3); key.intensity=2.6*lightK+.2; fill.intensity=3*lightK; bloom.strength=lerp(1.3,.55,eo(t/.6));
+  const snap=eo((t-1.05)/.2), sw=(1-snap)*Math.sin(t*9);
+  poseAthlete({breath:Math.sin(t*5)*.003, headYaw:lerp(-.35,0,eo((t-.85)/.3)), headPitch:lerp(.06,-.05,snap),
+    arm:[0,1].map(i=>({ab:lerp(.16+.05*sw*(i?1:-1),.3,snap),fw:lerp(.1*sw*(i?1:-1),-.05,snap),eb:lerp(.15,.35,snap)})),
+    leg:[0,1].map(i=>({kx:(i?1:-1)*lerp(.0,.02,snap),kz:lerp(.02*Math.abs(sw),0,snap)}))});
+  const a=lerp(-.85,-.1,eio(u)), r=lerp(3.3,4.1,eio(u))-snap*.15*(1-clamp((t-1.3)/.4));
+  cam.position.set(Math.sin(a)*r,lerp(.5,.95,eio(u)),Math.cos(a)*r); cam.lookAt(0,lerp(1.05,1.0,u),0);
+  comp.render()};
+window.ready=true;
+</script></body></html>
