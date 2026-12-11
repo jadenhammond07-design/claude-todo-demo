@@ -87,7 +87,7 @@ window.renderBS=(st)=>{
   let p=null;
   if(st.pose&&st.pose.hold)p=solveHold(st.pose.hold); else if(st.pose&&st.pose.drive!==undefined)p=(DRV||buildDrive()).at(st.pose.drive);
   const rootZ=p?p.rootZ:(st.rootZ||0);
-  if(p){setAthleteVisible(true);if(st.breath)p.lift+=st.breath;const k=JSON.stringify([p.lean,p.lift,p.leg,p.arm,p.headLean]);if(k!==lastKey){lastKey=k;poseAthlete(p)}UK.value.set(p.lift,p.lean,0)}else setAthleteVisible(false);
+  if(p){setAthleteVisible(true);if(st.breath)p.lift+=st.breath;const k=JSON.stringify([p.lean,p.lift,p.leg,p.arm,p.headLean]);if(k!==lastKey&&!st.nr){lastKey=k;poseAthlete(p)}else buildPose(p);UK.value.set(p.lift,p.lean,0)}else setAthleteVisible(false);
   Wg.position.set(LANE*.5,0,-rootZ-.58); BG.position.z=-rootZ; dust.position.z=0;
   cam.fov=st.fov||34; cam.updateProjectionMatrix();
   const fo=(st.follow||0)*(rootZ-(DRV||buildDrive()).S0.rootZ); const cp=[st.cam[0],st.cam[1],st.cam[2]+fo], lk=[st.look[0],st.look[1],st.look[2]+fo]; cam.position.set(cp[0],cp[1],cp[2]-rootZ); cam.lookAt(lk[0],lk[1],lk[2]-rootZ);
@@ -99,7 +99,7 @@ window.renderBS=(st)=>{
   lineM.emissiveIntensity=st.glow||0;
   bokeh.uniforms.focus.value=cam.position.distanceTo(new THREE.Vector3(st.focus?st.focus[0]:lk[0],st.focus?st.focus[1]:lk[1],(st.focus?st.focus[2]:lk[2])-rootZ));
   bokeh.uniforms.aperture.value=st.ap??.012; grade.uniforms.uT.value=(st.f||0)*1.37;
-  comp.render();
+  if(!st.nr)comp.render();
   // 2D points for overlays (screen px)
   const o={};const W=q=>[q[0],q[1],q[2]+rootZ];
   if(p){for(const s of[-1,1]){const L=G['leg'+s],A=G['arm'+s];o['hip'+s]=proj(L.hip);o['kn'+s]=proj(L.kn);o['an'+s]=proj(L.an);o['toe'+s]=proj(L.toe);o['heel'+s]=proj(L.heel);o['sh'+s]=proj(A.sh);o['el'+s]=proj(A.el);o['wr'+s]=proj(A.wr);o['tip'+s]=proj(add(A.wr,mul(A.d2,.118)))}

@@ -123,7 +123,7 @@ def logo(L,t,t0,y=330):
     T=T.resize((int(1000*s),int(330*s))); T.putalpha(T.getchannel('A').point(lambda v:v*a//255))
     L.alpha_composite(T,(540-T.width//2,y-T.height//2))
 def one(n):
-    t=n/30; f=f'{SRC}/{n:04d}.jpg'; P=json.load(open(f'{SRC}/{n:04d}.json'))
+    t=n/30; f=f'{SRC}/{n:04d}.jpg'; P=json.load(open(f'../frj/{n:04d}.json'))
     g=lambda k: P.get(k)
     im=Image.open(f).convert('RGB').resize((1080,1920),Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.4,percent=60,threshold=2)).convert('RGBA')
     L=Image.new('RGBA',im.size,(0,0,0,0)); d=ImageDraw.Draw(L)
@@ -139,22 +139,22 @@ def one(n):
     # ---- blocks ----
     if 6.86<=t<9.2: tag(d,g('pedTop0'),'STRONG LEG',6.86,t,dx=-200,dy=-260)
     if 9.2<=t<13.7:
-        bracket(d,g('pr0a'),g('pr0b'),'1.5 FOOT',9.4,t,off=(-50,0))
-        if t>=9.9: d.text(((g('pr0a')[0]+g('pr0b')[0])/2-80,(g('pr0a')[1]+g('pr0b')[1])/2+56),'LENGTHS',font=BI(50),fill=WH,anchor='rm',stroke_width=7,stroke_fill=(0,0,0))
+        bracket(d,g('pr0a'),g('pr0b'),'',9.4,t,off=(-50,0))
         bracket(d,g('pr1a'),g('pr1b'),'',12.25,t,off=(50,0))
-        if t>=12.5: d.text(((g('pr1a')[0]+g('pr1b')[0])/2+80,(g('pr1a')[1]+g('pr1b')[1])/2),'+1 FOOT',font=BI(50),fill=WH,anchor='lm',stroke_width=7,stroke_fill=(0,0,0))
+        card(L,'FRONT: 1.5 FOOT-LENGTHS',500,9.4,13.7,t,font=BI(58))
+        card(L,'BACK: +1 FOOT-LENGTH',640,12.25,13.7,t,font=BI(58),edge=WH)
         tag(d,g('line'),'START LINE',10.4,t,dx=180,dy=150,col=WH,t1=11.6)
     if 14.2<=t<16.08:
         tag(d,g('pedTop0'),'FLATTER ~45°',14.2,t,dx=120,dy=-300)
         tag(d,g('pedTop1'),'STEEPER ~60°',14.75,t,dx=-60,dy=-480)
     # ---- marks ----
-    tag(d,g('heel-1'),'FEET FLAT ON PEDALS',18.29,t,dx=150,dy=330,t1=20.55)
-    tag(d,g('kn1'),'BACK KNEE DOWN',19.51,t,dx=120,dy=470,t1=20.55)
+    tag(d,g('heel-1'),'FEET FLAT ON PEDALS',18.29,t,dx=-40,dy=-520,t1=20.55)
+    tag(d,g('kn1'),'BACK KNEE DOWN',19.51,t,dx=60,dy=-430,t1=20.55)
     if 20.55<=t<24.65:
         tag(d,g('tip-1'),'BEHIND THE LINE',20.61,t,dx=-40,dy=-560,t1=21.75)
         if t>=21.75:
-            a,b=g('tip-1'),g('tip1'); bracket(d,(a[0],a[1]+60),(b[0],b[1]+60),'',21.75,t,off=(0,0))
-            d.text(((a[0]+b[0])/2,a[1]+130),'SHOULDER-WIDTH',font=BI(56),fill=WH,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
+            a,b=g('tip-1'),g('tip1'); bracket(d,(a[0],a[1]-330),(b[0],b[1]-330),'',21.75,t,off=(0,0))
+            d.text(((a[0]+b[0])/2,a[1]-400),'SHOULDER-WIDTH',font=BI(56),fill=WH,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
         tag(d,g('wr1'),'HIGH BRIDGE',22.98,t,dx=60,dy=-420)
     if 24.75<=t<27.15:
         if t>=24.75:
