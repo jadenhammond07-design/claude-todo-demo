@@ -175,3 +175,13 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Kit black + orange; never "SA" as the main logo; animation original (inspired by the user's grey anatomical Short, never copied). Stay on three.js (`track-channel/character/`).
 - 2026-12 user: no jumpy/shaky camera, no floating body parts, natural arm swing, real spikes, slim fit body (v6). RULE: check frame sheets 2–3 times before delivery.
 - 2026-12-11 block-start explainer: built `track-channel/blockstart/` (bs.js = IK poses on fixed blocks, drive phase with planted feet; tl.py = shot timeline; ov_bs.py = captions/labels from projected joints). Reuse it for other technique explainers.
+
+### Slider Academy corrections (Dec 2026)
+- The channel is **Slider Academy**. "Slider A" is only the short form / logo mark. Say and show "Slider Academy" (logo: SLIDER / ACADEMY, button "FOLLOW SLIDER ACADEMY").
+- End CTA with attitude: "Follow Slider Academy, or never PR again!" / "Follow Slider Academy, and own your race!" (vary it).
+- Keep it snappy and fast-voiced, BUT every new part must feel like a new part: insert a ~0.4 s orange wipe with the part name (e.g. "PART 5 · MINDSET") + whoosh/hit between sections (`track-channel/sprint-engine/gapify.py`). Don't run sections together in one breath.
+
+### Slider Academy feedback (Dec 11 2026)
+- The channel is **SLIDER ACADEMY** ("Slider A" is only the short form). Logo, end button and voice always say "Slider Academy".
+- End every video with a punchy call to action, e.g. "Follow Slider Academy, or never PR again!" / "...or get passed at the line!"
+- Keep the fast, action-packed voice, BUT make every new part obvious: a spoken lead-in ("Step two!", "Type one!", "Phase two!", "Last step: the mindset!"), a short pause, a whoosh and hit, the beat dropping out, and a big orange break card with the part name. Never let a new part (like the mindset) blend into the sentence before it.
