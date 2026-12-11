@@ -170,3 +170,8 @@ Newest rules win. Format: `- date: what happened → RULE`.
   - Monster moves SNAPPY and inhuman, never smooth slow sliding: stepped time in figPose (holds, then snaps), jk() staircase moves, SN() snap with overshoot, head snaps on beats.
 - Faces in close jump scares: use headAt() to center the monster's head on screen (otherwise you only see its chest).
 - Hiding behind a car: draw the person first, then the car, and push them down so only the head shows.
+
+## Slider A (track & field channel)
+- Kit black + orange; never "SA" as the main logo; animation original (inspired by the user's grey anatomical Short, never copied). Stay on three.js (`track-channel/character/`).
+- 2026-12 user: no jumpy/shaky camera, no floating body parts, natural arm swing, real spikes, slim fit body (v6). RULE: check frame sheets 2–3 times before delivery.
+- 2026-12-11 block-start explainer: built `track-channel/blockstart/` (bs.js = IK poses on fixed blocks, drive phase with planted feet; tl.py = shot timeline; ov_bs.py = captions/labels from projected joints). Reuse it for other technique explainers.

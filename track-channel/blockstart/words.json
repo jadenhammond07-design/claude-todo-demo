@@ -1,0 +1,887 @@
+[
+ {
+  "word": "The",
+  "start": 0.23,
+  "end": 0.31
+ },
+ {
+  "word": "race",
+  "start": 0.31,
+  "end": 0.59
+ },
+ {
+  "word": "is",
+  "start": 0.59,
+  "end": 0.73
+ },
+ {
+  "word": "won",
+  "start": 0.73,
+  "end": 1.02
+ },
+ {
+  "word": "or",
+  "start": 1.02,
+  "end": 1.23
+ },
+ {
+  "word": "lost",
+  "start": 1.23,
+  "end": 1.6
+ },
+ {
+  "word": "in",
+  "start": 1.6,
+  "end": 1.66
+ },
+ {
+  "word": "the",
+  "start": 1.66,
+  "end": 1.72
+ },
+ {
+  "word": "first",
+  "start": 1.72,
+  "end": 2.03
+ },
+ {
+  "word": "second",
+  "start": 2.03,
+  "end": 2.38
+ },
+ {
+  "word": "Here's",
+  "start": 2.68,
+  "end": 2.91
+ },
+ {
+  "word": "how",
+  "start": 2.91,
+  "end": 3.03
+ },
+ {
+  "word": "to",
+  "start": 3.03,
+  "end": 3.09
+ },
+ {
+  "word": "nail",
+  "start": 3.09,
+  "end": 3.33
+ },
+ {
+  "word": "your",
+  "start": 3.33,
+  "end": 3.45
+ },
+ {
+  "word": "block",
+  "start": 3.45,
+  "end": 3.77
+ },
+ {
+  "word": "start",
+  "start": 3.77,
+  "end": 4.17
+ },
+ {
+  "word": "Step",
+  "start": 4.53,
+  "end": 4.83
+ },
+ {
+  "word": "one",
+  "start": 4.83,
+  "end": 5.18
+ },
+ {
+  "word": "Set",
+  "start": 5.62,
+  "end": 5.8
+ },
+ {
+  "word": "your",
+  "start": 5.8,
+  "end": 5.91
+ },
+ {
+  "word": "blocks",
+  "start": 5.91,
+  "end": 6.44
+ },
+ {
+  "word": "Strongest",
+  "start": 6.86,
+  "end": 7.41
+ },
+ {
+  "word": "leg",
+  "start": 7.41,
+  "end": 7.66
+ },
+ {
+  "word": "in",
+  "start": 7.66,
+  "end": 7.77
+ },
+ {
+  "word": "front",
+  "start": 7.77,
+  "end": 8.17
+ },
+ {
+  "word": "Front",
+  "start": 8.47,
+  "end": 8.71
+ },
+ {
+  "word": "pedal",
+  "start": 8.71,
+  "end": 9.13
+ },
+ {
+  "word": "about",
+  "start": 9.13,
+  "end": 9.39
+ },
+ {
+  "word": "one",
+  "start": 9.39,
+  "end": 9.51
+ },
+ {
+  "word": "and",
+  "start": 9.51,
+  "end": 9.6
+ },
+ {
+  "word": "a",
+  "start": 9.6,
+  "end": 9.63
+ },
+ {
+  "word": "half",
+  "start": 9.63,
+  "end": 9.87
+ },
+ {
+  "word": "foot-lengths",
+  "start": 9.87,
+  "end": 10.4
+ },
+ {
+  "word": "behind",
+  "start": 10.4,
+  "end": 10.69
+ },
+ {
+  "word": "the",
+  "start": 10.69,
+  "end": 10.75
+ },
+ {
+  "word": "line",
+  "start": 10.75,
+  "end": 11.15
+ },
+ {
+  "word": "Back",
+  "start": 11.42,
+  "end": 11.64
+ },
+ {
+  "word": "pedal",
+  "start": 11.64,
+  "end": 11.97
+ },
+ {
+  "word": "one",
+  "start": 11.97,
+  "end": 12.11
+ },
+ {
+  "word": "more",
+  "start": 12.11,
+  "end": 12.25
+ },
+ {
+  "word": "foot-length",
+  "start": 12.25,
+  "end": 12.75
+ },
+ {
+  "word": "behind",
+  "start": 12.75,
+  "end": 13.11
+ },
+ {
+  "word": "that",
+  "start": 13.11,
+  "end": 13.4
+ },
+ {
+  "word": "Front",
+  "start": 13.69,
+  "end": 13.91
+ },
+ {
+  "word": "pedal",
+  "start": 13.91,
+  "end": 14.17
+ },
+ {
+  "word": "flatter",
+  "start": 14.17,
+  "end": 14.62
+ },
+ {
+  "word": "back",
+  "start": 14.62,
+  "end": 14.92
+ },
+ {
+  "word": "pedal",
+  "start": 14.92,
+  "end": 15.21
+ },
+ {
+  "word": "steeper",
+  "start": 15.21,
+  "end": 15.64
+ },
+ {
+  "word": "Step",
+  "start": 16.14,
+  "end": 16.42
+ },
+ {
+  "word": "two",
+  "start": 16.42,
+  "end": 16.8
+ },
+ {
+  "word": "On",
+  "start": 17.24,
+  "end": 17.39
+ },
+ {
+  "word": "your",
+  "start": 17.39,
+  "end": 17.5
+ },
+ {
+  "word": "marks",
+  "start": 17.5,
+  "end": 18.0
+ },
+ {
+  "word": "Feet",
+  "start": 18.29,
+  "end": 18.49
+ },
+ {
+  "word": "flat",
+  "start": 18.49,
+  "end": 18.76
+ },
+ {
+  "word": "against",
+  "start": 18.76,
+  "end": 19.0
+ },
+ {
+  "word": "the",
+  "start": 19.0,
+  "end": 19.06
+ },
+ {
+  "word": "pedals",
+  "start": 19.06,
+  "end": 19.51
+ },
+ {
+  "word": "back",
+  "start": 19.51,
+  "end": 19.75
+ },
+ {
+  "word": "knee",
+  "start": 19.75,
+  "end": 19.91
+ },
+ {
+  "word": "down",
+  "start": 19.91,
+  "end": 20.31
+ },
+ {
+  "word": "Hands",
+  "start": 20.61,
+  "end": 20.86
+ },
+ {
+  "word": "just",
+  "start": 20.86,
+  "end": 21.04
+ },
+ {
+  "word": "behind",
+  "start": 21.04,
+  "end": 21.29
+ },
+ {
+  "word": "the",
+  "start": 21.29,
+  "end": 21.35
+ },
+ {
+  "word": "line",
+  "start": 21.35,
+  "end": 21.75
+ },
+ {
+  "word": "shoulder-width",
+  "start": 21.75,
+  "end": 22.32
+ },
+ {
+  "word": "apart",
+  "start": 22.32,
+  "end": 22.76
+ },
+ {
+  "word": "fingers",
+  "start": 22.98,
+  "end": 23.45
+ },
+ {
+  "word": "in",
+  "start": 23.45,
+  "end": 23.52
+ },
+ {
+  "word": "a",
+  "start": 23.52,
+  "end": 23.55
+ },
+ {
+  "word": "high",
+  "start": 23.55,
+  "end": 23.84
+ },
+ {
+  "word": "bridge",
+  "start": 23.84,
+  "end": 24.33
+ },
+ {
+  "word": "Arms",
+  "start": 24.75,
+  "end": 25.08
+ },
+ {
+  "word": "straight",
+  "start": 25.08,
+  "end": 25.51
+ },
+ {
+  "word": "Eyes",
+  "start": 25.96,
+  "end": 26.29
+ },
+ {
+  "word": "down",
+  "start": 26.29,
+  "end": 26.69
+ },
+ {
+  "word": "Step",
+  "start": 27.21,
+  "end": 27.45
+ },
+ {
+  "word": "three",
+  "start": 27.45,
+  "end": 27.91
+ },
+ {
+  "word": "Set",
+  "start": 28.35,
+  "end": 28.74
+ },
+ {
+  "word": "Hips",
+  "start": 29.04,
+  "end": 29.25
+ },
+ {
+  "word": "rise",
+  "start": 29.25,
+  "end": 29.68
+ },
+ {
+  "word": "just",
+  "start": 29.68,
+  "end": 29.96
+ },
+ {
+  "word": "above",
+  "start": 29.96,
+  "end": 30.18
+ },
+ {
+  "word": "your",
+  "start": 30.18,
+  "end": 30.28
+ },
+ {
+  "word": "shoulders",
+  "start": 30.28,
+  "end": 30.81
+ },
+ {
+  "word": "Front",
+  "start": 31.11,
+  "end": 31.33
+ },
+ {
+  "word": "knee",
+  "start": 31.33,
+  "end": 31.52
+ },
+ {
+  "word": "near",
+  "start": 31.52,
+  "end": 31.72
+ },
+ {
+  "word": "ninety",
+  "start": 31.72,
+  "end": 32.05
+ },
+ {
+  "word": "degrees",
+  "start": 32.05,
+  "end": 32.59
+ },
+ {
+  "word": "Back",
+  "start": 32.98,
+  "end": 33.22
+ },
+ {
+  "word": "knee",
+  "start": 33.22,
+  "end": 33.43
+ },
+ {
+  "word": "around",
+  "start": 33.43,
+  "end": 33.69
+ },
+ {
+  "word": "one-thirty",
+  "start": 33.69,
+  "end": 34.31
+ },
+ {
+  "word": "Weight",
+  "start": 34.62,
+  "end": 34.84
+ },
+ {
+  "word": "forward",
+  "start": 34.84,
+  "end": 35.21
+ },
+ {
+  "word": "onto",
+  "start": 35.21,
+  "end": 35.39
+ },
+ {
+  "word": "your",
+  "start": 35.39,
+  "end": 35.49
+ },
+ {
+  "word": "hands",
+  "start": 35.49,
+  "end": 35.96
+ },
+ {
+  "word": "Then",
+  "start": 36.37,
+  "end": 36.61
+ },
+ {
+  "word": "freeze",
+  "start": 36.61,
+  "end": 37.17
+ },
+ {
+  "word": "Bang",
+  "start": 37.45,
+  "end": 37.85
+ },
+ {
+  "word": "Push",
+  "start": 38.32,
+  "end": 38.55
+ },
+ {
+  "word": "both",
+  "start": 38.55,
+  "end": 38.86
+ },
+ {
+  "word": "legs",
+  "start": 38.86,
+  "end": 39.18
+ },
+ {
+  "word": "hard",
+  "start": 39.18,
+  "end": 39.55
+ },
+ {
+  "word": "Drive",
+  "start": 39.85,
+  "end": 40.15
+ },
+ {
+  "word": "the",
+  "start": 40.15,
+  "end": 40.22
+ },
+ {
+  "word": "back",
+  "start": 40.22,
+  "end": 40.45
+ },
+ {
+  "word": "knee",
+  "start": 40.45,
+  "end": 40.74
+ },
+ {
+  "word": "punch",
+  "start": 40.74,
+  "end": 40.98
+ },
+ {
+  "word": "your",
+  "start": 40.98,
+  "end": 41.11
+ },
+ {
+  "word": "arms",
+  "start": 41.11,
+  "end": 41.51
+ },
+ {
+  "word": "Stay",
+  "start": 41.81,
+  "end": 42.03
+ },
+ {
+  "word": "low",
+  "start": 42.03,
+  "end": 42.43
+ },
+ {
+  "word": "and",
+  "start": 42.43,
+  "end": 42.58
+ },
+ {
+  "word": "rise",
+  "start": 42.58,
+  "end": 42.9
+ },
+ {
+  "word": "slowly",
+  "start": 42.9,
+  "end": 43.38
+ },
+ {
+  "word": "over",
+  "start": 43.38,
+  "end": 43.52
+ },
+ {
+  "word": "the",
+  "start": 43.52,
+  "end": 43.58
+ },
+ {
+  "word": "first",
+  "start": 43.58,
+  "end": 43.9
+ },
+ {
+  "word": "twenty",
+  "start": 43.9,
+  "end": 44.13
+ },
+ {
+  "word": "meters",
+  "start": 44.13,
+  "end": 44.6
+ },
+ {
+  "word": "Now",
+  "start": 45.06,
+  "end": 45.29
+ },
+ {
+  "word": "the",
+  "start": 45.29,
+  "end": 45.37
+ },
+ {
+  "word": "mindset",
+  "start": 45.37,
+  "end": 46.0
+ },
+ {
+  "word": "Stay",
+  "start": 46.3,
+  "end": 46.53
+ },
+ {
+  "word": "relaxed",
+  "start": 46.53,
+  "end": 47.05
+ },
+ {
+  "word": "tension",
+  "start": 47.05,
+  "end": 47.44
+ },
+ {
+  "word": "makes",
+  "start": 47.44,
+  "end": 47.64
+ },
+ {
+  "word": "you",
+  "start": 47.64,
+  "end": 47.73
+ },
+ {
+  "word": "slow",
+  "start": 47.73,
+  "end": 48.14
+ },
+ {
+  "word": "React",
+  "start": 48.45,
+  "end": 48.77
+ },
+ {
+  "word": "to",
+  "start": 48.77,
+  "end": 48.87
+ },
+ {
+  "word": "the",
+  "start": 48.87,
+  "end": 48.95
+ },
+ {
+  "word": "gun",
+  "start": 48.95,
+  "end": 49.29
+ },
+ {
+  "word": "never",
+  "start": 49.29,
+  "end": 49.53
+ },
+ {
+  "word": "guess",
+  "start": 49.53,
+  "end": 49.79
+ },
+ {
+  "word": "it",
+  "start": 49.79,
+  "end": 49.93
+ },
+ {
+  "word": "One",
+  "start": 50.21,
+  "end": 50.42
+ },
+ {
+  "word": "false",
+  "start": 50.42,
+  "end": 50.72
+ },
+ {
+  "word": "start",
+  "start": 50.72,
+  "end": 51.09
+ },
+ {
+  "word": "and",
+  "start": 51.09,
+  "end": 51.21
+ },
+ {
+  "word": "you're",
+  "start": 51.21,
+  "end": 51.36
+ },
+ {
+  "word": "out",
+  "start": 51.36,
+  "end": 51.65
+ },
+ {
+  "word": "And",
+  "start": 51.94,
+  "end": 52.04
+ },
+ {
+  "word": "run",
+  "start": 52.04,
+  "end": 52.19
+ },
+ {
+  "word": "your",
+  "start": 52.19,
+  "end": 52.29
+ },
+ {
+  "word": "lane",
+  "start": 52.29,
+  "end": 52.67
+ },
+ {
+  "word": "not",
+  "start": 52.67,
+  "end": 52.83
+ },
+ {
+  "word": "the",
+  "start": 52.83,
+  "end": 52.89
+ },
+ {
+  "word": "guy",
+  "start": 52.89,
+  "end": 53.15
+ },
+ {
+  "word": "next",
+  "start": 53.15,
+  "end": 53.41
+ },
+ {
+  "word": "to",
+  "start": 53.41,
+  "end": 53.5
+ },
+ {
+  "word": "you",
+  "start": 53.5,
+  "end": 53.7
+ },
+ {
+  "word": "Practice",
+  "start": 54.15,
+  "end": 54.56
+ },
+ {
+  "word": "your",
+  "start": 54.56,
+  "end": 54.69
+ },
+ {
+  "word": "starts",
+  "start": 54.69,
+  "end": 55.07
+ },
+ {
+  "word": "every",
+  "start": 55.07,
+  "end": 55.34
+ },
+ {
+  "word": "session",
+  "start": 55.34,
+  "end": 55.8
+ },
+ {
+  "word": "What's",
+  "start": 56.1,
+  "end": 56.29
+ },
+ {
+  "word": "your",
+  "start": 56.29,
+  "end": 56.39
+ },
+ {
+  "word": "hundred",
+  "start": 56.39,
+  "end": 56.77
+ },
+ {
+  "word": "meter",
+  "start": 56.77,
+  "end": 57.01
+ },
+ {
+  "word": "time",
+  "start": 57.01,
+  "end": 57.47
+ },
+ {
+  "word": "Drop",
+  "start": 57.75,
+  "end": 58.01
+ },
+ {
+  "word": "it",
+  "start": 58.01,
+  "end": 58.07
+ },
+ {
+  "word": "in",
+  "start": 58.07,
+  "end": 58.14
+ },
+ {
+  "word": "the",
+  "start": 58.14,
+  "end": 58.2
+ },
+ {
+  "word": "comments",
+  "start": 58.2,
+  "end": 58.76
+ },
+ {
+  "word": "and",
+  "start": 58.86,
+  "end": 58.97
+ },
+ {
+  "word": "follow",
+  "start": 58.97,
+  "end": 59.29
+ },
+ {
+  "word": "Slider",
+  "start": 59.29,
+  "end": 59.76
+ },
+ {
+  "word": "A",
+  "start": 59.76,
+  "end": 59.99
+ }
+]
