@@ -34,6 +34,6 @@ for i,p in enumerate(P):
 raw=np.concatenate(audio); sf.write(d+'/raw.wav',raw,SR)
 open(d+'/words.txt','w').write(' '.join(texts))
 json.dump({'segs':segs,'inserts':inserts,'parts':parts,'dur':round(len(raw)/SR,3)},open(d+'/map.json','w'),indent=1)
-ch="asplit=2[a][b];[b]rubberband=pitch=0.985,adelay=14,volume=0.35[b2];[a][b2]amix=inputs=2:normalize=0,rubberband=pitch=0.96:formant=preserved,highpass=f=70,equalizer=f=110:t=q:w=1:g=4,equalizer=f=2800:t=q:w=1.2:g=5,acompressor=threshold=-24dB:ratio=6:attack=3:release=80:makeup=8,asoftclip=type=tanh,aecho=0.8:0.3:35|60:0.14|0.09,alimiter=limit=0.95"
+ch="highpass=f=70,equalizer=f=120:t=q:w=1:g=3,equalizer=f=3000:t=q:w=1.5:g=2.5,acompressor=threshold=-20dB:ratio=3.5:attack=8:release=120:makeup=4,aecho=0.8:0.5:90|130:0.05|0.03,alimiter=limit=0.95"
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',d+'/raw.wav','-af',ch,d+'/voice.wav'],check=True)
 print(d,round(len(raw)/SR,2),[(s['o0'],s['sc']) for s in segs])
