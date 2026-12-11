@@ -163,7 +163,7 @@ function poseAthlete(p){buildPose(p);
   const AR=G['arm-1'], Lar=pick(['AL']); {const u=V3.slR.material.userData; u.uO.value.set(...AR.sh); u.uF.value.set(...AR.el); u.uD.value.set(...AR.wr);}
   fillVol(V3.slR,mix3(AR.sh,AR.wr,.5),(x,y,z)=>{const P=[x,y,z];return Math.max(sdfL(x,y,z,Lar,.02),Math.min(slab(P,AR.sh,AR.el,.1,1.05),slab(P,AR.el,AR.wr,-.05,.9)))});
   const Lsg=pick(['T','W','N']);
-  fillVol(V3.sing,G.T(0,1.31,.05),(x,y,z)=>{const d=sdfL(x,y,z,Lsg,.017);const yy=.96+Math.cos(p.lean)*(y-p.lift-.96)+Math.sin(p.lean)*z;const top=Math.min(yy-1.395,Math.max(yy-1.56,Math.abs(Math.abs(x)-.1)-.042));return Math.max(d,Math.max(1.19-yy,top))});
+  fillVol(V3.sing,G.T(0,1.31,.05),(x,y,z)=>{const d=sdfL(x,y,z,Lsg,.017);const yy=.96+Math.cos(p.lean)*(y-p.lift-.96)+Math.sin(p.lean)*z;const top=Math.min(yy-1.395,Math.max(yy-1.49,Math.abs(Math.abs(x)-.1)-.042));return Math.max(d,Math.max(1.19-yy,top))});
   const Lsh=pick(['P']).concat([-1,1].map(s=>{const g=G['leg'+s];return {t:'c',a:g.hip,b:add(g.hip,mul(g.d1,.2)),r1:.086,r2:.08,k:.05,g:'x',lo:[-9,-9,-9],hi:[9,9,9]}}));
   fillVol(V3.shorts,G.T(0,.84,0),(x,y,z)=>{const d=sdfL(x,y,z,Lsh,.012);return Math.max(d,.96+Math.cos(p.lean)*(y-p.lift-.96)+Math.sin(p.lean)*z-1.0)});
   const AL=G['arm1']; band.position.copy(new THREE.Vector3(...add(AL.wr,mul(AL.d2,-.012)))); band.lookAt(new THREE.Vector3(...add(AL.wr,AL.d2)));

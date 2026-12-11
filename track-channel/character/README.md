@@ -32,3 +32,4 @@ Sprint cycle keyframes: TH/KN/AN (legs), SHK/ELK (arms), smooth body bounce (LF)
 ## Profile picture v7 (set position in the blocks)
 `node prof.js out.png "$(cat profile_pose_set.json)"` — `studio:1` switches to the clean
 studio look (dark backdrop with orange glow, starting blocks, front key light).
+- Front angle: `node prof.js out.png "$(cat profile_pose_front.json)"`
