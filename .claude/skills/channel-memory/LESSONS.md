@@ -187,3 +187,4 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Keep the fast, action-packed voice, BUT make every new part obvious: a spoken lead-in ("Step two!", "Type one!", "Phase two!", "Last step: the mindset!"), a short pause, a whoosh and hit, the beat dropping out, and a big orange break card with the part name. Never let a new part (like the mindset) blend into the sentence before it.
 - Voice (Dec 11): the user found am_fenrir "weak". Use the pumped-up voice: Kokoro style blend 0.6 am_onyx + 0.4 am_fenrir, speed 1.32, natural finish only (NO doubler, NO pitch shift, NO short echoes: those sound robotic): light EQ, 3.5:1 compression, soft room (track-channel/sprint-engine/revoice.py).
 - Music: the user prefers the block-start v2 soundtrack (140 bpm kick/hat/clap/bass, music2.py) over the pad version.
+- APPROVED (Dec 11): "perfect, keep that for all Slider vids" — this natural deep hype voice + v2 soundtrack is the standard for EVERY Slider Academy video.
