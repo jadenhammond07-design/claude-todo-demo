@@ -1,0 +1,432 @@
+[
+ {
+  "word": "Elastic",
+  "start": 0.14,
+  "end": 0.51
+ },
+ {
+  "word": "sprinter",
+  "start": 0.51,
+  "end": 0.98
+ },
+ {
+  "word": "or",
+  "start": 0.98,
+  "end": 1.05
+ },
+ {
+  "word": "muscle",
+  "start": 1.05,
+  "end": 1.37
+ },
+ {
+  "word": "sprinter",
+  "start": 1.37,
+  "end": 1.89
+ },
+ {
+  "word": "It",
+  "start": 1.89,
+  "end": 1.96
+ },
+ {
+  "word": "changes",
+  "start": 1.96,
+  "end": 2.4
+ },
+ {
+  "word": "how",
+  "start": 2.4,
+  "end": 2.57
+ },
+ {
+  "word": "you",
+  "start": 2.57,
+  "end": 2.7
+ },
+ {
+  "word": "train",
+  "start": 2.7,
+  "end": 3.14
+ },
+ {
+  "word": "Type",
+  "start": 3.5,
+  "end": 3.78
+ },
+ {
+  "word": "one",
+  "start": 3.78,
+  "end": 4.12
+ },
+ {
+  "word": "Elastic",
+  "start": 4.31,
+  "end": 4.69
+ },
+ {
+  "word": "runners",
+  "start": 4.69,
+  "end": 5.11
+ },
+ {
+  "word": "bounce",
+  "start": 5.11,
+  "end": 5.61
+ },
+ {
+  "word": "Stiff",
+  "start": 5.61,
+  "end": 5.84
+ },
+ {
+  "word": "ankles",
+  "start": 5.84,
+  "end": 6.32
+ },
+ {
+  "word": "Springy",
+  "start": 6.32,
+  "end": 6.68
+ },
+ {
+  "word": "tendons",
+  "start": 6.68,
+  "end": 7.29
+ },
+ {
+  "word": "Ground",
+  "start": 7.29,
+  "end": 7.59
+ },
+ {
+  "word": "contact",
+  "start": 7.59,
+  "end": 8.08
+ },
+ {
+  "word": "under",
+  "start": 8.08,
+  "end": 8.24
+ },
+ {
+  "word": "a",
+  "start": 8.24,
+  "end": 8.28
+ },
+ {
+  "word": "tenth",
+  "start": 8.28,
+  "end": 8.57
+ },
+ {
+  "word": "of",
+  "start": 8.57,
+  "end": 8.67
+ },
+ {
+  "word": "a",
+  "start": 8.67,
+  "end": 8.7
+ },
+ {
+  "word": "second",
+  "start": 8.7,
+  "end": 9.16
+ },
+ {
+  "word": "They",
+  "start": 9.16,
+  "end": 9.23
+ },
+ {
+  "word": "float",
+  "start": 9.23,
+  "end": 9.49
+ },
+ {
+  "word": "at",
+  "start": 9.49,
+  "end": 9.57
+ },
+ {
+  "word": "top",
+  "start": 9.57,
+  "end": 9.84
+ },
+ {
+  "word": "speed",
+  "start": 9.84,
+  "end": 10.34
+ },
+ {
+  "word": "Type",
+  "start": 10.68,
+  "end": 10.91
+ },
+ {
+  "word": "two",
+  "start": 10.91,
+  "end": 11.28
+ },
+ {
+  "word": "Muscle",
+  "start": 11.52,
+  "end": 11.78
+ },
+ {
+  "word": "runners",
+  "start": 11.78,
+  "end": 12.18
+ },
+ {
+  "word": "push",
+  "start": 12.18,
+  "end": 12.61
+ },
+ {
+  "word": "Big",
+  "start": 12.61,
+  "end": 12.8
+ },
+ {
+  "word": "force",
+  "start": 12.8,
+  "end": 13.3
+ },
+ {
+  "word": "Powerful",
+  "start": 13.3,
+  "end": 13.77
+ },
+ {
+  "word": "hips",
+  "start": 13.77,
+  "end": 14.19
+ },
+ {
+  "word": "Longer",
+  "start": 14.19,
+  "end": 14.49
+ },
+ {
+  "word": "ground",
+  "start": 14.49,
+  "end": 14.78
+ },
+ {
+  "word": "contact",
+  "start": 14.78,
+  "end": 15.48
+ },
+ {
+  "word": "They",
+  "start": 15.48,
+  "end": 15.55
+ },
+ {
+  "word": "explode",
+  "start": 15.55,
+  "end": 16.0
+ },
+ {
+  "word": "out",
+  "start": 16.0,
+  "end": 16.1
+ },
+ {
+  "word": "of",
+  "start": 16.1,
+  "end": 16.17
+ },
+ {
+  "word": "the",
+  "start": 16.17,
+  "end": 16.23
+ },
+ {
+  "word": "blocks",
+  "start": 16.23,
+  "end": 16.79
+ },
+ {
+  "word": "Now",
+  "start": 17.11,
+  "end": 17.3
+ },
+ {
+  "word": "how",
+  "start": 17.3,
+  "end": 17.47
+ },
+ {
+  "word": "to",
+  "start": 17.47,
+  "end": 17.54
+ },
+ {
+  "word": "train",
+  "start": 17.54,
+  "end": 18.03
+ },
+ {
+  "word": "Elastic",
+  "start": 18.21,
+  "end": 18.89
+ },
+ {
+  "word": "Lift",
+  "start": 18.89,
+  "end": 19.1
+ },
+ {
+  "word": "heavy",
+  "start": 19.1,
+  "end": 19.37
+ },
+ {
+  "word": "to",
+  "start": 19.37,
+  "end": 19.43
+ },
+ {
+  "word": "build",
+  "start": 19.43,
+  "end": 19.7
+ },
+ {
+  "word": "your",
+  "start": 19.7,
+  "end": 19.8
+ },
+ {
+  "word": "start",
+  "start": 19.8,
+  "end": 20.22
+ },
+ {
+  "word": "Muscle",
+  "start": 20.22,
+  "end": 20.62
+ },
+ {
+  "word": "Bounds",
+  "start": 20.62,
+  "end": 21.04
+ },
+ {
+  "word": "and",
+  "start": 21.04,
+  "end": 21.15
+ },
+ {
+  "word": "plyos",
+  "start": 21.15,
+  "end": 21.57
+ },
+ {
+  "word": "to",
+  "start": 21.57,
+  "end": 21.64
+ },
+ {
+  "word": "get",
+  "start": 21.64,
+  "end": 21.82
+ },
+ {
+  "word": "springy",
+  "start": 21.82,
+  "end": 22.31
+ },
+ {
+  "word": "The",
+  "start": 22.49,
+  "end": 22.55
+ },
+ {
+  "word": "best",
+  "start": 22.55,
+  "end": 22.77
+ },
+ {
+  "word": "sprinters",
+  "start": 22.77,
+  "end": 23.22
+ },
+ {
+  "word": "have",
+  "start": 23.22,
+  "end": 23.4
+ },
+ {
+  "word": "both",
+  "start": 23.4,
+  "end": 23.74
+ },
+ {
+  "word": "Which",
+  "start": 23.74,
+  "end": 23.9
+ },
+ {
+  "word": "one",
+  "start": 23.9,
+  "end": 24.06
+ },
+ {
+  "word": "are",
+  "start": 24.06,
+  "end": 24.14
+ },
+ {
+  "word": "you",
+  "start": 24.14,
+  "end": 24.53
+ },
+ {
+  "word": "Comment",
+  "start": 24.53,
+  "end": 24.91
+ },
+ {
+  "word": "below",
+  "start": 24.91,
+  "end": 25.42
+ },
+ {
+  "word": "Follow",
+  "start": 25.42,
+  "end": 25.65
+ },
+ {
+  "word": "Slider",
+  "start": 25.65,
+  "end": 26.0
+ },
+ {
+  "word": "Academy",
+  "start": 26.0,
+  "end": 26.54
+ },
+ {
+  "word": "or",
+  "start": 26.54,
+  "end": 26.69
+ },
+ {
+  "word": "never",
+  "start": 26.69,
+  "end": 26.96
+ },
+ {
+  "word": "PR",
+  "start": 26.96,
+  "end": 27.37
+ },
+ {
+  "word": "again",
+  "start": 27.37,
+  "end": 27.68
+ }
+]

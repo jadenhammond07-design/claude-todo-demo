@@ -9,7 +9,7 @@ def old_of(tn):
     for ins in M['inserts']:
         if ins['t0']<=tn<ins['t1']: return ins['hold'],ins
     for s in M['segs']:
-        if s['n0']<=tn<s['n1']: return s['o0']+tn-s['n0'],None
+        if s['n0']<=tn<s['n1']: return s['o0']+(tn-s['n0'])*s.get('sc',1),None
     s=M['segs'][-1]; return s['o0']+tn-s['n0'],None
 def trans(L,d,ins,tn):
     u=tn-ins['t0']; D=ins['t1']-ins['t0']; a=min(1,u/.1,(D-u)/.12); a=max(0,a)
