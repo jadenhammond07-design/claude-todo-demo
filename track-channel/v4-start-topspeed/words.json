@@ -1,0 +1,512 @@
+[
+ {
+  "word": "Great",
+  "start": 0.14,
+  "end": 0.29
+ },
+ {
+  "word": "start",
+  "start": 0.29,
+  "end": 0.63
+ },
+ {
+  "word": "or",
+  "start": 0.63,
+  "end": 0.74
+ },
+ {
+  "word": "top",
+  "start": 0.74,
+  "end": 1.02
+ },
+ {
+  "word": "speed",
+  "start": 1.02,
+  "end": 1.52
+ },
+ {
+  "word": "Which",
+  "start": 1.52,
+  "end": 1.64
+ },
+ {
+  "word": "one",
+  "start": 1.64,
+  "end": 1.83
+ },
+ {
+  "word": "wins",
+  "start": 1.83,
+  "end": 2.13
+ },
+ {
+  "word": "the",
+  "start": 2.13,
+  "end": 2.2
+ },
+ {
+  "word": "hundred",
+  "start": 2.2,
+  "end": 2.73
+ },
+ {
+  "word": "Phase",
+  "start": 3.02,
+  "end": 3.32
+ },
+ {
+  "word": "one",
+  "start": 3.32,
+  "end": 3.6
+ },
+ {
+  "word": "The",
+  "start": 3.6,
+  "end": 3.66
+ },
+ {
+  "word": "start",
+  "start": 3.86,
+  "end": 4.23
+ },
+ {
+  "word": "is",
+  "start": 4.23,
+  "end": 4.35
+ },
+ {
+  "word": "the",
+  "start": 4.35,
+  "end": 4.42
+ },
+ {
+  "word": "first",
+  "start": 4.42,
+  "end": 4.79
+ },
+ {
+  "word": "thirty",
+  "start": 4.79,
+  "end": 5.01
+ },
+ {
+  "word": "meters",
+  "start": 5.01,
+  "end": 5.57
+ },
+ {
+  "word": "Low",
+  "start": 5.57,
+  "end": 5.79
+ },
+ {
+  "word": "angles",
+  "start": 5.79,
+  "end": 6.3
+ },
+ {
+  "word": "Huge",
+  "start": 6.3,
+  "end": 6.55
+ },
+ {
+  "word": "push",
+  "start": 6.55,
+  "end": 6.93
+ },
+ {
+  "word": "A",
+  "start": 6.93,
+  "end": 7.03
+ },
+ {
+  "word": "great",
+  "start": 7.03,
+  "end": 7.29
+ },
+ {
+  "word": "start",
+  "start": 7.29,
+  "end": 7.61
+ },
+ {
+  "word": "puts",
+  "start": 7.61,
+  "end": 7.79
+ },
+ {
+  "word": "you",
+  "start": 7.79,
+  "end": 7.87
+ },
+ {
+  "word": "ahead",
+  "start": 7.87,
+  "end": 8.08
+ },
+ {
+  "word": "early",
+  "start": 8.08,
+  "end": 8.54
+ },
+ {
+  "word": "Phase",
+  "start": 8.84,
+  "end": 9.11
+ },
+ {
+  "word": "two",
+  "start": 9.11,
+  "end": 9.49
+ },
+ {
+  "word": "Top",
+  "start": 9.7,
+  "end": 9.91
+ },
+ {
+  "word": "speed",
+  "start": 9.91,
+  "end": 10.21
+ },
+ {
+  "word": "hits",
+  "start": 10.21,
+  "end": 10.43
+ },
+ {
+  "word": "around",
+  "start": 10.43,
+  "end": 10.67
+ },
+ {
+  "word": "sixty",
+  "start": 10.67,
+  "end": 11.01
+ },
+ {
+  "word": "meters",
+  "start": 11.01,
+  "end": 11.53
+ },
+ {
+  "word": "Tall",
+  "start": 11.53,
+  "end": 11.8
+ },
+ {
+  "word": "hips",
+  "start": 11.8,
+  "end": 12.15
+ },
+ {
+  "word": "Quick",
+  "start": 12.15,
+  "end": 12.43
+ },
+ {
+  "word": "feet",
+  "start": 12.43,
+  "end": 12.9
+ },
+ {
+  "word": "Ground",
+  "start": 12.9,
+  "end": 13.1
+ },
+ {
+  "word": "contact",
+  "start": 13.1,
+  "end": 13.53
+ },
+ {
+  "word": "super",
+  "start": 13.53,
+  "end": 13.82
+ },
+ {
+  "word": "short",
+  "start": 13.82,
+  "end": 14.24
+ },
+ {
+  "word": "That's",
+  "start": 14.24,
+  "end": 14.4
+ },
+ {
+  "word": "where",
+  "start": 14.4,
+  "end": 14.52
+ },
+ {
+  "word": "races",
+  "start": 14.52,
+  "end": 14.96
+ },
+ {
+  "word": "are",
+  "start": 14.96,
+  "end": 15.07
+ },
+ {
+  "word": "won",
+  "start": 15.07,
+  "end": 15.37
+ },
+ {
+  "word": "So",
+  "start": 15.74,
+  "end": 15.84
+ },
+ {
+  "word": "which",
+  "start": 15.84,
+  "end": 16.01
+ },
+ {
+  "word": "one",
+  "start": 16.01,
+  "end": 16.24
+ },
+ {
+  "word": "matters",
+  "start": 16.24,
+  "end": 16.62
+ },
+ {
+  "word": "more",
+  "start": 16.62,
+  "end": 16.94
+ },
+ {
+  "word": "The",
+  "start": 17.15,
+  "end": 17.21
+ },
+ {
+  "word": "start",
+  "start": 17.21,
+  "end": 17.5
+ },
+ {
+  "word": "gets",
+  "start": 17.5,
+  "end": 17.76
+ },
+ {
+  "word": "you",
+  "start": 17.76,
+  "end": 17.84
+ },
+ {
+  "word": "in",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "word": "the",
+  "start": 17.92,
+  "end": 17.99
+ },
+ {
+  "word": "race",
+  "start": 17.99,
+  "end": 18.39
+ },
+ {
+  "word": "Top",
+  "start": 18.39,
+  "end": 18.66
+ },
+ {
+  "word": "speed",
+  "start": 18.66,
+  "end": 19.04
+ },
+ {
+  "word": "and",
+  "start": 19.04,
+  "end": 19.18
+ },
+ {
+  "word": "holding",
+  "start": 19.18,
+  "end": 19.58
+ },
+ {
+  "word": "it",
+  "start": 19.58,
+  "end": 19.7
+ },
+ {
+  "word": "finishes",
+  "start": 19.7,
+  "end": 20.13
+ },
+ {
+  "word": "it",
+  "start": 20.13,
+  "end": 20.24
+ },
+ {
+  "word": "Most",
+  "start": 20.24,
+  "end": 20.43
+ },
+ {
+  "word": "hundreds",
+  "start": 20.43,
+  "end": 20.81
+ },
+ {
+  "word": "are",
+  "start": 20.81,
+  "end": 20.89
+ },
+ {
+  "word": "lost",
+  "start": 20.89,
+  "end": 21.22
+ },
+ {
+  "word": "at",
+  "start": 21.22,
+  "end": 21.28
+ },
+ {
+  "word": "the",
+  "start": 21.28,
+  "end": 21.44
+ },
+ {
+  "word": "end",
+  "start": 21.44,
+  "end": 21.69
+ },
+ {
+  "word": "when",
+  "start": 21.69,
+  "end": 21.82
+ },
+ {
+  "word": "you",
+  "start": 21.82,
+  "end": 21.9
+ },
+ {
+  "word": "slow",
+  "start": 21.9,
+  "end": 22.21
+ },
+ {
+  "word": "down",
+  "start": 22.21,
+  "end": 22.57
+ },
+ {
+  "word": "Train",
+  "start": 22.84,
+  "end": 23.14
+ },
+ {
+  "word": "both",
+  "start": 23.14,
+  "end": 23.56
+ },
+ {
+  "word": "What's",
+  "start": 23.56,
+  "end": 23.71
+ },
+ {
+  "word": "better",
+  "start": 23.71,
+  "end": 23.92
+ },
+ {
+  "word": "your",
+  "start": 23.92,
+  "end": 24.07
+ },
+ {
+  "word": "start",
+  "start": 24.07,
+  "end": 24.48
+ },
+ {
+  "word": "or",
+  "start": 24.48,
+  "end": 24.6
+ },
+ {
+  "word": "your",
+  "start": 24.6,
+  "end": 24.69
+ },
+ {
+  "word": "top",
+  "start": 24.69,
+  "end": 25.01
+ },
+ {
+  "word": "end",
+  "start": 25.01,
+  "end": 25.27
+ },
+ {
+  "word": "Comment",
+  "start": 25.27,
+  "end": 25.68
+ },
+ {
+  "word": "below",
+  "start": 25.68,
+  "end": 26.2
+ },
+ {
+  "word": "Follow",
+  "start": 26.2,
+  "end": 26.43
+ },
+ {
+  "word": "Slider",
+  "start": 26.43,
+  "end": 26.79
+ },
+ {
+  "word": "Academy",
+  "start": 26.79,
+  "end": 27.32
+ },
+ {
+  "word": "or",
+  "start": 27.32,
+  "end": 27.46
+ },
+ {
+  "word": "get",
+  "start": 27.46,
+  "end": 27.66
+ },
+ {
+  "word": "passed",
+  "start": 27.66,
+  "end": 27.96
+ },
+ {
+  "word": "at",
+  "start": 27.96,
+  "end": 28.02
+ },
+ {
+  "word": "the",
+  "start": 28.02,
+  "end": 28.08
+ },
+ {
+  "word": "line",
+  "start": 28.08,
+  "end": 28.37
+ }
+]
