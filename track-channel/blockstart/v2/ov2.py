@@ -5,7 +5,7 @@ import ov_bs as O
 from ov_bs import *
 import ov_bs
 O.STEPS[:]=[(3.1,9.4,'1','SET YOUR BLOCKS'),(9.4,15.0,'2','ON YOUR MARKS'),(15.0,19.75,'3','SET'),(19.75,27.95,'4','GO'),(27.95,31.95,'★','MINDSET')]
-SRC2='../frb2'; JS2='../frj2'; OUT2='ovb2'; os.makedirs(OUT2,exist_ok=True)
+SRC2='../frb2'; JS2='../frb2'; OUT2='ovb2'; os.makedirs(OUT2,exist_ok=True)
 GREEN=(80,255,140)
 def dot(d,p,lab,t0,t,col=OR,side=1):
     if t<t0 or p is None: return
@@ -91,10 +91,8 @@ def one(n):
         O.logo(L,t,31.95,300)
         if t>=32.04:
             k=back((t-32.04)/.18); d.text((540,660),"WHAT'S YOUR 100M TIME?",font=BI(int(78*(.7+.3*k))),fill=WH,anchor='mm',stroke_width=9,stroke_fill=(0,0,0))
-        if t>=33.85:
-            k=back((t-33.85)/.18); w=int(300*k); d.rounded_rectangle([540-w,1700,540+w,1810],26,fill=OR)
-            if k>.6: d.text((540,1755),'FOLLOW SLIDER A',font=BI(60),fill=(10,10,14),anchor='mm')
-    if t<33.85: O.draw_caption(L,d,t)
+        O.follow_btn(d,t,33.79)
+    O.draw_caption(L,d,t)
     im.alpha_composite(L); im.convert('RGB').save(f'{OUT2}/{n:04d}.jpg',quality=94)
 if __name__=='__main__':
     a,b=int(sys.argv[1]),int(sys.argv[2]); step=int(sys.argv[3]) if len(sys.argv)>3 else 1

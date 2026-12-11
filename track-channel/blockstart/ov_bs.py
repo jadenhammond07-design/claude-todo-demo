@@ -111,17 +111,20 @@ def title(L,d,t):
 def logo(L,t,t0,y=330):
     if t<t0: return
     k=back((t-t0)/.22); s=1+(1-k)*.6; a=int(255*cl((t-t0)/.08))
-    T=Image.new('RGBA',(1000,330),(0,0,0,0)); g=ImageDraw.Draw(T); B=BI(150)
+    T=Image.new('RGBA',(1000,430),(0,0,0,0)); g=ImageDraw.Draw(T)
     dx=-int((1-eo((t-t0)/.25))*200)
     def P(pts,ox,oy,sc): return [(ox+x*sc,oy+y*sc) for x,y in pts]
-    g.polygon(P([(-64,52),(-6,-58),(26,-58),(70,52),(40,52),(12,-14),(-32,52)],150,135,1.05),fill=OR)
-    g.polygon(P([(-150,10),(58,10),(50,26),(-158,26)],150+dx,135,1.05),fill=WH)
-    g.rectangle([150+dx-157,127,150+dx-94,135],fill=OR); g.rectangle([150+dx-145,173,150+dx-97,180],fill=OR)
-    g.text((585,140),'SLIDER',font=B,fill=WH,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
-    g.text((935,140),'A',font=B,fill=OR,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
-    g.rectangle([300,232,960,244],fill=OR); g.text((630,290),'TRACK & FIELD',font=EB(40),fill=WH,anchor='mm')
-    T=T.resize((int(1000*s),int(330*s))); T.putalpha(T.getchannel('A').point(lambda v:v*a//255))
+    g.polygon(P([(-64,52),(-6,-58),(26,-58),(70,52),(40,52),(12,-14),(-32,52)],170,170,1.25),fill=OR)
+    g.polygon(P([(-150,10),(58,10),(50,26),(-158,26)],170+dx,170,1.25),fill=WH)
+    g.text((610,115),'SLIDER',font=BI(150),fill=WH,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
+    g.text((610,250),'ACADEMY',font=BI(118),fill=OR,anchor='mm',stroke_width=7,stroke_fill=(0,0,0))
+    g.rectangle([330,325,890,337],fill=OR); g.text((610,382),'TRACK & FIELD',font=EB(40),fill=WH,anchor='mm')
+    T=T.resize((int(1000*s),int(430*s))); T.putalpha(T.getchannel('A').point(lambda v:v*a//255))
     L.alpha_composite(T,(540-T.width//2,y-T.height//2))
+def follow_btn(d,t,t0,y=1755):
+    if t<t0: return
+    k=back((t-t0)/.18); w=int(390*k); d.rounded_rectangle([540-w,y-58,540+w,y+58],28,fill=OR)
+    if k>.6: d.text((540,y),'FOLLOW SLIDER ACADEMY',font=BI(58),fill=(10,10,14),anchor='mm')
 def one(n):
     t=n/30; f=f'{SRC}/{n:04d}.jpg'; P=json.load(open(f'../frj/{n:04d}.json'))
     g=lambda k: P.get(k)
