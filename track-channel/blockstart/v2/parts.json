@@ -1,0 +1,37 @@
+[
+ {
+  "part": "HOOK",
+  "start": 0.15,
+  "end": 2.909
+ },
+ {
+  "part": "BLOCKS",
+  "start": 3.189,
+  "end": 9.188
+ },
+ {
+  "part": "MARKS",
+  "start": 9.508,
+  "end": 14.807
+ },
+ {
+  "part": "SET",
+  "start": 15.127,
+  "end": 19.525
+ },
+ {
+  "part": "GO",
+  "start": 19.775,
+  "end": 27.872
+ },
+ {
+  "part": "MIND",
+  "start": 28.192,
+  "end": 31.748
+ },
+ {
+  "part": "OUTRO",
+  "start": 32.048,
+  "end": 34.713
+ }
+]

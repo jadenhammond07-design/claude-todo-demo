@@ -12,7 +12,7 @@ def dot(d,p,lab,t0,t,col=OR,side=1):
     k=back((t-t0)/.18); r=int(18+10*(1-k))
     d.ellipse([p[0]-r-8,p[1]-r-8,p[0]+r+8,p[1]+r+8],outline=(0,0,0),width=4)
     d.ellipse([p[0]-r,p[1]-r,p[0]+r,p[1]+r],fill=col,outline=WH,width=4)
-    f=BI(54); x=p[0]+side*50
+    f=BI(54); x=max(30,p[0]+side*50)
     d.text((x,p[1]),lab,font=f,fill=WH,anchor='lm' if side>0 else 'rm',stroke_width=8,stroke_fill=(0,0,0))
 def one(n):
     t=n/30; P=json.load(open(f'{JS2}/{n:04d}.json')); g=lambda k:P.get(k)
@@ -77,7 +77,7 @@ def one(n):
         if t>=24.79:
             k2=eo((t-24.79)/.35); p0,p1=g('toe-1'),g('sh-1'); e=(p0[0]+(p1[0]-p0[0])*k2,p0[1]+(p1[1]-p0[1])*k2)
             d.line([tuple(p0[:2]),e],fill=GREEN,width=12)
-        for key,lab,t0 in (('an-1','ANKLE ✓',23.09),('kn-1','KNEE ✓',23.35),('hip-1','HIP ✓',23.49)):
+        for key,lab,t0 in (('an-1','ANKLE',23.09),('kn-1','KNEE',23.35),('hip-1','HIP',23.49)):
             if t>=t0: dot(d,g(key),lab.replace(' ✓',''),t0,t,side=1)
         if 23.89<=t<24.79: card(L,'FULLY EXTENDED',640,23.89,24.79,t,font=BI(64),edge=GREEN)
         if t>=24.79: card(L,'ONE STRAIGHT LINE',640,24.79,25.6,t,font=BI(64),edge=GREEN)
