@@ -1,0 +1,125 @@
+import json, numpy as np, soundfile as sf
+T=json.load(open('timeline.json')); DUR=T['dur']; FPS=30
+H=9  # Hale z
+S=[ # (start, type, params)
+(0,'wake',{'blood':1,'handsFrom':0.45,'clock':'3:17','K':[[0,[0.9,1.15,-1.45],[0.4,1.3,1.5],70],[0.2,[0.9,1.15,-1.45],[-0.8,1.4,1.0],66],[0.45,[0.9,1.12,-1.4],[0.9,0.7,-0.9],60],[1,[0.9,1.12,-1.42],[0.9,0.62,-0.95],56]],'blinks':[0.1,0.9]}),
+(5.2,'wake',{'look':'clock','blood':1,'fadeOut':1,'blinks':[]}),
+(6.7,'title',{}),
+(11.6,'diner',{'target':'wide','from':'wide'}),
+(16.2,'diner',{'target':'wide','push':1}),
+(22.17,'diner',{'target':'jordan','from':'wide'}),
+(27.29,'diner',{'target':'tv','from':'jordan'}),
+(34.76,'diner',{'target':'jordan','from':'tv','jarms':'cross'}),
+(42.05,'diner',{'target':'dell','from':'jordan','push':0.3}),
+(56.16,'diner',{'target':'dell','dellGone':1}),
+(57.66,'diner',{'target':'jordan','from':'dell'}),
+(60.85,'street',{'view':'walk','z0':-8,'z1':4}),
+(68.11,'street',{'view':'dog','z0':5,'z1':5.6,'dogScared':1}),
+(74.86,'street',{'view':'back','z0':6,'flicker':1,'fig':1,'dogScared':1}),
+(80.39,'street',{'view':'back','z0':6,'flicker':1,'out':0.6,'dogScared':1}),
+(81.89,'black',{}),
+(83.73,'window',{'lamp':1.2}),
+(88.72,'window',{'taps':[0.3,0.9,1.5],'fov':46}),
+(90.72,'window',{'curtain':0,'print':0.5,'fov':44}),
+(96.3,'window',{'curtain':-1,'print':-1,'fov':30}),
+(99.53,'para',{'stage':'none','clock':'11:00','closet':0,'lookAt':[-0.05,0.6,-1.75],'fov':40,'blinks':[1.2,2.2]}),
+(102.17,'para',{'stage':'none','clock':'3:16','closet':0,'lookAt':[-0.05,0.6,-1.75],'fov':34}),
+(103.2,'para',{'stage':'none','clock':'3:17','closet':0,'lookAt':[-0.05,0.6,-1.75],'fov':34}),
+(104.17,'para',{'stage':'none','closet':0}),
+(107.32,'para',{'stage':'none','closetOpen':1}),
+(109.32,'para',{'stage':'closet','closet':0.92}),
+(112.35,'para',{'stage':'closet','closet':0.92,'blinks':[1.1]}),
+(113.6,'para',{'stage':'foot','closet':0.92,'flashAt':0.0,'blinks':[]}),
+(114.85,'para',{'stage':'foot','closet':0.92,'chromaUp':0.6}),
+(117.13,'para',{'stage':'climb','closet':0.92}),
+(119.9,'para',{'stage':'face','closet':0.92,'chromaUp':0.5}),
+(124.9,'black',{}),
+(129.1,'morning',{'wake':1,'clock':'7:30'}),
+(134.97,'morning',{'view':'sit'}),
+(145.63,'morning',{'view':'floor','prints':1}),
+(149.09,'morning',{'view':'floor','prints':1}),
+(155.68,'morning',{'view':'shoes'}),
+(160.4,'frontdoor',{}),
+(166.25,'frontdoor',{'view':'scratch'}),
+(170.12,'frontdoor',{}),
+(175.4,'diner',{'target':'jordan','from':'wide'}),
+(186.72,'diner',{'target':'phone','from':'jordan','hands':'phone'}),
+(195.85,'diner',{'target':'jordan','from':'phone'}),
+(200.09,'diner',{'target':'wide','from':'jordan','push':0.5}),
+(206.7,'street',{'view':'hale','mode':'dusk','hale':1,'noDog':1}),
+(223.54,'street',{'view':'hale','mode':'dusk','hale':1,'noDog':1}),
+(229.1,'street',{'view':'bowl','mode':'dusk','noDog':1}),
+(230.6,'street',{'view':'walk','mode':'dusk','z0':H,'z1':H+12,'noDog':1,'lookX':0.4}),
+(236.99,'record',{'view':'dresser'}),
+(244.74,'record',{'dark':1,'clock':'11:02'}),
+(252.6,'record',{'dark':1,'clock':'11:04'}),
+(256.5,'footage',{'state':'sleep','ft0':82800}),
+(258.65,'footage',{'state':'sleep','ft0':82800,'rate':3600}),
+(262.59,'footage',{'state':'sleep','ft0':11818,'glitch':1}),
+(264.09,'footage',{'state':'sleep','ft0':11820}),
+(265.76,'footage',{'state':'crawl','ft0':11822,'glitch':1}),
+(267.76,'footage',{'state':'situp','ft0':11824,'shake':0.5}),
+(270.26,'footage',{'state':'turn','ft0':11827,'fov':34}),
+(275.23,'footage',{'state':'walkout','ft0':11835}),
+(277.23,'footage',{'state':'empty','ft0':11840,'rate':700}),
+(280.41,'footage',{'state':'walkin','ft0':14240}),
+(284.57,'pocket',{}),
+(287.86,'pocket',{'held':1}),
+(291.42,'forum',{'k0':0,'fov':46}),
+(301.21,'forum',{'k0':0,'kt':[1.0,2.6,4.2]}),
+(308.18,'forum',{'k0':3,'kt':[0]}),
+(310.96,'forum',{'k0':4,'kt':[0]}),
+(313.98,'forum',{'k0':5,'fov':34}),
+(317.97,'forum',{'k0':5,'fov':52}),
+(327.36,'street',{'view':'walk','mode':'day','z0':-2,'z1':4,'noDog':1,'porch':1}),
+(331.25,'street',{'view':'house','mode':'day','noDog':1,'porch':1}),
+(342.31,'street',{'view':'backdoor','mode':'day','noDog':1,'porch':1}),
+(357.1,'street',{'view':'walk','mode':'day','z0':H+2,'z1':-6,'dir':-1,'noDog':1,'porch':1,'lookX':1.0}),
+(363.06,'mirror',{'splash':1}),
+(367.27,'mirror',{'splash':1,'lag':0.5}),
+(371.64,'mirror',{'smile':0.4,'black':1.3}),
+(373.64,'mirror',{'smile':-1,'black':-1,'fov':34}),
+(376.25,'mirror',{'smile':-1,'black':-1,'crack':0.0,'stumble':0.9}),
+(378.96,'mirror',{'crack':-1,'flick':1}),
+(383.36,'jordanLiv',{}),
+(391.08,'jordanLiv',{'jarms':'phone','jnod':0.35}),
+(399.56,'jordanLiv',{'flicker':1,'shadow':1,'headTurn':0.4,'K':[[0,[0.6,1.62,0.8],[-0.6,1.4,-2.5],52],[1,[0.6,1.62,0.8],[-0.6,1.5,-2.5],44]]}),
+(401.06,'jordanLiv',{'shadow':1,'headTurn':-1,'jlook':-0.5,'jarms':'cross'}),
+(406.6,'jordanLiv',{'jsit':False,'jx':0.3,'jz':-1.3,'jarms':'down','shadow':1,'headTurn':-1}),
+(417.42,'text',{'screen':'news','clock':'11:48','fov':36}),
+(427.22,'awake',{'view':'tie','clock':'12:10'}),
+(432.07,'awake',{'clock':'1:30'}),
+(436.43,'awake',{'view':'clock','clocks':[[0,'2:00'],[0.8,'2:30'],[1.6,'3:00']]}),
+(438.87,'awake',{'view':'clock','flicker':1,'clock':'3:16'}),
+(440.87,'awake',{'flicker':1,'clock':'3:16'}),
+(443.87,'awake',{'view':'clock','clock':'3:16'}),
+(444.94,'awake',{'tilt':1,'clock':'3:16'}),
+(449.34,'wake',{'blood':1,'zip':1,'handsFrom':0.5,'K':[[0,[0.9,1.15,-1.45],[0.4,1.3,1.5],70],[0.5,[0.9,1.12,-1.4],[0.9,0.7,-0.9],60],[1,[0.9,1.12,-1.42],[0.9,0.62,-0.95],56]],'blinks':[0.1]}),
+(453.3,'wake',{'blood':1,'zip':1,'handsFrom':-1,'K':[[0,[0.9,1.12,-1.42],[0.9,0.62,-0.95],56],[1,[0.9,1.12,-1.42],[0.9,0.62,-0.95],48]],'blinks':[],'shake':1}),
+(457.35,'wake',{'blood':1,'zip':1,'handsFrom':9,'K':[[0,[0.9,1.12,-1.42],[0.2,0.4,-1.4],50],[1,[0.85,1.1,-1.42],[0.2,0.4,-1.4],40]],'blinks':[]}),
+(460.39,'door',{'blinks':[]}),
+(464.84,'dead',{}),
+(466.34,'door',{'blinks':[]}),
+(470.19,'door',{'knob':0.2,'blinks':[],'shake':1}),
+(472.19,'door',{'knob':-5,'blinks':[],'shake':1,'fadeOut':1}),
+(475.49,'black',{}),
+]
+shots=[]
+for i,(t0,ty,p) in enumerate(S):
+    t1=S[i+1][0] if i+1<len(S) else DUR+0.5
+    d=dict(p); d.update(type=ty,t0=t0,t1=t1); shots.append(d)
+NF=int(DUR*FPS)+16; talk={}
+for it in T['items']:
+    if it['k']!='line': continue
+    spk=it['spk']; a,sr=sf.read(it['file']); a=a if a.ndim==1 else a.mean(1)
+    arr=talk.setdefault(spk,np.zeros(NF)); hop=sr//FPS
+    f0=int(round(it['t']*FPS))
+    for k in range(len(a)//hop):
+        r=np.sqrt(np.mean(a[k*hop:(k+1)*hop]**2)); 
+        if f0+k<NF: arr[f0+k]=r
+for k,v in talk.items():
+    m=np.percentile(v[v>0],95) if (v>0).any() else 1
+    v=np.clip(v/m,0,1); v=np.where(v<0.08,0,v)  # snap closed in pauses
+    talk[k]=[round(float(x),2) for x in v]
+json.dump({'shots':shots,'talk':talk},open('shots.json','w'))
+print(len(shots),'shots',NF,'frames')

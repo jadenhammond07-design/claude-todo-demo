@@ -1,0 +1,1468 @@
+{
+ "dur": 485.148,
+ "items": [
+  {
+   "k": "sec",
+   "name": "COLD OPEN \u00b7 3:17 AM",
+   "t": 0.0
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "black. Heavy breathing. Eyes snap open, blurry.",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 0.0
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Huh?",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 2.0,
+   "dur": 0.456,
+   "file": "lines/002.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "looks around the dark room. Looks down: both hands covered in blood.",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 2.456
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "What the hell?",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 4.456,
+   "dur": 0.739,
+   "file": "lines/004.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "turns to the clock: 3:17 AM. CUT TO BLACK.",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 5.195
+  },
+  {
+   "k": "beat",
+   "dur": 3.0,
+   "note": "TITLE: THE THING INSIDE ACE",
+   "sec": "COLD OPEN \u00b7 3:17 AM",
+   "t": 6.695
+  },
+  {
+   "k": "sec",
+   "name": "THREE DAYS EARLIER",
+   "t": 11.595
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Three days earlier, my life was boring. And I liked it that way.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 11.595,
+   "dur": 3.921,
+   "file": "lines/008.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My name's Ace. I make coffee at Rosie's Diner. I go home. I sleep. That's it.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 16.196,
+   "dur": 5.292,
+   "file": "lines/009.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Ace! You look like you slept in a dumpster.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 22.168,
+   "dur": 2.035,
+   "file": "lines/010.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Thanks, Jordan. Love you too.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 24.883,
+   "dur": 1.725,
+   "file": "lines/011.wav"
+  },
+  {
+   "k": "line",
+   "spk": "NEWS",
+   "text": "Police are asking residents of Pine Hollow to lock their doors tonight, after a third break-in where nothing was taken.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 27.288,
+   "dur": 6.792,
+   "file": "lines/012.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Nothing taken? Who breaks in and takes nothing?",
+   "sec": "THREE DAYS EARLIER",
+   "t": 34.76,
+   "dur": 2.53,
+   "file": "lines/013.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Somebody who's bored, I guess.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 37.97,
+   "dur": 1.751,
+   "file": "lines/014.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Or somebody looking for something.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 40.401,
+   "dur": 1.651,
+   "file": "lines/015.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.0,
+   "note": "an old woman in the corner booth is staring at Ace. Not blinking.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 42.052
+  },
+  {
+   "k": "line",
+   "spk": "DELL",
+   "text": "Young man. Come here a second.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 43.052,
+   "dur": 1.869,
+   "file": "lines/017.wav"
+  },
+  {
+   "k": "line",
+   "spk": "DELL",
+   "text": "You've got a cold spot on you. Right behind your shoulder.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 45.601,
+   "dur": 3.172,
+   "file": "lines/018.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Uh... it's the air conditioning, ma'am.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 49.453,
+   "dur": 2.017,
+   "file": "lines/019.wav"
+  },
+  {
+   "k": "line",
+   "spk": "DELL",
+   "text": "No, honey. Something's looking for a place to stay. Don't let it in.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 52.15,
+   "dur": 4.007,
+   "file": "lines/020.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "she puts money on the table and walks out without finishing her coffee.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 56.157
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Okay. That was creepy.",
+   "sec": "THREE DAYS EARLIER",
+   "t": 57.657,
+   "dur": 1.29,
+   "file": "lines/022.wav"
+  },
+  {
+   "k": "sec",
+   "name": "THE WALK HOME",
+   "t": 60.848
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I walked home after my shift. Same street. Same houses. Same old Mr. Hale's dog barking at me.",
+   "sec": "THE WALK HOME",
+   "t": 60.848,
+   "dur": 7.258,
+   "file": "lines/024.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "the dog stops barking all at once. It backs away, whining, staring PAST Ace.",
+   "sec": "THE WALK HOME",
+   "t": 68.105
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Except that night, Biscuit didn't bark. He just stared behind me. And whined.",
+   "sec": "THE WALK HOME",
+   "t": 70.105,
+   "dur": 4.753,
+   "file": "lines/026.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "Ace turns around: the empty street. A streetlight at the far end flickers. For one flicker, a tall thin shape stands under it.",
+   "sec": "THE WALK HOME",
+   "t": 74.858
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "There was nothing there. I told myself there was nothing there.",
+   "sec": "THE WALK HOME",
+   "t": 76.858,
+   "dur": 3.528,
+   "file": "lines/028.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "the streetlight goes out completely.",
+   "sec": "THE WALK HOME",
+   "t": 80.386
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I locked my door twice that night.",
+   "sec": "THE WALK HOME",
+   "t": 81.886,
+   "dur": 1.847,
+   "file": "lines/030.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "Ace's dark living room. The window. Rain.",
+   "sec": "THE WALK HOME",
+   "t": 83.734
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "At midnight, something tapped on my window. Three times.",
+   "sec": "THE WALK HOME",
+   "t": 85.234,
+   "dur": 3.482,
+   "file": "lines/032.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "three slow taps on the glass. Ace pulls the curtain back: nothing. Only fog on the glass... and a long thin handprint, on the OUTSIDE.",
+   "sec": "THE WALK HOME",
+   "t": 88.716
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Nobody was there. Just a handprint on the glass. Way too long. Way too thin.",
+   "sec": "THE WALK HOME",
+   "t": 90.716,
+   "dur": 4.907,
+   "file": "lines/034.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I'm on the second floor.",
+   "sec": "THE WALK HOME",
+   "t": 96.303,
+   "dur": 1.331,
+   "file": "lines/035.wav"
+  },
+  {
+   "k": "sec",
+   "name": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 99.534
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I fell asleep at eleven. Like always.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 99.534,
+   "dur": 2.634,
+   "file": "lines/037.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "dark bedroom from the pillow. Clock 3:16 \u2192 3:17.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 102.168
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I woke up, and I couldn't move. Not even a finger.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 104.168,
+   "dur": 3.149,
+   "file": "lines/039.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "the closet door creaks open by itself.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 107.316
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Something was standing in my closet. Watching me.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 109.316,
+   "dur": 3.034,
+   "file": "lines/041.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.5,
+   "note": "blink. Tall black shape, tiny white eyes. Blink: it's at the end of the bed.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 112.351
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I tried to scream. Nothing came out.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 114.851,
+   "dur": 2.282,
+   "file": "lines/043.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "it climbs onto the bed. The blanket sinks under its weight.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 117.133
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "Shhh. Found you.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 119.133,
+   "dur": 2.143,
+   "file": "lines/045.wav"
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "Go back to sleep, Ace.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 121.956,
+   "dur": 1.922,
+   "file": "lines/046.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "its face fills the screen. It pushes INTO the camera. Black.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 123.878
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "And then... it was morning.",
+   "sec": "NIGHT 1 \u00b7 THE ATTACHMENT",
+   "t": 125.878,
+   "dur": 1.324,
+   "file": "lines/048.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 1 \u00b7 MORNING",
+   "t": 129.102
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "alarm buzzing. Sunlight.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 129.102
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I felt great. Better than great. Like I'd slept for a week.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 130.602,
+   "dur": 3.687,
+   "file": "lines/051.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I told myself it was a dream. Sleep paralysis. Lots of people get it.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 134.968,
+   "dur": 4.671,
+   "file": "lines/052.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "About one in five people get it at least once. A lot of them see a figure in the room.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 140.32,
+   "dur": 5.309,
+   "file": "lines/053.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "Ace looks down at the floor.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 145.629
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Then I saw the floor.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 147.129,
+   "dur": 1.284,
+   "file": "lines/055.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Muddy footprints. From the front door, all the way to my bed.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 149.093,
+   "dur": 3.843,
+   "file": "lines/056.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My size. My shoes.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 153.617,
+   "dur": 1.382,
+   "file": "lines/057.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My sneakers were by the bed, soaking wet. There were leaves in the laces.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 155.679,
+   "dur": 4.724,
+   "file": "lines/058.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "the front door is wide open, cold air blowing in.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 160.402
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My front door was wide open. The door I locked twice.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 161.902,
+   "dur": 3.666,
+   "file": "lines/060.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "And on the inside of the door... three long scratches.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 166.248,
+   "dur": 3.194,
+   "file": "lines/061.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "Okay. Okay. I sleepwalked. That's all. People sleepwalk.",
+   "sec": "DAY 1 \u00b7 MORNING",
+   "t": 170.122,
+   "dur": 3.378,
+   "file": "lines/062.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 1 \u00b7 THE DINER",
+   "t": 175.4
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Dude. Why did you call me at three in the morning?",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 175.4,
+   "dur": 2.104,
+   "file": "lines/064.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I didn't call you.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 178.185,
+   "dur": 0.997,
+   "file": "lines/065.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Four minutes. You didn't say anything. Just breathing.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 179.862,
+   "dur": 2.5,
+   "file": "lines/066.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "And then you laughed. Like, a really weird laugh. Low. Like it wasn't even you.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 183.042,
+   "dur": 3.679,
+   "file": "lines/067.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "Ace checks his own phone: outgoing call to Jordan, 3:17 AM, four minutes.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 186.721
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My phone said I called him. At three seventeen.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 188.221,
+   "dur": 3.048,
+   "file": "lines/069.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I don't remember picking it up. I don't remember anything.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 191.949,
+   "dur": 3.225,
+   "file": "lines/070.wav"
+  },
+  {
+   "k": "note",
+   "text": "QUESTION: Is Ace sleepwalking... or is something walking FOR him?",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 195.174
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "You okay, man? You're shaking.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 195.854,
+   "dur": 1.661,
+   "file": "lines/072.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Yeah. Just tired.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 198.194,
+   "dur": 1.214,
+   "file": "lines/073.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "But I wasn't tired. That was the scary part. I'd never felt more awake.",
+   "sec": "DAY 1 \u00b7 THE DINER",
+   "t": 200.089,
+   "dur": 4.708,
+   "file": "lines/074.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 206.697
+  },
+  {
+   "k": "line",
+   "spk": "HALE",
+   "text": "Ace. Can I ask you something?",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 206.697,
+   "dur": 1.887,
+   "file": "lines/076.wav"
+  },
+  {
+   "k": "line",
+   "spk": "HALE",
+   "text": "What were you doing in my yard last night?",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 209.264,
+   "dur": 2.811,
+   "file": "lines/077.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I wasn't in your yard.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 212.754,
+   "dur": 1.427,
+   "file": "lines/078.wav"
+  },
+  {
+   "k": "line",
+   "spk": "HALE",
+   "text": "You stood under my window for an hour. Facing the house. Not moving.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 214.862,
+   "dur": 4.592,
+   "file": "lines/079.wav"
+  },
+  {
+   "k": "line",
+   "spk": "HALE",
+   "text": "I called your name. You didn't even blink.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 220.134,
+   "dur": 2.722,
+   "file": "lines/080.wav"
+  },
+  {
+   "k": "line",
+   "spk": "HALE",
+   "text": "And Biscuit's been missing since this morning. The gate was latched. From the inside.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 223.536,
+   "dur": 5.564,
+   "file": "lines/081.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "the empty dog bowl. The leash hook, no leash.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 229.1
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I had no answer for him. So I went home and locked every door I had.",
+   "sec": "DAY 1 \u00b7 EVENING \u00b7 MR. HALE",
+   "t": 230.6,
+   "dur": 4.487,
+   "file": "lines/083.wav"
+  },
+  {
+   "k": "sec",
+   "name": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 236.987
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "If I was sleepwalking, I wanted proof.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 236.987,
+   "dur": 2.318,
+   "file": "lines/085.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I set my phone on the dresser. Pointed it at my bed. And I pressed record.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 239.985,
+   "dur": 4.751,
+   "file": "lines/086.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "dark. Clock 11:02.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 244.736
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Right before I fell asleep, I heard it. So quiet, I almost missed it.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 246.236,
+   "dur": 4.376,
+   "file": "lines/088.wav"
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "Good night, Ace.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 251.292,
+   "dur": 1.311,
+   "file": "lines/089.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "Ace's eyes go wide in the dark. Silence.",
+   "sec": "NIGHT 2 \u00b7 THE CAMERA",
+   "t": 252.603
+  },
+  {
+   "k": "sec",
+   "name": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 256.503
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "In the morning, I watched it.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 256.503,
+   "dur": 1.464,
+   "file": "lines/092.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Eleven o'clock. Nothing. Midnight. Nothing. Two o'clock. Nothing.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 258.647,
+   "dur": 3.945,
+   "file": "lines/093.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "timestamp: 3:16:58... 3:17:00. Static.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 262.592
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Then, at three seventeen...",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 264.092,
+   "dur": 1.668,
+   "file": "lines/095.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "on the screen, something dark crawls up from the foot of the bed... and sinks into Ace's chest.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 265.76
+  },
+  {
+   "k": "beat",
+   "dur": 2.5,
+   "note": "Ace sits straight up. Too fast. Like a puppet on a string.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 267.76
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "his head turns slowly toward the camera. He SMILES, way too wide.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 270.26
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "Morning, Ace.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 272.26,
+   "dur": 1.326,
+   "file": "lines/099.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "No. No no no.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 274.265,
+   "dur": 0.96,
+   "file": "lines/100.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "on the footage, Ace walks out of the room. The video stays on the empty bed.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 275.226
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I skipped ahead. Forty minutes later, I came back.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 277.226,
+   "dur": 3.188,
+   "file": "lines/102.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.5,
+   "note": "footage: Ace walks back in holding something and tucks it into his jacket on the chair.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 280.414
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I came back holding something.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 282.914,
+   "dur": 1.66,
+   "file": "lines/104.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "real POV: Ace reaches into the jacket pocket. A red dog collar. The tag says BISCUIT.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 284.574
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Biscuit's collar.",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 286.074,
+   "dur": 1.108,
+   "file": "lines/106.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "What did I do? What did I do?",
+   "sec": "DAY 2 \u00b7 THE FOOTAGE",
+   "t": 287.862,
+   "dur": 1.653,
+   "file": "lines/107.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 2 \u00b7 THE FORUM",
+   "t": 291.415
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I searched everything. Sleepwalking. Missing time. Three seventeen A.M.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 291.415,
+   "dur": 4.822,
+   "file": "lines/109.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Most of it was junk. Then I found a post from nine years ago.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 296.917,
+   "dur": 4.291,
+   "file": "lines/110.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.0,
+   "note": "old forum post on the screen.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 301.208
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "It said: It doesn't hurt you. It borrows you. It wakes up in you at three seventeen.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 302.208,
+   "dur": 5.291,
+   "file": "lines/112.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Every night, it keeps you a little longer.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 308.179,
+   "dur": 2.103,
+   "file": "lines/113.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "And when it doesn't give you back...",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 310.962,
+   "dur": 1.515,
+   "file": "lines/114.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "the post ends there. The account: last online 9 years ago.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 312.478
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "The post just ended. The guy never posted again.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 313.978,
+   "dur": 3.316,
+   "file": "lines/116.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "People have called three A.M. the witching hour for hundreds of years. I used to think that was just a story.",
+   "sec": "DAY 2 \u00b7 THE FORUM",
+   "t": 317.974,
+   "dur": 7.483,
+   "file": "lines/117.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 327.356
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I had to give the collar back. I had to tell Mr. Hale something.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 327.356,
+   "dur": 3.897,
+   "file": "lines/119.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "Hale's house in grey daylight. Curtains closed. Porch light still on in the day.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 331.254
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "His curtains were closed. His porch light was still on. In the middle of the day.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 333.254,
+   "dur": 4.943,
+   "file": "lines/121.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Mr. Hale? It's Ace. I found something of yours.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 338.876,
+   "dur": 3.438,
+   "file": "lines/122.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "no answer. Ace walks round the side. The back door is open a crack.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 342.315
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "The back door was open. And on it... three long scratches. Just like mine.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 344.315,
+   "dur": 4.673,
+   "file": "lines/124.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "from somewhere inside the dark house: a low, slow laugh.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 348.988
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Then I heard someone laughing inside. A low laugh.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 350.988,
+   "dur": 3.251,
+   "file": "lines/126.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "It was my laugh. I know my own laugh.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 354.919,
+   "dur": 2.182,
+   "file": "lines/127.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "Ace backs away, drops the collar on the step and runs.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 357.101
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I dropped the collar on the step, and I ran.",
+   "sec": "DAY 2 \u00b7 HALE'S HOUSE",
+   "t": 358.601,
+   "dur": 2.56,
+   "file": "lines/129.wav"
+  },
+  {
+   "k": "sec",
+   "name": "DAY 2 \u00b7 THE MIRROR",
+   "t": 363.061
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I splashed cold water on my face. I just needed to look normal.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 363.061,
+   "dur": 4.207,
+   "file": "lines/131.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "the reflection copies him... half a second late.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 367.268
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "My reflection was late. Just a little.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 369.268,
+   "dur": 2.371,
+   "file": "lines/133.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "Ace stops moving. The reflection keeps smiling. Its eyes go black.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 371.639
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "You look tired, Ace. Let me drive tonight.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 373.639,
+   "dur": 2.609,
+   "file": "lines/135.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.0,
+   "note": "the mirror cracks.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 376.247
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "Who are you?! What do you want from me?",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 377.247,
+   "dur": 1.716,
+   "file": "lines/137.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.5,
+   "note": "silence. Only a drip from the tap.",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 378.964
+  },
+  {
+   "k": "note",
+   "text": "QUESTION: Should Ace tell Jordan... or would that put Jordan in danger?",
+   "sec": "DAY 2 \u00b7 THE MIRROR",
+   "t": 381.464
+  },
+  {
+   "k": "sec",
+   "name": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 383.364
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I called Jordan. I told him everything.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 383.364,
+   "dur": 2.64,
+   "file": "lines/141.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Ace, I love you, man. But this sounds crazy.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 386.684,
+   "dur": 2.461,
+   "file": "lines/142.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Then watch the video.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 389.825,
+   "dur": 1.258,
+   "file": "lines/143.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "Jordan watches the phone. His face drops.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 391.082
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Okay. Okay. That's... that's not normal.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 393.082,
+   "dur": 2.249,
+   "file": "lines/145.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Why are you smiling like that in the video? You never smile like that.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 396.012,
+   "dur": 3.547,
+   "file": "lines/146.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "the lamp flickers. Ace's shadow on the wall turns its head. Ace didn't move.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 399.559
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Ace... your shadow just moved.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 401.059,
+   "dur": 1.639,
+   "file": "lines/148.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "I didn't move.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 403.378,
+   "dur": 0.997,
+   "file": "lines/149.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "I know. That's what I'm saying.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 405.055,
+   "dur": 1.54,
+   "file": "lines/150.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "silence. Jordan backs toward the door slowly.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 406.596
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "I'm gonna go. Not because of you. Because of... whatever's standing behind you.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 408.096,
+   "dur": 3.977,
+   "file": "lines/152.wav"
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Tie yourself to the bed tonight. I'm serious. I'll check on you in the morning.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 412.753,
+   "dur": 3.985,
+   "file": "lines/153.wav"
+  },
+  {
+   "k": "line",
+   "spk": "NEWS",
+   "text": "Breaking. A fourth home in Pine Hollow was entered overnight. The owner says he woke up and saw a man standing over his bed. Smiling.",
+   "sec": "DAY 2 \u00b7 NIGHT \u00b7 JORDAN",
+   "t": 417.417,
+   "dur": 7.905,
+   "file": "lines/154.wav"
+  },
+  {
+   "k": "sec",
+   "name": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 427.222
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "After Jordan left, I zip tied my wrist to the bed frame. Tight.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 427.222,
+   "dur": 4.169,
+   "file": "lines/156.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Three coffees. Every light on. I was not going to sleep.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 432.071,
+   "dur": 3.682,
+   "file": "lines/157.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Two o'clock. Two thirty. Three o'clock.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 436.433,
+   "dur": 2.432,
+   "file": "lines/158.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "lights flicker. The clock: 3:16.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 438.865
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "You can't stay awake forever, Ace.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 440.865,
+   "dur": 2.321,
+   "file": "lines/160.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Three sixteen.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 443.866,
+   "dur": 1.074,
+   "file": "lines/161.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.5,
+   "note": "the room tilts, the edges blur, eyelids drop.",
+   "sec": "NIGHT 3 \u00b7 STAY AWAKE",
+   "t": 444.94
+  },
+  {
+   "k": "sec",
+   "name": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 449.34
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "black. Heavy breathing. Eyes snap open.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 449.34
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Huh?",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 451.34,
+   "dur": 0.456,
+   "file": "lines/165.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "hands covered in blood. The zip tie hangs from the bed frame. Snapped. Clock 3:17.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 451.797
+  },
+  {
+   "k": "line",
+   "spk": "ACEX",
+   "text": "What the hell?",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 453.297,
+   "dur": 0.739,
+   "file": "lines/167.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "The zip tie was snapped clean through.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 454.715,
+   "dur": 1.956,
+   "file": "lines/168.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "And I didn't remember anything after three sixteen.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 457.351,
+   "dur": 3.039,
+   "file": "lines/169.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "three slow knocks on the bedroom door.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 460.39
+  },
+  {
+   "k": "line",
+   "spk": "JORDAN",
+   "text": "Ace? It's me. You called me again. Open the door.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 462.39,
+   "dur": 2.452,
+   "file": "lines/171.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 1.5,
+   "note": "Ace looks at his phone: no call. Battery dead.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 464.842
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "Don't open it, Ace.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 466.342,
+   "dur": 1.58,
+   "file": "lines/173.wav"
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "That's not Jordan.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 468.602,
+   "dur": 1.592,
+   "file": "lines/174.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "the doorknob turns slowly.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 470.194
+  },
+  {
+   "k": "line",
+   "spk": "IT",
+   "text": "And I should know. I was with Jordan an hour ago.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 472.194,
+   "dur": 3.295,
+   "file": "lines/176.wav"
+  },
+  {
+   "k": "beat",
+   "dur": 2.0,
+   "note": "CUT TO BLACK.",
+   "sec": "NIGHT 3 \u00b7 3:17 AM",
+   "t": 475.489
+  },
+  {
+   "k": "sec",
+   "name": "END",
+   "t": 479.389
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Whose blood is on my hands?",
+   "sec": "END",
+   "t": 479.389,
+   "dur": 1.547,
+   "file": "lines/179.wav"
+  },
+  {
+   "k": "line",
+   "spk": "ACE",
+   "text": "Subscribe. Part two... tomorrow night.",
+   "sec": "END",
+   "t": 481.616,
+   "dur": 2.532,
+   "file": "lines/180.wav"
+  },
+  {
+   "k": "note",
+   "text": "[forest sign-off tail: \"SEE YOU TONIGHT. AT MIDNIGHT.\"]",
+   "sec": "END",
+   "t": 484.148
+  }
+ ]
+}

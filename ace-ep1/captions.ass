@@ -1,0 +1,322 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0.5,0,1,5,3,2,160,160,70,1
+Style: Title,Anton,170,&H00F0F0F0,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,6,5,60,60,0,1
+Style: Sub,Bebas Neue,64,&H002020D0,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,12,0,1,0,3,5,60,60,0,1
+Style: Sec,Bebas Neue,58,&H00E8E8E8,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,8,0,1,3,0,7,80,80,70,1
+Style: Card,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8000000,1,0,0,0,100,100,0,0,3,18,0,8,200,200,90,1
+Style: Q,Inter,52,&H0080E5FF,&H00FFFFFF,&H00000000,&HC8101010,1,0,0,0,100,100,0,0,3,20,0,8,180,180,110,1
+Style: End,Anton,120,&H002020E0,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,4,0,1,0,6,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:02.71,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Huh?
+Dialogue: 0,0:00:04.46,0:00:05.45,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}What the hell?
+Dialogue: 0,0:00:11.60,0:00:13.26,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Three days earlier, my life
+Dialogue: 0,0:00:13.28,0:00:13.99,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}was boring.
+Dialogue: 0,0:00:14.01,0:00:15.77,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And I liked it that way.
+Dialogue: 0,0:00:16.20,0:00:17.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My name's Ace.
+Dialogue: 0,0:00:17.21,0:00:19.36,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I make coffee at Rosie's Diner.
+Dialogue: 0,0:00:19.38,0:00:20.11,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I go home.
+Dialogue: 0,0:00:20.13,0:00:20.72,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I sleep.
+Dialogue: 0,0:00:20.74,0:00:21.74,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}That's it.
+Dialogue: 0,0:00:22.17,0:00:22.38,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Ace!
+Dialogue: 0,0:00:22.40,0:00:23.63,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You look like you slept in
+Dialogue: 0,0:00:23.65,0:00:24.45,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}a dumpster.
+Dialogue: 0,0:00:24.88,0:00:25.78,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Thanks, Jordan.
+Dialogue: 0,0:00:25.80,0:00:26.86,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Love you too.
+Dialogue: 0,0:00:27.29,0:00:28.85,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}Police are asking residents
+Dialogue: 0,0:00:28.87,0:00:30.49,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}of Pine Hollow to lock their
+Dialogue: 0,0:00:30.51,0:00:32.14,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}doors tonight, after a third
+Dialogue: 0,0:00:32.16,0:00:33.66,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}break-in where nothing was
+Dialogue: 0,0:00:33.68,0:00:34.33,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}taken.
+Dialogue: 0,0:00:34.76,0:00:35.53,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Nothing taken?
+Dialogue: 0,0:00:35.55,0:00:37.54,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Who breaks in and takes nothing?
+Dialogue: 0,0:00:37.97,0:00:39.97,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Somebody who's bored, I guess.
+Dialogue: 0,0:00:40.40,0:00:42.30,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Or somebody looking for something.
+Dialogue: 0,0:00:43.05,0:00:43.70,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Young man.
+Dialogue: 0,0:00:43.72,0:00:45.17,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Come here a second.
+Dialogue: 0,0:00:45.60,0:00:47.25,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You've got a cold spot on you.
+Dialogue: 0,0:00:47.27,0:00:49.02,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Right behind your shoulder.
+Dialogue: 0,0:00:49.45,0:00:49.74,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Uh...
+Dialogue: 0,0:00:49.76,0:00:51.10,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}it's the air conditioning,
+Dialogue: 0,0:00:51.12,0:00:51.72,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}ma'am.
+Dialogue: 0,0:00:52.15,0:00:52.77,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}No, honey.
+Dialogue: 0,0:00:52.79,0:00:54.63,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Something's looking for a place
+Dialogue: 0,0:00:54.65,0:00:55.15,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}to stay.
+Dialogue: 0,0:00:55.17,0:00:56.41,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Don't let it in.
+Dialogue: 0,0:00:57.66,0:00:57.97,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Okay.
+Dialogue: 0,0:00:57.99,0:00:59.20,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}That was creepy.
+Dialogue: 0,0:01:00.85,0:01:03.12,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I walked home after my shift.
+Dialogue: 0,0:01:03.14,0:01:04.11,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Same street.
+Dialogue: 0,0:01:04.13,0:01:05.11,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Same houses.
+Dialogue: 0,0:01:05.13,0:01:06.10,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Same old Mr.
+Dialogue: 0,0:01:06.12,0:01:08.36,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Hale's dog barking at me.
+Dialogue: 0,0:01:10.11,0:01:11.73,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Except that night, Biscuit
+Dialogue: 0,0:01:11.75,0:01:12.52,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}didn't bark.
+Dialogue: 0,0:01:12.54,0:01:14.11,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}He just stared behind me.
+Dialogue: 0,0:01:14.13,0:01:15.11,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And whined.
+Dialogue: 0,0:01:16.86,0:01:18.22,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}There was nothing there.
+Dialogue: 0,0:01:18.24,0:01:19.98,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I told myself there was nothing
+Dialogue: 0,0:01:20.00,0:01:20.64,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}there.
+Dialogue: 0,0:01:21.89,0:01:23.34,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I locked my door twice that
+Dialogue: 0,0:01:23.36,0:01:23.98,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}night.
+Dialogue: 0,0:01:25.23,0:01:27.05,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}At midnight, something tapped
+Dialogue: 0,0:01:27.07,0:01:27.90,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}on my window.
+Dialogue: 0,0:01:27.92,0:01:28.97,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Three times.
+Dialogue: 0,0:01:30.72,0:01:31.84,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Nobody was there.
+Dialogue: 0,0:01:31.86,0:01:33.82,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Just a handprint on the glass.
+Dialogue: 0,0:01:33.84,0:01:34.71,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Way too long.
+Dialogue: 0,0:01:34.73,0:01:35.87,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Way too thin.
+Dialogue: 0,0:01:36.30,0:01:37.88,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I'm on the second floor.
+Dialogue: 0,0:01:39.53,0:01:41.14,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I fell asleep at 11.
+Dialogue: 0,0:01:41.16,0:01:42.42,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Like always.
+Dialogue: 0,0:01:44.17,0:01:46.12,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I woke up, and I couldn't move.
+Dialogue: 0,0:01:46.14,0:01:47.57,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Not even a finger.
+Dialogue: 0,0:01:49.32,0:01:51.06,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Something was standing in my
+Dialogue: 0,0:01:51.08,0:01:51.54,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}closet.
+Dialogue: 0,0:01:51.56,0:01:52.60,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Watching me.
+Dialogue: 0,0:01:54.85,0:01:56.00,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I tried to scream.
+Dialogue: 0,0:01:56.02,0:01:57.38,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Nothing came out.
+Dialogue: 0,0:01:59.13,0:01:59.87,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Shhh.
+Dialogue: 0,0:01:59.89,0:02:01.53,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Found you.
+Dialogue: 0,0:02:01.96,0:02:04.13,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Go back to sleep, Ace.
+Dialogue: 0,0:02:05.88,0:02:06.43,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And then...
+Dialogue: 0,0:02:06.45,0:02:07.45,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}it was morning.
+Dialogue: 0,0:02:10.60,0:02:11.44,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I felt great.
+Dialogue: 0,0:02:11.46,0:02:12.61,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Better than great.
+Dialogue: 0,0:02:12.63,0:02:14.54,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Like I'd slept for a week.
+Dialogue: 0,0:02:14.97,0:02:16.95,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I told myself it was a dream.
+Dialogue: 0,0:02:16.97,0:02:18.08,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Sleep paralysis.
+Dialogue: 0,0:02:18.10,0:02:19.89,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Lots of people get it.
+Dialogue: 0,0:02:20.32,0:02:22.05,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}About 1 in 5 people get it
+Dialogue: 0,0:02:22.07,0:02:23.02,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}at least once.
+Dialogue: 0,0:02:23.04,0:02:24.77,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}A lot of them see a figure
+Dialogue: 0,0:02:24.79,0:02:25.88,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}in the room.
+Dialogue: 0,0:02:27.13,0:02:28.66,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Then I saw the floor.
+Dialogue: 0,0:02:29.09,0:02:30.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Muddy footprints.
+Dialogue: 0,0:02:30.21,0:02:31.99,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}From the front door, all the
+Dialogue: 0,0:02:32.01,0:02:33.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}way to my bed.
+Dialogue: 0,0:02:33.62,0:02:34.25,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My size.
+Dialogue: 0,0:02:34.27,0:02:35.25,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My shoes.
+Dialogue: 0,0:02:35.68,0:02:37.51,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My sneakers were by the bed,
+Dialogue: 0,0:02:37.53,0:02:38.34,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}soaking wet.
+Dialogue: 0,0:02:38.36,0:02:40.65,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}There were leaves in the laces.
+Dialogue: 0,0:02:41.90,0:02:43.85,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My front door was wide open.
+Dialogue: 0,0:02:43.87,0:02:45.82,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}The door I locked twice.
+Dialogue: 0,0:02:46.25,0:02:48.29,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And on the inside of the door...
+Dialogue: 0,0:02:48.31,0:02:49.69,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3 long scratches.
+Dialogue: 0,0:02:50.12,0:02:50.46,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Okay.
+Dialogue: 0,0:02:50.48,0:02:50.81,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Okay.
+Dialogue: 0,0:02:50.83,0:02:51.70,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I sleepwalked.
+Dialogue: 0,0:02:51.72,0:02:52.41,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}That's all.
+Dialogue: 0,0:02:52.43,0:02:53.75,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}People sleepwalk.
+Dialogue: 0,0:02:55.40,0:02:55.65,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Dude.
+Dialogue: 0,0:02:55.67,0:02:56.90,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Why did you call me at 3 in
+Dialogue: 0,0:02:56.92,0:02:57.75,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}the morning?
+Dialogue: 0,0:02:58.19,0:02:59.43,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I didn't call you.
+Dialogue: 0,0:02:59.86,0:03:00.37,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}4 minutes.
+Dialogue: 0,0:03:00.39,0:03:01.57,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You didn't say anything.
+Dialogue: 0,0:03:01.59,0:03:02.61,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Just breathing.
+Dialogue: 0,0:03:03.04,0:03:04.03,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}And then you laughed.
+Dialogue: 0,0:03:04.05,0:03:05.32,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Like, a really weird laugh.
+Dialogue: 0,0:03:05.34,0:03:05.55,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Low.
+Dialogue: 0,0:03:05.57,0:03:06.97,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Like it wasn't even you.
+Dialogue: 0,0:03:08.22,0:03:10.51,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My phone said I called him.
+Dialogue: 0,0:03:10.53,0:03:11.52,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}At 3:17.
+Dialogue: 0,0:03:11.95,0:03:13.46,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I don't remember picking it
+Dialogue: 0,0:03:13.48,0:03:13.68,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}up.
+Dialogue: 0,0:03:13.70,0:03:15.42,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I don't remember anything.
+Dialogue: 0,0:03:15.85,0:03:16.64,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You okay, man?
+Dialogue: 0,0:03:16.66,0:03:17.77,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You're shaking.
+Dialogue: 0,0:03:18.19,0:03:18.58,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Yeah.
+Dialogue: 0,0:03:18.60,0:03:19.66,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Just tired.
+Dialogue: 0,0:03:20.09,0:03:21.38,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}But I wasn't tired.
+Dialogue: 0,0:03:21.40,0:03:23.01,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}That was the scary part.
+Dialogue: 0,0:03:23.03,0:03:25.05,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I'd never felt more awake.
+Dialogue: 0,0:03:26.70,0:03:26.99,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Ace.
+Dialogue: 0,0:03:27.01,0:03:28.83,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Can I ask you something?
+Dialogue: 0,0:03:29.26,0:03:31.27,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}What were you doing in my yard
+Dialogue: 0,0:03:31.29,0:03:32.33,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}last night?
+Dialogue: 0,0:03:32.75,0:03:34.43,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I wasn't in your yard.
+Dialogue: 0,0:03:34.86,0:03:36.84,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You stood under my window for
+Dialogue: 0,0:03:36.86,0:03:37.44,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}an hour.
+Dialogue: 0,0:03:37.46,0:03:38.64,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Facing the house.
+Dialogue: 0,0:03:38.66,0:03:39.70,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Not moving.
+Dialogue: 0,0:03:40.13,0:03:41.38,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}I called your name.
+Dialogue: 0,0:03:41.40,0:03:43.11,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You didn't even blink.
+Dialogue: 0,0:03:43.54,0:03:45.26,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}And Biscuit's been missing
+Dialogue: 0,0:03:45.28,0:03:46.56,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}since this morning.
+Dialogue: 0,0:03:46.58,0:03:47.98,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}The gate was latched.
+Dialogue: 0,0:03:48.00,0:03:49.35,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}From the inside.
+Dialogue: 0,0:03:50.60,0:03:52.21,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I had no answer for him.
+Dialogue: 0,0:03:52.23,0:03:54.29,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}So I went home and locked every
+Dialogue: 0,0:03:54.31,0:03:55.34,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}door I had.
+Dialogue: 0,0:03:56.99,0:03:58.87,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}If I was sleepwalking, I wanted
+Dialogue: 0,0:03:58.89,0:03:59.56,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}proof.
+Dialogue: 0,0:03:59.99,0:04:01.93,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I set my phone on the dresser.
+Dialogue: 0,0:04:01.95,0:04:03.32,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Pointed it at my bed.
+Dialogue: 0,0:04:03.34,0:04:04.99,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And I pressed record.
+Dialogue: 0,0:04:06.24,0:04:07.97,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Right before I fell asleep,
+Dialogue: 0,0:04:07.99,0:04:08.72,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I heard it.
+Dialogue: 0,0:04:08.74,0:04:10.86,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}So quiet, I almost missed it.
+Dialogue: 0,0:04:11.29,0:04:12.85,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Good night, Ace.
+Dialogue: 0,0:04:16.50,0:04:18.22,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}In the morning, I watched it.
+Dialogue: 0,0:04:18.65,0:04:19.42,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}11 o'clock.
+Dialogue: 0,0:04:19.44,0:04:20.01,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Nothing.
+Dialogue: 0,0:04:20.03,0:04:20.67,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Midnight.
+Dialogue: 0,0:04:20.69,0:04:21.26,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Nothing.
+Dialogue: 0,0:04:21.28,0:04:21.98,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}2 o'clock.
+Dialogue: 0,0:04:22.00,0:04:22.84,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Nothing.
+Dialogue: 0,0:04:24.09,0:04:26.01,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Then, at 3:17...
+Dialogue: 0,0:04:32.26,0:04:33.84,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Morning, Ace.
+Dialogue: 0,0:04:34.26,0:04:34.52,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}No.
+Dialogue: 0,0:04:34.54,0:04:35.48,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}No no no.
+Dialogue: 0,0:04:37.23,0:04:38.34,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I skipped ahead.
+Dialogue: 0,0:04:38.36,0:04:40.66,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}40 minutes later, I came back.
+Dialogue: 0,0:04:42.91,0:04:44.82,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I came back holding something.
+Dialogue: 0,0:04:46.07,0:04:47.43,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Biscuit's collar.
+Dialogue: 0,0:04:47.86,0:04:48.67,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}What did I do?
+Dialogue: 0,0:04:48.69,0:04:49.77,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}What did I do?
+Dialogue: 0,0:04:51.42,0:04:53.21,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I searched everything.
+Dialogue: 0,0:04:53.23,0:04:54.32,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Sleepwalking.
+Dialogue: 0,0:04:54.34,0:04:55.43,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Missing time.
+Dialogue: 0,0:04:55.45,0:04:56.49,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3:17 A.M.
+Dialogue: 0,0:04:56.92,0:04:58.42,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Most of it was junk.
+Dialogue: 0,0:04:58.44,0:05:00.39,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Then I found a post from 9
+Dialogue: 0,0:05:00.41,0:05:01.46,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}years ago.
+Dialogue: 0,0:05:02.21,0:05:04.33,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}It said: It doesn't hurt you.
+Dialogue: 0,0:05:04.35,0:05:05.48,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}It borrows you.
+Dialogue: 0,0:05:05.50,0:05:07.75,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}It wakes up in you at 3:17.
+Dialogue: 0,0:05:08.18,0:05:09.53,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Every night, it keeps you a
+Dialogue: 0,0:05:09.55,0:05:10.53,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}little longer.
+Dialogue: 0,0:05:10.96,0:05:12.13,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And when it doesn't give you
+Dialogue: 0,0:05:12.15,0:05:12.73,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}back...
+Dialogue: 0,0:05:13.98,0:05:15.38,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}The post just ended.
+Dialogue: 0,0:05:15.40,0:05:17.54,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}The guy never posted again.
+Dialogue: 0,0:05:17.97,0:05:19.97,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}People have called 3 AM the
+Dialogue: 0,0:05:19.99,0:05:21.91,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}witching hour for hundreds
+Dialogue: 0,0:05:21.93,0:05:22.63,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}of years.
+Dialogue: 0,0:05:22.65,0:05:24.79,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I used to think that was just
+Dialogue: 0,0:05:24.81,0:05:25.71,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}a story.
+Dialogue: 0,0:05:27.36,0:05:29.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I had to give the collar back.
+Dialogue: 0,0:05:29.21,0:05:30.27,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I had to tell Mr.
+Dialogue: 0,0:05:30.29,0:05:31.50,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Hale something.
+Dialogue: 0,0:05:33.25,0:05:34.80,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}His curtains were closed.
+Dialogue: 0,0:05:34.82,0:05:36.61,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}His porch light was still on.
+Dialogue: 0,0:05:36.63,0:05:38.45,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}In the middle of the day.
+Dialogue: 0,0:05:38.88,0:05:39.14,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Mr.
+Dialogue: 0,0:05:39.16,0:05:39.57,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Hale?
+Dialogue: 0,0:05:39.59,0:05:40.29,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}It's Ace.
+Dialogue: 0,0:05:40.31,0:05:42.56,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I found something of yours.
+Dialogue: 0,0:05:44.31,0:05:45.87,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}The back door was open.
+Dialogue: 0,0:05:45.89,0:05:46.73,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And on it...
+Dialogue: 0,0:05:46.75,0:05:47.91,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3 long scratches.
+Dialogue: 0,0:05:47.93,0:05:49.24,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Just like mine.
+Dialogue: 0,0:05:50.99,0:05:52.88,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Then I heard someone laughing
+Dialogue: 0,0:05:52.90,0:05:53.39,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}inside.
+Dialogue: 0,0:05:53.41,0:05:54.49,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}A low laugh.
+Dialogue: 0,0:05:54.92,0:05:55.88,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}It was my laugh.
+Dialogue: 0,0:05:55.90,0:05:57.35,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I know my own laugh.
+Dialogue: 0,0:05:58.60,0:06:00.17,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I dropped the collar on the
+Dialogue: 0,0:06:00.19,0:06:01.41,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}step, and I ran.
+Dialogue: 0,0:06:03.06,0:06:04.88,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I splashed cold water on my
+Dialogue: 0,0:06:04.90,0:06:05.28,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}face.
+Dialogue: 0,0:06:05.30,0:06:07.52,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I just needed to look normal.
+Dialogue: 0,0:06:09.27,0:06:10.71,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}My reflection was late.
+Dialogue: 0,0:06:10.73,0:06:11.89,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Just a little.
+Dialogue: 0,0:06:13.64,0:06:14.89,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}You look tired, Ace.
+Dialogue: 0,0:06:14.91,0:06:16.50,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Let me drive tonight.
+Dialogue: 0,0:06:17.25,0:06:17.83,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Who are you?!
+Dialogue: 0,0:06:17.85,0:06:19.21,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}What do you want from me?
+Dialogue: 0,0:06:23.36,0:06:24.47,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I called Jordan.
+Dialogue: 0,0:06:24.49,0:06:26.25,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I told him everything.
+Dialogue: 0,0:06:26.68,0:06:27.87,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Ace, I love you, man.
+Dialogue: 0,0:06:27.89,0:06:29.40,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}But this sounds crazy.
+Dialogue: 0,0:06:29.82,0:06:31.33,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Then watch the video.
+Dialogue: 0,0:06:33.08,0:06:33.39,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Okay.
+Dialogue: 0,0:06:33.41,0:06:33.72,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Okay.
+Dialogue: 0,0:06:33.74,0:06:34.27,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}That's...
+Dialogue: 0,0:06:34.29,0:06:35.58,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}that's not normal.
+Dialogue: 0,0:06:36.01,0:06:37.49,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Why are you smiling like that
+Dialogue: 0,0:06:37.51,0:06:38.19,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}in the video?
+Dialogue: 0,0:06:38.21,0:06:39.81,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You never smile like that.
+Dialogue: 0,0:06:41.06,0:06:41.41,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Ace...
+Dialogue: 0,0:06:41.43,0:06:42.95,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}your shadow just moved.
+Dialogue: 0,0:06:43.38,0:06:44.62,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I didn't move.
+Dialogue: 0,0:06:45.06,0:06:45.42,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}I know.
+Dialogue: 0,0:06:45.44,0:06:46.85,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}That's what I'm saying.
+Dialogue: 0,0:06:48.10,0:06:48.77,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}I'm gonna go.
+Dialogue: 0,0:06:48.79,0:06:49.77,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Not because of you.
+Dialogue: 0,0:06:49.79,0:06:50.46,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Because of...
+Dialogue: 0,0:06:50.48,0:06:51.80,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}whatever's standing behind
+Dialogue: 0,0:06:51.82,0:06:52.32,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}you.
+Dialogue: 0,0:06:52.75,0:06:54.38,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Tie yourself to the bed tonight.
+Dialogue: 0,0:06:54.40,0:06:55.02,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}I'm serious.
+Dialogue: 0,0:06:55.04,0:06:56.99,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}I'll check on you in the morning.
+Dialogue: 0,0:06:57.42,0:06:57.99,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}Breaking.
+Dialogue: 0,0:06:58.01,0:06:59.70,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}A fourth home in Pine Hollow
+Dialogue: 0,0:06:59.72,0:07:01.05,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}was entered overnight.
+Dialogue: 0,0:07:01.07,0:07:02.82,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}The owner says he woke up and
+Dialogue: 0,0:07:02.84,0:07:04.48,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}saw a man standing over his
+Dialogue: 0,0:07:04.50,0:07:04.77,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}bed.
+Dialogue: 0,0:07:04.79,0:07:05.57,Cap,,0,0,0,,{\fad(50,50)\c&H00F0D0A0&}Smiling.
+Dialogue: 0,0:07:07.22,0:07:09.16,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}After Jordan left, I zip tied
+Dialogue: 0,0:07:09.18,0:07:10.92,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}my wrist to the bed frame.
+Dialogue: 0,0:07:10.94,0:07:11.64,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Tight.
+Dialogue: 0,0:07:12.07,0:07:12.82,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3 coffees.
+Dialogue: 0,0:07:12.84,0:07:13.93,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Every light on.
+Dialogue: 0,0:07:13.95,0:07:16.00,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}I was not going to sleep.
+Dialogue: 0,0:07:16.43,0:07:17.37,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}2 o'clock.
+Dialogue: 0,0:07:17.39,0:07:17.89,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}2:30.
+Dialogue: 0,0:07:17.91,0:07:19.12,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3 o'clock.
+Dialogue: 0,0:07:20.87,0:07:22.83,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}You can't stay awake forever,
+Dialogue: 0,0:07:22.85,0:07:23.44,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Ace.
+Dialogue: 0,0:07:23.87,0:07:25.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}3:16.
+Dialogue: 0,0:07:31.34,0:07:32.05,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Huh?
+Dialogue: 0,0:07:33.30,0:07:34.29,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}What the hell?
+Dialogue: 0,0:07:34.71,0:07:36.20,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}The zip tie was snapped clean
+Dialogue: 0,0:07:36.22,0:07:36.92,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}through.
+Dialogue: 0,0:07:37.35,0:07:39.52,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}And I didn't remember anything
+Dialogue: 0,0:07:39.54,0:07:40.64,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}after 3:16.
+Dialogue: 0,0:07:42.39,0:07:42.62,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Ace?
+Dialogue: 0,0:07:42.64,0:07:43.06,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}It's me.
+Dialogue: 0,0:07:43.08,0:07:44.09,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}You called me again.
+Dialogue: 0,0:07:44.11,0:07:45.09,Cap,,0,0,0,,{\fad(50,50)\c&H0080E5FF&}Open the door.
+Dialogue: 0,0:07:46.34,0:07:48.17,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}Don't open it, Ace.
+Dialogue: 0,0:07:48.60,0:07:50.44,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}That's not Jordan.
+Dialogue: 0,0:07:52.19,0:07:53.43,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}And I should know.
+Dialogue: 0,0:07:53.45,0:07:55.74,Cap,,0,0,0,,{\fad(50,50)\c&H004040FF&}I was with Jordan an hour ago.
+Dialogue: 0,0:07:59.39,0:08:01.19,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Whose blood is on my hands?
+Dialogue: 0,0:08:01.62,0:08:02.31,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Subscribe.
+Dialogue: 0,0:08:02.33,0:08:03.09,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}Part two...
+Dialogue: 0,0:08:03.11,0:08:04.15,Cap,,0,0,0,,{\fad(50,50)\c&H00FFFFFF&}tomorrow night.
+Dialogue: 1,0:00:06.90,0:00:10.90,Title,,0,0,0,,{\fad(400,500)\pos(960,470)}THE THING INSIDE ACE
+Dialogue: 1,0:00:07.50,0:00:10.90,Sub,,0,0,0,,{\fad(400,500)\pos(960,640)}EPISODE 1  ·  THE ATTACHMENT
+Dialogue: 1,0:00:11.79,0:00:14.80,Sec,,0,0,0,,{\fad(300,400)}THREE DAYS EARLIER
+Dialogue: 1,0:01:01.05,0:01:04.05,Sec,,0,0,0,,{\fad(300,400)}THE WALK HOME
+Dialogue: 1,0:01:39.73,0:01:42.73,Sec,,0,0,0,,{\fad(300,400)}NIGHT 1 · THE ATTACHMENT
+Dialogue: 1,0:02:09.30,0:02:12.30,Sec,,0,0,0,,{\fad(300,400)}DAY 1 · MORNING
+Dialogue: 1,0:02:55.60,0:02:58.60,Sec,,0,0,0,,{\fad(300,400)}DAY 1 · THE DINER
+Dialogue: 1,0:03:26.90,0:03:29.90,Sec,,0,0,0,,{\fad(300,400)}DAY 1 · EVENING · MR. HALE
+Dialogue: 1,0:03:57.19,0:04:00.19,Sec,,0,0,0,,{\fad(300,400)}NIGHT 2 · THE CAMERA
+Dialogue: 1,0:04:16.70,0:04:19.70,Sec,,0,0,0,,{\fad(300,400)}DAY 2 · THE FOOTAGE
+Dialogue: 1,0:04:51.62,0:04:54.62,Sec,,0,0,0,,{\fad(300,400)}DAY 2 · THE FORUM
+Dialogue: 1,0:05:27.56,0:05:30.56,Sec,,0,0,0,,{\fad(300,400)}DAY 2 · HALE'S HOUSE
+Dialogue: 1,0:06:03.26,0:06:06.26,Sec,,0,0,0,,{\fad(300,400)}DAY 2 · THE MIRROR
+Dialogue: 1,0:06:23.56,0:06:26.56,Sec,,0,0,0,,{\fad(300,400)}DAY 2 · NIGHT · JORDAN
+Dialogue: 1,0:07:07.42,0:07:10.42,Sec,,0,0,0,,{\fad(300,400)}NIGHT 3 · STAY AWAKE
+Dialogue: 1,0:07:29.54,0:07:32.54,Sec,,0,0,0,,{\fad(300,400)}NIGHT 3 · 3:17 AM
+Dialogue: 1,0:00:00.40,0:00:03.40,Sec,,0,0,0,,{\fad(300,400)}3:17 AM
+Dialogue: 2,0:02:20.40,0:02:26.20,Card,,0,0,0,,{\fad(250,300)}REAL FACT: about 1 in 5 people get sleep paralysis at least once
+Dialogue: 2,0:05:18.00,0:05:25.60,Card,,0,0,0,,{\fad(250,300)}REAL FACT: 3 AM has been called the "witching hour" for centuries
+Dialogue: 2,0:03:15.20,0:03:20.00,Q,,0,0,0,,{\fad(250,300)}COMMENT: Is Ace sleepwalking...\Nor is something walking FOR him?
+Dialogue: 2,0:06:21.00,0:06:26.50,Q,,0,0,0,,{\fad(250,300)}COMMENT: Should Ace tell Jordan...\Nor would that put Jordan in danger?
+Dialogue: 2,0:07:59.40,0:08:05.10,End,,0,0,0,,{\fad(300,300)\pos(960,430)}WHOSE BLOOD IS IT?
+Dialogue: 2,0:08:01.60,0:08:05.10,Sub,,0,0,0,,{\fad(300,300)\pos(960,600)\c&H00FFFFFF&}SUBSCRIBE FOR PART 2
