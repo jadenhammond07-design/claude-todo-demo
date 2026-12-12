@@ -188,3 +188,7 @@ Newest rules win. Format: `- date: what happened → RULE`.
 - Voice (Dec 11): the user found am_fenrir "weak". Use the pumped-up voice: Kokoro style blend 0.6 am_onyx + 0.4 am_fenrir, speed 1.32, natural finish only (NO doubler, NO pitch shift, NO short echoes: those sound robotic): light EQ, 3.5:1 compression, soft room (track-channel/sprint-engine/revoice.py).
 - Music: the user prefers the block-start v2 soundtrack (140 bpm kick/hat/clap/bass, music2.py) over the pad version.
 - APPROVED (Dec 11): "perfect, keep that for all Slider vids" — this natural deep hype voice + v2 soundtrack is the standard for EVERY Slider Academy video.
+
+## Shorts per episode (user rule, Dec 2026)
+- From now on make ONLY 2 Shorts per episode (the best 2), not 5–6, unless the user asks for more.
+  This overrides the "5–6 Shorts" line in CHANNEL-RULES.md.
