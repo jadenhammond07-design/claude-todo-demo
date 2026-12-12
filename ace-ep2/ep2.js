@@ -107,7 +107,7 @@ SH.diner2=(lt,u,s,f,t)=>{show('diner');S.fog.color.setHex(0x2a2220);S.fog.densit
 SH.street2=(lt,u,s,f,t)=>{SH.street(lt,u,s,f,t); if(s.curtains){const cz=cam.position.z; houses.forEach(h=>h.curt.forEach((c,j)=>{c.visible=true;const k=ease((cz-(h.z-4)+j*0.3)/1.4);c.scale.z=Math.max(0.001,k)}))}
   if(s.view==='step'){camTo([-3.4,1.55,HALE.z-1.8],[-5.3,0.25,HALE.z+0.2],40,lt,0.5)}};
 // Hale's dusty interior
-SH.hale=(lt,u,s,f,t)=>{show('living');HALEX.visible=true;couch.visible=false;shade.visible=false;lampLiv.intensity=0;livAmb.intensity=s.dark?0.9:1.6;livAmb.color.setHex(0x6a7088);dustL.intensity=s.dark?14:40;haleFill.intensity=s.dark?3:7;doorDay.intensity=0;S.fog.density=0.035;S.fog.color.setHex(0x1a1c20);S.background.setHex(0x020306);
+SH.hale=(lt,u,s,f,t)=>{show('living');HALEX.visible=true;couch.visible=false;shade.visible=false;lampLiv.intensity=0;livAmb.intensity=s.dark?0.9:1.6;livAmb.color.setHex(0x6a7088);dustL.intensity=(s.dark||s.view==='page'||s.view==='note')?12:40;haleFill.intensity=s.dark?3:7;doorDay.intensity=0;S.fog.density=0.035;S.fog.color.setHex(0x1a1c20);S.background.setHex(0x020306);
   motes.rotation.y=t*0.01; motes.position.y=Math.sin(t*0.3)*0.05; fDoor.rotation.y=0; drawNB(s.nb||'cover');
   DOG.visible=false; if(s.dog){place(DOG,LIV,s.dogX??0.9,0,s.dogZ??-0.9,s.dogRy??(Math.PI/2+0.4));const du=DOG.userData;du.tail.rotation.z=0.3;du.hd.rotation.set(0,s.dogLook??0,-0.35);du.body.position.y=0.33;const k=s.dogIn?ease(lt/1.2):1;DOG.position.x=lerp(1.8,s.dogX??0.9,k)}
   HALEp.visible=false;
