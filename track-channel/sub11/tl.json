@@ -1,0 +1,1950 @@
+{
+ "dur": 481.748,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "You're running eleven two, and you think you just need more speed.",
+     "t0": 0.2,
+     "t1": 2.701
+    },
+    {
+     "text": "Wrong.",
+     "t0": 2.861,
+     "t1": 3.268
+    }
+   ],
+   "t1": 3.428
+  },
+  {
+   "id": "leaks",
+   "part": "INTRO",
+   "t0": 3.428,
+   "sent": [
+    {
+     "text": "You're leaking time in five different spots, and by the end of this video, you'll know every single one.",
+     "t0": 3.428,
+     "t1": 7.61
+    }
+   ],
+   "t1": 7.77
+  },
+  {
+   "id": "lyles_tease",
+   "part": "INTRO",
+   "t0": 7.77,
+   "sent": [
+    {
+     "text": "Plus, the one thing Noah Lyles did to win Olympic gold with the worst start in the whole race.",
+     "t0": 7.77,
+     "t1": 11.851
+    },
+    {
+     "text": "Stay for that.",
+     "t0": 12.011,
+     "t1": 12.76
+    }
+   ],
+   "t1": 12.92
+  },
+  {
+   "id": "bonus_tease",
+   "part": "INTRO",
+   "t0": 12.92,
+   "sent": [
+    {
+     "text": "And there's a bonus round at the end, with five mistakes you're probably making right now.",
+     "t0": 12.92,
+     "t1": 16.639
+    }
+   ],
+   "t1": 16.799
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 16.799,
+   "sent": [
+    {
+     "text": "Sub eleven.",
+     "t0": 16.799,
+     "t1": 17.487
+    },
+    {
+     "text": "That's the line between the guy who runs, and the guy everybody watches.",
+     "t0": 17.647,
+     "t1": 20.764
+    },
+    {
+     "text": "Let's get you over it.",
+     "t0": 20.924,
+     "t1": 21.806
+    }
+   ],
+   "t1": 25.075
+  },
+  {
+   "id": "speed",
+   "part": "P1",
+   "t0": 25.075,
+   "sent": [
+    {
+     "text": "Sub eleven means you average more than nine meters, every single second.",
+     "t0": 25.075,
+     "t1": 28.49
+    },
+    {
+     "text": "That's over twenty miles an hour, for a hundred meters straight.",
+     "t0": 28.65,
+     "t1": 31.188
+    }
+   ],
+   "t1": 31.348
+  },
+  {
+   "id": "closer",
+   "part": "P1",
+   "t0": 31.348,
+   "sent": [
+    {
+     "text": "Here's the good news.",
+     "t0": 31.348,
+     "t1": 32.291
+    },
+    {
+     "text": "Going from eleven two to ten nine is only three tenths.",
+     "t0": 32.451,
+     "t1": 35.099
+    },
+    {
+     "text": "That's less than three meters on the track.",
+     "t0": 35.259,
+     "t1": 36.955
+    },
+    {
+     "text": "About one body length and a half.",
+     "t0": 37.115,
+     "t1": 38.635
+    },
+    {
+     "text": "You're closer than you think.",
+     "t0": 38.795,
+     "t1": 39.865
+    }
+   ],
+   "t1": 40.025
+  },
+  {
+   "id": "hand",
+   "part": "P1",
+   "t0": 40.025,
+   "sent": [
+    {
+     "text": "But here's the catch nobody tells you.",
+     "t0": 40.025,
+     "t1": 41.679
+    },
+    {
+     "text": "That ten eight your coach got on his phone?",
+     "t0": 41.839,
+     "t1": 43.558
+    },
+    {
+     "text": "That's hand time.",
+     "t0": 43.718,
+     "t1": 44.525
+    },
+    {
+     "text": "Hand times run about a quarter second fast.",
+     "t0": 44.685,
+     "t1": 46.743
+    }
+   ],
+   "t1": 46.903
+  },
+  {
+   "id": "hand_add",
+   "part": "P1",
+   "t0": 46.903,
+   "sent": [
+    {
+     "text": "Add point two four, and boom.",
+     "t0": 46.903,
+     "t1": 48.199
+    },
+    {
+     "text": "You're running eleven oh four.",
+     "t0": 48.359,
+     "t1": 49.664
+    },
+    {
+     "text": "Sorry.",
+     "t0": 49.824,
+     "t1": 50.272
+    },
+    {
+     "text": "The clock doesn't care about your feelings.",
+     "t0": 50.432,
+     "t1": 52.093
+    }
+   ],
+   "t1": 52.253
+  },
+  {
+   "id": "splits",
+   "part": "P1",
+   "t0": 52.253,
+   "sent": [
+    {
+     "text": "So to really break eleven, you need about four point three at thirty meters, about seven point one at sixty, and then you hold on for dear life.",
+     "t0": 52.253,
+     "t1": 58.563
+    }
+   ],
+   "t1": 58.723
+  },
+  {
+   "id": "wind",
+   "part": "P1",
+   "t0": 58.723,
+   "sent": [
+    {
+     "text": "And the wind?",
+     "t0": 58.723,
+     "t1": 59.326
+    },
+    {
+     "text": "Anything over two meters per second doesn't count.",
+     "t0": 59.486,
+     "t1": 61.449
+    },
+    {
+     "text": "Jordan Anthony, the football player turned sprinter, ran nine seventy five in college.",
+     "t0": 61.609,
+     "t1": 65.367
+    },
+    {
+     "text": "The wind was two point one.",
+     "t0": 65.527,
+     "t1": 66.737
+    },
+    {
+     "text": "One tenth too much.",
+     "t0": 66.897,
+     "t1": 67.875
+    },
+    {
+     "text": "It doesn't count for records.",
+     "t0": 68.035,
+     "t1": 69.291
+    }
+   ],
+   "t1": 69.451
+  },
+  {
+   "id": "wind_joke",
+   "part": "P1",
+   "t0": 69.451,
+   "sent": [
+    {
+     "text": "If it can happen to him, it can happen to your windy P R too.",
+     "t0": 69.451,
+     "t1": 72.129
+    }
+   ],
+   "t1": 72.289
+  },
+  {
+   "id": "mini",
+   "part": "P1",
+   "t0": 72.289,
+   "sent": [
+    {
+     "text": "So where are you actually losing time?",
+     "t0": 72.289,
+     "t1": 73.815
+    },
+    {
+     "text": "It starts before you even move.",
+     "t0": 73.975,
+     "t1": 75.358
+    }
+   ],
+   "t1": 78.5
+  },
+  {
+   "id": "react",
+   "part": "P2",
+   "t0": 78.5,
+   "sent": [
+    {
+     "text": "Reaction time.",
+     "t0": 78.5,
+     "t1": 79.297
+    },
+    {
+     "text": "React faster than one tenth of a second, and it's a false start.",
+     "t0": 79.457,
+     "t1": 82.142
+    },
+    {
+     "text": "The rules say no human hears the gun that fast.",
+     "t0": 82.302,
+     "t1": 84.505
+    },
+    {
+     "text": "So stop guessing.",
+     "t0": 84.665,
+     "t1": 85.566
+    }
+   ],
+   "t1": 85.726
+  },
+  {
+   "id": "gun",
+   "part": "P2",
+   "t0": 85.726,
+   "sent": [
+    {
+     "text": "Here's a trick.",
+     "t0": 85.726,
+     "t1": 86.392
+    },
+    {
+     "text": "In the set position, don't sit there listening and stressing.",
+     "t0": 86.552,
+     "t1": 88.781
+    },
+    {
+     "text": "Stay relaxed, eyes down, weight on your hands, and let the sound launch you.",
+     "t0": 88.941,
+     "t1": 92.028
+    }
+   ],
+   "t1": 92.188
+  },
+  {
+   "id": "bolt_react",
+   "part": "P2",
+   "t0": 92.188,
+   "sent": [
+    {
+     "text": "Usain Bolt reacted in point one four six when he ran nine fifty eight.",
+     "t0": 92.188,
+     "t1": 95.546
+    },
+    {
+     "text": "That's not even fast.",
+     "t0": 95.706,
+     "t1": 96.755
+    },
+    {
+     "text": "He won anyway.",
+     "t0": 96.915,
+     "t1": 97.707
+    }
+   ],
+   "t1": 97.867
+  },
+  {
+   "id": "blocks",
+   "part": "P2",
+   "t0": 97.867,
+   "sent": [
+    {
+     "text": "Your start isn't about reaction.",
+     "t0": 97.867,
+     "t1": 99.242
+    },
+    {
+     "text": "It's about the first push.",
+     "t0": 99.402,
+     "t1": 100.525
+    },
+    {
+     "text": "Set your blocks right.",
+     "t0": 100.685,
+     "t1": 101.608
+    },
+    {
+     "text": "Front knee around ninety degrees.",
+     "t0": 101.768,
+     "t1": 103.196
+    },
+    {
+     "text": "Back knee around a hundred twenty to a hundred thirty five.",
+     "t0": 103.356,
+     "t1": 105.808
+    },
+    {
+     "text": "Hips just above your shoulders.",
+     "t0": 105.968,
+     "t1": 107.316
+    }
+   ],
+   "t1": 107.476
+  },
+  {
+   "id": "tall",
+   "part": "P2",
+   "t0": 107.476,
+   "sent": [
+    {
+     "text": "And if you're tall and think you can't start?",
+     "t0": 107.476,
+     "t1": 108.947
+    },
+    {
+     "text": "Bolt is six foot five.",
+     "t0": 109.107,
+     "t1": 110.28
+    },
+    {
+     "text": "Everybody said tall guys can't start.",
+     "t0": 110.44,
+     "t1": 112.15
+    },
+    {
+     "text": "He has scoliosis too, a curved spine, and he built a super strong core and back to handle it.",
+     "t0": 112.31,
+     "t1": 116.636
+    },
+    {
+     "text": "No excuses.",
+     "t0": 116.796,
+     "t1": 117.665
+    }
+   ],
+   "t1": 117.825
+  },
+  {
+   "id": "drive",
+   "part": "P2",
+   "t0": 117.825,
+   "sent": [
+    {
+     "text": "When the gun goes, push both feet hard into the blocks, and throw that back knee forward, fast.",
+     "t0": 117.825,
+     "t1": 121.874
+    },
+    {
+     "text": "Arms?",
+     "t0": 122.034,
+     "t1": 122.515
+    },
+    {
+     "text": "Big, violent punches.",
+     "t0": 122.675,
+     "t1": 123.835
+    }
+   ],
+   "t1": 123.995
+  },
+  {
+   "id": "toaster",
+   "part": "P2",
+   "t0": 123.995,
+   "sent": [
+    {
+     "text": "If you pop straight up like a waffle out of a toaster, that's why you got rolled in the first ten meters.",
+     "t0": 123.995,
+     "t1": 128.393
+    },
+    {
+     "text": "But we're here to fix that.",
+     "t0": 128.553,
+     "t1": 129.601
+    }
+   ],
+   "t1": 129.761
+  },
+  {
+   "id": "mini",
+   "part": "P2",
+   "t0": 129.761,
+   "sent": [
+    {
+     "text": "Now here's where most high schoolers lose half a second, without even knowing it.",
+     "t0": 129.761,
+     "t1": 132.99
+    }
+   ],
+   "t1": 136.556
+  },
+  {
+   "id": "plane",
+   "part": "P3",
+   "t0": 136.556,
+   "sent": [
+    {
+     "text": "The first thirty meters is a lean.",
+     "t0": 136.556,
+     "t1": 138.057
+    },
+    {
+     "text": "Your body should be like a plane taking off, not a rocket going straight up.",
+     "t0": 138.217,
+     "t1": 141.247
+    },
+    {
+     "text": "Low, and rising a little with every step.",
+     "t0": 141.407,
+     "t1": 143.209
+    }
+   ],
+   "t1": 143.369
+  },
+  {
+   "id": "shins",
+   "part": "P3",
+   "t0": 143.369,
+   "sent": [
+    {
+     "text": "Your shins match your body lean.",
+     "t0": 143.369,
+     "t1": 144.81
+    },
+    {
+     "text": "Push the ground back behind you.",
+     "t0": 144.97,
+     "t1": 146.417
+    },
+    {
+     "text": "Don't reach out in front.",
+     "t0": 146.577,
+     "t1": 147.633
+    },
+    {
+     "text": "Steps start short and powerful, then get longer.",
+     "t0": 147.793,
+     "t1": 149.787
+    }
+   ],
+   "t1": 149.947
+  },
+  {
+   "id": "coleman",
+   "part": "P3",
+   "t0": 149.947,
+   "sent": [
+    {
+     "text": "Christian Coleman owns the sixty meter world record.",
+     "t0": 149.947,
+     "t1": 152.324
+    },
+    {
+     "text": "Six thirty four.",
+     "t0": 152.484,
+     "t1": 153.348
+    },
+    {
+     "text": "He's the king of acceleration, because he stays low and pushes, step after step.",
+     "t0": 153.508,
+     "t1": 157.013
+    }
+   ],
+   "t1": 157.173
+  },
+  {
+   "id": "short",
+   "part": "P3",
+   "t0": 157.173,
+   "sent": [
+    {
+     "text": "And he's only about five nine.",
+     "t0": 157.173,
+     "t1": 158.558
+    },
+    {
+     "text": "You don't need to be tall to be fast.",
+     "t0": 158.718,
+     "t1": 160.242
+    }
+   ],
+   "t1": 160.402
+  },
+  {
+   "id": "anthony",
+   "part": "P3",
+   "t0": 160.402,
+   "sent": [
+    {
+     "text": "And Jordan Anthony just won world indoor gold in the sixty, in six forty one, coming straight from football.",
+     "t0": 160.402,
+     "t1": 165.496
+    },
+    {
+     "text": "Football players know how to push.",
+     "t0": 165.656,
+     "t1": 167.139
+    }
+   ],
+   "t1": 167.299
+  },
+  {
+   "id": "wall",
+   "part": "P3",
+   "t0": 167.299,
+   "sent": [
+    {
+     "text": "Want a drill?",
+     "t0": 167.299,
+     "t1": 167.921
+    },
+    {
+     "text": "Wall drives.",
+     "t0": 168.081,
+     "t1": 168.843
+    },
+    {
+     "text": "Hands on a wall, body leaning, drive one knee up and stomp it back down.",
+     "t0": 169.003,
+     "t1": 172.221
+    },
+    {
+     "text": "Three sets of ten.",
+     "t0": 172.381,
+     "t1": 173.308
+    },
+    {
+     "text": "It teaches your body that angle, so you don't have to think about it in the race.",
+     "t0": 173.468,
+     "t1": 176.608
+    }
+   ],
+   "t1": 176.768
+  },
+  {
+   "id": "standup",
+   "part": "P3",
+   "t0": 176.768,
+   "sent": [
+    {
+     "text": "If you stand up by step three, you just threw away your whole drive phase.",
+     "t0": 176.768,
+     "t1": 179.915
+    },
+    {
+     "text": "Stay patient.",
+     "t0": 180.075,
+     "t1": 180.853
+    },
+    {
+     "text": "The speed comes.",
+     "t0": 181.013,
+     "t1": 181.849
+    }
+   ],
+   "t1": 182.009
+  },
+  {
+   "id": "filmit",
+   "part": "P3",
+   "t0": 182.009,
+   "sent": [
+    {
+     "text": "Quick test.",
+     "t0": 182.009,
+     "t1": 182.629
+    },
+    {
+     "text": "Film your start from the side.",
+     "t0": 182.789,
+     "t1": 183.989
+    },
+    {
+     "text": "If your head pops up before your hips by step two, you're standing up too early.",
+     "t0": 184.149,
+     "t1": 187.577
+    }
+   ],
+   "t1": 187.737
+  },
+  {
+   "id": "mini",
+   "part": "P3",
+   "t0": 187.737,
+   "sent": [
+    {
+     "text": "Then comes top speed.",
+     "t0": 187.737,
+     "t1": 188.853
+    },
+    {
+     "text": "And this part is all physics.",
+     "t0": 189.013,
+     "t1": 190.274
+    }
+   ],
+   "t1": 193.721
+  },
+  {
+   "id": "harvard",
+   "part": "P4",
+   "t0": 193.721,
+   "sent": [
+    {
+     "text": "Here's the science.",
+     "t0": 193.721,
+     "t1": 194.536
+    },
+    {
+     "text": "A Harvard study in two thousand found something wild.",
+     "t0": 194.696,
+     "t1": 197.163
+    },
+    {
+     "text": "Fast runners don't swing their legs through the air any faster than slow runners.",
+     "t0": 197.323,
+     "t1": 200.645
+    }
+   ],
+   "t1": 200.805
+  },
+  {
+   "id": "force",
+   "part": "P4",
+   "t0": 200.805,
+   "sent": [
+    {
+     "text": "The difference?",
+     "t0": 200.805,
+     "t1": 201.373
+    },
+    {
+     "text": "They hit the ground harder.",
+     "t0": 201.533,
+     "t1": 202.555
+    },
+    {
+     "text": "Way harder.",
+     "t0": 202.715,
+     "t1": 203.358
+    },
+    {
+     "text": "Elite sprinters touch the ground for less than a tenth of a second, and push down with several times their body weight.",
+     "t0": 203.518,
+     "t1": 208.474
+    }
+   ],
+   "t1": 208.634
+  },
+  {
+   "id": "stomp",
+   "part": "P4",
+   "t0": 208.634,
+   "sent": [
+    {
+     "text": "So stop trying to spin your legs faster.",
+     "t0": 208.634,
+     "t1": 210.315
+    },
+    {
+     "text": "Hit the ground harder.",
+     "t0": 210.475,
+     "t1": 211.378
+    },
+    {
+     "text": "Run tall.",
+     "t0": 211.538,
+     "t1": 212.121
+    },
+    {
+     "text": "Hips high.",
+     "t0": 212.281,
+     "t1": 212.843
+    },
+    {
+     "text": "Knee comes up in front, and the foot comes down right under your hips, like you're stomping a can.",
+     "t0": 213.003,
+     "t1": 216.876
+    }
+   ],
+   "t1": 217.036
+  },
+  {
+   "id": "posture",
+   "part": "P4",
+   "t0": 217.036,
+   "sent": [
+    {
+     "text": "Posture check.",
+     "t0": 217.036,
+     "t1": 217.747
+    },
+    {
+     "text": "If your butt sticks out behind you like you're sitting in a chair, your hips drop, and every step loses power.",
+     "t0": 217.907,
+     "t1": 222.327
+    },
+    {
+     "text": "Squeeze your glutes.",
+     "t0": 222.487,
+     "t1": 223.34
+    },
+    {
+     "text": "Run tall.",
+     "t0": 223.5,
+     "t1": 224.083
+    }
+   ],
+   "t1": 224.243
+  },
+  {
+   "id": "pogo",
+   "part": "P4",
+   "t0": 224.243,
+   "sent": [
+    {
+     "text": "Toes up.",
+     "t0": 224.243,
+     "t1": 224.795
+    },
+    {
+     "text": "Ankle stiff.",
+     "t0": 224.955,
+     "t1": 225.58
+    },
+    {
+     "text": "Like a pogo stick.",
+     "t0": 225.74,
+     "t1": 226.636
+    }
+   ],
+   "t1": 226.796
+  },
+  {
+   "id": "drills2",
+   "part": "P4",
+   "t0": 226.796,
+   "sent": [
+    {
+     "text": "Your top speed drills.",
+     "t0": 226.796,
+     "t1": 227.896
+    },
+    {
+     "text": "A skips.",
+     "t0": 228.056,
+     "t1": 228.545
+    },
+    {
+     "text": "B skips.",
+     "t0": 228.705,
+     "t1": 229.262
+    },
+    {
+     "text": "Straight leg bounds.",
+     "t0": 229.422,
+     "t1": 230.346
+    },
+    {
+     "text": "Every rep, land on the ball of your foot, right under you.",
+     "t0": 230.506,
+     "t1": 232.808
+    },
+    {
+     "text": "Boring?",
+     "t0": 232.968,
+     "t1": 233.406
+    },
+    {
+     "text": "Yes.",
+     "t0": 233.566,
+     "t1": 234.003
+    },
+    {
+     "text": "They work anyway.",
+     "t0": 234.163,
+     "t1": 234.92
+    }
+   ],
+   "t1": 235.08
+  },
+  {
+   "id": "bolt_steps",
+   "part": "P4",
+   "t0": 235.08,
+   "sent": [
+    {
+     "text": "Usain Bolt took about forty one steps to run a hundred.",
+     "t0": 235.08,
+     "t1": 237.621
+    },
+    {
+     "text": "Most high schoolers take closer to fifty.",
+     "t0": 237.781,
+     "t1": 239.57
+    },
+    {
+     "text": "And at top speed, he was moving over twenty seven miles an hour.",
+     "t0": 239.73,
+     "t1": 242.567
+    }
+   ],
+   "t1": 242.727
+  },
+  {
+   "id": "flipflop",
+   "part": "P4",
+   "t0": 242.727,
+   "sent": [
+    {
+     "text": "If your heel is slapping the track like a flip flop at the beach, yeah.",
+     "t0": 242.727,
+     "t1": 245.488
+    },
+    {
+     "text": "That's why you're stuck at eleven three.",
+     "t0": 245.648,
+     "t1": 247.247
+    }
+   ],
+   "t1": 247.407
+  },
+  {
+   "id": "mini",
+   "part": "P4",
+   "t0": 247.407,
+   "sent": [
+    {
+     "text": "But your legs are only half the story.",
+     "t0": 247.407,
+     "t1": 249.019
+    },
+    {
+     "text": "Your arms might be the thing holding you back.",
+     "t0": 249.179,
+     "t1": 251.002
+    }
+   ],
+   "t1": 254.741
+  },
+  {
+   "id": "arms",
+   "part": "P5",
+   "t0": 254.741,
+   "sent": [
+    {
+     "text": "Your arms set your rhythm.",
+     "t0": 254.741,
+     "t1": 255.869
+    },
+    {
+     "text": "Fast arms, fast legs.",
+     "t0": 256.029,
+     "t1": 257.218
+    },
+    {
+     "text": "Swing from the shoulder.",
+     "t0": 257.378,
+     "t1": 258.382
+    },
+    {
+     "text": "Hands go from cheek, to hip pocket.",
+     "t0": 258.542,
+     "t1": 260.085
+    }
+   ],
+   "t1": 260.245
+  },
+  {
+   "id": "sandwich",
+   "part": "P5",
+   "t0": 260.245,
+   "sent": [
+    {
+     "text": "Don't cross your body.",
+     "t0": 260.245,
+     "t1": 261.234
+    },
+    {
+     "text": "If your arms swing across your chest like you're making a sandwich, you're steering left and right, instead of going straight.",
+     "t0": 261.394,
+     "t1": 266.227
+    }
+   ],
+   "t1": 266.387
+  },
+  {
+   "id": "relax",
+   "part": "P5",
+   "t0": 266.387,
+   "sent": [
+    {
+     "text": "And relax.",
+     "t0": 266.387,
+     "t1": 266.971
+    },
+    {
+     "text": "The legendary coach Bud Winter taught this to Olympic champions.",
+     "t0": 267.131,
+     "t1": 269.942
+    },
+    {
+     "text": "Loose face.",
+     "t0": 270.102,
+     "t1": 270.786
+    },
+    {
+     "text": "Loose hands.",
+     "t0": 270.946,
+     "t1": 271.629
+    },
+    {
+     "text": "Loose jaw.",
+     "t0": 271.789,
+     "t1": 272.446
+    },
+    {
+     "text": "Tension is a brake.",
+     "t0": 272.606,
+     "t1": 273.529
+    }
+   ],
+   "t1": 273.689
+  },
+  {
+   "id": "cheeks",
+   "part": "P5",
+   "t0": 273.689,
+   "sent": [
+    {
+     "text": "Watch Bolt at seventy meters.",
+     "t0": 273.689,
+     "t1": 275.079
+    },
+    {
+     "text": "His cheeks are flapping.",
+     "t0": 275.239,
+     "t1": 276.319
+    },
+    {
+     "text": "That's not him slacking.",
+     "t0": 276.479,
+     "t1": 277.517
+    },
+    {
+     "text": "He's so relaxed that every muscle that doesn't need to work, doesn't.",
+     "t0": 277.677,
+     "t1": 280.36
+    }
+   ],
+   "t1": 280.52
+  },
+  {
+   "id": "teeth",
+   "part": "P5",
+   "t0": 280.52,
+   "sent": [
+    {
+     "text": "If you're gritting your teeth like the kid who forgot his homework, you're running slower.",
+     "t0": 280.52,
+     "t1": 283.92
+    },
+    {
+     "text": "Smile if you have to.",
+     "t0": 284.08,
+     "t1": 285.073
+    }
+   ],
+   "t1": 285.233
+  },
+  {
+   "id": "mini",
+   "part": "P5",
+   "t0": 285.233,
+   "sent": [
+    {
+     "text": "And now, the part everybody gets wrong.",
+     "t0": 285.233,
+     "t1": 287.008
+    },
+    {
+     "text": "The last forty meters.",
+     "t0": 287.168,
+     "t1": 288.288
+    }
+   ],
+   "t1": 291.631
+  },
+  {
+   "id": "decel",
+   "part": "P6",
+   "t0": 291.631,
+   "sent": [
+    {
+     "text": "Here's a secret.",
+     "t0": 291.631,
+     "t1": 292.318
+    },
+    {
+     "text": "In the hundred, everybody slows down at the end.",
+     "t0": 292.478,
+     "t1": 294.558
+    },
+    {
+     "text": "Even Bolt.",
+     "t0": 294.718,
+     "t1": 295.423
+    },
+    {
+     "text": "The winner is just the one who slows down the least.",
+     "t0": 295.583,
+     "t1": 297.718
+    }
+   ],
+   "t1": 297.878
+  },
+  {
+   "id": "lyles",
+   "part": "P6",
+   "t0": 297.878,
+   "sent": [
+    {
+     "text": "Remember Noah Lyles in Paris?",
+     "t0": 297.878,
+     "t1": 299.39
+    },
+    {
+     "text": "He had the slowest reaction time in the final.",
+     "t0": 299.55,
+     "t1": 301.511
+    },
+    {
+     "text": "Point one seven eight.",
+     "t0": 301.671,
+     "t1": 302.667
+    },
+    {
+     "text": "Dead last out of the blocks.",
+     "t0": 302.827,
+     "t1": 304.056
+    }
+   ],
+   "t1": 304.216
+  },
+  {
+   "id": "lyles2",
+   "part": "P6",
+   "t0": 304.216,
+   "sent": [
+    {
+     "text": "And that's the same guy who runs the two hundred in nineteen thirty one.",
+     "t0": 304.216,
+     "t1": 307.325
+    },
+    {
+     "text": "The American record.",
+     "t0": 307.485,
+     "t1": 308.471
+    },
+    {
+     "text": "His top end is unreal.",
+     "t0": 308.631,
+     "t1": 309.87
+    }
+   ],
+   "t1": 310.03
+  },
+  {
+   "id": "lyles_win",
+   "part": "P6",
+   "t0": 310.03,
+   "sent": [
+    {
+     "text": "And he won gold in nine seventy nine, by five thousandths of a second.",
+     "t0": 310.03,
+     "t1": 313.233
+    },
+    {
+     "text": "How?",
+     "t0": 313.393,
+     "t1": 313.773
+    },
+    {
+     "text": "He kept his form, while everyone else tightened up.",
+     "t0": 313.933,
+     "t1": 316.031
+    }
+   ],
+   "t1": 316.191
+  },
+  {
+   "id": "lewis",
+   "part": "P6",
+   "t0": 316.191,
+   "sent": [
+    {
+     "text": "Back in the day, Carl Lewis was famous for being behind at halfway, and passing everybody at the end.",
+     "t0": 316.191,
+     "t1": 320.621
+    },
+    {
+     "text": "Same idea.",
+     "t0": 320.781,
+     "t1": 321.513
+    }
+   ],
+   "t1": 321.673
+  },
+  {
+   "id": "kerley",
+   "part": "P6",
+   "t0": 321.673,
+   "sent": [
+    {
+     "text": "And Fred Kerley?",
+     "t0": 321.673,
+     "t1": 322.479
+    },
+    {
+     "text": "He used to run the four hundred.",
+     "t0": 322.639,
+     "t1": 324.038
+    },
+    {
+     "text": "He even won a bronze medal in it at Worlds.",
+     "t0": 324.198,
+     "t1": 326.049
+    },
+    {
+     "text": "Then he moved down to the hundred, grabbed Olympic silver, and became world champion.",
+     "t0": 326.209,
+     "t1": 329.961
+    }
+   ],
+   "t1": 330.121
+  },
+  {
+   "id": "kerley2",
+   "part": "P6",
+   "t0": 330.121,
+   "sent": [
+    {
+     "text": "That four hundred background means he doesn't die at the end.",
+     "t0": 330.121,
+     "t1": 332.563
+    }
+   ],
+   "t1": 332.723
+  },
+  {
+   "id": "fix",
+   "part": "P6",
+   "t0": 332.723,
+   "sent": [
+    {
+     "text": "So here's your fix.",
+     "t0": 332.723,
+     "t1": 333.611
+    },
+    {
+     "text": "Don't lean early.",
+     "t0": 333.771,
+     "t1": 334.537
+    },
+    {
+     "text": "Don't reach for the line.",
+     "t0": 334.697,
+     "t1": 335.693
+    },
+    {
+     "text": "And don't look at the guy next to you.",
+     "t0": 335.853,
+     "t1": 337.273
+    }
+   ],
+   "t1": 337.433
+  },
+  {
+   "id": "dusted",
+   "part": "P6",
+   "t0": 337.433,
+   "sent": [
+    {
+     "text": "If you turned your head at eighty meters, that's why you got dusted.",
+     "t0": 337.433,
+     "t1": 340.078
+    },
+    {
+     "text": "Run through the line, not to it.",
+     "t0": 340.238,
+     "t1": 341.433
+    }
+   ],
+   "t1": 341.593
+  },
+  {
+   "id": "mini",
+   "part": "P6",
+   "t0": 341.593,
+   "sent": [
+    {
+     "text": "Okay.",
+     "t0": 341.593,
+     "t1": 342.122
+    },
+    {
+     "text": "Form is fixed.",
+     "t0": 342.282,
+     "t1": 343.071
+    },
+    {
+     "text": "Now we build the engine.",
+     "t0": 343.231,
+     "t1": 344.311
+    }
+   ],
+   "t1": 347.885
+  },
+  {
+   "id": "accels",
+   "part": "P7",
+   "t0": 347.885,
+   "sent": [
+    {
+     "text": "You can't run fast if you never practice running fast.",
+     "t0": 347.885,
+     "t1": 350.257
+    },
+    {
+     "text": "Do accelerations from ten to thirty meters, with three to five minutes of rest.",
+     "t0": 350.417,
+     "t1": 353.997
+    },
+    {
+     "text": "Full rest.",
+     "t0": 354.157,
+     "t1": 354.777
+    },
+    {
+     "text": "Speed is not cardio.",
+     "t0": 354.937,
+     "t1": 356.053
+    }
+   ],
+   "t1": 356.213
+  },
+  {
+   "id": "flys",
+   "part": "P7",
+   "t0": 356.213,
+   "sent": [
+    {
+     "text": "Do flying thirties.",
+     "t0": 356.213,
+     "t1": 357.252
+    },
+    {
+     "text": "Build up for twenty meters, then sprint thirty, all out.",
+     "t0": 357.412,
+     "t1": 359.601
+    },
+    {
+     "text": "That's how you train top speed.",
+     "t0": 359.761,
+     "t1": 361.129
+    }
+   ],
+   "t1": 361.289
+  },
+  {
+   "id": "weights",
+   "part": "P7",
+   "t0": 361.289,
+   "sent": [
+    {
+     "text": "In the weight room, squats and hang cleans build force.",
+     "t0": 361.289,
+     "t1": 363.698
+    },
+    {
+     "text": "And remember, force is what makes you fast.",
+     "t0": 363.858,
+     "t1": 365.619
+    }
+   ],
+   "t1": 365.779
+  },
+  {
+   "id": "plyos",
+   "part": "P7",
+   "t0": 365.779,
+   "sent": [
+    {
+     "text": "Then plyos.",
+     "t0": 365.779,
+     "t1": 366.516
+    },
+    {
+     "text": "Bounds.",
+     "t0": 366.676,
+     "t1": 367.133
+    },
+    {
+     "text": "Hurdle hops.",
+     "t0": 367.293,
+     "t1": 367.983
+    },
+    {
+     "text": "Single leg hops.",
+     "t0": 368.143,
+     "t1": 369.099
+    },
+    {
+     "text": "That's the pogo stick again.",
+     "t0": 369.259,
+     "t1": 370.473
+    }
+   ],
+   "t1": 370.633
+  },
+  {
+   "id": "powell",
+   "part": "P7",
+   "t0": 370.633,
+   "sent": [
+    {
+     "text": "Asafa Powell ran under ten seconds ninety seven times.",
+     "t0": 370.633,
+     "t1": 373.386
+    },
+    {
+     "text": "More than anybody, ever.",
+     "t0": 373.546,
+     "t1": 374.56
+    },
+    {
+     "text": "His secret wasn't one magic race.",
+     "t0": 374.72,
+     "t1": 376.497
+    },
+    {
+     "text": "It was showing up, again and again.",
+     "t0": 376.657,
+     "t1": 378.084
+    }
+   ],
+   "t1": 378.244
+  },
+  {
+   "id": "skill",
+   "part": "P7",
+   "t0": 378.244,
+   "sent": [
+    {
+     "text": "Sprinting fast is a skill.",
+     "t0": 378.244,
+     "t1": 379.391
+    },
+    {
+     "text": "Your body learns it at full speed, so most sprint days should feel short and sharp.",
+     "t0": 379.551,
+     "t1": 382.9
+    },
+    {
+     "text": "Ten great reps beat thirty tired ones.",
+     "t0": 383.06,
+     "t1": 384.947
+    }
+   ],
+   "t1": 385.107
+  },
+  {
+   "id": "puke",
+   "part": "P7",
+   "t0": 385.107,
+   "sent": [
+    {
+     "text": "Quick tip.",
+     "t0": 385.107,
+     "t1": 385.672
+    },
+    {
+     "text": "If your workout is hundred meter repeats until you puke, that's not speed.",
+     "t0": 385.832,
+     "t1": 389.034
+    },
+    {
+     "text": "That's punishment.",
+     "t0": 389.194,
+     "t1": 389.981
+    },
+    {
+     "text": "Quality over quantity.",
+     "t0": 390.141,
+     "t1": 391.236
+    }
+   ],
+   "t1": 391.396
+  },
+  {
+   "id": "mini",
+   "part": "P7",
+   "t0": 391.396,
+   "sent": [
+    {
+     "text": "And the last part is the easiest one.",
+     "t0": 391.396,
+     "t1": 392.996
+    },
+    {
+     "text": "Which is exactly why nobody does it.",
+     "t0": 393.156,
+     "t1": 394.86
+    }
+   ],
+   "t1": 398.152
+  },
+  {
+   "id": "sleep",
+   "part": "P8",
+   "t0": 398.152,
+   "sent": [
+    {
+     "text": "Sleep eight hours, at least.",
+     "t0": 398.152,
+     "t1": 399.228
+    },
+    {
+     "text": "Your muscles get faster while you sleep, not while you scroll.",
+     "t0": 399.388,
+     "t1": 401.854
+    }
+   ],
+   "t1": 402.014
+  },
+  {
+   "id": "lyles_asthma",
+   "part": "P8",
+   "t0": 402.014,
+   "sent": [
+    {
+     "text": "And whatever you've got going on, it's not the end of your story.",
+     "t0": 402.014,
+     "t1": 404.709
+    },
+    {
+     "text": "Noah Lyles has asthma, and he's talked about it openly.",
+     "t0": 404.869,
+     "t1": 407.277
+    },
+    {
+     "text": "Still an Olympic champion.",
+     "t0": 407.437,
+     "t1": 408.585
+    }
+   ],
+   "t1": 408.745
+  },
+  {
+   "id": "nuggets",
+   "part": "P8",
+   "t0": 408.745,
+   "sent": [
+    {
+     "text": "Eat real food.",
+     "t0": 408.745,
+     "t1": 409.631
+    },
+    {
+     "text": "Bolt has said he ate around a thousand chicken nuggets at the Beijing Olympics.",
+     "t0": 409.791,
+     "t1": 413.207
+    },
+    {
+     "text": "He's Usain Bolt.",
+     "t0": 413.367,
+     "t1": 414.352
+    },
+    {
+     "text": "You're not.",
+     "t0": 414.512,
+     "t1": 414.959
+    },
+    {
+     "text": "Eat a real meal.",
+     "t0": 415.119,
+     "t1": 415.93
+    }
+   ],
+   "t1": 416.09
+  },
+  {
+   "id": "warmup",
+   "part": "P8",
+   "t0": 416.09,
+   "sent": [
+    {
+     "text": "On race day, warm up for thirty to forty five minutes.",
+     "t0": 416.09,
+     "t1": 418.52
+    },
+    {
+     "text": "Drills, strides, a couple of block starts.",
+     "t0": 418.68,
+     "t1": 420.5
+    },
+    {
+     "text": "Spikes on.",
+     "t0": 420.66,
+     "t1": 421.255
+    },
+    {
+     "text": "And not those rusty ones from twenty fourteen.",
+     "t0": 421.415,
+     "t1": 423.355
+    }
+   ],
+   "t1": 423.515
+  },
+  {
+   "id": "night",
+   "part": "P8",
+   "t0": 423.515,
+   "sent": [
+    {
+     "text": "Night before the race?",
+     "t0": 423.515,
+     "t1": 424.491
+    },
+    {
+     "text": "Lay out your spikes, your bib, and your water.",
+     "t0": 424.651,
+     "t1": 426.306
+    },
+    {
+     "text": "No video games until three A M.",
+     "t0": 426.466,
+     "t1": 428.19
+    },
+    {
+     "text": "Your P R wants you in bed.",
+     "t0": 428.35,
+     "t1": 429.698
+    }
+   ],
+   "t1": 429.858
+  },
+  {
+   "id": "cue",
+   "part": "P8",
+   "t0": 429.858,
+   "sent": [
+    {
+     "text": "Before you get in the blocks: slow breath, loose shoulders, and one cue in your head.",
+     "t0": 429.858,
+     "t1": 433.131
+    },
+    {
+     "text": "Just one.",
+     "t0": 433.291,
+     "t1": 433.862
+    },
+    {
+     "text": "Push.",
+     "t0": 434.022,
+     "t1": 434.415
+    }
+   ],
+   "t1": 439.018
+  },
+  {
+   "id": "m1",
+   "part": "BONUS",
+   "t0": 439.018,
+   "sent": [
+    {
+     "text": "One.",
+     "t0": 439.018,
+     "t1": 439.366
+    },
+    {
+     "text": "Moving in the blocks after set.",
+     "t0": 439.526,
+     "t1": 440.84
+    },
+    {
+     "text": "That's a false start waiting to happen.",
+     "t0": 441.0,
+     "t1": 442.511
+    }
+   ],
+   "t1": 442.671
+  },
+  {
+   "id": "m2",
+   "part": "BONUS",
+   "t0": 442.671,
+   "sent": [
+    {
+     "text": "Two.",
+     "t0": 442.671,
+     "t1": 443.032
+    },
+    {
+     "text": "Looking at the clock while you run.",
+     "t0": 443.192,
+     "t1": 444.525
+    },
+    {
+     "text": "The clock will still be there at the finish.",
+     "t0": 444.685,
+     "t1": 446.248
+    },
+    {
+     "text": "Look after.",
+     "t0": 446.408,
+     "t1": 447.024
+    }
+   ],
+   "t1": 447.184
+  },
+  {
+   "id": "m3",
+   "part": "BONUS",
+   "t0": 447.184,
+   "sent": [
+    {
+     "text": "Three.",
+     "t0": 447.184,
+     "t1": 447.589
+    },
+    {
+     "text": "Static stretching for ten minutes right before your race.",
+     "t0": 447.749,
+     "t1": 450.016
+    },
+    {
+     "text": "Save the long stretches for after.",
+     "t0": 450.176,
+     "t1": 451.724
+    },
+    {
+     "text": "Dynamic warm up before.",
+     "t0": 451.884,
+     "t1": 453.104
+    }
+   ],
+   "t1": 453.264
+  },
+  {
+   "id": "m4",
+   "part": "BONUS",
+   "t0": 453.264,
+   "sent": [
+    {
+     "text": "Four.",
+     "t0": 453.264,
+     "t1": 453.674
+    },
+    {
+     "text": "Brand new spikes on race day.",
+     "t0": 453.834,
+     "t1": 455.195
+    },
+    {
+     "text": "Break them in at practice first.",
+     "t0": 455.355,
+     "t1": 456.682
+    }
+   ],
+   "t1": 456.842
+  },
+  {
+   "id": "m5",
+   "part": "BONUS",
+   "t0": 456.842,
+   "sent": [
+    {
+     "text": "Five.",
+     "t0": 456.842,
+     "t1": 457.263
+    },
+    {
+     "text": "Celebrating before the line.",
+     "t0": 457.423,
+     "t1": 458.665
+    },
+    {
+     "text": "We've all seen that video.",
+     "t0": 458.825,
+     "t1": 459.886
+    },
+    {
+     "text": "Don't be that video.",
+     "t0": 460.046,
+     "t1": 460.865
+    }
+   ],
+   "t1": 461.025
+  },
+  {
+   "id": "recap",
+   "part": "OUTRO",
+   "t0": 461.025,
+   "sent": [
+    {
+     "text": "So here's the recap.",
+     "t0": 461.025,
+     "t1": 461.949
+    },
+    {
+     "text": "Know your real time.",
+     "t0": 462.109,
+     "t1": 463.066
+    },
+    {
+     "text": "Push out of the blocks.",
+     "t0": 463.226,
+     "t1": 464.152
+    },
+    {
+     "text": "Stay low for thirty meters.",
+     "t0": 464.312,
+     "t1": 465.757
+    },
+    {
+     "text": "Hit the ground hard.",
+     "t0": 465.917,
+     "t1": 466.794
+    },
+    {
+     "text": "Relax.",
+     "t0": 466.954,
+     "t1": 467.441
+    },
+    {
+     "text": "Don't die at the end.",
+     "t0": 467.601,
+     "t1": 468.496
+    },
+    {
+     "text": "Train fast, and rested.",
+     "t0": 468.656,
+     "t1": 469.847
+    },
+    {
+     "text": "And sleep.",
+     "t0": 470.007,
+     "t1": 470.574
+    }
+   ],
+   "t1": 470.734
+  },
+  {
+   "id": "date",
+   "part": "OUTRO",
+   "t0": 470.734,
+   "sent": [
+    {
+     "text": "Do that, and sub eleven isn't a dream.",
+     "t0": 470.734,
+     "t1": 472.433
+    },
+    {
+     "text": "It's a date.",
+     "t0": 472.593,
+     "t1": 473.112
+    }
+   ],
+   "t1": 473.272
+  },
+  {
+   "id": "cta",
+   "part": "OUTRO",
+   "t0": 473.272,
+   "sent": [
+    {
+     "text": "Comment your hundred meter P R down below, and what you're running next season.",
+     "t0": 473.272,
+     "t1": 476.691
+    },
+    {
+     "text": "Follow Slider Academy, or never P R again!",
+     "t0": 476.851,
+     "t1": 479.088
+    }
+   ],
+   "t1": 481.748
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE MATH",
+   "say": "Part one! The math.",
+   "lead0": 22.216,
+   "t0": 23.475,
+   "t1": 25.075
+  },
+  {
+   "part": "P2",
+   "label": "THE START",
+   "say": "Part two! The start.",
+   "lead0": 75.768,
+   "t0": 76.9,
+   "t1": 78.5
+  },
+  {
+   "part": "P3",
+   "label": "ACCELERATION",
+   "say": "Part three! Acceleration.",
+   "lead0": 133.4,
+   "t0": 134.956,
+   "t1": 136.556
+  },
+  {
+   "part": "P4",
+   "label": "TOP SPEED",
+   "say": "Part four! Top speed.",
+   "lead0": 190.684,
+   "t0": 192.121,
+   "t1": 193.721
+  },
+  {
+   "part": "P5",
+   "label": "ARMS + RELAX",
+   "say": "Part five! Arms, and relaxing.",
+   "lead0": 251.412,
+   "t0": 253.141,
+   "t1": 254.741
+  },
+  {
+   "part": "P6",
+   "label": "DON'T DIE",
+   "say": "Part six! Don't die.",
+   "lead0": 288.698,
+   "t0": 290.031,
+   "t1": 291.631
+  },
+  {
+   "part": "P7",
+   "label": "BUILD THE ENGINE",
+   "say": "Part seven! Build the engine.",
+   "lead0": 344.721,
+   "t0": 346.285,
+   "t1": 347.885
+  },
+  {
+   "part": "P8",
+   "label": "RACE DAY",
+   "say": "Part eight! Race day.",
+   "lead0": 395.27,
+   "t0": 396.552,
+   "t1": 398.152
+  },
+  {
+   "part": "BONUS",
+   "label": "BONUS ROUND",
+   "say": "Bonus round! Five mistakes, thirty seconds. Go.",
+   "lead0": 434.825,
+   "t0": 437.418,
+   "t1": 439.018
+  }
+ ]
+}
