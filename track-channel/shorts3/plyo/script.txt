@@ -1,0 +1,19 @@
+[INTRO]
+@hook
+Want to get faster without running more? Jump.
+@what
+Plyos are explosive jumps. Bounds. Pogo hops. Box jumps. Hurdle hops. And they turn your legs into springs.
+[N1|SPRING TENDONS|Number one!]
+@spring
+Plyos make your tendons stiffer, like a pogo stick. A stiffer spring bounces back faster, so you spend less time on the ground.
+[N2|LESS GROUND TIME|Number two!]
+@ground
+Elite sprinters touch the ground for less than a tenth of a second. Plyos train you to hit hard, and get off the ground fast.
+[N3|MORE POWER|Number three!]
+@power
+They teach your muscles to fire faster and harder, so you make more force in less time. And force is what makes you fast.
+[OUTRO]
+@how
+Start with pogo hops and bounds. Twice a week, about eighty to a hundred contacts, when you're fresh. Quality over quantity.
+@cta
+Follow Slider Academy, or never P R again!

@@ -1,0 +1,177 @@
+{
+ "dur": 42.221,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Want to get faster without running more?",
+     "t0": 0.2,
+     "t1": 1.826
+    },
+    {
+     "text": "Jump.",
+     "t0": 1.986,
+     "t1": 2.423
+    }
+   ],
+   "t1": 2.583
+  },
+  {
+   "id": "what",
+   "part": "INTRO",
+   "t0": 2.583,
+   "sent": [
+    {
+     "text": "Plyos are explosive jumps.",
+     "t0": 2.583,
+     "t1": 3.931
+    },
+    {
+     "text": "Bounds.",
+     "t0": 4.091,
+     "t1": 4.549
+    },
+    {
+     "text": "Pogo hops.",
+     "t0": 4.709,
+     "t1": 5.455
+    },
+    {
+     "text": "Box jumps.",
+     "t0": 5.615,
+     "t1": 6.378
+    },
+    {
+     "text": "Hurdle hops.",
+     "t0": 6.538,
+     "t1": 7.227
+    },
+    {
+     "text": "And they turn your legs into springs.",
+     "t0": 7.387,
+     "t1": 8.841
+    }
+   ],
+   "t1": 11.131
+  },
+  {
+   "id": "spring",
+   "part": "N1",
+   "t0": 11.131,
+   "sent": [
+    {
+     "text": "Plyos make your tendons stiffer, like a pogo stick.",
+     "t0": 11.131,
+     "t1": 13.485
+    },
+    {
+     "text": "A stiffer spring bounces back faster, so you spend less time on the ground.",
+     "t0": 13.645,
+     "t1": 16.977
+    }
+   ],
+   "t1": 19.298
+  },
+  {
+   "id": "ground",
+   "part": "N2",
+   "t0": 19.298,
+   "sent": [
+    {
+     "text": "Elite sprinters touch the ground for less than a tenth of a second.",
+     "t0": 19.298,
+     "t1": 22.111
+    },
+    {
+     "text": "Plyos train you to hit hard, and get off the ground fast.",
+     "t0": 22.271,
+     "t1": 24.746
+    }
+   ],
+   "t1": 27.132
+  },
+  {
+   "id": "power",
+   "part": "N3",
+   "t0": 27.132,
+   "sent": [
+    {
+     "text": "They teach your muscles to fire faster and harder, so you make more force in less time.",
+     "t0": 27.132,
+     "t1": 30.867
+    },
+    {
+     "text": "And force is what makes you fast.",
+     "t0": 31.027,
+     "t1": 32.469
+    }
+   ],
+   "t1": 32.629
+  },
+  {
+   "id": "how",
+   "part": "OUTRO",
+   "t0": 32.629,
+   "sent": [
+    {
+     "text": "Start with pogo hops and bounds.",
+     "t0": 32.629,
+     "t1": 34.172
+    },
+    {
+     "text": "Twice a week, about eighty to a hundred contacts, when you're fresh.",
+     "t0": 34.332,
+     "t1": 37.01
+    },
+    {
+     "text": "Quality over quantity.",
+     "t0": 37.17,
+     "t1": 38.264
+    }
+   ],
+   "t1": 38.424
+  },
+  {
+   "id": "cta",
+   "part": "OUTRO",
+   "t0": 38.424,
+   "sent": [
+    {
+     "text": "Follow Slider Academy, or never P R again!",
+     "t0": 38.424,
+     "t1": 40.661
+    }
+   ],
+   "t1": 42.221
+  }
+ ],
+ "breaks": [
+  {
+   "part": "N1",
+   "label": "SPRING TENDONS",
+   "say": "Number one!",
+   "lead0": 9.251,
+   "t0": 10.131,
+   "t1": 11.131
+  },
+  {
+   "part": "N2",
+   "label": "LESS GROUND TIME",
+   "say": "Number two!",
+   "lead0": 17.387,
+   "t0": 18.298,
+   "t1": 19.298
+  },
+  {
+   "part": "N3",
+   "label": "MORE POWER",
+   "say": "Number three!",
+   "lead0": 25.156,
+   "t0": 26.132,
+   "t1": 27.132
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[INTRO]
+@hook
+That burn at three hundred meters? It's not lactic acid.
+@myth
+Everybody blames lactic acid. But lactate is actually fuel. Your body recycles it for energy.
+[N1|THE REAL BURN|Number one!]
+@real
+The burn comes from acid building up in your muscles, when you go all out for more than about twenty seconds. That's why the two hundred and the four hundred hurt so much.
+[N2|TRAIN IT|Number two!]
+@train
+You counter it by training it. Speed endurance. Reps like one fifties and three hundreds at race pace, with long rest. Your body gets better at handling the acid.
+[N3|RECOVER SMART|Number three!]
+@recover
+After a hard rep, don't just lie on the track. Walk, or jog easy. Light movement clears it faster than sitting still.
+@sore
+And that soreness two days later? Not lactic acid either. Lactate is gone within about an hour.
+@relax
+Bonus. Stay relaxed at the end of the race. Tight shoulders waste energy.
+@cta
+Follow Slider Academy, or never P R again!

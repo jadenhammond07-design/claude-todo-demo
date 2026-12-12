@@ -1,0 +1,172 @@
+{
+ "dur": 45.132,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Your legs aren't the problem.",
+     "t0": 0.2,
+     "t1": 1.449
+    },
+    {
+     "text": "Your core is.",
+     "t0": 1.609,
+     "t1": 2.344
+    }
+   ],
+   "t1": 2.504
+  },
+  {
+   "id": "why",
+   "part": "INTRO",
+   "t0": 2.504,
+   "sent": [
+    {
+     "text": "Every time your foot hits the ground, that force has to travel up through your hips.",
+     "t0": 2.504,
+     "t1": 6.03
+    },
+    {
+     "text": "If your core is weak, that force leaks out, like a flat tire.",
+     "t0": 6.19,
+     "t1": 8.751
+    }
+   ],
+   "t1": 11.041
+  },
+  {
+   "id": "leak",
+   "part": "N1",
+   "t0": 11.041,
+   "sent": [
+    {
+     "text": "A strong core keeps your hips high and your pelvis still, so all that power goes into the track, not into wobbling.",
+     "t0": 11.041,
+     "t1": 16.125
+    }
+   ],
+   "t1": 18.446
+  },
+  {
+   "id": "cross",
+   "part": "N2",
+   "t0": 18.446,
+   "sent": [
+    {
+     "text": "Your arms and legs are connected through your core.",
+     "t0": 18.446,
+     "t1": 20.543
+    },
+    {
+     "text": "Right arm drives with the left leg.",
+     "t0": 20.703,
+     "t1": 22.273
+    },
+    {
+     "text": "A strong core links them, so fast arms actually mean fast legs.",
+     "t0": 22.433,
+     "t1": 25.55
+    }
+   ],
+   "t1": 27.936
+  },
+  {
+   "id": "health",
+   "part": "N3",
+   "t0": 27.936,
+   "sent": [
+    {
+     "text": "A weak core dumps the stress on your lower back and hamstrings.",
+     "t0": 27.936,
+     "t1": 30.635
+    },
+    {
+     "text": "Usain Bolt has scoliosis, and core work was a big part of how he stayed on the track.",
+     "t0": 30.795,
+     "t1": 34.911
+    }
+   ],
+   "t1": 35.071
+  },
+  {
+   "id": "do",
+   "part": "OUTRO",
+   "t0": 35.071,
+   "sent": [
+    {
+     "text": "Do this three times a week.",
+     "t0": 35.071,
+     "t1": 36.293
+    },
+    {
+     "text": "Planks.",
+     "t0": 36.453,
+     "t1": 36.896
+    },
+    {
+     "text": "Dead bugs.",
+     "t0": 37.056,
+     "t1": 37.699
+    },
+    {
+     "text": "Pallof presses.",
+     "t0": 37.859,
+     "t1": 38.691
+    },
+    {
+     "text": "Hanging leg raises.",
+     "t0": 38.851,
+     "t1": 39.907
+    },
+    {
+     "text": "Two to three sets each.",
+     "t0": 40.067,
+     "t1": 41.175
+    }
+   ],
+   "t1": 41.335
+  },
+  {
+   "id": "cta",
+   "part": "OUTRO",
+   "t0": 41.335,
+   "sent": [
+    {
+     "text": "Follow Slider Academy, or never P R again!",
+     "t0": 41.335,
+     "t1": 43.572
+    }
+   ],
+   "t1": 45.132
+  }
+ ],
+ "breaks": [
+  {
+   "part": "N1",
+   "label": "STOP THE LEAK",
+   "say": "Number one!",
+   "lead0": 9.161,
+   "t0": 10.041,
+   "t1": 11.041
+  },
+  {
+   "part": "N2",
+   "label": "CROSS-BODY POWER",
+   "say": "Number two!",
+   "lead0": 16.535,
+   "t0": 17.446,
+   "t1": 18.446
+  },
+  {
+   "part": "N3",
+   "label": "STAY HEALTHY",
+   "say": "Number three!",
+   "lead0": 25.96,
+   "t0": 26.936,
+   "t1": 27.936
+  }
+ ]
+}
