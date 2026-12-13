@@ -1,0 +1,21 @@
+[INTRO]
+@hook
+Everybody dies at the end of a four hundred. Here's how to be the one passing them instead.
+@why
+You're not out of shape. You went out too fast. Your fastest fuel runs out in about ten seconds, and a four hundred lasts way longer than that.
+@p1
+So split it into four. First hundred. Attack. Drive out hard and get up to speed.
+@p2
+Second hundred. Float. Stay fast, but relax your face, your hands, and your shoulders.
+@p3
+Third hundred. Push the curve. This is where everybody slows down. You hold your speed, and start hunting.
+@p4
+Last hundred. Form wins. Knees up, arms hard, run tall.
+@mist
+And the biggest mistake? It's coming up.
+@rule
+Time your splits. Your second two hundred should be about two seconds slower than your first. Way more than that? You went out too fast.
+@wayde
+Wayde van Niekerk broke the world record from lane eight, with nobody to chase. Forty three oh three. Pace wins.
+@cta
+Save this for your next race. Follow Slider Academy, and own your race!
