@@ -1,0 +1,1117 @@
+{
+ "dur": 254.238,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Outdoor season starts in about nine weeks.",
+     "t0": 0.2,
+     "t1": 2.165
+    },
+    {
+     "text": "And right now, somebody in your event is already getting faster than you.",
+     "t0": 2.325,
+     "t1": 5.193
+    }
+   ],
+   "t1": 5.353
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 5.353,
+   "sent": [
+    {
+     "text": "Nine weeks.",
+     "t0": 5.353,
+     "t1": 6.045
+    },
+    {
+     "text": "That's sixty three days.",
+     "t0": 6.205,
+     "t1": 7.284
+    },
+    {
+     "text": "That's all you get.",
+     "t0": 7.444,
+     "t1": 8.087
+    },
+    {
+     "text": "What you do with them decides if you PR this spring, or watch somebody else do it.",
+     "t0": 8.247,
+     "t1": 11.705
+    }
+   ],
+   "t1": 11.865
+  },
+  {
+   "id": "promise",
+   "part": "INTRO",
+   "t0": 11.865,
+   "sent": [
+    {
+     "text": "So here's the exact nine week plan.",
+     "t0": 11.865,
+     "t1": 13.57
+    },
+    {
+     "text": "The gym.",
+     "t0": 13.73,
+     "t1": 14.207
+    },
+    {
+     "text": "The track.",
+     "t0": 14.367,
+     "t1": 14.817
+    },
+    {
+     "text": "Your sleep.",
+     "t0": 14.977,
+     "t1": 15.471
+    },
+    {
+     "text": "Your food.",
+     "t0": 15.631,
+     "t1": 16.237
+    },
+    {
+     "text": "The spikes I'd actually buy.",
+     "t0": 16.397,
+     "t1": 17.722
+    },
+    {
+     "text": "And the mindset, especially if this is your last year or two.",
+     "t0": 17.882,
+     "t1": 20.364
+    }
+   ],
+   "t1": 20.524
+  },
+  {
+   "id": "bait",
+   "part": "INTRO",
+   "t0": 20.524,
+   "sent": [
+    {
+     "text": "And stay for the spikes, because my personal pick is gonna start some fights.",
+     "t0": 20.524,
+     "t1": 23.688
+    }
+   ],
+   "t1": 26.9
+  },
+  {
+   "id": "cal",
+   "part": "C1",
+   "t0": 26.9,
+   "sent": [
+    {
+     "text": "Split the nine weeks into three blocks of three.",
+     "t0": 26.9,
+     "t1": 28.957
+    }
+   ],
+   "t1": 29.117
+  },
+  {
+   "id": "cal2",
+   "part": "C1",
+   "t0": 29.117,
+   "sent": [
+    {
+     "text": "Weeks one to three, get strong.",
+     "t0": 29.117,
+     "t1": 30.449
+    },
+    {
+     "text": "Weeks four to six, turn that strength into power and speed.",
+     "t0": 30.609,
+     "t1": 33.07
+    },
+    {
+     "text": "Weeks seven to nine, sharpen up, and feel fast for the first meet.",
+     "t0": 33.23,
+     "t1": 35.939
+    }
+   ],
+   "t1": 36.099
+  },
+  {
+   "id": "cal3",
+   "part": "C1",
+   "t0": 36.099,
+   "sent": [
+    {
+     "text": "Most people do the opposite.",
+     "t0": 36.099,
+     "t1": 37.286
+    },
+    {
+     "text": "They run hard all winter, and show up to the first meet dead.",
+     "t0": 37.446,
+     "t1": 39.965
+    },
+    {
+     "text": "Don't be most people.",
+     "t0": 40.125,
+     "t1": 41.046
+    }
+   ],
+   "t1": 44.288
+  },
+  {
+   "id": "gym",
+   "part": "C2",
+   "t0": 44.288,
+   "sent": [
+    {
+     "text": "Yeah, I said the gym.",
+     "t0": 44.288,
+     "t1": 45.329
+    },
+    {
+     "text": "Fast people are strong people.",
+     "t0": 45.489,
+     "t1": 46.867
+    },
+    {
+     "text": "The ground doesn't care how bad you want it.",
+     "t0": 47.027,
+     "t1": 48.712
+    },
+    {
+     "text": "It cares how hard you push it.",
+     "t0": 48.872,
+     "t1": 50.056
+    }
+   ],
+   "t1": 50.216
+  },
+  {
+   "id": "squat",
+   "part": "C2",
+   "t0": 50.216,
+   "sent": [
+    {
+     "text": "Number one.",
+     "t0": 50.216,
+     "t1": 50.772
+    },
+    {
+     "text": "Heavy squats.",
+     "t0": 50.932,
+     "t1": 51.649
+    },
+    {
+     "text": "Two times a week.",
+     "t0": 51.809,
+     "t1": 52.689
+    },
+    {
+     "text": "Four sets of three to five reps, at about eighty to eighty five percent of your max.",
+     "t0": 52.849,
+     "t1": 56.432
+    }
+   ],
+   "t1": 56.592
+  },
+  {
+   "id": "cues",
+   "part": "C2",
+   "t0": 56.592,
+   "sent": [
+    {
+     "text": "Chest up.",
+     "t0": 56.592,
+     "t1": 57.18
+    },
+    {
+     "text": "Brace your stomach.",
+     "t0": 57.34,
+     "t1": 58.207
+    },
+    {
+     "text": "Hit depth.",
+     "t0": 58.367,
+     "t1": 58.971
+    },
+    {
+     "text": "Then drive up as fast as you can.",
+     "t0": 59.131,
+     "t1": 60.7
+    },
+    {
+     "text": "Every rep is a mini start.",
+     "t0": 60.86,
+     "t1": 62.077
+    }
+   ],
+   "t1": 62.237
+  },
+  {
+   "id": "rdl",
+   "part": "C2",
+   "t0": 62.237,
+   "sent": [
+    {
+     "text": "Number two.",
+     "t0": 62.237,
+     "t1": 62.851
+    },
+    {
+     "text": "Romanian deadlifts.",
+     "t0": 63.011,
+     "t1": 64.057
+    },
+    {
+     "text": "Three sets of six.",
+     "t0": 64.217,
+     "t1": 65.118
+    },
+    {
+     "text": "This builds your hamstrings, and that's what keeps them from pulling in April.",
+     "t0": 65.278,
+     "t1": 68.108
+    }
+   ],
+   "t1": 68.268
+  },
+  {
+   "id": "jumps",
+   "part": "C2",
+   "t0": 68.268,
+   "sent": [
+    {
+     "text": "Number three.",
+     "t0": 68.268,
+     "t1": 68.921
+    },
+    {
+     "text": "Jumps.",
+     "t0": 69.081,
+     "t1": 69.535
+    },
+    {
+     "text": "Box jumps or trap bar jumps.",
+     "t0": 69.695,
+     "t1": 71.427
+    },
+    {
+     "text": "Three sets of five.",
+     "t0": 71.587,
+     "t1": 72.5
+    },
+    {
+     "text": "Quality over everything.",
+     "t0": 72.66,
+     "t1": 73.7
+    },
+    {
+     "text": "Every jump, max effort.",
+     "t0": 73.86,
+     "t1": 75.011
+    }
+   ],
+   "t1": 75.171
+  },
+  {
+   "id": "ego",
+   "part": "C2",
+   "t0": 75.171,
+   "sent": [
+    {
+     "text": "And listen.",
+     "t0": 75.171,
+     "t1": 75.763
+    },
+    {
+     "text": "Don't ego lift.",
+     "t0": 75.923,
+     "t1": 76.86
+    },
+    {
+     "text": "Use a spotter.",
+     "t0": 77.02,
+     "t1": 77.785
+    },
+    {
+     "text": "Lift after your track work, not before.",
+     "t0": 77.945,
+     "t1": 79.598
+    },
+    {
+     "text": "One bad rep in January can end your whole spring.",
+     "t0": 79.758,
+     "t1": 82.01
+    }
+   ],
+   "t1": 85.249
+  },
+  {
+   "id": "trk",
+   "part": "C3",
+   "t0": 85.249,
+   "sent": [
+    {
+     "text": "Now the track.",
+     "t0": 85.249,
+     "t1": 85.89
+    },
+    {
+     "text": "Here's a week that works.",
+     "t0": 86.05,
+     "t1": 87.047
+    }
+   ],
+   "t1": 87.207
+  },
+  {
+   "id": "mon",
+   "part": "C3",
+   "t0": 87.207,
+   "sent": [
+    {
+     "text": "Monday.",
+     "t0": 87.207,
+     "t1": 87.666
+    },
+    {
+     "text": "Acceleration.",
+     "t0": 87.826,
+     "t1": 88.685
+    },
+    {
+     "text": "Six times thirty meters from blocks or a three point start.",
+     "t0": 88.845,
+     "t1": 91.512
+    },
+    {
+     "text": "Full rest.",
+     "t0": 91.672,
+     "t1": 92.291
+    },
+    {
+     "text": "Like, three minutes full.",
+     "t0": 92.451,
+     "t1": 93.432
+    }
+   ],
+   "t1": 93.592
+  },
+  {
+   "id": "wed",
+   "part": "C3",
+   "t0": 93.592,
+   "sent": [
+    {
+     "text": "Wednesday.",
+     "t0": 93.592,
+     "t1": 94.128
+    },
+    {
+     "text": "Max speed.",
+     "t0": 94.288,
+     "t1": 95.022
+    },
+    {
+     "text": "Four flying thirties.",
+     "t0": 95.182,
+     "t1": 96.28
+    },
+    {
+     "text": "Build up for twenty, then hit it for thirty.",
+     "t0": 96.44,
+     "t1": 98.229
+    },
+    {
+     "text": "This is where you teach your body to be fast.",
+     "t0": 98.389,
+     "t1": 100.125
+    }
+   ],
+   "t1": 100.285
+  },
+  {
+   "id": "fri",
+   "part": "C3",
+   "t0": 100.285,
+   "sent": [
+    {
+     "text": "Friday.",
+     "t0": 100.285,
+     "t1": 100.794
+    },
+    {
+     "text": "Speed endurance.",
+     "t0": 100.954,
+     "t1": 101.751
+    },
+    {
+     "text": "Three times one fifty at ninety percent.",
+     "t0": 101.911,
+     "t1": 103.763
+    },
+    {
+     "text": "Eight minutes rest.",
+     "t0": 103.923,
+     "t1": 104.788
+    },
+    {
+     "text": "This is what stops you from dying at the end of your two hundred.",
+     "t0": 104.948,
+     "t1": 107.462
+    }
+   ],
+   "t1": 107.622
+  },
+  {
+   "id": "tempo",
+   "part": "C3",
+   "t0": 107.622,
+   "sent": [
+    {
+     "text": "And on the off days, easy tempo.",
+     "t0": 107.622,
+     "t1": 109.2
+    },
+    {
+     "text": "Eight hundreds at seventy percent, on the grass.",
+     "t0": 109.36,
+     "t1": 111.313
+    },
+    {
+     "text": "Easy.",
+     "t0": 111.473,
+     "t1": 111.902
+    },
+    {
+     "text": "If you're breathing hard, you're doing it wrong.",
+     "t0": 112.062,
+     "t1": 113.685
+    }
+   ],
+   "t1": 113.845
+  },
+  {
+   "id": "hurd",
+   "part": "C3",
+   "t0": 113.845,
+   "sent": [
+    {
+     "text": "Hurdlers, add hurdle drills every single day.",
+     "t0": 113.845,
+     "t1": 115.885
+    },
+    {
+     "text": "Walkovers, trail legs, rhythm.",
+     "t0": 116.045,
+     "t1": 117.467
+    },
+    {
+     "text": "Five minutes, every practice.",
+     "t0": 117.627,
+     "t1": 118.986
+    },
+    {
+     "text": "It adds up.",
+     "t0": 119.146,
+     "t1": 119.842
+    }
+   ],
+   "t1": 123.059
+  },
+  {
+   "id": "sleep",
+   "part": "C4",
+   "t0": 123.059,
+   "sent": [
+    {
+     "text": "This is the part nobody wants to hear.",
+     "t0": 123.059,
+     "t1": 124.703
+    },
+    {
+     "text": "You don't get faster at practice.",
+     "t0": 124.863,
+     "t1": 126.234
+    },
+    {
+     "text": "You get faster in your sleep.",
+     "t0": 126.394,
+     "t1": 127.579
+    },
+    {
+     "text": "That's when your body actually rebuilds.",
+     "t0": 127.739,
+     "t1": 129.327
+    }
+   ],
+   "t1": 129.487
+  },
+  {
+   "id": "bed",
+   "part": "C4",
+   "t0": 129.487,
+   "sent": [
+    {
+     "text": "Teens need eight to ten hours.",
+     "t0": 129.487,
+     "t1": 131.019
+    },
+    {
+     "text": "So if you wake up at six thirty, you need to be asleep by ten.",
+     "t0": 131.179,
+     "t1": 133.855
+    },
+    {
+     "text": "Not in bed scrolling.",
+     "t0": 134.015,
+     "t1": 135.03
+    },
+    {
+     "text": "Asleep.",
+     "t0": 135.19,
+     "t1": 135.678
+    }
+   ],
+   "t1": 135.838
+  },
+  {
+   "id": "phone",
+   "part": "C4",
+   "t0": 135.838,
+   "sent": [
+    {
+     "text": "Phone goes on the other side of the room thirty minutes before bed.",
+     "t0": 135.838,
+     "t1": 138.552
+    },
+    {
+     "text": "Same bedtime every night, even on weekends.",
+     "t0": 138.712,
+     "t1": 140.827
+    }
+   ],
+   "t1": 140.987
+  },
+  {
+   "id": "sleep2",
+   "part": "C4",
+   "t0": 140.987,
+   "sent": [
+    {
+     "text": "You can have the perfect workout plan.",
+     "t0": 140.987,
+     "t1": 142.535
+    },
+    {
+     "text": "If you're sleeping six hours, you're leaving speed on the table.",
+     "t0": 142.695,
+     "t1": 145.191
+    }
+   ],
+   "t1": 148.41
+  },
+  {
+   "id": "food",
+   "part": "C5",
+   "t0": 148.41,
+   "sent": [
+    {
+     "text": "Food is fuel.",
+     "t0": 148.41,
+     "t1": 149.198
+    },
+    {
+     "text": "You can't run a Ferrari on gas station snacks.",
+     "t0": 149.358,
+     "t1": 151.404
+    }
+   ],
+   "t1": 151.564
+  },
+  {
+   "id": "carb",
+   "part": "C5",
+   "t0": 151.564,
+   "sent": [
+    {
+     "text": "Carbs on hard days.",
+     "t0": 151.564,
+     "t1": 152.646
+    },
+    {
+     "text": "Rice, pasta, potatoes, oatmeal.",
+     "t0": 152.806,
+     "t1": 154.339
+    },
+    {
+     "text": "That's your energy.",
+     "t0": 154.499,
+     "t1": 155.266
+    }
+   ],
+   "t1": 155.426
+  },
+  {
+   "id": "prot",
+   "part": "C5",
+   "t0": 155.426,
+   "sent": [
+    {
+     "text": "Protein every meal.",
+     "t0": 155.426,
+     "t1": 156.424
+    },
+    {
+     "text": "Chicken, eggs, fish, Greek yogurt.",
+     "t0": 156.584,
+     "t1": 158.09
+    },
+    {
+     "text": "Aim for about point seven grams per pound you weigh.",
+     "t0": 158.25,
+     "t1": 160.471
+    }
+   ],
+   "t1": 160.631
+  },
+  {
+   "id": "water",
+   "part": "C5",
+   "t0": 160.631,
+   "sent": [
+    {
+     "text": "Drink water all day, not just at practice.",
+     "t0": 160.631,
+     "t1": 162.561
+    },
+    {
+     "text": "And eat within an hour after you train.",
+     "t0": 162.721,
+     "t1": 164.284
+    },
+    {
+     "text": "That's when your muscles are hungry.",
+     "t0": 164.444,
+     "t1": 165.744
+    }
+   ],
+   "t1": 165.904
+  },
+  {
+   "id": "junk",
+   "part": "C5",
+   "t0": 165.904,
+   "sent": [
+    {
+     "text": "Chips and energy drinks before a meet?",
+     "t0": 165.904,
+     "t1": 167.436
+    },
+    {
+     "text": "That's how you feel heavy in the blocks.",
+     "t0": 167.596,
+     "t1": 169.051
+    }
+   ],
+   "t1": 172.358
+  },
+  {
+   "id": "spk",
+   "part": "C6",
+   "t0": 172.358,
+   "sent": [
+    {
+     "text": "Now the spikes.",
+     "t0": 172.358,
+     "t1": 173.067
+    },
+    {
+     "text": "If you only run the hundred and two hundred, get the Maxfly two.",
+     "t0": 173.227,
+     "t1": 176.059
+    },
+    {
+     "text": "It's light, it's stiff, and it's built for one thing.",
+     "t0": 176.219,
+     "t1": 178.198
+    },
+    {
+     "text": "Top speed.",
+     "t0": 178.358,
+     "t1": 179.049
+    }
+   ],
+   "t1": 179.209
+  },
+  {
+   "id": "mine",
+   "part": "C6",
+   "t0": 179.209,
+   "sent": [
+    {
+     "text": "But my personal favorite?",
+     "t0": 179.209,
+     "t1": 180.365
+    },
+    {
+     "text": "The Pumas.",
+     "t0": 180.525,
+     "t1": 181.093
+    },
+    {
+     "text": "The evoSPEED four hundred Nitro Elite two.",
+     "t0": 181.253,
+     "t1": 183.401
+    }
+   ],
+   "t1": 183.561
+  },
+  {
+   "id": "why",
+   "part": "C6",
+   "t0": 183.561,
+   "sent": [
+    {
+     "text": "And yes, I know.",
+     "t0": 183.561,
+     "t1": 184.401
+    },
+    {
+     "text": "In my last short, I put them number three for the hundred.",
+     "t0": 184.561,
+     "t1": 186.85
+    },
+    {
+     "text": "But I run the hundred, the two hundred, and the three hundred hurdles.",
+     "t0": 187.01,
+     "t1": 189.879
+    },
+    {
+     "text": "And for all three of my events, the Puma is the perfect mix.",
+     "t0": 190.039,
+     "t1": 192.674
+    },
+    {
+     "text": "Fast enough for the hundred.",
+     "t0": 192.834,
+     "t1": 194.009
+    },
+    {
+     "text": "Comfortable enough for the three hundred.",
+     "t0": 194.169,
+     "t1": 195.747
+    }
+   ],
+   "t1": 195.907
+  },
+  {
+   "id": "brk",
+   "part": "C6",
+   "t0": 195.907,
+   "sent": [
+    {
+     "text": "Whatever you get, break them in before your first meet.",
+     "t0": 195.907,
+     "t1": 198.116
+    },
+    {
+     "text": "Never race in brand new spikes.",
+     "t0": 198.276,
+     "t1": 199.793
+    }
+   ],
+   "t1": 199.953
+  },
+  {
+   "id": "spkq",
+   "part": "C6",
+   "t0": 199.953,
+   "sent": [
+    {
+     "text": "Maxflys or Pumas?",
+     "t0": 199.953,
+     "t1": 201.033
+    },
+    {
+     "text": "Comment your pick.",
+     "t0": 201.193,
+     "t1": 201.971
+    },
+    {
+     "text": "I'll be reading.",
+     "t0": 202.131,
+     "t1": 202.859
+    }
+   ],
+   "t1": 206.223
+  },
+  {
+   "id": "mind",
+   "part": "C7",
+   "t0": 206.223,
+   "sent": [
+    {
+     "text": "Now the mindset.",
+     "t0": 206.223,
+     "t1": 206.995
+    },
+    {
+     "text": "Write your goal time down.",
+     "t0": 207.155,
+     "t1": 208.319
+    },
+    {
+     "text": "Right now.",
+     "t0": 208.479,
+     "t1": 209.015
+    },
+    {
+     "text": "Put it on your wall, and on your phone lock screen.",
+     "t0": 209.175,
+     "t1": 211.124
+    }
+   ],
+   "t1": 211.284
+  },
+  {
+   "id": "mind2",
+   "part": "C7",
+   "t0": 211.284,
+   "sent": [
+    {
+     "text": "Every rep, ask yourself one question.",
+     "t0": 211.284,
+     "t1": 213.091
+    },
+    {
+     "text": "Is this getting me closer to that time?",
+     "t0": 213.251,
+     "t1": 214.864
+    }
+   ],
+   "t1": 215.024
+  },
+  {
+   "id": "mind3",
+   "part": "C7",
+   "t0": 215.024,
+   "sent": [
+    {
+     "text": "You don't rise to the level of your goals.",
+     "t0": 215.024,
+     "t1": 216.707
+    },
+    {
+     "text": "You fall to the level of your training.",
+     "t0": 216.867,
+     "t1": 218.335
+    },
+    {
+     "text": "So train like the race is tomorrow.",
+     "t0": 218.495,
+     "t1": 220.081
+    }
+   ],
+   "t1": 223.664
+  },
+  {
+   "id": "last",
+   "part": "C8",
+   "t0": 223.664,
+   "sent": [
+    {
+     "text": "If this is your senior year, or your junior year, listen up.",
+     "t0": 223.664,
+     "t1": 226.209
+    },
+    {
+     "text": "There is no next season.",
+     "t0": 226.369,
+     "t1": 227.507
+    },
+    {
+     "text": "This is it.",
+     "t0": 227.667,
+     "t1": 228.264
+    }
+   ],
+   "t1": 228.424
+  },
+  {
+   "id": "rec",
+   "part": "C8",
+   "t0": 228.424,
+   "sent": [
+    {
+     "text": "College coaches look at your outdoor times.",
+     "t0": 228.424,
+     "t1": 230.472
+    },
+    {
+     "text": "So get times that count.",
+     "t0": 230.632,
+     "t1": 231.707
+    },
+    {
+     "text": "Run meets with real timing, not hand times.",
+     "t0": 231.867,
+     "t1": 234.038
+    }
+   ],
+   "t1": 234.198
+  },
+  {
+   "id": "email",
+   "part": "C8",
+   "t0": 234.198,
+   "sent": [
+    {
+     "text": "Email coaches now.",
+     "t0": 234.198,
+     "t1": 235.293
+    },
+    {
+     "text": "Before the season.",
+     "t0": 235.453,
+     "t1": 236.324
+    },
+    {
+     "text": "Put your times, your events, and your goals in that email.",
+     "t0": 236.484,
+     "t1": 238.69
+    },
+    {
+     "text": "Don't wait for them to find you.",
+     "t0": 238.85,
+     "t1": 240.238
+    }
+   ],
+   "t1": 240.398
+  },
+  {
+   "id": "last2",
+   "part": "C8",
+   "t0": 240.398,
+   "sent": [
+    {
+     "text": "Nobody remembers the guy who almost trained.",
+     "t0": 240.398,
+     "t1": 242.414
+    },
+    {
+     "text": "Make these nine weeks the best of your life.",
+     "t0": 242.574,
+     "t1": 244.348
+    }
+   ],
+   "t1": 244.508
+  },
+  {
+   "id": "goal",
+   "part": "END",
+   "t0": 244.508,
+   "sent": [
+    {
+     "text": "So here's what I want.",
+     "t0": 244.508,
+     "t1": 245.506
+    },
+    {
+     "text": "Comment your outdoor goal time.",
+     "t0": 245.666,
+     "t1": 246.971
+    },
+    {
+     "text": "I'll check back at the end of the season, and we'll see who hit it.",
+     "t0": 247.131,
+     "t1": 249.449
+    }
+   ],
+   "t1": 249.609
+  },
+  {
+   "id": "cta",
+   "part": "END",
+   "t0": 249.609,
+   "sent": [
+    {
+     "text": "Follow Slider Academy, and own your race!",
+     "t0": 249.609,
+     "t1": 251.578
+    }
+   ],
+   "t1": 254.238
+  }
+ ],
+ "breaks": [
+  {
+   "part": "C1",
+   "label": "THE CALENDAR",
+   "say": "First. The calendar.",
+   "lead0": 24.098,
+   "t0": 25.3,
+   "t1": 26.9
+  },
+  {
+   "part": "C2",
+   "label": "THE GYM",
+   "say": "Part one. The gym.",
+   "lead0": 41.456,
+   "t0": 42.688,
+   "t1": 44.288
+  },
+  {
+   "part": "C3",
+   "label": "THE TRACK",
+   "say": "Part two. The track.",
+   "lead0": 82.42,
+   "t0": 83.649,
+   "t1": 85.249
+  },
+  {
+   "part": "C4",
+   "label": "SLEEP",
+   "say": "Part three. Sleep.",
+   "lead0": 120.252,
+   "t0": 121.459,
+   "t1": 123.059
+  },
+  {
+   "part": "C5",
+   "label": "FUEL",
+   "say": "Part four. Food.",
+   "lead0": 145.601,
+   "t0": 146.81,
+   "t1": 148.41
+  },
+  {
+   "part": "C6",
+   "label": "SPIKES",
+   "say": "Part five. Spikes.",
+   "lead0": 169.461,
+   "t0": 170.758,
+   "t1": 172.358
+  },
+  {
+   "part": "C7",
+   "label": "MINDSET",
+   "say": "Part six. Mindset.",
+   "lead0": 203.269,
+   "t0": 204.623,
+   "t1": 206.223
+  },
+  {
+   "part": "C8",
+   "label": "LAST YEAR",
+   "say": "And if it's your last year or two.",
+   "lead0": 220.491,
+   "t0": 222.064,
+   "t1": 223.664
+  }
+ ]
+}
