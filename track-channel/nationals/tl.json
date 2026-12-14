@@ -1,0 +1,207 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Adidas, Nike, or New Balance.",
+   "t0": 0.3,
+   "t1": 1.745
+  },
+  {
+   "part": "HOOK",
+   "text": "Which high school nationals is actually the best?",
+   "t0": 1.865,
+   "t1": 3.867
+  },
+  {
+   "part": "HOOK",
+   "text": "I'm picking one, and somebody's about to be mad.",
+   "t0": 3.987,
+   "t1": 6.044
+  },
+  {
+   "card": "PART 1 \u00b7 NIKE",
+   "t": 6.464
+  },
+  {
+   "part": "NIKE",
+   "text": "Number one:",
+   "t0": 7.164,
+   "t1": 7.731
+  },
+  {
+   "part": "NIKE",
+   "text": "Nike Outdoor Nationals!",
+   "t0": 7.851,
+   "t1": 8.981
+  },
+  {
+   "part": "NIKE",
+   "text": "Hayward Field, Eugene, Oregon.",
+   "t0": 9.101,
+   "t1": 10.569
+  },
+  {
+   "part": "NIKE",
+   "text": "The most famous track in America.",
+   "t0": 10.689,
+   "t1": 12.146
+  },
+  {
+   "part": "NIKE",
+   "text": "Two divisions, Championship and Emerging Elite.",
+   "t0": 12.266,
+   "t1": 14.406
+  },
+  {
+   "part": "NIKE",
+   "text": "You need a qualifying mark to get in.",
+   "t0": 14.526,
+   "t1": 16.133
+  },
+  {
+   "part": "NIKE",
+   "text": "The stage is unreal.",
+   "t0": 16.253,
+   "t1": 17.379
+  },
+  {
+   "card": "PART 2 \u00b7 NEW BALANCE",
+   "t": 17.799
+  },
+  {
+   "part": "NB",
+   "text": "Number two:",
+   "t0": 18.499,
+   "t1": 19.106
+  },
+  {
+   "part": "NB",
+   "text": "New Balance Nationals!",
+   "t0": 19.226,
+   "t1": 20.289
+  },
+  {
+   "part": "NB",
+   "text": "Franklin Field, Philadelphia.",
+   "t0": 20.409,
+   "t1": 21.807
+  },
+  {
+   "part": "NB",
+   "text": "Same weekend as Nike.",
+   "t0": 21.927,
+   "t1": 23.106
+  },
+  {
+   "part": "NB",
+   "text": "Championship races with A and B standards, plus freshman events.",
+   "t0": 23.226,
+   "t1": 26.136
+  },
+  {
+   "part": "NB",
+   "text": "In twenty twenty five, Quincy Wilson won his sixth national title there.",
+   "t0": 26.256,
+   "t1": 29.446
+  },
+  {
+   "part": "NB",
+   "text": "Stacked.",
+   "t0": 29.566,
+   "t1": 30.017
+  },
+  {
+   "card": "PART 3 \u00b7 ADIDAS",
+   "t": 30.437
+  },
+  {
+   "part": "ADI",
+   "text": "Number three:",
+   "t0": 31.137,
+   "t1": 31.794
+  },
+  {
+   "part": "ADI",
+   "text": "Adidas Nationals!",
+   "t0": 31.914,
+   "t1": 32.865
+  },
+  {
+   "part": "ADI",
+   "text": "North Carolina A and T in Greensboro, an HBCU.",
+   "t0": 32.985,
+   "t1": 35.674
+  },
+  {
+   "part": "ADI",
+   "text": "And here's the difference.",
+   "t0": 35.794,
+   "t1": 36.755
+  },
+  {
+   "part": "ADI",
+   "text": "Compete at your state meet, and you're automatically in the National Elite division for that event.",
+   "t0": 36.875,
+   "t1": 40.952
+  },
+  {
+   "part": "ADI",
+   "text": "Real standards.",
+   "t0": 41.072,
+   "t1": 41.927
+  },
+  {
+   "part": "ADI",
+   "text": "Not just for the top one percent.",
+   "t0": 42.047,
+   "t1": 43.47
+  },
+  {
+   "card": "MY PICK",
+   "t": 43.89
+  },
+  {
+   "part": "PICK",
+   "text": "So, my pick?",
+   "t0": 44.59,
+   "t1": 45.311
+  },
+  {
+   "part": "PICK",
+   "text": "Adidas.",
+   "t0": 45.431,
+   "t1": 45.959
+  },
+  {
+   "part": "PICK",
+   "text": "Nike and New Balance are built for the top of the top.",
+   "t0": 46.079,
+   "t1": 48.204
+  },
+  {
+   "part": "PICK",
+   "text": "Adidas gives way more athletes a real shot, real exposure, and standards that actually make sense.",
+   "t0": 48.324,
+   "t1": 53.065
+  },
+  {
+   "part": "OUTRO",
+   "text": "Nike, New Balance, or Adidas?",
+   "t0": 53.435,
+   "t1": 54.834
+  },
+  {
+   "part": "OUTRO",
+   "text": "Pick one in the comments, and defend it!",
+   "t0": 54.954,
+   "t1": 56.417
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or watch nationals from the stands!",
+   "t0": 56.537,
+   "t1": 59.298
+  }
+ ],
+ "dur": 60.868
+}
