@@ -138,21 +138,17 @@ function room(t){
   s+=line(300,700,1620,700,OL,5)+line(300,120,300,700,OL,4)+line(1620,120,1620,700,OL,4);
   // baseboard
   s+=poly([[300,684],[1620,684],[1620,700],[300,700]],'#f6f1e6',3);
-  // windows (4)
-  [400,700,1000,1300].forEach((x,k)=>{
-    s+=rect(x-10,160,240,410,'#f7f5ee',5,3);
-    s+=rect(x+8,178,204,374,'url(#sky)',4);
-    // trees outside
-    const tr=[[30,330,60],[90,290,70],[160,340,62],[120,400,80],[40,420,70],[190,430,60]];
-    tr.forEach(([dx,dy,r],j)=>{s+=`<circle cx="${x+8+dx}" cy="${dy+((k+j)%3)*8}" r="${r}" fill="${j%2?'#5f9e4f':'#79b862'}"/>`});
-    s+=`<rect x="${x+8}" y="178" width="204" height="374" fill="none" stroke="${OL}" stroke-width="4"/>`;
-    s+=rect(x-6,352,232,20,'#f7f5ee',4);                    // meeting rail
-    s+=line(x+110,178,x+110,352,'#f7f5ee',7)+line(x+110,372,x+110,552,'#f7f5ee',7);
-    s+=line(x+8,265,x+212,265,'#f7f5ee',6)+line(x+8,462,x+212,462,'#f7f5ee',6);
-    s+=rect(x-22,566,264,16,'#f7f5ee',4,2);                  // sill
-    // shaft of light on floor
-    s+=poly([[x+10,700],[x+210,700],[x+330+(x-960)*0.35,1080],[x-90+(x-960)*0.35,1080]],'url(#shaft)',0);
-  });
+  // one big window made of 4 tall panels
+  s+=rect(350,150,1220,440,'#f7f5ee',6,4);
+  s+=rect(372,170,1176,400,'url(#sky)',4);
+  const tr=[[60,330,90],[180,280,100],[300,350,95],[420,300,110],[540,360,100],[660,290,105],[780,340,95],[900,300,110],[1020,350,100],[1120,310,90],[120,430,90],[360,440,100],[600,450,95],[840,440,100],[1080,450,90]];
+  tr.forEach(([dx,dy,r],j)=>{s+=`<circle cx="${372+dx}" cy="${dy}" r="${r}" fill="${j%2?'#5f9e4f':'#79b862'}"/>`});
+  s+=`<rect x="372" y="170" width="1176" height="400" fill="#ffffff" opacity=".12"/>`;
+  s+=`<rect x="372" y="170" width="1176" height="400" fill="none" stroke="${OL}" stroke-width="4"/>`;
+  [666,960,1254].forEach(x=>{s+=rect(x-9,170,18,400,'#f7f5ee',4)});
+  s+=line(372,170,1548,170,'#f7f5ee',6);
+  s+=rect(334,582,1252,18,'#f7f5ee',4,2);                      // sill
+  [372,666,960,1254].forEach(x=>{s+=poly([[x+12,700],[x+282,700],[x+420+(x-810)*0.35,1080],[x-120+(x-810)*0.35,1080]],'url(#shaft)',0)});
   // framed art between windows
   s+=rect(946,230,0,0,'none',0);
   // ceiling fan
@@ -170,13 +166,7 @@ function room(t){
   s+=`<circle cx="560" cy="400" r="120" fill="url(#sconce)" opacity=".5"/>`;
   // plants
   s+=plant(360,700,1.25,0)+plant(1680,700,1.15,1);
-  // TV on left wall (perspective)
-  s+=poly([[36,282],[262,336],[262,590],[36,642]],'#121215',6);
-  s+=poly([[50,300],[250,348],[250,578],[50,624]],'#0b0b0d',0);
-  s+=poly([[60,312],[120,326],[70,560],[52,566]],'#ffffff',0,'opacity=".06"');
-  // tv console
-  s+=poly([[20,700],[270,640],[270,760],[20,840]],'#6b4128',5);
-  s+=poly([[270,640],[320,652],[320,770],[270,760]],'#57331e',5);
+  s+=rect(90,330,150,190,'#3b2a1e',6)+rect(106,346,118,158,'#c98b5a',3);
   // couch (sectional)
   s+=rect(640,470,1000,180,'#cdbda5',6,40);                 // back
   s+=rect(700,500,130,110,'#3a3f4a',5,18)+rect(1440,500,130,110,'#8d8f95',5,18)+rect(1060,505,120,100,'#e9e2d4',5,18);
@@ -265,8 +255,7 @@ function tvwall(t){
   s+=rect(-600,890,3120,700,'#9c5f35',0)+line(-600,890,2600,890,OL,5);
   for(let i=-10;i<30;i++)s+=line(-600+i*120,890,-600+i*160,1500,'#7a4526',3);
   s+=rect(-600,872,3120,18,'#f6f1e6',3);
-  // window edge right
-  s+=rect(1700,140,300,480,'#f7f5ee',5)+rect(1720,160,300,440,'url(#sky)',4)+`<circle cx="1800" cy="330" r="80" fill="#79b862"/><circle cx="1880" cy="420" r="90" fill="#5f9e4f"/>`;
+  s+=line(2300,-600,2300,890,OL,5)+rect(2300,-600,600,1500,'#dccab0',0);
   // console
   s+=rect(380,800,1160,150,'#7a4a2b',6,6)+line(960,810,960,940,OL,4)+rect(430,830,480,90,'#6a3f24',4,4)+rect(1010,830,480,90,'#6a3f24',4,4);
   s+=line(640,875,700,875,'#d9b45c',6)+line(1220,875,1280,875,'#d9b45c',6);
@@ -275,7 +264,7 @@ function tvwall(t){
   s+=rect(420,180,1080,616,'#0d0d10',10,6);
   s+=rect(440,198,1040,580,'#030304',0);
   // power on
-  const on=t-7.55;
+  const on=t-8.3;
   if(on>0){
     if(on<0.22){const u=on/0.22;s+=rect(960-520*u,486,1040*u,4,'#fff',0)}
     else{
@@ -298,25 +287,23 @@ function frame(t){
     let sc=lerp(1,1.1,ss(t/2.2)), cx=960, cy=lerp(560,545,ss(t/2.2));
     if(t>2.2){const u=ein((t-2.2)/0.8); sc=lerp(1.1,4.8,u); cy=lerp(545,540,u); blur=u*u*6}
     body=`<g transform="${cam(cx,cy,sc)}">${hallway(t,openA)}</g>`;
-  }else if(t<7.4){
-    let cx,cy,sc;
-    if(t<5.0){const u=eout((t-3.0)/2.0); sc=lerp(1.0,1.12,u); cx=lerp(960,1020,u); cy=lerp(540,520,u);}
-    else if(t<6.55){const u=ss((t-5.0)/1.55); sc=lerp(2.55,2.75,u); cx=lerp(1180,1192,u); cy=lerp(520,510,u);}
-    else {const u=ss((t-6.55)/0.85); sc=lerp(1.35,1.6,u); cx=lerp(1050,160,u); cy=lerp(470,470,u); blur=Math.sin(u*Math.PI)*22;}
-    body=`<g transform="${cam(cx,cy,sc)}">${room(t)}</g>`;
   }else{
-    let sc=lerp(1.0,1.12,ss((t-7.4)/1.8)), cx=960, cy=lerp(520,490,ss((t-7.4)/1.8));
-    if(t>9.2){const u=ein((t-9.2)/0.85); sc=lerp(1.12,3.4,u); cy=lerp(490,488,u); blur=u*u*3}
-    dark=clamp((t-8.9)/0.9,0,1)*0.75;
+    let sc=lerp(1.0,1.1,ss((t-8.2)/1.5)), cx=960, cy=lerp(540,490,ss((t-8.2)/1.5));
+    if(t>9.7){const u=ein((t-9.7)/0.8); sc=lerp(1.1,3.4,u); cy=lerp(490,488,u); blur=u*u*3}
+    dark=clamp((t-9.4)/0.9,0,1)*0.75;
     body=`<g transform="${cam(cx,cy,sc)}">${tvwall(t)}</g>`;
-    if(dark>0){
-      // darken room but keep the screen glowing
-      over=`<g transform="${cam(cx,cy,sc)}"><path fill-rule="evenodd" d="M-3000,-3000 H5000 V5000 H-3000 Z M440,198 H1480 V778 H440 Z" fill="#000" opacity="${dark}"/></g>`;
-    }
+    if(dark>0) over=`<g transform="${cam(cx,cy,sc)}"><path fill-rule="evenodd" d="M-3000,-3000 H5000 V5000 H-3000 Z M440,198 H1480 V778 H440 Z" fill="#000" opacity="${dark}"/></g>`;
   }
-  const seed=Math.floor(t*12)%97+1;
-  return `${DEFS}<g filter="url(#boil)">${body}${over}</g>`.replace('seed="1"',`seed="${seed}"`).replace('stdDeviation="0 0"',`stdDeviation="${blur.toFixed(2)} 0"`);
+  return wrap(t,body+over,blur);
 }
+function wrap(t,inner,blur){
+  const seed=Math.floor(t*12)%97+1;
+  return `${DEFS}<g filter="url(#boil)">${inner}</g>`.replace('seed="1"',`seed="${seed}"`).replace('stdDeviation="0 0"',`stdDeviation="${blur.toFixed(2)} 0"`);
+}
+window.renderFace=function(t,face){
+  const sv=document.getElementById('s'); sv.setAttribute('width',2752); sv.setAttribute('viewBox','-416 0 2752 1080');
+  sv.innerHTML=wrap(t,face=='front'?room(t):tvwall(t),0);
+};
 window.render=function(t){document.getElementById('s').innerHTML=frame(t)};
 window.setEnv=function(e){ENV=e};
 </script></body></html>
