@@ -1,0 +1,322 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}svg{display:block}</style>
+</head><body>
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"></svg>
+<script>
+const OL='#17100c';
+let ENV=[];
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const ss=u=>{u=clamp(u,0,1);return u*u*(3-2*u)};
+const ein=u=>{u=clamp(u,0,1);return u*u*u};
+const eout=u=>{u=clamp(u,0,1);return 1-Math.pow(1-u,3)};
+const P=pts=>pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+function poly(pts,fill,sw=5,extra=''){return `<polygon points="${P(pts)}" fill="${fill}" stroke="${OL}" stroke-width="${sw}" stroke-linejoin="round" ${extra}/>`}
+function path(d,fill,sw=5,extra=''){return `<path d="${d}" fill="${fill}" stroke="${OL}" stroke-width="${sw}" stroke-linejoin="round" stroke-linecap="round" ${extra}/>`}
+function rect(x,y,w,h,fill,sw=5,rx=0,extra=''){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" stroke="${OL}" stroke-width="${sw}" ${extra}/>`}
+function ell(cx,cy,rx,ry,fill,sw=5,extra=''){return `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="${fill}" stroke="${OL}" stroke-width="${sw}" ${extra}/>`}
+function line(x1,y1,x2,y2,c=OL,w=4,extra=''){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" ${extra}/>`}
+
+const DEFS=`<defs>
+<pattern id="plaid" width="34" height="34" patternUnits="userSpaceOnUse">
+ <rect width="34" height="34" fill="#cfae80"/>
+ <rect y="11" width="34" height="7" fill="#2a211b" opacity=".85"/>
+ <rect x="11" width="7" height="34" fill="#2a211b" opacity=".85"/>
+ <rect y="27" width="34" height="2" fill="#b3202a"/>
+ <rect x="27" width="2" height="34" fill="#b3202a"/>
+ <rect y="4" width="34" height="1.5" fill="#f4ead8" opacity=".8"/>
+ <rect x="4" width="1.5" height="34" fill="#f4ead8" opacity=".8"/>
+</pattern>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9dcf3"/><stop offset="1" stop-color="#eaf7ff"/></linearGradient>
+<radialGradient id="sconce"><stop offset="0" stop-color="#ffe7a6" stop-opacity=".85"/><stop offset=".35" stop-color="#ffcf73" stop-opacity=".35"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+<radialGradient id="redglow"><stop offset="0" stop-color="#e01b24" stop-opacity=".55"/><stop offset=".5" stop-color="#a0101a" stop-opacity=".22"/><stop offset="1" stop-color="#600" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#fff4dc" stop-opacity=".35"/><stop offset="1" stop-color="#fff4dc" stop-opacity="0"/></radialGradient>
+<linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe8" stop-opacity=".0"/><stop offset=".3" stop-color="#fffbe8" stop-opacity=".28"/><stop offset="1" stop-color="#fffbe8" stop-opacity=".0"/></linearGradient>
+<filter id="boil" x="-5%" y="-5%" width="110%" height="110%">
+ <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="1" result="n"/>
+ <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+ <feGaussianBlur id="mblur" in="d" stdDeviation="0 0"/>
+</filter>
+</defs>`;
+
+/* ---------------- character (seated, origin = hips) ---------------- */
+function man(t){
+  const tq=Math.floor(t*12)/12;              // animate on twos (12 fps)
+  const fi=Math.min(ENV.length-1,Math.max(0,Math.round(t*60)));
+  let m=0; for(let k=-2;k<=2;k++){m=Math.max(m,ENV[clamp(fi+k,0,ENV.length-1)]||0)}
+  m=Math.round(m*4)/4;                         // 5 mouth shapes
+  const talk=m>0.1;
+  const bob=Math.sin(tq*7.3)*4*(talk?1:0.3)+Math.sin(tq*1.7)*2;
+  const tilt=Math.sin(tq*2.1)*3+(talk?Math.sin(tq*5.2)*2:0);
+  const gA=Math.sin(tq*3.1)*0.5+0.5, gB=Math.sin(tq*2.3+1.4)*0.5+0.5;
+  let s='';
+  // legs (seated: thighs come toward viewer, shins drop to floor)
+  const tube=(x1,y1,x2,y2,w,c)=>line(x1,y1,x2,y2,OL,w+10)+line(x1,y1,x2,y2,c,w);
+  s+=tube(-40,-6,-112,26,66,'#1f1f25')+tube(40,-6,112,26,66,'#1f1f25');s+=`<circle cx='-114' cy='28' r='36' fill='#24242a' stroke='${OL}' stroke-width='5'/><circle cx='114' cy='28' r='36' fill='#24242a' stroke='${OL}' stroke-width='5'/>`;
+  s+=tube(-116,50,-126,150,46,'#1b1b21')+tube(116,50,126,150,46,'#1b1b21');
+  s+=path('M-158,150 Q-176,170 -164,182 L-100,182 Q-94,164 -106,148 Z','#151517')+line(-164,179,-100,179,'#f2f2f2',6);
+  s+=path('M158,150 Q176,170 164,182 L100,182 Q94,164 106,148 Z','#151517')+line(164,179,100,179,'#f2f2f2',6);
+  // torso hoodie
+  s+=`<g transform="translate(0,${bob*0.4})">`;
+  s+=path('M-98,-235 Q-110,-120 -86,0 L86,0 Q110,-120 98,-235 Q55,-262 0,-262 Q-55,-262 -98,-235 Z','#26262b');
+  s+=path('M40,-250 Q72,-130 56,0 L86,0 Q110,-120 98,-235 Q80,-250 40,-250 Z','#1a1a1e',0);
+  s+=path('M-26,-250 L0,-205 L26,-250 Z','#f4f4f0',4);                     // white tee
+  s+=line(0,-205,0,-2,'#9a9aa2',4);                                         // zipper
+  s+=line(-20,-238,-26,-150,'#e8e8e8',4)+line(20,-238,26,-150,'#e8e8e8',4); // drawstrings
+  s+=line(-60,-40,-20,-40,'#3a3a40',4)+line(20,-40,60,-40,'#3a3a40',4);      // pockets
+  // left arm (viewer's right) - resting gesture
+  const la=-0.35+gB*0.55;
+  s+=arm(100,-225,1,la,0.9+gB*0.5,talk);
+  s+=arm(-100,-225,-1,-0.25-gA*0.7,1.0+gA*0.7,talk);
+  s+='</g>';
+  // head group
+  s+=`<g transform="translate(0,${-6+bob}) rotate(${tilt},0,-250)">`;
+  // hood back/outer
+  s+=path('M-98,-300 Q-112,-420 -40,-460 Q0,-476 40,-460 Q112,-420 98,-300 Q96,-250 70,-232 L-70,-232 Q-96,-250 -98,-300 Z','#222227');
+  // plaid lining ring
+  s+=path('M-80,-300 Q-90,-410 0,-438 Q90,-410 80,-300 Q76,-258 52,-246 L-52,-246 Q-76,-258 -80,-300 Z','url(#plaid)',5);
+  // face
+  s+=path('M-56,-330 Q-58,-404 0,-410 Q58,-404 56,-330 Q54,-276 0,-262 Q-54,-276 -56,-330 Z','#6e4329');
+  s+=path('M22,-404 Q58,-398 56,-330 Q54,-280 18,-264 Q40,-320 22,-404 Z','#5a341f',0);
+  // beard
+  s+=path('M-55,-335 Q-52,-282 0,-258 Q52,-282 55,-335 Q46,-300 30,-300 Q0,-292 -30,-300 Q-46,-300 -55,-335 Z','#1d1510',4);
+  // mustache
+  s+=path('M-26,-312 Q0,-322 26,-312 Q14,-304 0,-307 Q-14,-304 -26,-312 Z','#1d1510',3);
+  // mouth
+  const mh=2+m*16;
+  if(m<0.1) s+=line(-12,-299,12,-299,'#2a0f0c',4);
+  else s+=path(`M-15,-302 Q0,-305 15,-302 Q12,${-302+mh} 0,${-301+mh} Q-12,${-302+mh} -15,-302 Z`,'#4a1512',3)+(m>0.4?path('M-11,-302 L11,-302 L10,-298 L-10,-298 Z','#f5f1ea',0):'');
+  // nose
+  s+=path('M-4,-345 Q-8,-326 -12,-322 Q0,-316 12,-322 Q8,-326 4,-345','none',3);
+  // eyes + blink
+  const blink=((t%3.3)<0.1)||(t>5.8&&t<5.88);
+  if(blink){s+=line(-34,-356,-14,-356,OL,4)+line(14,-356,34,-356,OL,4)}
+  else{s+=ell(-24,-356,11,7,'#fbfbf6',3)+ell(24,-356,11,7,'#fbfbf6',3)+`<circle cx="-21" cy="-356" r="4.5" fill="${OL}"/><circle cx="27" cy="-356" r="4.5" fill="${OL}"/>`}
+  // brows
+  const br=talk?Math.sin(tq*4)*2:0;
+  s+=path(`M-42,${-372-br} Q-26,${-382-br} -10,${-374-br}`,'none',7)+path(`M10,${-374-br} Q26,${-382-br} 42,${-372-br}`,'none',7);
+  // glasses: rectangular, gold top bar
+  s+=rect(-48,-368,40,24,'#d8eef7',3,5,'fill-opacity=".28"')+rect(8,-368,40,24,'#d8eef7',3,5,'fill-opacity=".28"');
+  s+=line(-48,-367,-8,-367,'#d9ad4a',5)+line(8,-367,48,-367,'#d9ad4a',5)+line(-8,-362,8,-362,'#d9ad4a',4);
+  s+=line(-44,-362,-30,-350,'#ffffff',3,'opacity=".6"')+line(12,-362,26,-350,'#ffffff',3,'opacity=".6"');
+  s+='</g>';
+  return s;
+}
+function arm(sx,sy,side,a1,bend,talk){
+  const ex=sx+side*26, ey=sy+112;
+  const hx=ex+side*(25+45*bend)+side*Math.sin(a1)*20, hy=ey-25-45*bend+Math.cos(a1*2)*10;
+  const T=(x1,y1,x2,y2,w,c)=>line(x1,y1,x2,y2,OL,w+10)+line(x1,y1,x2,y2,c,w);
+  let s=T(sx,sy+8,ex,ey,40,'#26262b')+T(ex,ey,hx,hy,36,'#2c2c31');
+  s+=`<circle cx="${ex}" cy="${ey}" r="20" fill="#26262b"/>`;
+  s+=`<g transform="translate(${hx},${hy}) rotate(${side>0?-60+a1*30:240+a1*30})">`;
+  s+=path('M-14,-14 Q0,-24 16,-18 L32,-24 Q38,-20 32,-14 L22,-7 L36,-8 Q40,-2 34,2 L22,5 L32,8 Q33,14 27,14 L12,13 Q-10,22 -18,8 Z','#6e4329',4);
+  s+='</g>';
+  return s;
+}
+/* ---------------- living room (viewport 1920x1080) ---------------- */
+function room(t){
+  let s='';
+  // ceiling + walls
+  s+=rect(-1200,-1200,4320,1360,'#f4ecdc',0);
+  s+=poly([[-1200,-1200],[3120,-1200],[3120,700],[-1200,700]],'#e8dac2',0);
+  s+=poly([[300,120],[1620,120],[1620,700],[300,700]],'#ebdfc9',0);
+  s+=line(300,120,1620,120,OL,4);
+  // left wall
+  s+=poly([[-1200,-900],[300,120],[300,700],[-1200,2200]],'#dccab0',5);
+  // right wall
+  s+=poly([[3120,-900],[1620,120],[1620,700],[3120,2200]],'#d9c7ac',5);
+  // floor
+  s+=poly([[-1200,2200],[300,700],[1620,700],[3120,2200]],'#9c5f35',0);
+  for(let i=-30;i<=30;i++){
+    const x1=960+i*26, x2=960+i*150;
+    if(i%2==0) s+=poly([[x1,700],[x1+26,700],[x2+150,1900],[x2,1900]],'#a96b3e',0);
+    s+=line(x1,700,x2,1900,'#7a4526',2.5);
+  }
+  for(let r=0;r<9;r++){const y=720+r*r*14+r*18; for(let i=-12;i<12;i++){const x=960+(i+(r%2)*0.5)*(70+r*28); s+=line(x,y,x,y+6+r*2,'#7a4526',2.5)}}
+  s+=line(300,700,1620,700,OL,5)+line(300,120,300,700,OL,4)+line(1620,120,1620,700,OL,4);
+  // baseboard
+  s+=poly([[300,684],[1620,684],[1620,700],[300,700]],'#f6f1e6',3);
+  // windows (4)
+  [400,700,1000,1300].forEach((x,k)=>{
+    s+=rect(x-10,160,240,410,'#f7f5ee',5,3);
+    s+=rect(x+8,178,204,374,'url(#sky)',4);
+    // trees outside
+    const tr=[[30,330,60],[90,290,70],[160,340,62],[120,400,80],[40,420,70],[190,430,60]];
+    tr.forEach(([dx,dy,r],j)=>{s+=`<circle cx="${x+8+dx}" cy="${dy+((k+j)%3)*8}" r="${r}" fill="${j%2?'#5f9e4f':'#79b862'}"/>`});
+    s+=`<rect x="${x+8}" y="178" width="204" height="374" fill="none" stroke="${OL}" stroke-width="4"/>`;
+    s+=rect(x-6,352,232,20,'#f7f5ee',4);                    // meeting rail
+    s+=line(x+110,178,x+110,352,'#f7f5ee',7)+line(x+110,372,x+110,552,'#f7f5ee',7);
+    s+=line(x+8,265,x+212,265,'#f7f5ee',6)+line(x+8,462,x+212,462,'#f7f5ee',6);
+    s+=rect(x-22,566,264,16,'#f7f5ee',4,2);                  // sill
+    // shaft of light on floor
+    s+=poly([[x+10,700],[x+210,700],[x+330+(x-960)*0.35,1080],[x-90+(x-960)*0.35,1080]],'url(#shaft)',0);
+  });
+  // framed art between windows
+  s+=rect(946,230,0,0,'none',0);
+  // ceiling fan
+  const fx=960,fy=48,th=t*5.2;
+  s+=line(fx,-60,fx,fy,'#c9c2b6',8)+line(fx,-60,fx,fy,OL,2);
+  for(let b=0;b<5;b++){
+    const a=th+b*Math.PI*2/5;
+    const pts=[[20,-9],[170,-20],[178,0],[170,20],[20,9]].map(([u,v])=>{const X=u*Math.cos(a)-v*Math.sin(a),Y=u*Math.sin(a)+v*Math.cos(a);return[fx+X,fy+14+Y*0.2]});
+    s+=poly(pts,'#efe8dc',3.5);
+  }
+  s+=ell(fx,fy+14,34,14,'#d7d0c4',4)+ell(fx,fy+30,16,10,'#fff8e6',3);
+  // floor lamp (left of couch)
+  s+=line(560,420,560,700,'#c59b5a',6)+line(560,700,520,740,'#c59b5a',6)+line(560,700,600,740,'#c59b5a',6)+line(560,700,560,742,'#c59b5a',6);
+  s+=path('M520,350 L600,350 L612,430 L508,430 Z','#fff5dd',4);
+  s+=`<circle cx="560" cy="400" r="120" fill="url(#sconce)" opacity=".5"/>`;
+  // plants
+  s+=plant(360,700,1.25,0)+plant(1680,700,1.15,1);
+  // TV on left wall (perspective)
+  s+=poly([[36,282],[262,336],[262,590],[36,642]],'#121215',6);
+  s+=poly([[50,300],[250,348],[250,578],[50,624]],'#0b0b0d',0);
+  s+=poly([[60,312],[120,326],[70,560],[52,566]],'#ffffff',0,'opacity=".06"');
+  // tv console
+  s+=poly([[20,700],[270,640],[270,760],[20,840]],'#6b4128',5);
+  s+=poly([[270,640],[320,652],[320,770],[270,760]],'#57331e',5);
+  // couch (sectional)
+  s+=rect(640,470,1000,180,'#cdbda5',6,40);                 // back
+  s+=rect(700,500,130,110,'#3a3f4a',5,18)+rect(1440,500,130,110,'#8d8f95',5,18)+rect(1060,505,120,100,'#e9e2d4',5,18);
+  s+=rect(600,600,1080,140,'#d6c7ae',6,26);                 // seat
+  s+=line(960,610,960,730,'#a8977d',4)+line(1300,610,1300,730,'#a8977d',4);
+  s+=rect(1500,600,240,300,'#d6c7ae',6,26);                 // chaise
+  s+=rect(580,560,90,200,'#c6b59b',6,30);                   // arm L
+  s+=rect(620,740,1080,40,'#b9a88f',5,8);                   // base
+  s+=path('M690,600 Q760,590 820,604 L830,760 Q780,790 700,770 Z','#4a4a52',5); // throw blanket
+  // rug
+  s+=poly([[520,800],[1480,800],[1720,1060],[300,1060]],'#efe6d4',6);
+  for(let i=0;i<7;i++){const y=820+i*34;const w=1-i*0;let d='M'+(520-i*30)+','+y;for(let j=0;j<24;j++){d+=` L${520-i*30+(j+0.5)*((960+i*60)/24)},${y+(j%2?0:12)}`}s+=path(d,'none',2.5,'stroke="#cfc4ae"')}
+  // coffee table
+  s+=path('M850,860 L850,900 Q980,940 1110,900 L1110,860 Z','#6e4226',5)+ell(980,860,130,34,'#8a5531',5);
+  s+=plant(980,850,0.42,2);
+  s+=rect(900,842,50,10,'#2d2d2d',3)+rect(1020,840,60,10,'#efe9dc',3);
+  // man
+  s+=`<g transform="translate(1190,676) scale(0.72)">${man(t)}</g>`;
+  // warm light wash
+  s+=rect(-1200,-1200,4320,3400,'url(#warm)',0);
+  return s;
+}
+function plant(x,y,sc,var_){
+  let s=`<g transform="translate(${x},${y}) scale(${sc})">`;
+  s+=path('M-40,0 L40,0 L32,-60 L-32,-60 Z','#e8e2d6',5);
+  const lv=var_==2?[[-60,-110],[0,-140],[60,-110],[-30,-150],[30,-150]]:[[-90,-180],[-50,-300],[0,-360],[60,-290],[95,-190],[-20,-230],[30,-210],[-70,-120],[75,-120]];
+  lv.forEach(([lx,ly],k)=>{
+    s+=line(0,-60,lx*0.4,ly*0.5,'#3f6b35',5);
+    const ang=Math.atan2(ly+60,lx)*180/Math.PI;
+    s+=`<g transform="translate(${lx},${ly}) rotate(${ang+90})">`+path('M0,40 Q-26,0 0,-46 Q26,0 0,40 Z',k%2?'#4f8f45':'#6aa858',4)+line(0,34,0,-38,'#3f6b35',2)+'</g>';
+  });
+  return s+'</g>';
+}
+
+/* ---------------- hallway ---------------- */
+function hallway(t,openA){
+  let s='';
+  s+=rect(-400,-400,2720,1100,'#ad936b',0);
+  s+=`<circle cx="480" cy="330" r="420" fill="url(#sconce)"/><circle cx="1440" cy="330" r="420" fill="url(#sconce)"/>`;
+  s+=rect(-400,640,2720,270,'#3a4b43',0);
+  s+=rect(-400,628,2720,22,'#2c3a33',4);
+  for(let x=-380;x<2300;x+=240){if(x>650&&x<1200)continue;s+=rect(x,676,200,190,'none',4,4,'stroke="#2a362f"')}
+  s+=rect(-400,896,2720,400,'#5a3d32',0)+line(-400,900,2320,900,OL,5);
+  for(let i=0;i<14;i++){s+=line(-400+i*200,1080,960+(i-7)*60,900,'#4a3128',3)}
+  // runner
+  s+=poly([[860,900],[1060,900],[1300,1300],[620,1300]],'#7a2f2a',4);
+  // sconces
+  [480,1440].forEach(x=>{s+=rect(x-8,360,16,40,'#7a5a2c',3)+path(`M${x-46},300 Q${x},275 ${x+46},300 L${x+30},352 Q${x},364 ${x-30},352 Z`,'#ffe7b0',4)});
+  // side table + plant
+  s+=rect(180,720,200,26,'#5b3622',5)+rect(196,746,14,150,'#4a2c1b',4)+rect(350,746,14,150,'#4a2c1b',4)+plant(280,722,0.5,0);
+  // picture frame
+  s+=rect(1450,380,220,170,'#3b2a1e',6)+rect(1470,400,180,130,'#8fa7a0',3)+path('M1470,500 L1530,450 L1580,490 L1620,460 L1650,500 L1650,530 L1470,530 Z','#5b7a5e',0);
+  // door casing
+  s+=rect(728,150,464,754,'#2b2622',6);
+  // opening (room through door)
+  s+=`<clipPath id="dc"><rect x="760" y="180" width="400" height="720"/></clipPath>`;
+  s+=`<g clip-path="url(#dc)"><rect x="760" y="180" width="400" height="720" fill="#f4ecdc"/><g transform="translate(760,427.5) scale(${400/1920})">${room(t)}</g></g>`;
+  // light spill on carpet
+  if(openA>0.02) s+=poly([[770,900],[1150,900],[1280,1080],[640,1080]],'#ffe9b8',0,`opacity="${0.35*Math.sin(openA)}"`);
+  // door panel
+  const ca=Math.cos(openA), sa=Math.sin(openA);
+  const w=400*ca, dy=70*sa;
+  const pts=[[760,180],[760+w,180+dy],[760+w,900-dy],[760,900]];
+  if(w>4){
+    s+=poly(pts,'#4b2b1c',6);
+    const mp=(u,v)=>[760+w*u, lerp(180+dy*u, 900-dy*u, v)];
+    s+=poly([mp(.12,.08),mp(.88,.08),mp(.88,.44),mp(.12,.44)],'#5a3624',4);
+    s+=poly([mp(.12,.52),mp(.88,.52),mp(.88,.93),mp(.12,.93)],'#5a3624',4);
+    const np=mp(.5,.1);
+    s+=`<text x="${np[0]}" y="${np[1]+8}" font-family="Russo One, Arial Black, sans-serif" font-weight="900" font-size="58" fill="#d9b45c" stroke="${OL}" stroke-width="3" text-anchor="middle" transform="translate(${np[0]},0) scale(${Math.max(0.05,ca)},1) translate(${-np[0]},0)">214</text>`;
+    const kp=mp(.9,.53), bp=mp(.9,.45);
+    s+=ell(kp[0],kp[1],Math.max(3,14*ca),14,'#d9b45c',4)+ell(bp[0],bp[1],Math.max(2,9*ca),9,'#d9b45c',3);
+    const pp=mp(.5,.2); s+=ell(pp[0],pp[1],Math.max(1,5*ca),5,'#d9b45c',2);
+    if(sa>0.05) s+=poly([[760+w,180+dy],[760+w+16*sa,180+dy+4],[760+w+16*sa,900-dy-4],[760+w,900-dy]],'#3a2015',4);
+  }
+  s+=rect(-400,-400,2720,1900,'url(#vig)',0);
+  return s;
+}
+
+/* ---------------- TV wall close shot ---------------- */
+let LOGO='logo_cut.png';
+function tvwall(t){
+  let s='';
+  s+=rect(-600,-600,3120,1500,'#e6d6bc',0);
+  s+=`<circle cx="1700" cy="300" r="700" fill="url(#warm)"/>`;
+  s+=rect(-600,890,3120,700,'#9c5f35',0)+line(-600,890,2600,890,OL,5);
+  for(let i=-10;i<30;i++)s+=line(-600+i*120,890,-600+i*160,1500,'#7a4526',3);
+  s+=rect(-600,872,3120,18,'#f6f1e6',3);
+  // window edge right
+  s+=rect(1700,140,300,480,'#f7f5ee',5)+rect(1720,160,300,440,'url(#sky)',4)+`<circle cx="1800" cy="330" r="80" fill="#79b862"/><circle cx="1880" cy="420" r="90" fill="#5f9e4f"/>`;
+  // console
+  s+=rect(380,800,1160,150,'#7a4a2b',6,6)+line(960,810,960,940,OL,4)+rect(430,830,480,90,'#6a3f24',4,4)+rect(1010,830,480,90,'#6a3f24',4,4);
+  s+=line(640,875,700,875,'#d9b45c',6)+line(1220,875,1280,875,'#d9b45c',6);
+  s+=plant(520,800,0.55,2)+rect(1300,760,60,40,'#2b2b2f',4,4)+plant(230,890,1.35,0);
+  // TV
+  s+=rect(420,180,1080,616,'#0d0d10',10,6);
+  s+=rect(440,198,1040,580,'#030304',0);
+  // power on
+  const on=t-7.55;
+  if(on>0){
+    if(on<0.22){const u=on/0.22;s+=rect(960-520*u,486,1040*u,4,'#fff',0)}
+    else{
+      const u=clamp((on-0.22)/0.25,0,1);
+      if(on<0.47) s+=rect(440,488-290*u,1040,580*u,'#fff',0,0,`opacity="${0.6*(1-u)}"`);
+      const ap=eout((on-0.3)/0.6), sc=0.85+0.15*ap;
+      s+=`<g opacity="${clamp(ap,0,1)}"><ellipse cx="960" cy="488" rx="${420*sc}" ry="${300*sc}" fill="url(#redglow)"/><image href="${LOGO}" x="${960-250*sc}" y="${488-250*sc}" width="${500*sc}" height="${500*sc}"/></g>`;
+    }
+  }
+  s+=poly([[450,206],[640,206],[520,770],[450,770]],'#ffffff',0,'opacity=".05"');
+  return s;
+}
+
+/* ---------------- master timeline ---------------- */
+function cam(cx,cy,sc){return `translate(960,540) scale(${sc}) translate(${-cx},${-cy})`}
+function frame(t){
+  let body='', blur=0, dark=0, over='';
+  if(t<3.0){
+    const openA=eout((t-0.95)/1.3)*1.35;
+    let sc=lerp(1,1.1,ss(t/2.2)), cx=960, cy=lerp(560,545,ss(t/2.2));
+    if(t>2.2){const u=ein((t-2.2)/0.8); sc=lerp(1.1,4.8,u); cy=lerp(545,540,u); blur=u*u*6}
+    body=`<g transform="${cam(cx,cy,sc)}">${hallway(t,openA)}</g>`;
+  }else if(t<7.4){
+    let cx,cy,sc;
+    if(t<5.0){const u=eout((t-3.0)/2.0); sc=lerp(1.0,1.12,u); cx=lerp(960,1020,u); cy=lerp(540,520,u);}
+    else if(t<6.55){const u=ss((t-5.0)/1.55); sc=lerp(2.55,2.75,u); cx=lerp(1180,1192,u); cy=lerp(520,510,u);}
+    else {const u=ss((t-6.55)/0.85); sc=lerp(1.35,1.6,u); cx=lerp(1050,160,u); cy=lerp(470,470,u); blur=Math.sin(u*Math.PI)*22;}
+    body=`<g transform="${cam(cx,cy,sc)}">${room(t)}</g>`;
+  }else{
+    let sc=lerp(1.0,1.12,ss((t-7.4)/1.8)), cx=960, cy=lerp(520,490,ss((t-7.4)/1.8));
+    if(t>9.2){const u=ein((t-9.2)/0.85); sc=lerp(1.12,3.4,u); cy=lerp(490,488,u); blur=u*u*3}
+    dark=clamp((t-8.9)/0.9,0,1)*0.75;
+    body=`<g transform="${cam(cx,cy,sc)}">${tvwall(t)}</g>`;
+    if(dark>0){
+      // darken room but keep the screen glowing
+      over=`<g transform="${cam(cx,cy,sc)}"><path fill-rule="evenodd" d="M-3000,-3000 H5000 V5000 H-3000 Z M440,198 H1480 V778 H440 Z" fill="#000" opacity="${dark}"/></g>`;
+    }
+  }
+  const seed=Math.floor(t*12)%97+1;
+  return `${DEFS}<g filter="url(#boil)">${body}${over}</g>`.replace('seed="1"',`seed="${seed}"`).replace('stdDeviation="0 0"',`stdDeviation="${blur.toFixed(2)} 0"`);
+}
+window.render=function(t){document.getElementById('s').innerHTML=frame(t)};
+window.setEnv=function(e){ENV=e};
+</script></body></html>
