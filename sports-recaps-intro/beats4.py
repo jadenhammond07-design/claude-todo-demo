@@ -1,6 +1,9 @@
 # 20-24: high-energy, up-tempo street trap (drums from second 0, double-time)
 src=open('beats.py').read(); exec(src[:src.index('# 1 STADIUM')])
 s3=open('beats3.py').read(); exec(s3[s3.index('def piano'):s3.index('# 15 ATL')])
+def flute(f,L):
+    t=T(L); vib=1+0.006*np.sin(2*np.pi*5.5*t); s=np.sin(2*np.pi*np.cumsum(f*vib)/SR)+0.15*np.sin(4*np.pi*np.cumsum(f*vib)/SR)
+    br=lp(rng.standard_normal(len(t)),0.3)*0.08; return (s+br)*np.minimum(1,t/0.04)*np.exp(-t*1.2)*0.22
 def hype_drums(x,b,st=0.0,gap=0.8):
     for k in range(int(D/(b/2))+2):
         at=st+k*b/2
