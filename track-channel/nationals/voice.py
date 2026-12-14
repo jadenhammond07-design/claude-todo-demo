@@ -10,7 +10,8 @@ for name,card,txt in S:
     if card:
         audio.append(Z(.75)); tl.append({'card':card,'t':round(T+.05,3)}); T+=.75
     for s in [x for x in re.split(r'(?<=[.!?:])\s+',txt) if x.strip()]:
-        a,_=k.create(s,voice=V,speed=SPD,lang='en-us'); a=a.astype(np.float32)
+        ph=k.tokenizer.phonemize(s,'en-us').replace('nˈaɪk','nˈaɪki').replace('ˈædɪdəz','ədˈidəs')
+        a,_=k.create(ph,voice=V,speed=SPD,lang='en-us',is_phonemes=True); a=a.astype(np.float32)
         nz=np.where(np.abs(a)>0.01)[0]; a=a[max(0,nz[0]-120):nz[-1]+240]; a=a/np.abs(a).max()*.9
         tl.append({'part':name,'text':s,'t0':round(T,3),'t1':round(T+len(a)/SR,3)})
         audio.append(a); audio.append(Z(.12)); T+=len(a)/SR+.12
