@@ -1,0 +1,1177 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "In eighteen ninety six, the fastest man on Earth ran the hundred meters in twelve seconds.",
+   "t0": 0.3,
+   "t1": 4.242
+  },
+  {
+   "part": "HOOK",
+   "text": "Today, a fast high school kid would beat him by more than ten meters.",
+   "t0": 4.482,
+   "t1": 7.552
+  },
+  {
+   "part": "HOOK",
+   "text": "And Usain Bolt would beat him by twenty.",
+   "t0": 7.792,
+   "t1": 9.599
+  },
+  {
+   "part": "HOOK",
+   "text": "So what happened?",
+   "t0": 9.839,
+   "t1": 10.592
+  },
+  {
+   "part": "HOOK",
+   "text": "Did humans just evolve?",
+   "t0": 10.832,
+   "t1": 12.045
+  },
+  {
+   "part": "HOOK",
+   "text": "Not really.",
+   "t0": 12.285,
+   "t1": 12.88
+  },
+  {
+   "part": "HOOK",
+   "text": "Our bodies are basically the same as they were a hundred years ago.",
+   "t0": 13.12,
+   "t1": 15.963
+  },
+  {
+   "part": "HOOK",
+   "text": "What changed is everything around them.",
+   "t0": 16.203,
+   "t1": 17.859
+  },
+  {
+   "part": "HOOK",
+   "text": "The tracks, the spikes, the science, the money, and the biggest one nobody talks about, knowledge.",
+   "t0": 18.099,
+   "t1": 22.2
+  },
+  {
+   "part": "HOOK",
+   "text": "Today, a kid with a phone can learn more about sprinting than most coaches knew in nineteen sixty.",
+   "t0": 22.44,
+   "t1": 26.631
+  },
+  {
+   "part": "HOOK",
+   "text": "This is the evolution of speed.",
+   "t0": 26.871,
+   "t1": 28.199
+  },
+  {
+   "part": "HOOK",
+   "text": "And why you might be part of the fastest generation in history.",
+   "t0": 28.439,
+   "t1": 30.974
+  },
+  {
+   "part": "HOOK",
+   "text": "Let's go back to the start.",
+   "t0": 31.214,
+   "t1": 32.31
+  },
+  {
+   "card": "PART 1 \u00b7 THE OLD DAYS",
+   "t": 33.0
+  },
+  {
+   "part": "OLD",
+   "text": "Part one:",
+   "t0": 34.05,
+   "t1": 34.541
+  },
+  {
+   "part": "OLD",
+   "text": "the old days!",
+   "t0": 34.781,
+   "t1": 35.562
+  },
+  {
+   "part": "OLD",
+   "text": "Athens, eighteen ninety six.",
+   "t0": 35.802,
+   "t1": 37.037
+  },
+  {
+   "part": "OLD",
+   "text": "The first modern Olympics.",
+   "t0": 37.277,
+   "t1": 38.45
+  },
+  {
+   "part": "OLD",
+   "text": "The hundred meter winner was an American named Thomas Burke.",
+   "t0": 38.69,
+   "t1": 41.267
+  },
+  {
+   "part": "OLD",
+   "text": "His time was twelve seconds flat.",
+   "t0": 41.507,
+   "t1": 43.029
+  },
+  {
+   "part": "OLD",
+   "text": "And he did something that looked weird at the time.",
+   "t0": 43.269,
+   "t1": 44.972
+  },
+  {
+   "part": "OLD",
+   "text": "He crouched down to start.",
+   "t0": 45.212,
+   "t1": 46.29
+  },
+  {
+   "part": "OLD",
+   "text": "Most runners back then just stood up and leaned forward.",
+   "t0": 46.53,
+   "t1": 48.745
+  },
+  {
+   "part": "OLD",
+   "text": "Now look at what they ran on.",
+   "t0": 48.985,
+   "t1": 50.256
+  },
+  {
+   "part": "OLD",
+   "text": "No rubber track.",
+   "t0": 50.496,
+   "t1": 51.369
+  },
+  {
+   "part": "OLD",
+   "text": "They ran on cinders, which is basically crushed up ash and dirt.",
+   "t0": 51.609,
+   "t1": 54.441
+  },
+  {
+   "part": "OLD",
+   "text": "It was soft, it was loose, and it soaked up energy every single step.",
+   "t0": 54.681,
+   "t1": 57.612
+  },
+  {
+   "part": "OLD",
+   "text": "No starting blocks either.",
+   "t0": 57.852,
+   "t1": 59.111
+  },
+  {
+   "part": "OLD",
+   "text": "Sprinters carried little shovels and dug holes in the track for their feet.",
+   "t0": 59.351,
+   "t1": 62.295
+  },
+  {
+   "part": "OLD",
+   "text": "Their shoes were heavy leather, with long metal spikes.",
+   "t0": 62.535,
+   "t1": 64.871
+  },
+  {
+   "part": "OLD",
+   "text": "And the time came from a man with a stopwatch, pressing a button with his thumb.",
+   "t0": 65.111,
+   "t1": 68.27
+  },
+  {
+   "part": "OLD",
+   "text": "Hand times usually came out faster than the real time, because the timer reacts late to the gun.",
+   "t0": 68.51,
+   "t1": 72.98
+  },
+  {
+   "part": "OLD",
+   "text": "In nineteen twelve, the first official world record was set, at ten point six.",
+   "t0": 73.22,
+   "t1": 76.629
+  },
+  {
+   "part": "OLD",
+   "text": "And these guys were amateurs.",
+   "t0": 76.869,
+   "t1": 78.197
+  },
+  {
+   "part": "OLD",
+   "text": "They had day jobs.",
+   "t0": 78.437,
+   "t1": 79.456
+  },
+  {
+   "part": "OLD",
+   "text": "Training was a few runs a week, and maybe some calisthenics.",
+   "t0": 79.696,
+   "t1": 82.303
+  },
+  {
+   "part": "OLD",
+   "text": "Nobody was paying them to be fast.",
+   "t0": 82.543,
+   "t1": 84.114
+  },
+  {
+   "card": "PART 2 \u00b7 JESSE OWENS",
+   "t": 84.804
+  },
+  {
+   "part": "OWENS",
+   "text": "Part two:",
+   "t0": 85.854,
+   "t1": 86.404
+  },
+  {
+   "part": "OWENS",
+   "text": "Jesse Owens!",
+   "t0": 86.644,
+   "t1": 87.379
+  },
+  {
+   "part": "OWENS",
+   "text": "Nineteen thirty six.",
+   "t0": 87.619,
+   "t1": 88.649
+  },
+  {
+   "part": "OWENS",
+   "text": "Jesse Owens goes to the Berlin Olympics and wins four gold medals.",
+   "t0": 88.889,
+   "t1": 91.945
+  },
+  {
+   "part": "OWENS",
+   "text": "The hundred, the two hundred, the long jump, and the relay.",
+   "t0": 92.185,
+   "t1": 94.69
+  },
+  {
+   "part": "OWENS",
+   "text": "That same year, he ran ten point two in the hundred, a world record.",
+   "t0": 94.93,
+   "t1": 97.941
+  },
+  {
+   "part": "OWENS",
+   "text": "On cinders.",
+   "t0": 98.181,
+   "t1": 98.845
+  },
+  {
+   "part": "OWENS",
+   "text": "Out of holes he dug himself.",
+   "t0": 99.085,
+   "t1": 100.366
+  },
+  {
+   "part": "OWENS",
+   "text": "With a hand timer.",
+   "t0": 100.606,
+   "t1": 101.51
+  },
+  {
+   "part": "OWENS",
+   "text": "Think about that.",
+   "t0": 101.75,
+   "t1": 102.464
+  },
+  {
+   "part": "OWENS",
+   "text": "A lot of people who study sprinting think that with blocks, modern spikes, and a rubber track, Owens would have been way closer to today's guys than his time says.",
+   "t0": 102.704,
+   "t1": 109.684
+  },
+  {
+   "part": "OWENS",
+   "text": "Same human.",
+   "t0": 109.924,
+   "t1": 110.616
+  },
+  {
+   "part": "OWENS",
+   "text": "Different tools.",
+   "t0": 110.856,
+   "t1": 111.605
+  },
+  {
+   "part": "OWENS",
+   "text": "And that's the first big lesson in this video.",
+   "t0": 111.845,
+   "t1": 113.603
+  },
+  {
+   "part": "OWENS",
+   "text": "A lot of the speed we gained didn't come from new bodies.",
+   "t0": 113.843,
+   "t1": 116.249
+  },
+  {
+   "part": "OWENS",
+   "text": "It came from new tools.",
+   "t0": 116.489,
+   "t1": 117.695
+  },
+  {
+   "card": "PART 3 \u00b7 THE GEAR",
+   "t": 118.385
+  },
+  {
+   "part": "GEAR",
+   "text": "Part three:",
+   "t0": 119.435,
+   "t1": 120.103
+  },
+  {
+   "part": "GEAR",
+   "text": "the gear!",
+   "t0": 120.343,
+   "t1": 120.792
+  },
+  {
+   "part": "GEAR",
+   "text": "Let's go through what changed, one piece at a time.",
+   "t0": 121.032,
+   "t1": 123.163
+  },
+  {
+   "part": "GEAR",
+   "text": "Number one, starting blocks.",
+   "t0": 123.403,
+   "t1": 124.681
+  },
+  {
+   "part": "GEAR",
+   "text": "Blocks showed up in the nineteen thirties, and by the nineteen forty eight Olympics, sprinters were using them.",
+   "t0": 124.921,
+   "t1": 129.132
+  },
+  {
+   "part": "GEAR",
+   "text": "Now you could push off something solid, instead of slipping in dirt.",
+   "t0": 129.372,
+   "t1": 131.983
+  },
+  {
+   "part": "GEAR",
+   "text": "Number two, the track itself.",
+   "t0": 132.223,
+   "t1": 133.456
+  },
+  {
+   "part": "GEAR",
+   "text": "At the nineteen sixty eight Olympics in Mexico City, sprinters ran on a synthetic track for the first time.",
+   "t0": 133.696,
+   "t1": 138.78
+  },
+  {
+   "part": "GEAR",
+   "text": "Rubber gives energy back.",
+   "t0": 139.02,
+   "t1": 140.202
+  },
+  {
+   "part": "GEAR",
+   "text": "Cinders eat it.",
+   "t0": 140.442,
+   "t1": 141.224
+  },
+  {
+   "part": "GEAR",
+   "text": "And at those same Games, Jim Hines ran nine point nine five.",
+   "t0": 141.464,
+   "t1": 144.278
+  },
+  {
+   "part": "GEAR",
+   "text": "The first sub ten second hundred with electronic timing.",
+   "t0": 144.518,
+   "t1": 147.144
+  },
+  {
+   "part": "GEAR",
+   "text": "Which brings us to number three, the clock.",
+   "t0": 147.384,
+   "t1": 149.098
+  },
+  {
+   "part": "GEAR",
+   "text": "Fully automatic timing became required for world records in nineteen seventy seven.",
+   "t0": 149.338,
+   "t1": 153.199
+  },
+  {
+   "part": "GEAR",
+   "text": "Now times are measured to the thousandth of a second, by a camera, not a thumb.",
+   "t0": 153.439,
+   "t1": 156.692
+  },
+  {
+   "part": "GEAR",
+   "text": "Number four, the spikes.",
+   "t0": 156.932,
+   "t1": 157.989
+  },
+  {
+   "part": "GEAR",
+   "text": "Spikes went from heavy leather, to light synthetic shoes, to what we have now.",
+   "t0": 158.229,
+   "t1": 161.465
+  },
+  {
+   "part": "GEAR",
+   "text": "Carbon plates and super foams.",
+   "t0": 161.705,
+   "t1": 163.245
+  },
+  {
+   "part": "GEAR",
+   "text": "Around twenty twenty, the new super spikes hit the track, and records started falling.",
+   "t0": 163.485,
+   "t1": 167.035
+  },
+  {
+   "part": "GEAR",
+   "text": "At the Tokyo Olympics, both four hundred hurdles world records went down.",
+   "t0": 167.275,
+   "t1": 170.526
+  },
+  {
+   "part": "GEAR",
+   "text": "Karsten Warholm ran forty five point nine four.",
+   "t0": 170.766,
+   "t1": 173.039
+  },
+  {
+   "part": "GEAR",
+   "text": "Sydney McLaughlin ran fifty one point four six.",
+   "t0": 173.279,
+   "t1": 175.578
+  },
+  {
+   "part": "GEAR",
+   "text": "Talent did that.",
+   "t0": 175.818,
+   "t1": 176.487
+  },
+  {
+   "part": "GEAR",
+   "text": "But the shoes and the track helped.",
+   "t0": 176.727,
+   "t1": 178.093
+  },
+  {
+   "card": "PART 4 \u00b7 THE SCIENCE",
+   "t": 178.783
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Part four:",
+   "t0": 179.833,
+   "t1": 180.471
+  },
+  {
+   "part": "SCIENCE",
+   "text": "the science!",
+   "t0": 180.711,
+   "t1": 181.252
+  },
+  {
+   "part": "SCIENCE",
+   "text": "For most of history, track was an amateur sport.",
+   "t0": 181.492,
+   "t1": 183.51
+  },
+  {
+   "part": "SCIENCE",
+   "text": "If you got paid to run, you could get banned from the Olympics.",
+   "t0": 183.75,
+   "t1": 186.272
+  },
+  {
+   "part": "SCIENCE",
+   "text": "That started to change in the nineteen eighties, when athletes could finally make real money from the sport.",
+   "t0": 186.512,
+   "t1": 190.856
+  },
+  {
+   "part": "SCIENCE",
+   "text": "And when athletes get paid, they can train full time.",
+   "t0": 191.096,
+   "t1": 193.273
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Full time athletes means full time coaches, physical therapists, nutritionists, and scientists.",
+   "t0": 193.513,
+   "t1": 197.968
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Force plates measure how hard you push the ground.",
+   "t0": 198.208,
+   "t1": 200.316
+  },
+  {
+   "part": "SCIENCE",
+   "text": "High speed cameras break down every single step.",
+   "t0": 200.556,
+   "t1": 202.74
+  },
+  {
+   "part": "SCIENCE",
+   "text": "And here's a crazy one.",
+   "t0": 202.98,
+   "t1": 203.956
+  },
+  {
+   "part": "SCIENCE",
+   "text": "For a long time, coaches told sprinters to stay out of the weight room, because they thought muscle would make them slow.",
+   "t0": 204.196,
+   "t1": 209.038
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Today, pretty much every elite sprinter lifts.",
+   "t0": 209.278,
+   "t1": 211.198
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Squats, cleans, jumps.",
+   "t0": 211.438,
+   "t1": 212.556
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Strength is speed.",
+   "t0": 212.796,
+   "t1": 213.681
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Food, sleep, and recovery became part of training too.",
+   "t0": 213.921,
+   "t1": 216.3
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Now, we have to be real about one thing.",
+   "t0": 216.54,
+   "t1": 218.23
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Some of the fastest times in history were helped by drugs.",
+   "t0": 218.47,
+   "t1": 221.008
+  },
+  {
+   "part": "SCIENCE",
+   "text": "In nineteen eighty eight, Ben Johnson ran nine point seven nine at the Olympics, then tested positive, and lost the gold and the record.",
+   "t0": 221.248,
+   "t1": 227.225
+  },
+  {
+   "part": "SCIENCE",
+   "text": "Testing has gotten way better since then, and that's part of the story too.",
+   "t0": 227.465,
+   "t1": 230.546
+  },
+  {
+   "card": "PART 5 \u00b7 THE BOLT ERA",
+   "t": 231.236
+  },
+  {
+   "part": "BOLT",
+   "text": "Part five:",
+   "t0": 232.286,
+   "t1": 232.879
+  },
+  {
+   "part": "BOLT",
+   "text": "the Bolt era!",
+   "t0": 233.119,
+   "t1": 233.879
+  },
+  {
+   "part": "BOLT",
+   "text": "Then came Usain Bolt.",
+   "t0": 234.119,
+   "t1": 235.294
+  },
+  {
+   "part": "BOLT",
+   "text": "In two thousand eight, in Beijing, he ran nine point six nine, and he was celebrating before the line.",
+   "t0": 235.534,
+   "t1": 239.95
+  },
+  {
+   "part": "BOLT",
+   "text": "One year later in Berlin, he ran nine point five eight.",
+   "t0": 240.19,
+   "t1": 242.571
+  },
+  {
+   "part": "BOLT",
+   "text": "And nineteen point one nine in the two hundred.",
+   "t0": 242.811,
+   "t1": 244.85
+  },
+  {
+   "part": "BOLT",
+   "text": "At top speed, he hit about twenty seven point eight miles per hour.",
+   "t0": 245.09,
+   "t1": 248.0
+  },
+  {
+   "part": "BOLT",
+   "text": "He was six foot five, which is supposed to be too tall for a sprinter.",
+   "t0": 248.24,
+   "t1": 251.2
+  },
+  {
+   "part": "BOLT",
+   "text": "Tall guys are slow out of the blocks.",
+   "t0": 251.44,
+   "t1": 253.097
+  },
+  {
+   "part": "BOLT",
+   "text": "But once he got going, those long strides ate up the track.",
+   "t0": 253.337,
+   "t1": 255.842
+  },
+  {
+   "part": "BOLT",
+   "text": "He ran the hundred in about forty one steps.",
+   "t0": 256.082,
+   "t1": 258.144
+  },
+  {
+   "part": "BOLT",
+   "text": "Most of the other guys needed around forty five.",
+   "t0": 258.384,
+   "t1": 260.467
+  },
+  {
+   "part": "BOLT",
+   "text": "Now watch the history of the hundred, all in one race.",
+   "t0": 260.707,
+   "t1": 263.148
+  },
+  {
+   "part": "BOLT",
+   "text": "Same hundred meters.",
+   "t0": 263.388,
+   "t1": 264.547
+  },
+  {
+   "part": "BOLT",
+   "text": "More than a hundred years of progress.",
+   "t0": 264.787,
+   "t1": 266.385
+  },
+  {
+   "part": "BOLT",
+   "text": "When Bolt hits the line, the nineteen twelve record holder is still about ten meters back.",
+   "t0": 266.625,
+   "t1": 270.542
+  },
+  {
+   "part": "BOLT",
+   "text": "And the eighteen ninety six champ is about twenty meters back.",
+   "t0": 270.782,
+   "t1": 273.281
+  },
+  {
+   "part": "BOLT",
+   "text": "Some of that is talent.",
+   "t0": 273.521,
+   "t1": 274.468
+  },
+  {
+   "part": "BOLT",
+   "text": "But a lot of it is everything we just talked about.",
+   "t0": 274.708,
+   "t1": 276.706
+  },
+  {
+   "card": "PART 6 \u00b7 THE WOMEN",
+   "t": 277.396
+  },
+  {
+   "part": "WOMEN",
+   "text": "Part six:",
+   "t0": 278.446,
+   "t1": 278.98
+  },
+  {
+   "part": "WOMEN",
+   "text": "the women!",
+   "t0": 279.22,
+   "t1": 279.706
+  },
+  {
+   "part": "WOMEN",
+   "text": "Women weren't even allowed to run track at the Olympics until nineteen twenty eight.",
+   "t0": 279.946,
+   "t1": 283.106
+  },
+  {
+   "part": "WOMEN",
+   "text": "That year, a sixteen year old named Betty Robinson won the first women's Olympic hundred, in twelve point two.",
+   "t0": 283.346,
+   "t1": 288.139
+  },
+  {
+   "part": "WOMEN",
+   "text": "In nineteen sixty, Wilma Rudolph won three gold medals in Rome.",
+   "t0": 288.379,
+   "t1": 291.484
+  },
+  {
+   "part": "WOMEN",
+   "text": "As a kid, she had polio, and wore a brace on her leg.",
+   "t0": 291.724,
+   "t1": 294.085
+  },
+  {
+   "part": "WOMEN",
+   "text": "Doctors said she might never walk normally.",
+   "t0": 294.325,
+   "t1": 296.176
+  },
+  {
+   "part": "WOMEN",
+   "text": "Then she became the fastest woman in the world.",
+   "t0": 296.416,
+   "t1": 298.314
+  },
+  {
+   "part": "WOMEN",
+   "text": "In nineteen eighty eight, Florence Griffith Joyner ran ten point four nine in the hundred, and twenty one point three four in the two hundred.",
+   "t0": 298.554,
+   "t1": 304.613
+  },
+  {
+   "part": "WOMEN",
+   "text": "Both records are still standing, almost forty years later.",
+   "t0": 304.853,
+   "t1": 307.478
+  },
+  {
+   "part": "WOMEN",
+   "text": "And Marita Koch's four hundred record, forty seven point six zero, has been standing since nineteen eighty five.",
+   "t0": 307.718,
+   "t1": 312.801
+  },
+  {
+   "part": "WOMEN",
+   "text": "She ran for East Germany, a country later proven to have a state doping program.",
+   "t0": 313.041,
+   "t1": 316.797
+  },
+  {
+   "part": "WOMEN",
+   "text": "So some of those old women's records are really hard to compare.",
+   "t0": 317.037,
+   "t1": 319.787
+  },
+  {
+   "part": "WOMEN",
+   "text": "But today's women are coming for everything.",
+   "t0": 320.027,
+   "t1": 321.958
+  },
+  {
+   "part": "WOMEN",
+   "text": "Elaine Thompson Herah ran ten point six one at the Tokyo Olympics, an Olympic record.",
+   "t0": 322.198,
+   "t1": 326.302
+  },
+  {
+   "part": "WOMEN",
+   "text": "Sydney McLaughlin Levrone keeps breaking her own hurdles world record, and got it down to fifty point three seven in Paris.",
+   "t0": 326.542,
+   "t1": 332.299
+  },
+  {
+   "part": "WOMEN",
+   "text": "And Julien Alfred won the hundred in Paris, the first Olympic medal ever for her country, Saint Lucia.",
+   "t0": 332.539,
+   "t1": 337.149
+  },
+  {
+   "part": "WOMEN",
+   "text": "A whole island watched a girl become the fastest woman alive.",
+   "t0": 337.389,
+   "t1": 340.067
+  },
+  {
+   "part": "WOMEN",
+   "text": "That's what speed does.",
+   "t0": 340.307,
+   "t1": 341.279
+  },
+  {
+   "card": "PART 7 \u00b7 SOCIAL MEDIA",
+   "t": 341.969
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Part seven:",
+   "t0": 343.019,
+   "t1": 343.661
+  },
+  {
+   "part": "SOCIAL",
+   "text": "social media!",
+   "t0": 343.901,
+   "t1": 344.706
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Here's the part nobody talks about.",
+   "t0": 344.946,
+   "t1": 346.532
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Back in the day, if you wanted to learn how to sprint, you needed a great coach nearby.",
+   "t0": 346.772,
+   "t1": 350.25
+  },
+  {
+   "part": "SOCIAL",
+   "text": "If your coach didn't know it, you didn't know it.",
+   "t0": 350.49,
+   "t1": 352.201
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Now, it's in your pocket.",
+   "t0": 352.441,
+   "t1": 353.379
+  },
+  {
+   "part": "SOCIAL",
+   "text": "On YouTube, Instagram, and TikTok, you can watch Olympians train.",
+   "t0": 353.619,
+   "t1": 356.769
+  },
+  {
+   "part": "SOCIAL",
+   "text": "You can see their drills, their warmups, their lifts, and their starts in slow motion.",
+   "t0": 357.009,
+   "t1": 360.344
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Top coaches post full workouts for free.",
+   "t0": 360.584,
+   "t1": 362.621
+  },
+  {
+   "part": "SOCIAL",
+   "text": "A kid in a small town can learn the same block start as a pro.",
+   "t0": 362.861,
+   "t1": 365.55
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Your phone can film at two hundred forty frames per second, so you can check your own form after every rep.",
+   "t0": 365.79,
+   "t1": 370.472
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Results are online too.",
+   "t0": 370.712,
+   "t1": 371.902
+  },
+  {
+   "part": "SOCIAL",
+   "text": "You can look up every kid in your state, see their times, and know exactly who you have to beat.",
+   "t0": 372.142,
+   "t1": 375.796
+  },
+  {
+   "part": "SOCIAL",
+   "text": "That pushes everybody.",
+   "t0": 376.036,
+   "t1": 377.087
+  },
+  {
+   "part": "SOCIAL",
+   "text": "And when a high schooler runs a crazy time, the whole country sees it the same night.",
+   "t0": 377.327,
+   "t1": 380.728
+  },
+  {
+   "part": "SOCIAL",
+   "text": "That makes the next kid believe it's possible.",
+   "t0": 380.968,
+   "t1": 382.81
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Remember the four minute mile?",
+   "t0": 383.05,
+   "t1": 384.31
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Nobody could break it, until Roger Bannister did it in nineteen fifty four.",
+   "t0": 384.55,
+   "t1": 387.816
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Weeks later, somebody else broke it too.",
+   "t0": 388.056,
+   "t1": 389.622
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Once people see it's possible, they go do it.",
+   "t0": 389.862,
+   "t1": 391.78
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Social media is that, every single day.",
+   "t0": 392.02,
+   "t1": 393.954
+  },
+  {
+   "part": "SOCIAL",
+   "text": "But be careful.",
+   "t0": 394.194,
+   "t1": 394.942
+  },
+  {
+   "part": "SOCIAL",
+   "text": "There's a lot of bad advice online too.",
+   "t0": 395.182,
+   "t1": 396.888
+  },
+  {
+   "part": "SOCIAL",
+   "text": "Learn from people with real results.",
+   "t0": 397.128,
+   "t1": 398.785
+  },
+  {
+   "card": "PART 8 \u00b7 THE FASTEST GENERATION",
+   "t": 399.475
+  },
+  {
+   "part": "GEN",
+   "text": "Part eight:",
+   "t0": 400.525,
+   "t1": 401.059
+  },
+  {
+   "part": "GEN",
+   "text": "the fastest generation!",
+   "t0": 401.299,
+   "t1": 402.466
+  },
+  {
+   "part": "GEN",
+   "text": "So, are we the fastest generation ever?",
+   "t0": 402.706,
+   "t1": 404.462
+  },
+  {
+   "part": "GEN",
+   "text": "Look at the depth.",
+   "t0": 404.702,
+   "t1": 405.376
+  },
+  {
+   "part": "GEN",
+   "text": "In nineteen sixty eight, one man had broken ten seconds with electronic timing.",
+   "t0": 405.616,
+   "t1": 409.301
+  },
+  {
+   "part": "GEN",
+   "text": "Today, well over a hundred and fifty men have done it.",
+   "t0": 409.541,
+   "t1": 411.697
+  },
+  {
+   "part": "GEN",
+   "text": "At the Paris Olympics in twenty twenty four, all eight men in the hundred final ran under ten seconds.",
+   "t0": 411.937,
+   "t1": 416.588
+  },
+  {
+   "part": "GEN",
+   "text": "Noah Lyles won by five thousandths of a second.",
+   "t0": 416.828,
+   "t1": 419.064
+  },
+  {
+   "part": "GEN",
+   "text": "Five thousandths.",
+   "t0": 419.304,
+   "t1": 420.126
+  },
+  {
+   "part": "GEN",
+   "text": "And the kids are getting scary.",
+   "t0": 420.366,
+   "t1": 421.588
+  },
+  {
+   "part": "GEN",
+   "text": "Quincy Wilson ran for Team USA at the Olympics when he was just sixteen.",
+   "t0": 421.828,
+   "t1": 425.007
+  },
+  {
+   "part": "GEN",
+   "text": "Gout Gout from Australia ran twenty point zero four in the two hundred, at sixteen.",
+   "t0": 425.247,
+   "t1": 429.26
+  },
+  {
+   "part": "GEN",
+   "text": "Times that would have won Olympic gold in the nineteen sixties are showing up at high school meets.",
+   "t0": 429.5,
+   "t1": 433.725
+  },
+  {
+   "part": "GEN",
+   "text": "So what makes this the fastest generation?",
+   "t0": 433.965,
+   "t1": 435.673
+  },
+  {
+   "part": "GEN",
+   "text": "Better tracks.",
+   "t0": 435.913,
+   "t1": 436.537
+  },
+  {
+   "part": "GEN",
+   "text": "Better spikes.",
+   "t0": 436.777,
+   "t1": 437.446
+  },
+  {
+   "part": "GEN",
+   "text": "Real science.",
+   "t0": 437.686,
+   "t1": 438.464
+  },
+  {
+   "part": "GEN",
+   "text": "Full time pros.",
+   "t0": 438.704,
+   "t1": 439.594
+  },
+  {
+   "part": "GEN",
+   "text": "And knowledge that's free for anybody with a phone.",
+   "t0": 439.834,
+   "t1": 441.904
+  },
+  {
+   "part": "GEN",
+   "text": "But here's the thing.",
+   "t0": 442.144,
+   "t1": 443.004
+  },
+  {
+   "part": "GEN",
+   "text": "The tools are the same for everybody now.",
+   "t0": 443.244,
+   "t1": 445.068
+  },
+  {
+   "part": "GEN",
+   "text": "Every kid can find the drills.",
+   "t0": 445.308,
+   "t1": 446.747
+  },
+  {
+   "part": "GEN",
+   "text": "So the difference is what you do with them.",
+   "t0": 446.987,
+   "t1": 448.581
+  },
+  {
+   "part": "GEN",
+   "text": "The work still has to be done by you.",
+   "t0": 448.821,
+   "t1": 450.42
+  },
+  {
+   "part": "GEN",
+   "text": "Will someone break nine point five eight?",
+   "t0": 450.66,
+   "t1": 452.286
+  },
+  {
+   "part": "GEN",
+   "text": "Some scientists think the human limit might be somewhere in the nine point four range.",
+   "t0": 452.526,
+   "t1": 456.213
+  },
+  {
+   "part": "GEN",
+   "text": "Maybe that person is in high school right now.",
+   "t0": 456.453,
+   "t1": 458.39
+  },
+  {
+   "part": "GEN",
+   "text": "Maybe they're watching this video.",
+   "t0": 458.63,
+   "t1": 459.941
+  },
+  {
+   "part": "OUTRO",
+   "text": "So tell me in the comments.",
+   "t0": 460.581,
+   "t1": 461.709
+  },
+  {
+   "part": "OUTRO",
+   "text": "Prime Bolt, versus Jesse Owens with modern spikes, blocks, and a rubber track.",
+   "t0": 461.949,
+   "t1": 465.511
+  },
+  {
+   "part": "OUTRO",
+   "text": "Who wins?",
+   "t0": 465.751,
+   "t1": 466.304
+  },
+  {
+   "part": "OUTRO",
+   "text": "And drop your hundred time, so we can see how fast this generation really is.",
+   "t0": 466.544,
+   "t1": 469.903
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or get left in the last generation!",
+   "t0": 470.143,
+   "t1": 472.831
+  }
+ ],
+ "dur": 482.671
+}

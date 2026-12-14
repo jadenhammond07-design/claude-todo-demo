@@ -1,0 +1,1276 @@
+[
+ {
+  "cap": "In 1896, the fastest man on Earth ran the 100m in 12 seconds.",
+  "scene": {
+   "t": "year",
+   "y": "1896",
+   "sub": "100M WINNER \u00b7 12.0 SECONDS",
+   "old": 1,
+   "yr": 1896
+  }
+ },
+ {
+  "cap": "Today, a fast high school kid would beat him by 10+ meters.",
+  "scene": {
+   "t": "race",
+   "title": "1896 VS TODAY",
+   "r": [
+    [
+     "1896 OLYMPIC CHAMP",
+     12.0
+    ],
+    [
+     "FAST HIGH SCHOOLER",
+     10.3
+    ],
+    [
+     "USAIN BOLT",
+     9.58
+    ]
+   ],
+   "yr": 2026,
+   "spd": 2.4
+  }
+ },
+ {
+  "cap": "And Usain Bolt would beat him by 20.",
+  "scene": null
+ },
+ {
+  "cap": "So what happened?",
+  "scene": null
+ },
+ {
+  "cap": "Did humans just evolve?",
+  "scene": {
+   "t": "title",
+   "a": "DID HUMANS",
+   "b": "JUST EVOLVE?"
+  }
+ },
+ {
+  "cap": "Not really.",
+  "scene": null
+ },
+ {
+  "cap": "Our bodies are basically the same as 100 years ago.",
+  "scene": {
+   "t": "title",
+   "a": "SAME BODIES",
+   "b": "NEW EVERYTHING"
+  }
+ },
+ {
+  "cap": "What changed is everything around them.",
+  "scene": {
+   "t": "list",
+   "title": "WHAT CHANGED",
+   "items": [
+    "TRACKS",
+    "SPIKES",
+    "STARTING BLOCKS",
+    "TIMING",
+    "SCIENCE",
+    "KNOWLEDGE"
+   ]
+  }
+ },
+ {
+  "cap": "The tracks, the spikes, the science, the money, and the biggest one nobody talks about, knowledge.",
+  "scene": null
+ },
+ {
+  "cap": "Today, a kid with a phone can learn more about sprinting than most coaches knew in 1960.",
+  "scene": {
+   "t": "icon",
+   "i": "phone",
+   "a": "KNOWLEDGE",
+   "b": "IN YOUR POCKET"
+  }
+ },
+ {
+  "cap": "This is the evolution of speed.",
+  "scene": {
+   "t": "title",
+   "a": "THE EVOLUTION",
+   "b": "OF SPEED",
+   "big": 1
+  }
+ },
+ {
+  "cap": "And why you might be part of the fastest generation in history.",
+  "scene": {
+   "t": "title",
+   "a": "THE FASTEST",
+   "b": "GENERATION EVER?"
+  }
+ },
+ {
+  "cap": "Let's go back to the start.",
+  "scene": null
+ },
+ {
+  "cap": "Part one:",
+  "scene": {
+   "t": "year",
+   "y": "1896",
+   "sub": "ATHENS \u00b7 FIRST MODERN OLYMPICS",
+   "old": 1,
+   "yr": 1896
+  }
+ },
+ {
+  "cap": "the old days!",
+  "scene": null
+ },
+ {
+  "cap": "Athens, 1896.",
+  "scene": null
+ },
+ {
+  "cap": "The first modern Olympics.",
+  "scene": null
+ },
+ {
+  "cap": "The 100m winner was an American named Thomas Burke.",
+  "scene": {
+   "t": "stat",
+   "big": "12.0",
+   "label": "THOMAS BURKE \u00b7 1896",
+   "old": 1
+  }
+ },
+ {
+  "cap": "His time was 12 seconds flat.",
+  "scene": null
+ },
+ {
+  "cap": "And he did something that looked weird at the time.",
+  "scene": {
+   "t": "crouch",
+   "old": 1
+  }
+ },
+ {
+  "cap": "He crouched down to start.",
+  "scene": null
+ },
+ {
+  "cap": "Most runners back then just stood up and leaned forward.",
+  "scene": null
+ },
+ {
+  "cap": "Now look at what they ran on.",
+  "scene": {
+   "t": "icon",
+   "i": "cinder",
+   "a": "CINDER TRACK",
+   "b": "ASH + DIRT",
+   "old": 1
+  }
+ },
+ {
+  "cap": "No rubber track.",
+  "scene": null
+ },
+ {
+  "cap": "They ran on cinders, which is basically crushed up ash and dirt.",
+  "scene": null
+ },
+ {
+  "cap": "It was soft, it was loose, and it soaked up energy every single step.",
+  "scene": null
+ },
+ {
+  "cap": "No starting blocks either.",
+  "scene": {
+   "t": "icon",
+   "i": "shovel",
+   "a": "NO BLOCKS",
+   "b": "DIG YOUR OWN HOLES",
+   "old": 1
+  }
+ },
+ {
+  "cap": "Sprinters carried little shovels and dug holes in the track for their feet.",
+  "scene": null
+ },
+ {
+  "cap": "Their shoes were heavy leather, with long metal spikes.",
+  "scene": {
+   "t": "icon",
+   "i": "shoe_old",
+   "a": "LEATHER SPIKES",
+   "b": "HEAVY",
+   "old": 1
+  }
+ },
+ {
+  "cap": "And the time came from a man with a stopwatch, pressing a button with his thumb.",
+  "scene": {
+   "t": "icon",
+   "i": "watch",
+   "a": "HAND TIMING",
+   "b": "A THUMB ON A BUTTON",
+   "old": 1
+  }
+ },
+ {
+  "cap": "Hand times usually came out faster than the real time, because the timer reacts late to the gun.",
+  "scene": null
+ },
+ {
+  "cap": "In 1912, the first official world record was set: 10.6.",
+  "scene": {
+   "t": "chart",
+   "upto": 1912,
+   "yr": 1912
+  }
+ },
+ {
+  "cap": "And these guys were amateurs.",
+  "scene": {
+   "t": "list",
+   "title": "1900s SPRINTER",
+   "items": [
+    "DAY JOB",
+    "NO PRO COACH",
+    "A FEW RUNS A WEEK",
+    "NO MONEY"
+   ],
+   "old": 1
+  }
+ },
+ {
+  "cap": "They had day jobs.",
+  "scene": null
+ },
+ {
+  "cap": "Training was a few runs a week, and maybe some calisthenics.",
+  "scene": null
+ },
+ {
+  "cap": "Nobody was paying them to be fast.",
+  "scene": null
+ },
+ {
+  "cap": "Part two:",
+  "scene": {
+   "t": "year",
+   "y": "1936",
+   "sub": "BERLIN OLYMPICS",
+   "old": 1,
+   "yr": 1936
+  }
+ },
+ {
+  "cap": "Jesse Owens!",
+  "scene": null
+ },
+ {
+  "cap": "1936.",
+  "scene": null
+ },
+ {
+  "cap": "Jesse Owens goes to the Berlin Olympics and wins 4 gold medals.",
+  "scene": {
+   "t": "stat",
+   "big": "4",
+   "label": "GOLD MEDALS \u00b7 BERLIN 1936",
+   "old": 1
+  }
+ },
+ {
+  "cap": "The 100, the 200, the long jump, and the relay.",
+  "scene": {
+   "t": "list",
+   "title": "OWENS \u00b7 1936",
+   "items": [
+    "100M",
+    "200M",
+    "LONG JUMP",
+    "4X100 RELAY"
+   ],
+   "old": 1
+  }
+ },
+ {
+  "cap": "That same year, he ran 10.2 in the 100. A world record.",
+  "scene": {
+   "t": "stat",
+   "big": "10.2",
+   "label": "JESSE OWENS \u00b7 WORLD RECORD",
+   "old": 1
+  }
+ },
+ {
+  "cap": "On cinders.",
+  "scene": {
+   "t": "list",
+   "title": "HE DID IT WITH",
+   "items": [
+    "CINDERS",
+    "HOLES HE DUG",
+    "HAND TIMING",
+    "LEATHER SPIKES"
+   ],
+   "old": 1
+  }
+ },
+ {
+  "cap": "Out of holes he dug himself.",
+  "scene": null
+ },
+ {
+  "cap": "With a hand timer.",
+  "scene": null
+ },
+ {
+  "cap": "Think about that.",
+  "scene": null
+ },
+ {
+  "cap": "A lot of people who study sprinting think that with blocks, modern spikes, and a rubber track, Owens would have been way closer to today's guys than his time says.",
+  "scene": {
+   "t": "versus",
+   "a": "OWENS 1936",
+   "b": "+ MODERN GEAR",
+   "c": "= ?"
+  }
+ },
+ {
+  "cap": "Same human.",
+  "scene": {
+   "t": "title",
+   "a": "SAME HUMAN",
+   "b": "DIFFERENT TOOLS"
+  }
+ },
+ {
+  "cap": "Different tools.",
+  "scene": null
+ },
+ {
+  "cap": "And that's the first big lesson in this video.",
+  "scene": null
+ },
+ {
+  "cap": "A lot of the speed we gained didn't come from new bodies.",
+  "scene": {
+   "t": "title",
+   "a": "NEW TOOLS",
+   "b": "NOT NEW BODIES"
+  }
+ },
+ {
+  "cap": "It came from new tools.",
+  "scene": null
+ },
+ {
+  "cap": "Part three:",
+  "scene": {
+   "t": "list",
+   "title": "THE GEAR",
+   "items": [
+    "STARTING BLOCKS",
+    "RUBBER TRACKS",
+    "ELECTRONIC TIMING",
+    "SUPER SPIKES"
+   ],
+   "yr": 1948
+  }
+ },
+ {
+  "cap": "the gear!",
+  "scene": null
+ },
+ {
+  "cap": "Let's go through what changed, one piece at a time.",
+  "scene": null
+ },
+ {
+  "cap": "Number one, starting blocks.",
+  "scene": {
+   "t": "icon",
+   "i": "blocks",
+   "a": "STARTING BLOCKS",
+   "b": "OLYMPICS \u00b7 1948",
+   "yr": 1948
+  }
+ },
+ {
+  "cap": "Blocks showed up in the 1930s, and by the 1948 Olympics, sprinters were using them.",
+  "scene": null
+ },
+ {
+  "cap": "Now you could push off something solid, instead of slipping in dirt.",
+  "scene": null
+ },
+ {
+  "cap": "Number two, the track itself.",
+  "scene": {
+   "t": "icon",
+   "i": "track",
+   "a": "RUBBER TRACK",
+   "b": "MEXICO CITY \u00b7 1968",
+   "yr": 1968
+  }
+ },
+ {
+  "cap": "At the 1968 Olympics in Mexico City, sprinters ran on a synthetic track for the first time.",
+  "scene": null
+ },
+ {
+  "cap": "Rubber gives energy back.",
+  "scene": {
+   "t": "title",
+   "a": "RUBBER GIVES IT BACK",
+   "b": "CINDERS EAT IT"
+  }
+ },
+ {
+  "cap": "Cinders eat it.",
+  "scene": null
+ },
+ {
+  "cap": "And at those same Games, Jim Hines ran 9.95.",
+  "scene": {
+   "t": "stat",
+   "big": "9.95",
+   "label": "JIM HINES \u00b7 1968"
+  }
+ },
+ {
+  "cap": "The first sub-10 100m with electronic timing.",
+  "scene": {
+   "t": "chart",
+   "upto": 1968
+  }
+ },
+ {
+  "cap": "Which brings us to number three, the clock.",
+  "scene": {
+   "t": "icon",
+   "i": "clock",
+   "a": "FULLY AUTOMATIC TIMING",
+   "b": "REQUIRED FOR RECORDS \u00b7 1977",
+   "yr": 1977
+  }
+ },
+ {
+  "cap": "Fully automatic timing became required for world records in 1977.",
+  "scene": null
+ },
+ {
+  "cap": "Now times are measured to the thousandth of a second, by a camera, not a thumb.",
+  "scene": {
+   "t": "stat",
+   "big": "0.001",
+   "label": "SECONDS \u00b7 MEASURED BY CAMERA"
+  }
+ },
+ {
+  "cap": "Number four, the spikes.",
+  "scene": {
+   "t": "icon",
+   "i": "spike",
+   "a": "SUPER SPIKES",
+   "b": "CARBON PLATE + FOAM",
+   "yr": 2021
+  }
+ },
+ {
+  "cap": "Spikes went from heavy leather, to light synthetic shoes, to what we have now.",
+  "scene": null
+ },
+ {
+  "cap": "Carbon plates and super foams.",
+  "scene": null
+ },
+ {
+  "cap": "Around 2020, the new super spikes hit the track, and records started falling.",
+  "scene": null
+ },
+ {
+  "cap": "At the Tokyo Olympics, both 400m hurdles world records went down.",
+  "scene": {
+   "t": "stat2",
+   "a": "45.94",
+   "al": "KARSTEN WARHOLM",
+   "b": "51.46",
+   "bl": "SYDNEY McLAUGHLIN",
+   "title": "400M HURDLES WORLD RECORDS \u00b7 TOKYO"
+  }
+ },
+ {
+  "cap": "Karsten Warholm ran 45.94.",
+  "scene": null
+ },
+ {
+  "cap": "Sydney McLaughlin ran 51.46.",
+  "scene": null
+ },
+ {
+  "cap": "Talent did that.",
+  "scene": {
+   "t": "title",
+   "a": "TALENT DID THAT",
+   "b": "THE GEAR HELPED"
+  }
+ },
+ {
+  "cap": "But the shoes and the track helped.",
+  "scene": null
+ },
+ {
+  "cap": "Part four:",
+  "scene": {
+   "t": "title",
+   "a": "AMATEURS",
+   "b": "TO PROS",
+   "yr": 1985
+  }
+ },
+ {
+  "cap": "the science!",
+  "scene": null
+ },
+ {
+  "cap": "For most of history, track was an amateur sport.",
+  "scene": null
+ },
+ {
+  "cap": "If you got paid to run, you could get banned from the Olympics.",
+  "scene": {
+   "t": "title",
+   "a": "GET PAID?",
+   "b": "GET BANNED.",
+   "red": 1
+  }
+ },
+ {
+  "cap": "That started to change in the 1980s, when athletes could finally make real money from the sport.",
+  "scene": null
+ },
+ {
+  "cap": "And when athletes get paid, they can train full time.",
+  "scene": {
+   "t": "list",
+   "title": "FULL-TIME TEAM",
+   "items": [
+    "COACHES",
+    "PHYSICAL THERAPISTS",
+    "NUTRITIONISTS",
+    "SCIENTISTS"
+   ]
+  }
+ },
+ {
+  "cap": "Full time athletes means full time coaches, physical therapists, nutritionists, and scientists.",
+  "scene": null
+ },
+ {
+  "cap": "Force plates measure how hard you push the ground.",
+  "scene": {
+   "t": "icon",
+   "i": "plate",
+   "a": "FORCE PLATES",
+   "b": "HOW HARD YOU HIT THE GROUND"
+  }
+ },
+ {
+  "cap": "High speed cameras break down every single step.",
+  "scene": {
+   "t": "icon",
+   "i": "camera",
+   "a": "HIGH-SPEED VIDEO",
+   "b": "EVERY STEP, FRAME BY FRAME"
+  }
+ },
+ {
+  "cap": "And here's a crazy one.",
+  "scene": null
+ },
+ {
+  "cap": "For a long time, coaches told sprinters to stay out of the weight room, because they thought muscle would make them slow.",
+  "scene": {
+   "t": "title",
+   "a": "\"WEIGHTS MAKE",
+   "b": "YOU SLOW\"",
+   "red": 1
+  }
+ },
+ {
+  "cap": "Today, pretty much every elite sprinter lifts.",
+  "scene": {
+   "t": "icon",
+   "i": "weights",
+   "a": "EVERY ELITE SPRINTER LIFTS",
+   "b": "SQUATS \u00b7 CLEANS \u00b7 JUMPS"
+  }
+ },
+ {
+  "cap": "Squats, cleans, jumps.",
+  "scene": null
+ },
+ {
+  "cap": "Strength is speed.",
+  "scene": {
+   "t": "title",
+   "a": "STRENGTH",
+   "b": "= SPEED",
+   "big": 1
+  }
+ },
+ {
+  "cap": "Food, sleep, and recovery became part of training too.",
+  "scene": {
+   "t": "list",
+   "title": "TRAINING NOW",
+   "items": [
+    "FOOD",
+    "SLEEP",
+    "RECOVERY",
+    "DATA"
+   ]
+  }
+ },
+ {
+  "cap": "Now, we have to be real about one thing.",
+  "scene": null
+ },
+ {
+  "cap": "Some of the fastest times in history were helped by drugs.",
+  "scene": {
+   "t": "stat",
+   "big": "9.79",
+   "label": "BEN JOHNSON \u00b7 1988 \u00b7 STRIPPED",
+   "strike": 1
+  }
+ },
+ {
+  "cap": "In 1988, Ben Johnson ran 9.79 at the Olympics, then tested positive, and lost the gold and the record.",
+  "scene": null
+ },
+ {
+  "cap": "Testing has gotten way better since then, and that's part of the story too.",
+  "scene": null
+ },
+ {
+  "cap": "Part five:",
+  "scene": {
+   "t": "year",
+   "y": "2008",
+   "sub": "BEIJING OLYMPICS",
+   "yr": 2008
+  }
+ },
+ {
+  "cap": "the Bolt era!",
+  "scene": null
+ },
+ {
+  "cap": "Then came Usain Bolt.",
+  "scene": null
+ },
+ {
+  "cap": "In 2008, in Beijing, he ran 9.69, and he was celebrating before the line.",
+  "scene": {
+   "t": "stat",
+   "big": "9.69",
+   "label": "USAIN BOLT \u00b7 BEIJING 2008"
+  }
+ },
+ {
+  "cap": "One year later in Berlin, he ran 9.58.",
+  "scene": {
+   "t": "stat",
+   "big": "9.58",
+   "label": "USAIN BOLT \u00b7 BERLIN 2009 \u00b7 WORLD RECORD",
+   "gold": 1,
+   "yr": 2009
+  }
+ },
+ {
+  "cap": "And 19.19 in the 200.",
+  "scene": {
+   "t": "stat",
+   "big": "19.19",
+   "label": "200M \u00b7 WORLD RECORD",
+   "gold": 1
+  }
+ },
+ {
+  "cap": "At top speed, he hit about 27.8 miles per hour.",
+  "scene": {
+   "t": "speedo",
+   "v": 27.8
+  }
+ },
+ {
+  "cap": "He was 6'5\", which is supposed to be too tall for a sprinter.",
+  "scene": {
+   "t": "stat",
+   "big": "6'5\"",
+   "label": "\"TOO TALL\" FOR A SPRINTER"
+  }
+ },
+ {
+  "cap": "Tall guys are slow out of the blocks.",
+  "scene": null
+ },
+ {
+  "cap": "But once he got going, those long strides ate up the track.",
+  "scene": null
+ },
+ {
+  "cap": "He ran the 100 in about 41 steps.",
+  "scene": {
+   "t": "stat2",
+   "a": "41",
+   "al": "BOLT \u00b7 STEPS",
+   "b": "~45",
+   "bl": "MOST SPRINTERS",
+   "title": "STEPS TO RUN 100M"
+  }
+ },
+ {
+  "cap": "Most of the other guys needed around 45.",
+  "scene": null
+ },
+ {
+  "cap": "Now watch the history of the 100, all in one race.",
+  "scene": {
+   "t": "race",
+   "title": "100 YEARS \u00b7 ONE RACE",
+   "r": [
+    [
+     "BURKE 1896",
+     12.0
+    ],
+    [
+     "LIPPINCOTT 1912",
+     10.6
+    ],
+    [
+     "OWENS 1936",
+     10.2
+    ],
+    [
+     "HINES 1968",
+     9.95
+    ],
+    [
+     "LEWIS 1991",
+     9.86
+    ],
+    [
+     "GREENE 1999",
+     9.79
+    ],
+    [
+     "BOLT 2009",
+     9.58
+    ]
+   ],
+   "spd": 1.3
+  }
+ },
+ {
+  "cap": "Same 100 meters.",
+  "scene": null
+ },
+ {
+  "cap": "More than 100 years of progress.",
+  "scene": null
+ },
+ {
+  "cap": "When Bolt hits the line, the 1912 record holder is still about 10 meters back.",
+  "scene": null
+ },
+ {
+  "cap": "And the 1896 champ is about 20 meters back.",
+  "scene": null
+ },
+ {
+  "cap": "Some of that is talent.",
+  "scene": {
+   "t": "chart",
+   "upto": 2009
+  }
+ },
+ {
+  "cap": "But a lot of it is everything we just talked about.",
+  "scene": null
+ },
+ {
+  "cap": "Part six:",
+  "scene": {
+   "t": "year",
+   "y": "1928",
+   "sub": "WOMEN FINALLY ALLOWED IN OLYMPIC TRACK",
+   "old": 1,
+   "yr": 1928
+  }
+ },
+ {
+  "cap": "the women!",
+  "scene": null
+ },
+ {
+  "cap": "Women weren't even allowed to run track at the Olympics until 1928.",
+  "scene": null
+ },
+ {
+  "cap": "That year, a 16-year-old named Betty Robinson won the first women's Olympic 100, in 12.2.",
+  "scene": {
+   "t": "stat",
+   "big": "12.2",
+   "label": "BETTY ROBINSON \u00b7 AGE 16 \u00b7 1928",
+   "old": 1
+  }
+ },
+ {
+  "cap": "In 1960, Wilma Rudolph won 3 gold medals in Rome.",
+  "scene": {
+   "t": "stat",
+   "big": "3",
+   "label": "GOLD MEDALS \u00b7 WILMA RUDOLPH \u00b7 ROME 1960",
+   "old": 1,
+   "yr": 1960
+  }
+ },
+ {
+  "cap": "As a kid, she had polio, and wore a brace on her leg.",
+  "scene": null
+ },
+ {
+  "cap": "Doctors said she might never walk normally.",
+  "scene": null
+ },
+ {
+  "cap": "Then she became the fastest woman in the world.",
+  "scene": null
+ },
+ {
+  "cap": "In 1988, Florence Griffith Joyner ran 10.49 in the 100, and 21.34 in the 200.",
+  "scene": {
+   "t": "stat2",
+   "a": "10.49",
+   "al": "FLOJO \u00b7 100M",
+   "b": "21.34",
+   "bl": "FLOJO \u00b7 200M",
+   "title": "WORLD RECORDS \u00b7 1988 \u00b7 STILL STANDING",
+   "yr": 1988
+  }
+ },
+ {
+  "cap": "Both records are still standing, almost 40 years later.",
+  "scene": null
+ },
+ {
+  "cap": "And Marita Koch's 400 record, 47.60, has been standing since 1985.",
+  "scene": {
+   "t": "stat",
+   "big": "47.60",
+   "label": "MARITA KOCH \u00b7 400M \u00b7 1985"
+  }
+ },
+ {
+  "cap": "She ran for East Germany, a country later proven to have a state doping program.",
+  "scene": {
+   "t": "title",
+   "a": "EAST GERMANY",
+   "b": "STATE DOPING PROGRAM",
+   "red": 1
+  }
+ },
+ {
+  "cap": "So some of those old women's records are really hard to compare.",
+  "scene": null
+ },
+ {
+  "cap": "But today's women are coming for everything.",
+  "scene": {
+   "t": "list",
+   "title": "TODAY'S WOMEN",
+   "items": [
+    "THOMPSON-HERAH \u00b7 10.61 OLYMPIC RECORD",
+    "McLAUGHLIN-LEVRONE \u00b7 400H RECORDS",
+    "JULIEN ALFRED \u00b7 PARIS GOLD"
+   ]
+  }
+ },
+ {
+  "cap": "Elaine Thompson-Herah ran 10.61 at the Tokyo Olympics, an Olympic record.",
+  "scene": null
+ },
+ {
+  "cap": "Sydney McLaughlin-Levrone keeps breaking her own hurdles world record, and got it down to 50.37 in Paris.",
+  "scene": null
+ },
+ {
+  "cap": "And Julien Alfred won the 100 in Paris, the first Olympic medal ever for her country, Saint Lucia.",
+  "scene": null
+ },
+ {
+  "cap": "A whole island watched a girl become the fastest woman alive.",
+  "scene": null
+ },
+ {
+  "cap": "That's what speed does.",
+  "scene": null
+ },
+ {
+  "cap": "Part seven:",
+  "scene": {
+   "t": "title",
+   "a": "KNOWLEDGE",
+   "b": "WAS LOCKED UP",
+   "yr": 2015
+  }
+ },
+ {
+  "cap": "social media!",
+  "scene": null
+ },
+ {
+  "cap": "Here's the part nobody talks about.",
+  "scene": null
+ },
+ {
+  "cap": "Back in the day, if you wanted to learn how to sprint, you needed a great coach nearby.",
+  "scene": null
+ },
+ {
+  "cap": "If your coach didn't know it, you didn't know it.",
+  "scene": null
+ },
+ {
+  "cap": "Now, it's in your pocket.",
+  "scene": {
+   "t": "phone",
+   "mode": "feed"
+  }
+ },
+ {
+  "cap": "On YouTube, Instagram, and TikTok, you can watch Olympians train.",
+  "scene": null
+ },
+ {
+  "cap": "You can see their drills, their warmups, their lifts, and their starts in slow motion.",
+  "scene": null
+ },
+ {
+  "cap": "Top coaches post full workouts for free.",
+  "scene": null
+ },
+ {
+  "cap": "A kid in a small town can learn the same block start as a pro.",
+  "scene": null
+ },
+ {
+  "cap": "Your phone can film at 240 frames per second, so you can check your own form after every rep.",
+  "scene": {
+   "t": "phone",
+   "mode": "slowmo"
+  }
+ },
+ {
+  "cap": "Results are online too.",
+  "scene": {
+   "t": "phone",
+   "mode": "results"
+  }
+ },
+ {
+  "cap": "You can look up every kid in your state, see their times, and know exactly who you have to beat.",
+  "scene": null
+ },
+ {
+  "cap": "That pushes everybody.",
+  "scene": null
+ },
+ {
+  "cap": "And when a high schooler runs a crazy time, the whole country sees it the same night.",
+  "scene": {
+   "t": "phone",
+   "mode": "viral"
+  }
+ },
+ {
+  "cap": "That makes the next kid believe it's possible.",
+  "scene": null
+ },
+ {
+  "cap": "Remember the 4-minute mile?",
+  "scene": {
+   "t": "stat",
+   "big": "3:59.4",
+   "label": "ROGER BANNISTER \u00b7 1954",
+   "old": 1,
+   "yr": 1954
+  }
+ },
+ {
+  "cap": "Nobody could break it, until Roger Bannister did it in 1954.",
+  "scene": null
+ },
+ {
+  "cap": "Weeks later, somebody else broke it too.",
+  "scene": null
+ },
+ {
+  "cap": "Once people see it's possible, they go do it.",
+  "scene": {
+   "t": "title",
+   "a": "SEE IT.",
+   "b": "BELIEVE IT. DO IT."
+  }
+ },
+ {
+  "cap": "Social media is that, every single day.",
+  "scene": null
+ },
+ {
+  "cap": "But be careful.",
+  "scene": {
+   "t": "title",
+   "a": "WARNING",
+   "b": "BAD ADVICE IS FREE TOO",
+   "red": 1
+  }
+ },
+ {
+  "cap": "There's a lot of bad advice online too.",
+  "scene": null
+ },
+ {
+  "cap": "Learn from people with real results.",
+  "scene": null
+ },
+ {
+  "cap": "Part eight:",
+  "scene": {
+   "t": "title",
+   "a": "THE FASTEST",
+   "b": "GENERATION",
+   "yr": 2024
+  }
+ },
+ {
+  "cap": "the fastest generation!",
+  "scene": null
+ },
+ {
+  "cap": "So, are we the fastest generation ever?",
+  "scene": null
+ },
+ {
+  "cap": "Look at the depth.",
+  "scene": {
+   "t": "stat2",
+   "a": "1",
+   "al": "SUB-10 MEN \u00b7 1968",
+   "b": "150+",
+   "bl": "SUB-10 MEN \u00b7 TODAY",
+   "title": "LEGAL SUB-10 100M (ELECTRONIC)"
+  }
+ },
+ {
+  "cap": "In 1968, one man had broken 10 seconds with electronic timing.",
+  "scene": null
+ },
+ {
+  "cap": "Today, well over 150 men have done it.",
+  "scene": null
+ },
+ {
+  "cap": "At the Paris Olympics in 2024, all 8 men in the 100m final ran under 10 seconds.",
+  "scene": {
+   "t": "bars",
+   "title": "PARIS 2024 \u00b7 100M FINAL",
+   "r": [
+    [
+     "LYLES",
+     9.79
+    ],
+    [
+     "THOMPSON",
+     9.79
+    ],
+    [
+     "KERLEY",
+     9.81
+    ],
+    [
+     "SIMBINE",
+     9.82
+    ],
+    [
+     "JACOBS",
+     9.85
+    ],
+    [
+     "TEBOGO",
+     9.86
+    ],
+    [
+     "BEDNAREK",
+     9.88
+    ],
+    [
+     "SEVILLE",
+     9.91
+    ]
+   ]
+  }
+ },
+ {
+  "cap": "Noah Lyles won by 0.005 seconds.",
+  "scene": null
+ },
+ {
+  "cap": "0.005.",
+  "scene": null
+ },
+ {
+  "cap": "And the kids are getting scary.",
+  "scene": {
+   "t": "list",
+   "title": "THE KIDS",
+   "items": [
+    "QUINCY WILSON \u00b7 OLYMPIAN AT 16",
+    "GOUT GOUT \u00b7 20.04 (200M) AT 16"
+   ]
+  }
+ },
+ {
+  "cap": "Quincy Wilson ran for Team USA at the Olympics when he was just 16.",
+  "scene": null
+ },
+ {
+  "cap": "Gout Gout from Australia ran 20.04 in the 200, at 16.",
+  "scene": null
+ },
+ {
+  "cap": "Times that would've won Olympic gold in the 1960s are showing up at high school meets.",
+  "scene": {
+   "t": "title",
+   "a": "1960s GOLD MEDAL TIMES",
+   "b": "AT HIGH SCHOOL MEETS"
+  }
+ },
+ {
+  "cap": "So what makes this the fastest generation?",
+  "scene": {
+   "t": "list",
+   "title": "WHY THIS GEN IS FASTEST",
+   "items": [
+    "BETTER TRACKS",
+    "BETTER SPIKES",
+    "REAL SCIENCE",
+    "FULL-TIME PROS",
+    "FREE KNOWLEDGE"
+   ]
+  }
+ },
+ {
+  "cap": "Better tracks.",
+  "scene": null
+ },
+ {
+  "cap": "Better spikes.",
+  "scene": null
+ },
+ {
+  "cap": "Real science.",
+  "scene": null
+ },
+ {
+  "cap": "Full time pros.",
+  "scene": null
+ },
+ {
+  "cap": "And knowledge that's free for anybody with a phone.",
+  "scene": null
+ },
+ {
+  "cap": "But here's the thing.",
+  "scene": {
+   "t": "title",
+   "a": "SAME TOOLS",
+   "b": "FOR EVERYBODY"
+  }
+ },
+ {
+  "cap": "The tools are the same for everybody now.",
+  "scene": null
+ },
+ {
+  "cap": "Every kid can find the drills.",
+  "scene": null
+ },
+ {
+  "cap": "So the difference is what you do with them.",
+  "scene": {
+   "t": "title",
+   "a": "THE DIFFERENCE",
+   "b": "IS YOU",
+   "big": 1
+  }
+ },
+ {
+  "cap": "The work still has to be done by you.",
+  "scene": null
+ },
+ {
+  "cap": "Will someone break 9.58?",
+  "scene": {
+   "t": "stat",
+   "big": "9.4?",
+   "label": "THE HUMAN LIMIT?",
+   "gold": 1,
+   "yr": 2026
+  }
+ },
+ {
+  "cap": "Some scientists think the human limit might be somewhere in the 9.4 range.",
+  "scene": null
+ },
+ {
+  "cap": "Maybe that person is in high school right now.",
+  "scene": null
+ },
+ {
+  "cap": "Maybe they're watching this video.",
+  "scene": null
+ },
+ {
+  "cap": "So tell me in the comments.",
+  "scene": {
+   "t": "versus",
+   "a": "PRIME BOLT",
+   "b": "VS",
+   "c": "OWENS + MODERN GEAR"
+  }
+ },
+ {
+  "cap": "Prime Bolt, versus Jesse Owens with modern spikes, blocks, and a rubber track.",
+  "scene": null
+ },
+ {
+  "cap": "Who wins?",
+  "scene": null
+ },
+ {
+  "cap": "And drop your 100 time, so we can see how fast this generation really is.",
+  "scene": {
+   "t": "follow"
+  }
+ },
+ {
+  "cap": "Follow Slider Academy, or get left in the last generation!",
+  "scene": null
+ }
+]
