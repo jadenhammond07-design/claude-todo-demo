@@ -1,0 +1,257 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Track is the one true sport.",
+   "t0": 0.3,
+   "t1": 1.497
+  },
+  {
+   "part": "HOOK",
+   "text": "Every other sport is just track with a ball.",
+   "t0": 1.617,
+   "t1": 3.362
+  },
+  {
+   "part": "HOOK",
+   "text": "Here's the proof.",
+   "t0": 3.482,
+   "t1": 4.19
+  },
+  {
+   "card": "STAT 1 \u00b7 SPEED",
+   "t": 4.61
+  },
+  {
+   "part": "SPEED",
+   "text": "Number one:",
+   "t0": 5.31,
+   "t1": 5.877
+  },
+  {
+   "part": "SPEED",
+   "text": "speed!",
+   "t0": 5.997,
+   "t1": 6.465
+  },
+  {
+   "part": "SPEED",
+   "text": "The hundred meters crowns the fastest human alive.",
+   "t0": 6.585,
+   "t1": 8.846
+  },
+  {
+   "part": "SPEED",
+   "text": "Usain Bolt hit almost twenty eight miles per hour.",
+   "t0": 8.966,
+   "t1": 11.163
+  },
+  {
+   "card": "STAT 2 \u00b7 POWER",
+   "t": 11.583
+  },
+  {
+   "part": "POWER",
+   "text": "Number two:",
+   "t0": 12.283,
+   "t1": 12.891
+  },
+  {
+   "part": "POWER",
+   "text": "power!",
+   "t0": 13.011,
+   "t1": 13.427
+  },
+  {
+   "part": "POWER",
+   "text": "Throwers launch a sixteen pound shot like it's nothing.",
+   "t0": 13.547,
+   "t1": 15.82
+  },
+  {
+   "part": "POWER",
+   "text": "Every sprint start is a pure explosion.",
+   "t0": 15.94,
+   "t1": 17.781
+  },
+  {
+   "card": "STAT 3 \u00b7 SPRING",
+   "t": 18.201
+  },
+  {
+   "part": "SPRING",
+   "text": "Number three:",
+   "t0": 18.901,
+   "t1": 19.558
+  },
+  {
+   "part": "SPRING",
+   "text": "spring!",
+   "t0": 19.678,
+   "t1": 20.169
+  },
+  {
+   "part": "SPRING",
+   "text": "Elite high jumpers clear seven feet.",
+   "t0": 20.289,
+   "t1": 21.924
+  },
+  {
+   "part": "SPRING",
+   "text": "That's higher than a doorway.",
+   "t0": 22.044,
+   "t1": 23.223
+  },
+  {
+   "part": "SPRING",
+   "text": "With no ball, and no help.",
+   "t0": 23.343,
+   "t1": 24.489
+  },
+  {
+   "card": "STAT 4 \u00b7 ENDURANCE",
+   "t": 24.909
+  },
+  {
+   "part": "ENDURE",
+   "text": "Number four:",
+   "t0": 25.609,
+   "t1": 26.228
+  },
+  {
+   "part": "ENDURE",
+   "text": "endurance!",
+   "t0": 26.348,
+   "t1": 26.96
+  },
+  {
+   "part": "ENDURE",
+   "text": "The eight hundred is a sprint you hold for two laps.",
+   "t0": 27.08,
+   "t1": 29.217
+  },
+  {
+   "part": "ENDURE",
+   "text": "Ask anybody who's run it.",
+   "t0": 29.337,
+   "t1": 30.53
+  },
+  {
+   "part": "ENDURE",
+   "text": "It's pain.",
+   "t0": 30.65,
+   "t1": 31.259
+  },
+  {
+   "card": "STAT 5 \u00b7 TECHNIQUE",
+   "t": 31.679
+  },
+  {
+   "part": "SKILL",
+   "text": "Number five:",
+   "t0": 32.379,
+   "t1": 32.982
+  },
+  {
+   "part": "SKILL",
+   "text": "technique!",
+   "t0": 33.102,
+   "t1": 33.611
+  },
+  {
+   "part": "SKILL",
+   "text": "Talent alone won't save you.",
+   "t0": 33.731,
+   "t1": 35.036
+  },
+  {
+   "part": "SKILL",
+   "text": "It takes years of training to push the human body this far.",
+   "t0": 35.156,
+   "t1": 37.778
+  },
+  {
+   "part": "SKILL",
+   "text": "Not everybody can do it.",
+   "t0": 37.898,
+   "t1": 39.004
+  },
+  {
+   "card": "THE PROOF",
+   "t": 39.424
+  },
+  {
+   "part": "PROOF",
+   "text": "Now look at the NFL Combine.",
+   "t0": 40.124,
+   "t1": 41.615
+  },
+  {
+   "part": "PROOF",
+   "text": "Forty yard dash.",
+   "t0": 41.735,
+   "t1": 42.646
+  },
+  {
+   "part": "PROOF",
+   "text": "Vertical jump.",
+   "t0": 42.766,
+   "t1": 43.58
+  },
+  {
+   "part": "PROOF",
+   "text": "Broad jump.",
+   "t0": 43.7,
+   "t1": 44.406
+  },
+  {
+   "part": "PROOF",
+   "text": "Those are track events.",
+   "t0": 44.526,
+   "t1": 45.53
+  },
+  {
+   "part": "PROOF",
+   "text": "And the decathlon champ gets called the world's greatest athlete.",
+   "t0": 45.65,
+   "t1": 48.33
+  },
+  {
+   "part": "OUTRO",
+   "text": "No refs.",
+   "t0": 48.7,
+   "t1": 49.293
+  },
+  {
+   "part": "OUTRO",
+   "text": "No judges.",
+   "t0": 49.413,
+   "t1": 50.2
+  },
+  {
+   "part": "OUTRO",
+   "text": "Just you and the clock.",
+   "t0": 50.32,
+   "t1": 51.374
+  },
+  {
+   "part": "OUTRO",
+   "text": "Name a sport that tests more.",
+   "t0": 51.494,
+   "t1": 52.806
+  },
+  {
+   "part": "OUTRO",
+   "text": "I'll wait.",
+   "t0": 52.926,
+   "t1": 53.494
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or get caught on the straight!",
+   "t0": 53.614,
+   "t1": 55.752
+  }
+ ],
+ "dur": 57.322
+}
