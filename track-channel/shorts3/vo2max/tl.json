@@ -1,0 +1,135 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Scientists put healthy young men in bed for three weeks, just to see what would happen to their hearts.",
+   "t0": 0.25,
+   "t1": 4.42
+  },
+  {
+   "part": "HOOK",
+   "text": "Here's what science says actually raises your VO2 max.",
+   "t0": 4.6,
+   "t1": 7.278
+  },
+  {
+   "card": "STUDY 1 \u00b7 BED REST",
+   "t": 7.678
+  },
+  {
+   "part": "BED",
+   "text": "Dallas, nineteen sixty six.",
+   "t0": 8.408,
+   "t1": 9.687
+  },
+  {
+   "part": "BED",
+   "text": "Five twenty year olds stayed in bed for three weeks.",
+   "t0": 9.867,
+   "t1": 12.216
+  },
+  {
+   "part": "BED",
+   "text": "Their VO2 max dropped about twenty seven percent.",
+   "t0": 12.396,
+   "t1": 14.718
+  },
+  {
+   "part": "BED",
+   "text": "Thirty years later, tests showed those three weeks in bed hurt them more than thirty years of aging.",
+   "t0": 14.898,
+   "t1": 19.084
+  },
+  {
+   "card": "STUDY 2 \u00b7 4 X 4",
+   "t": 19.484
+  },
+  {
+   "part": "FOUR",
+   "text": "In two thousand seven, Norwegian scientists split runners into four groups for eight weeks.",
+   "t0": 20.214,
+   "t1": 24.429
+  },
+  {
+   "part": "FOUR",
+   "text": "Easy long runs and threshold runs barely moved VO2 max.",
+   "t0": 24.609,
+   "t1": 27.753
+  },
+  {
+   "part": "FOUR",
+   "text": "But four minute intervals, at about ninety percent of max heart rate, raised it over seven percent.",
+   "t0": 27.933,
+   "t1": 32.246
+  },
+  {
+   "card": "STUDY 3 \u00b7 TABATA",
+   "t": 32.646
+  },
+  {
+   "part": "TABATA",
+   "text": "In Japan, Professor Tabata tested twenty seconds all out, ten seconds rest, eight rounds.",
+   "t0": 33.376,
+   "t1": 37.647
+  },
+  {
+   "part": "TABATA",
+   "text": "After six weeks, VO2 max went up about fourteen percent.",
+   "t0": 37.827,
+   "t1": 40.634
+  },
+  {
+   "card": "THE CATCH \u00b7 GENES",
+   "t": 41.034
+  },
+  {
+   "part": "GENES",
+   "text": "The catch?",
+   "t0": 41.764,
+   "t1": 42.216
+  },
+  {
+   "part": "GENES",
+   "text": "In the HERITAGE study, people did the exact same training.",
+   "t0": 42.396,
+   "t1": 44.955
+  },
+  {
+   "part": "GENES",
+   "text": "Some barely improved.",
+   "t0": 45.135,
+   "t1": 46.126
+  },
+  {
+   "part": "GENES",
+   "text": "Others jumped way up.",
+   "t0": 46.306,
+   "t1": 47.407
+  },
+  {
+   "part": "GENES",
+   "text": "Your genes set part of your ceiling.",
+   "t0": 47.587,
+   "t1": 49.031
+  },
+  {
+   "part": "OUTRO",
+   "text": "So run hard intervals, stay consistent, and get off the couch.",
+   "t0": 49.411,
+   "t1": 52.087
+  },
+  {
+   "part": "OUTRO",
+   "text": "Would you rather do four by fours, or Tabatas?",
+   "t0": 52.267,
+   "t1": 54.285
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or get caught on the straight.",
+   "t0": 54.465,
+   "t1": 56.653
+  }
+ ],
+ "dur": 57.833
+}

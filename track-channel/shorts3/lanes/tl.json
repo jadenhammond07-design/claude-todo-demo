@@ -1,0 +1,143 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Lane one is the best lane in track.",
+   "t0": 0.25,
+   "t1": 1.898
+  },
+  {
+   "part": "HOOK",
+   "text": "And I will die on that hill.",
+   "t0": 2.078,
+   "t1": 3.135
+  },
+  {
+   "card": "MY PICK \u00b7 LANE 1",
+   "t": 3.535
+  },
+  {
+   "part": "MINE",
+   "text": "Everybody hates lane one.",
+   "t0": 4.265,
+   "t1": 5.584
+  },
+  {
+   "part": "MINE",
+   "text": "Not me.",
+   "t0": 5.764,
+   "t1": 6.313
+  },
+  {
+   "part": "MINE",
+   "text": "In lane one, you start behind everybody, so you get to chase.",
+   "t0": 6.493,
+   "t1": 9.183
+  },
+  {
+   "part": "MINE",
+   "text": "That adrenaline hits different.",
+   "t0": 9.363,
+   "t1": 10.569
+  },
+  {
+   "part": "MINE",
+   "text": "And you can see the whole race in front of you.",
+   "t0": 10.749,
+   "t1": 12.478
+  },
+  {
+   "part": "MINE",
+   "text": "Nobody sneaks up on you.",
+   "t0": 12.658,
+   "t1": 13.877
+  },
+  {
+   "card": "THE SCIENCE \u00b7 CURVES",
+   "t": 14.277
+  },
+  {
+   "part": "SCI",
+   "text": "But science does not agree with me.",
+   "t0": 15.007,
+   "t1": 16.395
+  },
+  {
+   "part": "SCI",
+   "text": "In the two hundred and four hundred, lane one has the tightest curve.",
+   "t0": 16.575,
+   "t1": 19.4
+  },
+  {
+   "part": "SCI",
+   "text": "Tighter curve, shorter steps, slower speed.",
+   "t0": 19.58,
+   "t1": 21.412
+  },
+  {
+   "part": "SCI",
+   "text": "One study found sprinters ran about two percent slower in lane five than in lane eight, and the inside lanes were even slower.",
+   "t0": 21.592,
+   "t1": 27.433
+  },
+  {
+   "card": "THE BEST \u00b7 LANES 4 TO 6",
+   "t": 27.833
+  },
+  {
+   "part": "BEST",
+   "text": "So the best lanes are four, five and six.",
+   "t0": 28.563,
+   "t1": 30.436
+  },
+  {
+   "part": "BEST",
+   "text": "The curve is easier, and you can still see people to chase.",
+   "t0": 30.616,
+   "t1": 33.083
+  },
+  {
+   "part": "BEST",
+   "text": "That's why the fastest qualifiers get those lanes.",
+   "t0": 33.263,
+   "t1": 35.55
+  },
+  {
+   "part": "BEST",
+   "text": "Lane eight has the easiest curve, but you run blind, with nobody to chase.",
+   "t0": 35.73,
+   "t1": 39.187
+  },
+  {
+   "part": "OUTRO",
+   "text": "So be honest.",
+   "t0": 39.567,
+   "t1": 40.255
+  },
+  {
+   "part": "OUTRO",
+   "text": "Lane one, or lane eight?",
+   "t0": 40.435,
+   "t1": 41.609
+  },
+  {
+   "part": "OUTRO",
+   "text": "Which one is really the worst lane in track?",
+   "t0": 41.789,
+   "t1": 43.584
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment below.",
+   "t0": 43.764,
+   "t1": 44.543
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or get caught on the straight.",
+   "t0": 44.723,
+   "t1": 46.911
+  }
+ ],
+ "dur": 48.091
+}
