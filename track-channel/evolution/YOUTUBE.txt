@@ -69,3 +69,8 @@ Caption: 1896 to Bolt, one race. How far back is the 1896 champ? Full video on t
 SHORT 2 — 1896 VS TODAY
 Title: A High Schooler Would Beat the 1896 Olympic Champ
 Caption: 12.0 in 1896. What changed? Full video on the channel. #trackandfield #sprinting #shorts
+
+DYNAMIC THUMBNAILS (YouTube Studio > Thumbnail > Experiments > Dynamic thumbnails)
+1 (default) evolution-thumb-A.jpg  "1896 vs NOW 12.0 / 9.58"  →  Why a High Schooler Would Beat the 1896 Olympic Champ
+2           evolution-thumb-B.jpg  "WHY ARE WE SO FAST?"      →  How Sprinters Went From 10.6 to 9.58
+3           evolution-thumb-C.jpg  "FASTEST GEN EVER?"         →  Why You're Part of the Fastest Generation in Track History

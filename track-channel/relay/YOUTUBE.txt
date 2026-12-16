@@ -64,3 +64,8 @@ TITLES: ⭐ When to Put Your Arm Back in the 4x100 / Stop Running With Your Arm 
 DESCRIPTION: Not when you start running. When you hear the call. Arm straight back, hand steady, palm open, hip height. And incoming runner: don't call from 15 meters away. Full 4x100 video on the channel.
 PINNED: What does your team yell on the handoff? Stick, hand, or something weird? 👇
 HASHTAGS: #trackandfield #relay #shorts
+
+DYNAMIC THUMBNAILS (YouTube Studio > Thumbnail > Experiments > Dynamic thumbnails)
+1 (default) relay-thumb-A.jpg  "THIS IS WHY YOU LOSE"  →  This Is Why Your 4x100 Team Keeps Losing
+2           relay-thumb-B.jpg  "THE PERFECT 4x100"      →  How to Build the Perfect 4x100 (Every Leg Explained)
+3           relay-thumb-C.jpg  "12s ON ANCHOR? NAH."    →  Stop Putting the 12-Second Kid on Anchor
