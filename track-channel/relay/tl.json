@@ -1,0 +1,1229 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "At the Paris Olympics, the United States brought some of the fastest men on the planet to the four by one.",
+   "t0": 0.3,
+   "t1": 4.628
+  },
+  {
+   "part": "HOOK",
+   "text": "They didn't even finish with a medal.",
+   "t0": 4.868,
+   "t1": 6.229
+  },
+  {
+   "part": "HOOK",
+   "text": "One bad handoff on the first exchange, and it was over.",
+   "t0": 6.469,
+   "t1": 9.015
+  },
+  {
+   "part": "HOOK",
+   "text": "Disqualified.",
+   "t0": 9.256,
+   "t1": 10.051
+  },
+  {
+   "part": "HOOK",
+   "text": "Meanwhile Canada, a team nobody picked, won gold in thirty seven point five zero.",
+   "t0": 10.291,
+   "t1": 14.281
+  },
+  {
+   "part": "HOOK",
+   "text": "Because here is the truth about the four by one:",
+   "t0": 14.521,
+   "t1": 16.534
+  },
+  {
+   "part": "HOOK",
+   "text": "it is not a race between the four fastest people.",
+   "t0": 16.774,
+   "t1": 18.948
+  },
+  {
+   "part": "HOOK",
+   "text": "It is a race between the four best teammates.",
+   "t0": 19.188,
+   "t1": 21.085
+  },
+  {
+   "part": "HOOK",
+   "text": "So today, I'm going to show you how to build the perfect four by one.",
+   "t0": 21.325,
+   "t1": 24.181
+  },
+  {
+   "part": "HOOK",
+   "text": "Who runs which leg.",
+   "t0": 24.421,
+   "t1": 25.376
+  },
+  {
+   "part": "HOOK",
+   "text": "How the perfect handoff works.",
+   "t0": 25.616,
+   "t1": 26.932
+  },
+  {
+   "part": "HOOK",
+   "text": "When to throw your arm back.",
+   "t0": 27.172,
+   "t1": 28.342
+  },
+  {
+   "part": "HOOK",
+   "text": "When to let go.",
+   "t0": 28.582,
+   "t1": 29.356
+  },
+  {
+   "part": "HOOK",
+   "text": "And why chemistry beats talent.",
+   "t0": 29.596,
+   "t1": 30.959
+  },
+  {
+   "part": "HOOK",
+   "text": "And if your team keeps dropping the stick, stay to the end.",
+   "t0": 31.199,
+   "t1": 33.545
+  },
+  {
+   "part": "HOOK",
+   "text": "This is probably why your team is trash.",
+   "t0": 33.785,
+   "t1": 35.624
+  },
+  {
+   "part": "HOOK",
+   "text": "Let's fix it.",
+   "t0": 35.864,
+   "t1": 36.558
+  },
+  {
+   "card": "LEG 1 \u00b7 THE STARTER",
+   "t": 37.248
+  },
+  {
+   "part": "LEG1",
+   "text": "Leg one.",
+   "t0": 38.298,
+   "t1": 38.858
+  },
+  {
+   "part": "LEG1",
+   "text": "The starter.",
+   "t0": 39.098,
+   "t1": 39.66
+  },
+  {
+   "part": "LEG1",
+   "text": "This is the person who comes out of the blocks.",
+   "t0": 39.9,
+   "t1": 41.844
+  },
+  {
+   "part": "LEG1",
+   "text": "And here is the thing:",
+   "t0": 42.084,
+   "t1": 42.995
+  },
+  {
+   "part": "LEG1",
+   "text": "your fastest person is not always your best starter.",
+   "t0": 43.235,
+   "t1": 45.602
+  },
+  {
+   "part": "LEG1",
+   "text": "Some people are fast, but they wake up at forty meters.",
+   "t0": 45.842,
+   "t1": 48.112
+  },
+  {
+   "part": "LEG1",
+   "text": "That's cute in the hundred.",
+   "t0": 48.352,
+   "t1": 49.361
+  },
+  {
+   "part": "LEG1",
+   "text": "In the four by one, leg one has to be the person who reacts to the gun like it insulted their mother.",
+   "t0": 49.601,
+   "t1": 54.068
+  },
+  {
+   "part": "LEG1",
+   "text": "Quick reaction.",
+   "t0": 54.308,
+   "t1": 55.089
+  },
+  {
+   "part": "LEG1",
+   "text": "Explosive first ten steps.",
+   "t0": 55.329,
+   "t1": 56.743
+  },
+  {
+   "part": "LEG1",
+   "text": "And leg one runs the curve, so they need to stay on the inside of the lane without drifting out like they're lost.",
+   "t0": 56.983,
+   "t1": 61.49
+  },
+  {
+   "part": "LEG1",
+   "text": "They carry the baton in the right hand, and they hand it off into the left hand of leg two.",
+   "t0": 61.73,
+   "t1": 65.519
+  },
+  {
+   "part": "LEG1",
+   "text": "Leg one also has the shortest carry on the team, because they hand off but never receive.",
+   "t0": 65.759,
+   "t1": 69.684
+  },
+  {
+   "part": "LEG1",
+   "text": "So put your best starter here, not your best talker.",
+   "t0": 69.924,
+   "t1": 71.995
+  },
+  {
+   "part": "LEG1",
+   "text": "If your leg one needs twenty meters to get going, I already know how your race ends.",
+   "t0": 72.235,
+   "t1": 75.96
+  },
+  {
+   "card": "LEG 2 \u00b7 THE STRAIGHT",
+   "t": 76.65
+  },
+  {
+   "part": "LEG2",
+   "text": "Leg two.",
+   "t0": 77.7,
+   "t1": 78.285
+  },
+  {
+   "part": "LEG2",
+   "text": "The back straight.",
+   "t0": 78.525,
+   "t1": 79.291
+  },
+  {
+   "part": "LEG2",
+   "text": "A lot of coaches will tell you this is where you put a monster.",
+   "t0": 79.531,
+   "t1": 82.088
+  },
+  {
+   "part": "LEG2",
+   "text": "Why?",
+   "t0": 82.328,
+   "t1": 82.71
+  },
+  {
+   "part": "LEG2",
+   "text": "Because the exchange zone is thirty meters long.",
+   "t0": 82.95,
+   "t1": 85.033
+  },
+  {
+   "part": "LEG2",
+   "text": "That means leg two can grab the stick early and hand it off late.",
+   "t0": 85.273,
+   "t1": 87.959
+  },
+  {
+   "part": "LEG2",
+   "text": "Leg two and leg three can carry the baton for up to about one hundred and thirty meters.",
+   "t0": 88.199,
+   "t1": 92.267
+  },
+  {
+   "part": "LEG2",
+   "text": "That's thirty more than leg one.",
+   "t0": 92.507,
+   "t1": 93.751
+  },
+  {
+   "part": "LEG2",
+   "text": "So you want someone with top speed and strength who can hold that speed for a long time.",
+   "t0": 93.991,
+   "t1": 97.549
+  },
+  {
+   "part": "LEG2",
+   "text": "A pure hundred guy who dies at eighty meters?",
+   "t0": 97.789,
+   "t1": 99.772
+  },
+  {
+   "part": "LEG2",
+   "text": "Not here.",
+   "t0": 100.012,
+   "t1": 100.493
+  },
+  {
+   "part": "LEG2",
+   "text": "Leg two takes it in the left hand and gives it with the left hand into the right hand of leg three.",
+   "t0": 100.733,
+   "t1": 104.789
+  },
+  {
+   "part": "LEG2",
+   "text": "And leg two has to be good at both.",
+   "t0": 105.029,
+   "t1": 106.554
+  },
+  {
+   "part": "LEG2",
+   "text": "Receiving and giving.",
+   "t0": 106.794,
+   "t1": 107.798
+  },
+  {
+   "part": "LEG2",
+   "text": "If your leg two can only do one of those, you don't have a leg two.",
+   "t0": 108.038,
+   "t1": 110.671
+  },
+  {
+   "part": "LEG2",
+   "text": "You have a problem.",
+   "t0": 110.911,
+   "t1": 111.757
+  },
+  {
+   "card": "LEG 3 \u00b7 THE CURVE",
+   "t": 112.447
+  },
+  {
+   "part": "LEG3",
+   "text": "Leg three.",
+   "t0": 113.497,
+   "t1": 114.126
+  },
+  {
+   "part": "LEG3",
+   "text": "The second curve.",
+   "t0": 114.366,
+   "t1": 115.199
+  },
+  {
+   "part": "LEG3",
+   "text": "This is the most underrated leg on the team.",
+   "t0": 115.439,
+   "t1": 117.376
+  },
+  {
+   "part": "LEG3",
+   "text": "Leg three has to run a curve at full speed, take the stick, and give the stick, all while leaning into a turn.",
+   "t0": 117.616,
+   "t1": 122.127
+  },
+  {
+   "part": "LEG3",
+   "text": "That takes skill.",
+   "t0": 122.367,
+   "t1": 123.155
+  },
+  {
+   "part": "LEG3",
+   "text": "Leg three carries it in the right hand and stays on the inside of the lane, just like leg one.",
+   "t0": 123.395,
+   "t1": 127.2
+  },
+  {
+   "part": "LEG3",
+   "text": "The perfect leg three is usually a two hundred runner.",
+   "t0": 127.44,
+   "t1": 129.884
+  },
+  {
+   "part": "LEG3",
+   "text": "Somebody who loves the curve.",
+   "t0": 130.124,
+   "t1": 131.399
+  },
+  {
+   "part": "LEG3",
+   "text": "Somebody who doesn't panic when the anchor is waiting and everybody in the stands is screaming.",
+   "t0": 131.639,
+   "t1": 135.555
+  },
+  {
+   "part": "LEG3",
+   "text": "And please, leg three is not where you hide your slowest person.",
+   "t0": 135.795,
+   "t1": 138.457
+  },
+  {
+   "part": "LEG3",
+   "text": "If you think the third leg doesn't matter, that's exactly why your team gets passed on the turn every single time.",
+   "t0": 138.697,
+   "t1": 143.559
+  },
+  {
+   "card": "LEG 4 \u00b7 THE ANCHOR",
+   "t": 144.249
+  },
+  {
+   "part": "LEG4",
+   "text": "Leg four.",
+   "t0": 145.299,
+   "t1": 145.915
+  },
+  {
+   "part": "LEG4",
+   "text": "The anchor.",
+   "t0": 146.155,
+   "t1": 146.706
+  },
+  {
+   "part": "LEG4",
+   "text": "This is the leg everybody wants, and almost nobody deserves.",
+   "t0": 146.946,
+   "t1": 149.79
+  },
+  {
+   "part": "LEG4",
+   "text": "The anchor gets the stick in the left hand and has to bring it home on the final straight.",
+   "t0": 150.03,
+   "t1": 153.586
+  },
+  {
+   "part": "LEG4",
+   "text": "You want a closer.",
+   "t0": 153.826,
+   "t1": 154.697
+  },
+  {
+   "part": "LEG4",
+   "text": "Someone with top end speed, but also someone with heart.",
+   "t0": 154.937,
+   "t1": 157.179
+  },
+  {
+   "part": "LEG4",
+   "text": "Somebody who sees a person next to them and refuses to lose.",
+   "t0": 157.419,
+   "t1": 160.323
+  },
+  {
+   "part": "LEG4",
+   "text": "Here's a story you've seen a hundred times.",
+   "t0": 160.563,
+   "t1": 162.356
+  },
+  {
+   "part": "LEG4",
+   "text": "Your team is leading.",
+   "t0": 162.596,
+   "t1": 163.595
+  },
+  {
+   "part": "LEG4",
+   "text": "The anchor gets the stick first.",
+   "t0": 163.835,
+   "t1": 165.221
+  },
+  {
+   "part": "LEG4",
+   "text": "And then they get cooked by three people in the last fifty meters.",
+   "t0": 165.461,
+   "t1": 168.158
+  },
+  {
+   "part": "LEG4",
+   "text": "So listen.",
+   "t0": 168.398,
+   "t1": 168.991
+  },
+  {
+   "part": "LEG4",
+   "text": "Don't put the kid running twelves on the anchor just because he's your friend.",
+   "t0": 169.231,
+   "t1": 172.053
+  },
+  {
+   "part": "LEG4",
+   "text": "Don't put the kid who argues with the coach on the anchor either.",
+   "t0": 172.293,
+   "t1": 174.84
+  },
+  {
+   "part": "LEG4",
+   "text": "Put the dog on the anchor.",
+   "t0": 175.08,
+   "t1": 176.199
+  },
+  {
+   "part": "LEG4",
+   "text": "At the twenty twenty five World Championships, Noah Lyles anchored the United States to gold in thirty seven point two nine, holding off Canada on the last straight.",
+   "t0": 176.439,
+   "t1": 183.846
+  },
+  {
+   "part": "LEG4",
+   "text": "That's what anchors are for.",
+   "t0": 184.086,
+   "t1": 185.133
+  },
+  {
+   "card": "THE ZONE \u00b7 30 METERS",
+   "t": 185.823
+  },
+  {
+   "part": "ZONE",
+   "text": "Now the handoff.",
+   "t0": 186.873,
+   "t1": 187.661
+  },
+  {
+   "part": "ZONE",
+   "text": "This is where races are won and lost.",
+   "t0": 187.901,
+   "t1": 189.592
+  },
+  {
+   "part": "ZONE",
+   "text": "First, the rules.",
+   "t0": 189.832,
+   "t1": 190.66
+  },
+  {
+   "part": "ZONE",
+   "text": "Every exchange has to happen inside a thirty meter zone.",
+   "t0": 190.9,
+   "t1": 193.685
+  },
+  {
+   "part": "ZONE",
+   "text": "And here's the part a lot of people get wrong:",
+   "t0": 193.925,
+   "t1": 195.825
+  },
+  {
+   "part": "ZONE",
+   "text": "it's the baton that matters, not your feet.",
+   "t0": 196.065,
+   "t1": 197.614
+  },
+  {
+   "part": "ZONE",
+   "text": "The stick has to be passed inside the zone.",
+   "t0": 197.854,
+   "t1": 199.638
+  },
+  {
+   "part": "ZONE",
+   "text": "If it's passed one inch past the line, you're done.",
+   "t0": 199.878,
+   "t1": 201.735
+  },
+  {
+   "part": "ZONE",
+   "text": "That's exactly what happened to the United States in Paris.",
+   "t0": 201.975,
+   "t1": 204.5
+  },
+  {
+   "part": "ZONE",
+   "text": "The pass happened outside the zone.",
+   "t0": 204.74,
+   "t1": 206.277
+  },
+  {
+   "part": "ZONE",
+   "text": "Disqualified.",
+   "t0": 206.517,
+   "t1": 207.313
+  },
+  {
+   "part": "ZONE",
+   "text": "Now, the setup.",
+   "t0": 207.553,
+   "t1": 208.285
+  },
+  {
+   "part": "ZONE",
+   "text": "The outgoing runner stands near the back of the zone.",
+   "t0": 208.525,
+   "t1": 210.756
+  },
+  {
+   "part": "ZONE",
+   "text": "They put down a go mark, usually tape, a set number of feet behind them.",
+   "t0": 210.996,
+   "t1": 214.225
+  },
+  {
+   "part": "ZONE",
+   "text": "When the incoming runner hits that mark, the outgoing runner goes.",
+   "t0": 214.465,
+   "t1": 217.229
+  },
+  {
+   "part": "ZONE",
+   "text": "Not a little jog.",
+   "t0": 217.469,
+   "t1": 218.367
+  },
+  {
+   "part": "ZONE",
+   "text": "Full send.",
+   "t0": 218.607,
+   "t1": 219.194
+  },
+  {
+   "part": "ZONE",
+   "text": "Don't look back.",
+   "t0": 219.434,
+   "t1": 220.099
+  },
+  {
+   "part": "ZONE",
+   "text": "This is called a blind exchange.",
+   "t0": 220.339,
+   "t1": 221.779
+  },
+  {
+   "part": "ZONE",
+   "text": "And the perfect handoff happens when both runners are at top speed, near the end of the zone.",
+   "t0": 222.019,
+   "t1": 225.986
+  },
+  {
+   "part": "ZONE",
+   "text": "If the incoming runner has to slow down to give the stick, you messed up.",
+   "t0": 226.226,
+   "t1": 229.204
+  },
+  {
+   "part": "ZONE",
+   "text": "If the outgoing runner has to slow down to wait for it, you messed up.",
+   "t0": 229.444,
+   "t1": 232.504
+  },
+  {
+   "part": "ZONE",
+   "text": "If nobody has the stick, you really messed up.",
+   "t0": 232.744,
+   "t1": 234.625
+  },
+  {
+   "card": "ARM BACK \u00b7 THE CALL",
+   "t": 235.315
+  },
+  {
+   "part": "ARM",
+   "text": "So when do you put your arm back?",
+   "t0": 236.365,
+   "t1": 237.642
+  },
+  {
+   "part": "ARM",
+   "text": "Not when you start running.",
+   "t0": 237.882,
+   "t1": 238.917
+  },
+  {
+   "part": "ARM",
+   "text": "If you run with your arm stuck out behind you, you're slow, and you look silly.",
+   "t0": 239.157,
+   "t1": 242.15
+  },
+  {
+   "part": "ARM",
+   "text": "You put your arm back when you hear the call.",
+   "t0": 242.39,
+   "t1": 244.022
+  },
+  {
+   "part": "ARM",
+   "text": "The incoming runner yells something short.",
+   "t0": 244.262,
+   "t1": 245.836
+  },
+  {
+   "part": "ARM",
+   "text": "Stick.",
+   "t0": 246.076,
+   "t1": 246.553
+  },
+  {
+   "part": "ARM",
+   "text": "Hand.",
+   "t0": 246.793,
+   "t1": 247.201
+  },
+  {
+   "part": "ARM",
+   "text": "Go.",
+   "t0": 247.441,
+   "t1": 247.819
+  },
+  {
+   "part": "ARM",
+   "text": "Whatever your team uses.",
+   "t0": 248.059,
+   "t1": 249.278
+  },
+  {
+   "part": "ARM",
+   "text": "One word.",
+   "t0": 249.518,
+   "t1": 250.101
+  },
+  {
+   "part": "ARM",
+   "text": "Loud.",
+   "t0": 250.341,
+   "t1": 250.793
+  },
+  {
+   "part": "ARM",
+   "text": "Then the outgoing runner throws the arm straight back, hand steady, palm open, around hip height.",
+   "t0": 251.033,
+   "t1": 255.21
+  },
+  {
+   "part": "ARM",
+   "text": "Don't wave it around like you're hailing a taxi.",
+   "t0": 255.45,
+   "t1": 257.303
+  },
+  {
+   "part": "ARM",
+   "text": "Hold a target.",
+   "t0": 257.543,
+   "t1": 258.217
+  },
+  {
+   "part": "ARM",
+   "text": "The incoming runner puts the stick right into that hand.",
+   "t0": 258.457,
+   "t1": 260.826
+  },
+  {
+   "part": "ARM",
+   "text": "Upsweep or downsweep, pick one and practice it until it's boring.",
+   "t0": 261.066,
+   "t1": 263.964
+  },
+  {
+   "part": "ARM",
+   "text": "And to the incoming runner:",
+   "t0": 264.204,
+   "t1": 265.334
+  },
+  {
+   "part": "ARM",
+   "text": "don't call too early.",
+   "t0": 265.574,
+   "t1": 266.557
+  },
+  {
+   "part": "ARM",
+   "text": "If you yell from fifteen meters away, your teammate is running with their arm back for three seconds, slowing down for no reason.",
+   "t0": 266.797,
+   "t1": 272.379
+  },
+  {
+   "part": "ARM",
+   "text": "Call when you're about two steps away.",
+   "t0": 272.619,
+   "t1": 274.128
+  },
+  {
+   "part": "ARM",
+   "text": "That's it.",
+   "t0": 274.368,
+   "t1": 274.88
+  },
+  {
+   "card": "THE RELEASE \u00b7 LET GO",
+   "t": 275.57
+  },
+  {
+   "part": "RELEASE",
+   "text": "Now the release.",
+   "t0": 276.62,
+   "t1": 277.388
+  },
+  {
+   "part": "RELEASE",
+   "text": "This is the part nobody teaches.",
+   "t0": 277.628,
+   "t1": 279.2
+  },
+  {
+   "part": "RELEASE",
+   "text": "The incoming runner does not let go until they feel the other person grip it.",
+   "t0": 279.44,
+   "t1": 282.711
+  },
+  {
+   "part": "RELEASE",
+   "text": "Not when you think they have it.",
+   "t0": 282.951,
+   "t1": 284.012
+  },
+  {
+   "part": "RELEASE",
+   "text": "When you feel it.",
+   "t0": 284.252,
+   "t1": 284.856
+  },
+  {
+   "part": "RELEASE",
+   "text": "Push it in, feel the squeeze, then let go.",
+   "t0": 285.096,
+   "t1": 286.78
+  },
+  {
+   "part": "RELEASE",
+   "text": "Then the receiver brings the arm back to normal and runs.",
+   "t0": 287.02,
+   "t1": 289.58
+  },
+  {
+   "part": "RELEASE",
+   "text": "And to the person who just handed off:",
+   "t0": 289.82,
+   "t1": 291.369
+  },
+  {
+   "part": "RELEASE",
+   "text": "don't stop dead, and don't wander out of your lane.",
+   "t0": 291.609,
+   "t1": 293.525
+  },
+  {
+   "part": "RELEASE",
+   "text": "Slow down, stay in your lane, and let the race go by you.",
+   "t0": 293.765,
+   "t1": 296.275
+  },
+  {
+   "part": "RELEASE",
+   "text": "If you drift into another team's lane and wipe somebody out, that's not just embarrassing.",
+   "t0": 296.515,
+   "t1": 300.41
+  },
+  {
+   "part": "RELEASE",
+   "text": "That can get your team disqualified.",
+   "t0": 300.65,
+   "t1": 302.145
+  },
+  {
+   "part": "RELEASE",
+   "text": "And to the receiver:",
+   "t0": 302.385,
+   "t1": 303.257
+  },
+  {
+   "part": "RELEASE",
+   "text": "if it's in your hand, it's your job now.",
+   "t0": 303.497,
+   "t1": 305.165
+  },
+  {
+   "part": "RELEASE",
+   "text": "No looking back.",
+   "t0": 305.405,
+   "t1": 306.228
+  },
+  {
+   "part": "RELEASE",
+   "text": "No celebrating.",
+   "t0": 306.468,
+   "t1": 307.387
+  },
+  {
+   "part": "RELEASE",
+   "text": "Run.",
+   "t0": 307.627,
+   "t1": 307.991
+  },
+  {
+   "card": "MISTAKES \u00b7 WHY YOU LOSE",
+   "t": 308.681
+  },
+  {
+   "part": "MISTAKES",
+   "text": "So let's do a quick roast.",
+   "t0": 309.731,
+   "t1": 310.824
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Here are the most common reasons your four by one is losing.",
+   "t0": 311.064,
+   "t1": 313.637
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Number one.",
+   "t0": 313.877,
+   "t1": 314.432
+  },
+  {
+   "part": "MISTAKES",
+   "text": "The outgoing runner looks back.",
+   "t0": 314.672,
+   "t1": 316.057
+  },
+  {
+   "part": "MISTAKES",
+   "text": "You turned around to watch the stick come in like it's a movie.",
+   "t0": 316.297,
+   "t1": 318.735
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Now you're slow, and you probably ran into your own teammate.",
+   "t0": 318.975,
+   "t1": 321.408
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Stop it.",
+   "t0": 321.648,
+   "t1": 322.186
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Number two.",
+   "t0": 322.426,
+   "t1": 323.041
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Leaving too early.",
+   "t0": 323.281,
+   "t1": 324.128
+  },
+  {
+   "part": "MISTAKES",
+   "text": "You took off before the incoming runner hit the mark, and now they're chasing you for thirty meters, screaming stick, and you're out of the zone before they catch you.",
+   "t0": 324.368,
+   "t1": 330.898
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Number three.",
+   "t0": 331.138,
+   "t1": 331.791
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Leaving too late.",
+   "t0": 332.031,
+   "t1": 332.75
+  },
+  {
+   "part": "MISTAKES",
+   "text": "The incoming runner runs straight into your back, and you both almost fall in front of the whole stadium.",
+   "t0": 332.99,
+   "t1": 337.277
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Number four.",
+   "t0": 337.517,
+   "t1": 338.136
+  },
+  {
+   "part": "MISTAKES",
+   "text": "The wrong hands.",
+   "t0": 338.376,
+   "t1": 339.146
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Someone takes it in the wrong hand, switches it while running, and the stick goes flying into the infield.",
+   "t0": 339.386,
+   "t1": 343.625
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Number five.",
+   "t0": 343.865,
+   "t1": 344.523
+  },
+  {
+   "part": "MISTAKES",
+   "text": "The lineup is based on popularity.",
+   "t0": 344.763,
+   "t1": 346.444
+  },
+  {
+   "part": "MISTAKES",
+   "text": "The four cool kids run the relay, not the four right people.",
+   "t0": 346.684,
+   "t1": 349.26
+  },
+  {
+   "part": "MISTAKES",
+   "text": "And number six, my favorite.",
+   "t0": 349.5,
+   "t1": 350.772
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Nobody practiced.",
+   "t0": 351.012,
+   "t1": 351.97
+  },
+  {
+   "part": "MISTAKES",
+   "text": "You warmed up, you talked about your fit, you took pictures, and then you went out there and tried a handoff for the first time in front of everybody.",
+   "t0": 352.21,
+   "t1": 358.156
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Then everyone acts shocked when it goes wrong.",
+   "t0": 358.396,
+   "t1": 360.135
+  },
+  {
+   "part": "MISTAKES",
+   "text": "Every one of these is a free fix.",
+   "t0": 360.375,
+   "t1": 361.941
+  },
+  {
+   "part": "MISTAKES",
+   "text": "You don't need to be faster.",
+   "t0": 362.181,
+   "t1": 363.305
+  },
+  {
+   "part": "MISTAKES",
+   "text": "You just need to stop doing goofy stuff.",
+   "t0": 363.545,
+   "t1": 365.212
+  },
+  {
+   "card": "CHEMISTRY \u00b7 THE SECRET",
+   "t": 365.902
+  },
+  {
+   "part": "CHEM",
+   "text": "And now, the real secret.",
+   "t0": 366.952,
+   "t1": 368.052
+  },
+  {
+   "part": "CHEM",
+   "text": "Chemistry.",
+   "t0": 368.292,
+   "t1": 368.877
+  },
+  {
+   "part": "CHEM",
+   "text": "Four fast people who never practice handoffs will lose to four slower people who practice them every day.",
+   "t0": 369.117,
+   "t1": 373.968
+  },
+  {
+   "part": "CHEM",
+   "text": "That's not a theory.",
+   "t0": 374.208,
+   "t1": 375.088
+  },
+  {
+   "part": "CHEM",
+   "text": "It happens at every level, from middle school to the Olympics.",
+   "t0": 375.328,
+   "t1": 377.872
+  },
+  {
+   "part": "CHEM",
+   "text": "Chemistry means you know your teammate's speed.",
+   "t0": 378.112,
+   "t1": 379.974
+  },
+  {
+   "part": "CHEM",
+   "text": "You know exactly where the go mark should be.",
+   "t0": 380.214,
+   "t1": 382.024
+  },
+  {
+   "part": "CHEM",
+   "text": "You know how they call it.",
+   "t0": 382.264,
+   "t1": 383.209
+  },
+  {
+   "part": "CHEM",
+   "text": "You know if they come in fast or if they die at the end.",
+   "t0": 383.449,
+   "t1": 385.693
+  },
+  {
+   "part": "CHEM",
+   "text": "And you adjust.",
+   "t0": 385.933,
+   "t1": 386.657
+  },
+  {
+   "part": "CHEM",
+   "text": "Tired legs?",
+   "t0": 386.897,
+   "t1": 387.633
+  },
+  {
+   "part": "CHEM",
+   "text": "Move the mark.",
+   "t0": 387.873,
+   "t1": 388.579
+  },
+  {
+   "part": "CHEM",
+   "text": "Headwind?",
+   "t0": 388.819,
+   "t1": 389.328
+  },
+  {
+   "part": "CHEM",
+   "text": "Move the mark.",
+   "t0": 389.568,
+   "t1": 390.275
+  },
+  {
+   "part": "CHEM",
+   "text": "Chemistry means you practice the same handoff a hundred times until you could do it in your sleep.",
+   "t0": 390.515,
+   "t1": 394.63
+  },
+  {
+   "part": "CHEM",
+   "text": "Jamaica set the world record in twenty twelve, thirty six point eight four, and that wasn't only because Usain Bolt was on it.",
+   "t0": 394.87,
+   "t1": 400.463
+  },
+  {
+   "part": "CHEM",
+   "text": "It was four people trusting each other at full speed.",
+   "t0": 400.703,
+   "t1": 402.962
+  },
+  {
+   "part": "CHEM",
+   "text": "So if your team only practices handoffs the day before the meet, and then everybody acts surprised when you drop it?",
+   "t0": 403.202,
+   "t1": 408.243
+  },
+  {
+   "part": "CHEM",
+   "text": "Yeah.",
+   "t0": 408.483,
+   "t1": 408.868
+  },
+  {
+   "part": "CHEM",
+   "text": "That's why your team is trash.",
+   "t0": 409.108,
+   "t1": 410.353
+  },
+  {
+   "part": "OUTRO",
+   "text": "So, the perfect four by one.",
+   "t0": 410.993,
+   "t1": 412.334
+  },
+  {
+   "part": "OUTRO",
+   "text": "Leg one, your best starter on the curve.",
+   "t0": 412.574,
+   "t1": 414.216
+  },
+  {
+   "part": "OUTRO",
+   "text": "Leg two, your strongest top speed runner on the straight.",
+   "t0": 414.456,
+   "t1": 416.714
+  },
+  {
+   "part": "OUTRO",
+   "text": "Leg three, a curve runner who can both take it and give it.",
+   "t0": 416.954,
+   "t1": 419.471
+  },
+  {
+   "part": "OUTRO",
+   "text": "Leg four, the dog who refuses to lose.",
+   "t0": 419.711,
+   "t1": 421.631
+  },
+  {
+   "part": "OUTRO",
+   "text": "A thirty meter zone.",
+   "t0": 421.871,
+   "t1": 422.962
+  },
+  {
+   "part": "OUTRO",
+   "text": "A go mark.",
+   "t0": 423.202,
+   "t1": 423.874
+  },
+  {
+   "part": "OUTRO",
+   "text": "A loud call.",
+   "t0": 424.114,
+   "t1": 424.818
+  },
+  {
+   "part": "OUTRO",
+   "text": "Arm back late, hand steady.",
+   "t0": 425.058,
+   "t1": 426.326
+  },
+  {
+   "part": "OUTRO",
+   "text": "Feel the grip before you let go.",
+   "t0": 426.566,
+   "t1": 427.896
+  },
+  {
+   "part": "OUTRO",
+   "text": "And practice until it's boring.",
+   "t0": 428.136,
+   "t1": 429.451
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment your four by one time and which leg you run.",
+   "t0": 429.691,
+   "t1": 432.044
+  },
+  {
+   "part": "OUTRO",
+   "text": "And be honest.",
+   "t0": 432.284,
+   "t1": 432.944
+  },
+  {
+   "part": "OUTRO",
+   "text": "If you run twelves and you're on the anchor, we need to talk.",
+   "t0": 433.184,
+   "t1": 435.494
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, or get caught on the straight.",
+   "t0": 435.734,
+   "t1": 437.922
+  }
+ ],
+ "dur": 439.762
+}

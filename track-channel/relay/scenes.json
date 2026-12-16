@@ -1,0 +1,1619 @@
+[
+{
+"scene": {
+"t": "title",
+"a": "PARIS 2024 OLYMPICS",
+"b": "TEAM USA \u00b7 MEN'S 4x100"
+},
+"cap": "At the Paris Olympics, the United States brought some of the fastest men on the planet to the 4x1."
+},
+{
+"scene": null,
+"cap": "They didn't even finish with a medal."
+},
+{
+"scene": {
+"t": "zone",
+"m": "dq",
+"lab": "USA \u00b7 1ST EXCHANGE"
+},
+"cap": "One bad handoff on the first exchange, and it was over."
+},
+{
+"scene": {
+"t": "dq",
+"a": "TEAM USA",
+"b": "PASS OUTSIDE THE ZONE"
+},
+"cap": "Disqualified."
+},
+{
+"scene": {
+"t": "stat",
+"v": "37.50",
+"l": "CANADA \u00b7 OLYMPIC GOLD",
+"s": "PARIS 2024"
+},
+"cap": "Meanwhile Canada, a team nobody picked, won gold in 37.50."
+},
+{
+"scene": {
+"t": "title",
+"a": "THE TRUTH",
+"b": "ABOUT THE 4x100"
+},
+"cap": "Because here is the truth about the 4x1:"
+},
+{
+"scene": {
+"t": "title",
+"a": "NOT THE 4 FASTEST",
+"b": "PEOPLE",
+"strike": 1
+},
+"cap": "it is not a race between the 4 fastest people."
+},
+{
+"scene": {
+"t": "title",
+"a": "THE 4 BEST",
+"b": "TEAMMATES"
+},
+"cap": "It is a race between the 4 best teammates."
+},
+{
+"scene": {
+"t": "oval",
+"hl": 0
+},
+"cap": "So today, I'm going to show you how to build the perfect 4x1."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WHO RUNS WHICH LEG",
+"THE PERFECT HANDOFF",
+"WHEN TO PUT YOUR ARM BACK",
+"WHEN TO LET GO",
+"WHY CHEMISTRY WINS"
+],
+"n": 1,
+"head": "TODAY",
+"auto": false
+},
+"cap": "Who runs which leg."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WHO RUNS WHICH LEG",
+"THE PERFECT HANDOFF",
+"WHEN TO PUT YOUR ARM BACK",
+"WHEN TO LET GO",
+"WHY CHEMISTRY WINS"
+],
+"n": 2,
+"head": "TODAY",
+"auto": false
+},
+"cap": "How the perfect handoff works."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WHO RUNS WHICH LEG",
+"THE PERFECT HANDOFF",
+"WHEN TO PUT YOUR ARM BACK",
+"WHEN TO LET GO",
+"WHY CHEMISTRY WINS"
+],
+"n": 3,
+"head": "TODAY",
+"auto": false
+},
+"cap": "When to throw your arm back."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WHO RUNS WHICH LEG",
+"THE PERFECT HANDOFF",
+"WHEN TO PUT YOUR ARM BACK",
+"WHEN TO LET GO",
+"WHY CHEMISTRY WINS"
+],
+"n": 4,
+"head": "TODAY",
+"auto": false
+},
+"cap": "When to let go."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WHO RUNS WHICH LEG",
+"THE PERFECT HANDOFF",
+"WHEN TO PUT YOUR ARM BACK",
+"WHEN TO LET GO",
+"WHY CHEMISTRY WINS"
+],
+"n": 5,
+"head": "TODAY",
+"auto": false
+},
+"cap": "And why chemistry beats talent."
+},
+{
+"scene": {
+"t": "title",
+"a": "DROPPING THE STICK?",
+"b": "STAY TO THE END"
+},
+"cap": "And if your team keeps dropping the stick, stay to the end."
+},
+{
+"scene": {
+"t": "roast",
+"a": "THIS IS PROBABLY WHY",
+"b": "YOUR TEAM IS TRASH"
+},
+"cap": "This is probably why your team is trash."
+},
+{
+"scene": {
+"t": "title",
+"a": "LET'S FIX IT.",
+"b": ""
+},
+"cap": "Let's fix it."
+},
+{
+"scene": {
+"t": "oval",
+"hl": 1
+},
+"cap": "Leg 1."
+},
+{
+"scene": null,
+"cap": "The starter."
+},
+{
+"scene": {
+"t": "profile",
+"leg": 1,
+"name": "THE STARTER",
+"tr": [
+[
+"REACTION",
+98
+],
+[
+"FIRST 10 STEPS",
+96
+],
+[
+"CURVE RUNNING",
+86
+],
+[
+"TOP SPEED",
+82
+]
+]
+},
+"cap": "This is the person who comes out of the blocks."
+},
+{
+"scene": null,
+"cap": "And here is the thing:"
+},
+{
+"scene": {
+"t": "title",
+"a": "YOUR FASTEST",
+"b": "IS NOT ALWAYS YOUR BEST STARTER"
+},
+"cap": "your fastest person is not always your best starter."
+},
+{
+"scene": {
+"t": "race",
+"m": "wake"
+},
+"cap": "Some people are fast, but they wake up at 40m."
+},
+{
+"scene": null,
+"cap": "That's cute in the 100."
+},
+{
+"scene": {
+"t": "title",
+"a": "REACTS TO THE GUN",
+"b": "LIKE IT INSULTED THEIR MOTHER"
+},
+"cap": "In the 4x1, leg 1 has to be the person who reacts to the gun like it insulted their mother."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"QUICK REACTION",
+"EXPLOSIVE FIRST 10 STEPS",
+"STAYS ON THE INSIDE"
+],
+"n": 1,
+"head": "LEG 1 NEEDS",
+"auto": false
+},
+"cap": "Quick reaction."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"QUICK REACTION",
+"EXPLOSIVE FIRST 10 STEPS",
+"STAYS ON THE INSIDE"
+],
+"n": 2,
+"head": "LEG 1 NEEDS",
+"auto": false
+},
+"cap": "Explosive first 10 steps."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"QUICK REACTION",
+"EXPLOSIVE FIRST 10 STEPS",
+"STAYS ON THE INSIDE"
+],
+"n": 3,
+"head": "LEG 1 NEEDS",
+"auto": false
+},
+"cap": "And leg 1 runs the curve, so they need to stay on the inside of the lane without drifting out like they're lost."
+},
+{
+"scene": {
+"t": "hands",
+"hl": 0
+},
+"cap": "They carry the baton in the right hand, and they hand it off into the left hand of leg 2."
+},
+{
+"scene": {
+"t": "carry",
+"hl": 1
+},
+"cap": "Leg 1 also has the shortest carry on the team, because they hand off but never receive."
+},
+{
+"scene": {
+"t": "title",
+"a": "YOUR BEST STARTER",
+"b": "NOT YOUR BEST TALKER"
+},
+"cap": "So put your best starter here, not your best talker."
+},
+{
+"scene": {
+"t": "roast",
+"a": "NEEDS 20M TO GET GOING?",
+"b": "WE KNOW HOW THIS ENDS"
+},
+"cap": "If your leg 1 needs 20m to get going, I already know how your race ends."
+},
+{
+"scene": {
+"t": "oval",
+"hl": 2
+},
+"cap": "Leg 2."
+},
+{
+"scene": null,
+"cap": "The back straight."
+},
+{
+"scene": {
+"t": "profile",
+"leg": 2,
+"name": "THE BACK STRAIGHT",
+"tr": [
+[
+"TOP SPEED",
+97
+],
+[
+"STRENGTH",
+92
+],
+[
+"SPEED ENDURANCE",
+95
+],
+[
+"TAKE + GIVE",
+90
+]
+]
+},
+"cap": "A lot of coaches will tell you this is where you put a monster."
+},
+{
+"scene": null,
+"cap": "Why?"
+},
+{
+"scene": {
+"t": "zone",
+"m": "setup"
+},
+"cap": "Because the exchange zone is 30ms long."
+},
+{
+"scene": null,
+"cap": "That means leg 2 can grab the stick early and hand it off late."
+},
+{
+"scene": {
+"t": "carry",
+"hl": 2
+},
+"cap": "Leg 2 and leg 3 can carry the baton for up to about 130m."
+},
+{
+"scene": null,
+"cap": "That's 30 more than leg 1."
+},
+{
+"scene": {
+"t": "title",
+"a": "TOP SPEED + STRENGTH",
+"b": "HOLD IT FOR A LONG TIME"
+},
+"cap": "So you want someone with top speed and strength who can hold that speed for a long time."
+},
+{
+"scene": {
+"t": "race",
+"m": "die"
+},
+"cap": "A pure hundred guy who dies at 80m?"
+},
+{
+"scene": {
+"t": "roast",
+"a": "",
+"b": "NOT HERE."
+},
+"cap": "Not here."
+},
+{
+"scene": {
+"t": "hands",
+"hl": 1
+},
+"cap": "Leg 2 takes it in the left hand and gives it with the left hand into the right hand of leg 3."
+},
+{
+"scene": {
+"t": "title",
+"a": "RECEIVE",
+"b": "+ GIVE"
+},
+"cap": "And leg 2 has to be good at both."
+},
+{
+"scene": null,
+"cap": "Receiving and giving."
+},
+{
+"scene": {
+"t": "roast",
+"a": "NO LEG 2?",
+"b": "YOU HAVE A PROBLEM"
+},
+"cap": "If your leg 2 can only do one of those, you don't have a leg 2."
+},
+{
+"scene": null,
+"cap": "You have a problem."
+},
+{
+"scene": {
+"t": "oval",
+"hl": 3
+},
+"cap": "Leg 3."
+},
+{
+"scene": null,
+"cap": "The second curve."
+},
+{
+"scene": {
+"t": "title",
+"a": "MOST UNDERRATED",
+"b": "LEG ON THE TEAM"
+},
+"cap": "This is the most underrated leg on the team."
+},
+{
+"scene": {
+"t": "profile",
+"leg": 3,
+"name": "THE SECOND CURVE",
+"tr": [
+[
+"CURVE SKILL",
+97
+],
+[
+"TAKE + GIVE",
+95
+],
+[
+"NERVES",
+93
+],
+[
+"TOP SPEED",
+88
+]
+]
+},
+"cap": "Leg 3 has to run a curve at full speed, take the stick, and give the stick, all while leaning into a turn."
+},
+{
+"scene": null,
+"cap": "That takes skill."
+},
+{
+"scene": {
+"t": "hands",
+"hl": 2
+},
+"cap": "Leg 3 carries it in the right hand and stays on the inside of the lane, just like leg 1."
+},
+{
+"scene": {
+"t": "stat",
+"v": "200M",
+"l": "THE PERFECT LEG 3 RUNS IT",
+"s": ""
+},
+"cap": "The perfect leg 3 is usually a 200 runner."
+},
+{
+"scene": null,
+"cap": "Somebody who loves the curve."
+},
+{
+"scene": {
+"t": "title",
+"a": "NO PANIC",
+"b": "WHEN IT GETS LOUD"
+},
+"cap": "Somebody who doesn't panic when the anchor is waiting and everybody in the stands is screaming."
+},
+{
+"scene": {
+"t": "title",
+"a": "NOT WHERE YOU HIDE",
+"b": "YOUR SLOWEST",
+"strike": 1
+},
+"cap": "And please, leg 3 is not where you hide your slowest person."
+},
+{
+"scene": {
+"t": "roast",
+"a": "PASSED ON THE TURN",
+"b": "EVERY SINGLE TIME"
+},
+"cap": "If you think the 3rd leg doesn't matter, that's exactly why your team gets passed on the turn every single time."
+},
+{
+"scene": {
+"t": "oval",
+"hl": 4
+},
+"cap": "Leg 4."
+},
+{
+"scene": null,
+"cap": "The anchor."
+},
+{
+"scene": {
+"t": "profile",
+"leg": 4,
+"name": "THE ANCHOR",
+"tr": [
+[
+"TOP END SPEED",
+98
+],
+[
+"HEART",
+100
+],
+[
+"WILL TO WIN",
+99
+],
+[
+"EGO",
+12
+]
+]
+},
+"cap": "This is the leg everybody wants, and almost nobody deserves."
+},
+{
+"scene": {
+"t": "hands",
+"hl": 2
+},
+"cap": "The anchor gets the stick in the left hand and has to bring it home on the final straight."
+},
+{
+"scene": {
+"t": "title",
+"a": "YOU WANT",
+"b": "A CLOSER"
+},
+"cap": "You want a closer."
+},
+{
+"scene": null,
+"cap": "Someone with top end speed, but also someone with heart."
+},
+{
+"scene": null,
+"cap": "Somebody who sees a person next to them and refuses to lose."
+},
+{
+"scene": {
+"t": "race",
+"m": "cooked"
+},
+"cap": "Here's a story you've seen 100 times."
+},
+{
+"scene": null,
+"cap": "Your team is leading."
+},
+{
+"scene": null,
+"cap": "The anchor gets the stick first."
+},
+{
+"scene": null,
+"cap": "And then they get cooked by 3 people in the last 50m."
+},
+{
+"scene": null,
+"cap": "So listen."
+},
+{
+"scene": {
+"t": "roast",
+"a": "DON'T PUT THE KID RUNNING 12s",
+"b": "ON THE ANCHOR"
+},
+"cap": "Don't put the kid running 12s on the anchor just because he's your friend."
+},
+{
+"scene": {
+"t": "roast",
+"a": "ARGUES WITH THE COACH?",
+"b": "NOT ON ANCHOR EITHER"
+},
+"cap": "Don't put the kid who argues with the coach on the anchor either."
+},
+{
+"scene": {
+"t": "title",
+"a": "PUT THE DOG",
+"b": "ON THE ANCHOR"
+},
+"cap": "Put the dog on the anchor."
+},
+{
+"scene": {
+"t": "stat",
+"v": "37.29",
+"l": "USA \u00b7 WORLD CHAMPIONS",
+"s": "TOKYO 2025 \u00b7 LYLES ON ANCHOR"
+},
+"cap": "At the 2025 World Championships, Noah Lyles anchored the United States to gold in 37.29, holding off Canada on the last straight."
+},
+{
+"scene": null,
+"cap": "That's what anchors are for."
+},
+{
+"scene": {
+"t": "title",
+"a": "THE HANDOFF",
+"b": "WHERE RACES ARE WON"
+},
+"cap": "Now the handoff."
+},
+{
+"scene": null,
+"cap": "This is where races are won and lost."
+},
+{
+"scene": {
+"t": "title",
+"a": "RULE #1",
+"b": ""
+},
+"cap": "First, the rules."
+},
+{
+"scene": {
+"t": "zone",
+"m": "setup"
+},
+"cap": "Every exchange has to happen inside a 30m zone."
+},
+{
+"scene": null,
+"cap": "And here's the part a lot of people get wrong:"
+},
+{
+"scene": {
+"t": "title",
+"a": "IT'S THE BATON",
+"b": "NOT YOUR FEET"
+},
+"cap": "it's the baton that matters, not your feet."
+},
+{
+"scene": {
+"t": "zone",
+"m": "line"
+},
+"cap": "The stick has to be passed inside the zone."
+},
+{
+"scene": null,
+"cap": "If it's passed one inch past the line, you're done."
+},
+{
+"scene": {
+"t": "zone",
+"m": "dq",
+"lab": "PARIS 2024 \u00b7 USA"
+},
+"cap": "That's exactly what happened to the United States in Paris."
+},
+{
+"scene": null,
+"cap": "The pass happened outside the zone."
+},
+{
+"scene": {
+"t": "dq",
+"a": "TEAM USA",
+"b": "PARIS 2024"
+},
+"cap": "Disqualified."
+},
+{
+"scene": {
+"t": "zone",
+"m": "mark"
+},
+"cap": "Now, the setup."
+},
+{
+"scene": null,
+"cap": "The outgoing runner stands near the back of the zone."
+},
+{
+"scene": null,
+"cap": "They put down a go mark, usually tape, a set number of feet behind them."
+},
+{
+"scene": {
+"t": "zone",
+"m": "good",
+"lab": "HIT THE MARK = FULL SEND"
+},
+"cap": "When the incoming runner hits that mark, the outgoing runner goes."
+},
+{
+"scene": null,
+"cap": "Not a little jog."
+},
+{
+"scene": null,
+"cap": "Full send."
+},
+{
+"scene": {
+"t": "arm",
+"m": "look"
+},
+"cap": "Don't look back."
+},
+{
+"scene": {
+"t": "title",
+"a": "BLIND",
+"b": "EXCHANGE"
+},
+"cap": "This is called a blind exchange."
+},
+{
+"scene": {
+"t": "zone",
+"m": "good",
+"lab": "TOP SPEED \u00b7 END OF ZONE"
+},
+"cap": "And the perfect handoff happens when both runners are at top speed, near the end of the zone."
+},
+{
+"scene": {
+"t": "title",
+"a": "INCOMING SLOWS DOWN?",
+"b": "YOU MESSED UP"
+},
+"cap": "If the incoming runner has to slow down to give the stick, you messed up."
+},
+{
+"scene": {
+"t": "title",
+"a": "OUTGOING WAITS?",
+"b": "YOU MESSED UP"
+},
+"cap": "If the outgoing runner has to slow down to wait for it, you messed up."
+},
+{
+"scene": {
+"t": "roast",
+"a": "NOBODY HAS THE STICK?",
+"b": "YOU REALLY MESSED UP"
+},
+"cap": "If nobody has the stick, you really messed up."
+},
+{
+"scene": {
+"t": "arm",
+"m": "early"
+},
+"cap": "So when do you put your arm back?"
+},
+{
+"scene": null,
+"cap": "Not when you start running."
+},
+{
+"scene": null,
+"cap": "If you run with your arm stuck out behind you, you're slow, and you look silly."
+},
+{
+"scene": {
+"t": "arm",
+"m": "call"
+},
+"cap": "You put your arm back when you hear the call."
+},
+{
+"scene": null,
+"cap": "The incoming runner yells something short."
+},
+{
+"scene": {
+"t": "word",
+"w": "STICK!"
+},
+"cap": "Stick."
+},
+{
+"scene": {
+"t": "word",
+"w": "HAND!"
+},
+"cap": "Hand."
+},
+{
+"scene": {
+"t": "word",
+"w": "GO!"
+},
+"cap": "Go."
+},
+{
+"scene": {
+"t": "title",
+"a": "WHATEVER YOUR",
+"b": "TEAM USES"
+},
+"cap": "Whatever your team uses."
+},
+{
+"scene": {
+"t": "title",
+"a": "ONE WORD.",
+"b": ""
+},
+"cap": "One word."
+},
+{
+"scene": {
+"t": "word",
+"w": "LOUD."
+},
+"cap": "Loud."
+},
+{
+"scene": {
+"t": "arm",
+"m": "target"
+},
+"cap": "Then the outgoing runner throws the arm straight back, hand steady, palm open, around hip height."
+},
+{
+"scene": {
+"t": "arm",
+"m": "taxi"
+},
+"cap": "Don't wave it around like you're hailing a taxi."
+},
+{
+"scene": {
+"t": "arm",
+"m": "place"
+},
+"cap": "Hold a target."
+},
+{
+"scene": null,
+"cap": "The incoming runner puts the stick right into that hand."
+},
+{
+"scene": {
+"t": "sweep"
+},
+"cap": "Upsweep or downsweep, pick one and practice it until it's boring."
+},
+{
+"scene": {
+"t": "title",
+"a": "INCOMING RUNNER:",
+"b": "DON'T CALL TOO EARLY"
+},
+"cap": "And to the incoming runner:"
+},
+{
+"scene": null,
+"cap": "don't call too early."
+},
+{
+"scene": {
+"t": "arm",
+"m": "far"
+},
+"cap": "If you yell from 15m away, your teammate is running with their arm back for 3 seconds, slowing down for no reason."
+},
+{
+"scene": {
+"t": "arm",
+"m": "near"
+},
+"cap": "Call when you're about 2 steps away."
+},
+{
+"scene": null,
+"cap": "That's it."
+},
+{
+"scene": {
+"t": "title",
+"a": "THE RELEASE",
+"b": "NOBODY TEACHES THIS"
+},
+"cap": "Now the release."
+},
+{
+"scene": null,
+"cap": "This is the part nobody teaches."
+},
+{
+"scene": {
+"t": "release",
+"m": "grip"
+},
+"cap": "The incoming runner does not let go until they feel the other person grip it."
+},
+{
+"scene": null,
+"cap": "Not when you think they have it."
+},
+{
+"scene": null,
+"cap": "When you feel it."
+},
+{
+"scene": null,
+"cap": "Push it in, feel the squeeze, then let go."
+},
+{
+"scene": null,
+"cap": "Then the receiver brings the arm back to normal and runs."
+},
+{
+"scene": {
+"t": "release",
+"m": "lane"
+},
+"cap": "And to the person who just handed off:"
+},
+{
+"scene": null,
+"cap": "don't stop dead, and don't wander out of your lane."
+},
+{
+"scene": null,
+"cap": "Slow down, stay in your lane, and let the race go by you."
+},
+{
+"scene": null,
+"cap": "If you drift into another team's lane and wipe somebody out, that's not just embarrassing."
+},
+{
+"scene": null,
+"cap": "That can get your team disqualified."
+},
+{
+"scene": {
+"t": "title",
+"a": "RECEIVER:",
+"b": "IT'S YOUR JOB NOW"
+},
+"cap": "And to the receiver:"
+},
+{
+"scene": null,
+"cap": "if it's in your hand, it's your job now."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"NO LOOKING BACK",
+"NO CELEBRATING",
+"RUN."
+],
+"n": 1,
+"head": "",
+"auto": false
+},
+"cap": "No looking back."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"NO LOOKING BACK",
+"NO CELEBRATING",
+"RUN."
+],
+"n": 2,
+"head": "",
+"auto": false
+},
+"cap": "No celebrating."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"NO LOOKING BACK",
+"NO CELEBRATING",
+"RUN."
+],
+"n": 3,
+"head": "",
+"auto": false
+},
+"cap": "Run."
+},
+{
+"scene": {
+"t": "roast",
+"a": "QUICK",
+"b": "ROAST"
+},
+"cap": "So let's do a quick roast."
+},
+{
+"scene": {
+"t": "title",
+"a": "WHY YOUR 4x100",
+"b": "IS LOSING"
+},
+"cap": "Here are the most common reasons your 4x1 is losing."
+},
+{
+"scene": {
+"t": "num",
+"n": 1,
+"a": "LOOKING BACK"
+},
+"cap": "#1."
+},
+{
+"scene": null,
+"cap": "The outgoing runner looks back."
+},
+{
+"scene": {
+"t": "arm",
+"m": "look"
+},
+"cap": "You turned around to watch the stick come in like it's a movie."
+},
+{
+"scene": null,
+"cap": "Now you're slow, and you probably ran into your own teammate."
+},
+{
+"scene": {
+"t": "roast",
+"a": "",
+"b": "STOP IT."
+},
+"cap": "Stop it."
+},
+{
+"scene": {
+"t": "num",
+"n": 2,
+"a": "LEAVING TOO EARLY"
+},
+"cap": "#2."
+},
+{
+"scene": null,
+"cap": "Leaving too early."
+},
+{
+"scene": {
+"t": "zone",
+"m": "early"
+},
+"cap": "You took off before the incoming runner hit the mark, and now they're chasing you for 30ms, screaming stick, and you're out of the zone before they catch you."
+},
+{
+"scene": {
+"t": "num",
+"n": 3,
+"a": "LEAVING TOO LATE"
+},
+"cap": "#3."
+},
+{
+"scene": null,
+"cap": "Leaving too late."
+},
+{
+"scene": {
+"t": "zone",
+"m": "late"
+},
+"cap": "The incoming runner runs straight into your back, and you both almost fall in front of the whole stadium."
+},
+{
+"scene": {
+"t": "num",
+"n": 4,
+"a": "THE WRONG HANDS"
+},
+"cap": "#4."
+},
+{
+"scene": null,
+"cap": "The wrong hands."
+},
+{
+"scene": {
+"t": "hands",
+"hl": -1,
+"wrong": 1
+},
+"cap": "Someone takes it in the wrong hand, switches it while running, and the stick goes flying into the infield."
+},
+{
+"scene": {
+"t": "num",
+"n": 5,
+"a": "POPULARITY LINEUP"
+},
+"cap": "#5."
+},
+{
+"scene": null,
+"cap": "The lineup is based on popularity."
+},
+{
+"scene": {
+"t": "title",
+"a": "4 COOL KIDS",
+"b": "NOT 4 RIGHT PEOPLE"
+},
+"cap": "The 4 cool kids run the relay, not the 4 right people."
+},
+{
+"scene": {
+"t": "num",
+"n": 6,
+"a": "NOBODY PRACTICED"
+},
+"cap": "And #6, my favorite."
+},
+{
+"scene": null,
+"cap": "Nobody practiced."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"WARMED UP",
+"TALKED ABOUT THE FIT",
+"TOOK PICTURES",
+"FIRST HANDOFF EVER"
+],
+"n": 4,
+"head": "MEET DAY",
+"auto": true
+},
+"cap": "You warmed up, you talked about your fit, you took pictures, and then you went out there and tried a handoff for the first time in front of everybody."
+},
+{
+"scene": {
+"t": "roast",
+"a": "EVERYONE ACTS",
+"b": "SHOCKED"
+},
+"cap": "Then everyone acts shocked when it goes wrong."
+},
+{
+"scene": {
+"t": "title",
+"a": "EVERY ONE",
+"b": "IS A FREE FIX"
+},
+"cap": "Every one of these is a free fix."
+},
+{
+"scene": null,
+"cap": "You don't need to be faster."
+},
+{
+"scene": {
+"t": "title",
+"a": "STOP DOING",
+"b": "GOOFY STUFF"
+},
+"cap": "You just need to stop doing goofy stuff."
+},
+{
+"scene": {
+"t": "title",
+"a": "THE REAL SECRET",
+"b": ""
+},
+"cap": "And now, the real secret."
+},
+{
+"scene": {
+"t": "word",
+"w": "CHEMISTRY"
+},
+"cap": "Chemistry."
+},
+{
+"scene": {
+"t": "versus"
+},
+"cap": "Four fast people who never practice handoffs will lose to 4 slower people who practice them every day."
+},
+{
+"scene": null,
+"cap": "That's not a theory."
+},
+{
+"scene": null,
+"cap": "It happens at every level, from middle school to the Olympics."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"THEIR SPEED",
+"WHERE THE GO MARK GOES",
+"HOW THEY CALL IT",
+"IF THEY DIE AT THE END"
+],
+"n": 1,
+"head": "YOU KNOW",
+"auto": false
+},
+"cap": "Chemistry means you know your teammate's speed."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"THEIR SPEED",
+"WHERE THE GO MARK GOES",
+"HOW THEY CALL IT",
+"IF THEY DIE AT THE END"
+],
+"n": 2,
+"head": "YOU KNOW",
+"auto": false
+},
+"cap": "You know exactly where the go mark should be."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"THEIR SPEED",
+"WHERE THE GO MARK GOES",
+"HOW THEY CALL IT",
+"IF THEY DIE AT THE END"
+],
+"n": 3,
+"head": "YOU KNOW",
+"auto": false
+},
+"cap": "You know how they call it."
+},
+{
+"scene": {
+"t": "list",
+"items": [
+"THEIR SPEED",
+"WHERE THE GO MARK GOES",
+"HOW THEY CALL IT",
+"IF THEY DIE AT THE END"
+],
+"n": 4,
+"head": "YOU KNOW",
+"auto": false
+},
+"cap": "You know if they come in fast or if they die at the end."
+},
+{
+"scene": {
+"t": "title",
+"a": "AND YOU",
+"b": "ADJUST"
+},
+"cap": "And you adjust."
+},
+{
+"scene": {
+"t": "zone",
+"m": "move",
+"lab": "TIRED LEGS"
+},
+"cap": "Tired legs?"
+},
+{
+"scene": null,
+"cap": "Move the mark."
+},
+{
+"scene": {
+"t": "zone",
+"m": "move",
+"lab": "HEADWIND"
+},
+"cap": "Headwind?"
+},
+{
+"scene": null,
+"cap": "Move the mark."
+},
+{
+"scene": {
+"t": "stat",
+"v": "100x",
+"l": "THE SAME HANDOFF",
+"s": "UNTIL YOU CAN DO IT ASLEEP"
+},
+"cap": "Chemistry means you practice the same handoff 100 times until you could do it in your sleep."
+},
+{
+"scene": {
+"t": "stat",
+"v": "36.84",
+"l": "JAMAICA \u00b7 WORLD RECORD",
+"s": "LONDON 2012"
+},
+"cap": "Jamaica set the world record in 2012, 36.84, and that wasn't only because Usain Bolt was on it."
+},
+{
+"scene": {
+"t": "title",
+"a": "4 PEOPLE",
+"b": "TRUSTING EACH OTHER"
+},
+"cap": "It was 4 people trusting each other at full speed."
+},
+{
+"scene": {
+"t": "roast",
+"a": "ONLY PRACTICE THE DAY BEFORE?",
+"b": "THEN DROP IT?"
+},
+"cap": "So if your team only practices handoffs the day before the meet, and then everybody acts surprised when you drop it?"
+},
+{
+"scene": null,
+"cap": "Yeah."
+},
+{
+"scene": {
+"t": "roast",
+"a": "THAT IS WHY",
+"b": "YOUR TEAM IS TRASH"
+},
+"cap": "That's why your team is trash."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 0
+},
+"cap": "So, the perfect 4x1."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 1
+},
+"cap": "Leg 1, your best starter on the curve."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 2
+},
+"cap": "Leg 2, your strongest top speed runner on the straight."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 3
+},
+"cap": "Leg 3, a curve runner who can both take it and give it."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 4
+},
+"cap": "Leg 4, the dog who refuses to lose."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 5
+},
+"cap": "A 30m zone."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 6
+},
+"cap": "A go mark."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 7
+},
+"cap": "A loud call."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 8
+},
+"cap": "Arm back late, hand steady."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 9
+},
+"cap": "Feel the grip before you let go."
+},
+{
+"scene": {
+"t": "check",
+"items": [
+"LEG 1 \u00b7 BEST STARTER",
+"LEG 2 \u00b7 TOP SPEED + STRENGTH",
+"LEG 3 \u00b7 CURVE + TAKE & GIVE",
+"LEG 4 \u00b7 THE DOG",
+"30M ZONE",
+"GO MARK",
+"LOUD CALL",
+"ARM BACK LATE",
+"FEEL THE GRIP",
+"PRACTICE TILL BORING"
+],
+"n": 10
+},
+"cap": "And practice until it's boring."
+},
+{
+"scene": {
+"t": "title",
+"a": "COMMENT",
+"b": "YOUR 4x1 TIME + YOUR LEG"
+},
+"cap": "Comment your 4x1 time and which leg you run."
+},
+{
+"scene": null,
+"cap": "And be honest."
+},
+{
+"scene": {
+"t": "roast",
+"a": "RUN 12s ON THE ANCHOR?",
+"b": "WE NEED TO TALK"
+},
+"cap": "If you run 12s and you're on the anchor, we need to talk."
+},
+{
+"scene": {
+"t": "follow"
+},
+"cap": "Follow Slider Academy, or get caught on the straight."
+}
+]
