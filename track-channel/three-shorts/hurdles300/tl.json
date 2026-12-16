@@ -1,0 +1,141 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "The three hundred hurdles is my favorite event.",
+   "t0": 0.3,
+   "t1": 2.356
+  },
+  {
+   "part": "HOOK",
+   "text": "And it's not even close.",
+   "t0": 2.476,
+   "t1": 3.588
+  },
+  {
+   "part": "HOOK",
+   "text": "Here's why.",
+   "t0": 3.708,
+   "t1": 4.313
+  },
+  {
+   "card": "PART 1 \u00b7 SPRINT",
+   "t": 4.733
+  },
+  {
+   "part": "SPRINT",
+   "text": "It's a sprint.",
+   "t0": 5.433,
+   "t1": 6.149
+  },
+  {
+   "part": "SPRINT",
+   "text": "You're flying for three hundred meters, around a curve, at almost full speed.",
+   "t0": 6.269,
+   "t1": 9.426
+  },
+  {
+   "card": "PART 2 \u00b7 8 HURDLES",
+   "t": 9.846
+  },
+  {
+   "part": "HURDLES",
+   "text": "But there are eight hurdles in your way.",
+   "t0": 10.546,
+   "t1": 12.015
+  },
+  {
+   "part": "HURDLES",
+   "text": "Thirty six inches high for the boys.",
+   "t0": 12.135,
+   "t1": 13.806
+  },
+  {
+   "part": "HURDLES",
+   "text": "You have to clear every one, without losing your rhythm.",
+   "t0": 13.926,
+   "t1": 16.008
+  },
+  {
+   "card": "PART 3 \u00b7 THE WALL",
+   "t": 16.428
+  },
+  {
+   "part": "WALL",
+   "text": "Then at hurdle six, your legs turn to bricks.",
+   "t0": 17.128,
+   "t1": 18.971
+  },
+  {
+   "part": "WALL",
+   "text": "That's the distance part.",
+   "t0": 19.091,
+   "t1": 20.108
+  },
+  {
+   "part": "WALL",
+   "text": "Your steps fall apart, and you have to hold your form anyway.",
+   "t0": 20.228,
+   "t1": 22.73
+  },
+  {
+   "card": "PART 4 \u00b7 RARE",
+   "t": 23.15
+  },
+  {
+   "part": "RARE",
+   "text": "That's why not a lot of people do it.",
+   "t0": 23.85,
+   "t1": 25.459
+  },
+  {
+   "part": "RARE",
+   "text": "Sprinters think it's too long.",
+   "t0": 25.579,
+   "t1": 26.769
+  },
+  {
+   "part": "RARE",
+   "text": "Distance runners think it's too fast.",
+   "t0": 26.889,
+   "t1": 28.484
+  },
+  {
+   "part": "RARE",
+   "text": "The ones who can do both?",
+   "t0": 28.604,
+   "t1": 29.734
+  },
+  {
+   "part": "RARE",
+   "text": "Special.",
+   "t0": 29.854,
+   "t1": 30.267
+  },
+  {
+   "part": "OUTRO",
+   "text": "The perfect mix of speed and pain.",
+   "t0": 30.637,
+   "t1": 32.232
+  },
+  {
+   "part": "OUTRO",
+   "text": "If you run the three hundred hurdles, you already know.",
+   "t0": 32.352,
+   "t1": 34.407
+  },
+  {
+   "part": "OUTRO",
+   "text": "Drop your PR below.",
+   "t0": 34.527,
+   "t1": 35.593
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy.",
+   "t0": 35.713,
+   "t1": 36.953
+  }
+ ],
+ "dur": 38.523
+}

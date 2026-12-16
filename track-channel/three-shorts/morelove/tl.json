@@ -1,0 +1,141 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Track and field is one of the most exciting sports on the planet.",
+   "t0": 0.3,
+   "t1": 3.023
+  },
+  {
+   "part": "HOOK",
+   "text": "So why does nobody watch it?",
+   "t0": 3.143,
+   "t1": 4.477
+  },
+  {
+   "card": "REASON 1 \u00b7 ONCE EVERY 4 YEARS",
+   "t": 4.897
+  },
+  {
+   "part": "ONCE",
+   "text": "Every four years, the whole world stops for the Olympic hundred meters.",
+   "t0": 5.597,
+   "t1": 8.59
+  },
+  {
+   "part": "ONCE",
+   "text": "Then track disappears again.",
+   "t0": 8.71,
+   "t1": 10.018
+  },
+  {
+   "part": "ONCE",
+   "text": "Football and basketball are on TV every single week.",
+   "t0": 10.138,
+   "t1": 12.89
+  },
+  {
+   "card": "REASON 2 \u00b7 NO KNOWLEDGE",
+   "t": 13.31
+  },
+  {
+   "part": "KNOW",
+   "text": "The real problem is knowledge.",
+   "t0": 14.01,
+   "t1": 15.421
+  },
+  {
+   "part": "KNOW",
+   "text": "People don't know the times.",
+   "t0": 15.541,
+   "t1": 16.803
+  },
+  {
+   "part": "KNOW",
+   "text": "They don't know what a ten flat means, or why a two minute eight hundred hurts.",
+   "t0": 16.923,
+   "t1": 19.961
+  },
+  {
+   "card": "REASON 3 · WHAT THEY MISS",
+   "t": 20.381
+  },
+  {
+   "part": "SHOW",
+   "text": "Because if you knew, you'd see it.",
+   "t0": 21.081,
+   "t1": 22.319
+  },
+  {
+   "part": "SHOW",
+   "text": "Photo finishes decided by one hundredth of a second.",
+   "t0": 22.438,
+   "t1": 24.94
+  },
+  {
+   "part": "SHOW",
+   "text": "Seven foot high jumps.",
+   "t0": 25.06,
+   "t1": 26.192
+  },
+  {
+   "part": "SHOW",
+   "text": "Comebacks on the last straight.",
+   "t0": 26.312,
+   "t1": 27.421
+  },
+  {
+   "card": "THE FIX · MORE LOVE",
+   "t": 27.841
+  },
+  {
+   "part": "EDITS",
+   "text": "Basketball has highlight edits everywhere.",
+   "t0": 28.541,
+   "t1": 30.356
+  },
+  {
+   "part": "EDITS",
+   "text": "Track deserves the same.",
+   "t0": 30.476,
+   "t1": 31.581
+  },
+  {
+   "part": "EDITS",
+   "text": "More edits.",
+   "t0": 31.701,
+   "t1": 32.312
+  },
+  {
+   "part": "EDITS",
+   "text": "More clips.",
+   "t0": 32.432,
+   "t1": 33.055
+  },
+  {
+   "part": "EDITS",
+   "text": "More love.",
+   "t0": 33.175,
+   "t1": 33.746
+  },
+  {
+   "part": "OUTRO",
+   "text": "So send this to somebody who thinks track is boring.",
+   "t0": 34.116,
+   "t1": 36.447
+  },
+  {
+   "part": "OUTRO",
+   "text": "Show them.",
+   "t0": 36.567,
+   "t1": 37.081
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy, and let's put track on the map.",
+   "t0": 37.201,
+   "t1": 39.536
+  }
+ ],
+ "dur": 41.106
+}
