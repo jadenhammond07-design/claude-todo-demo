@@ -1,0 +1,187 @@
+# score + scene-matched SFX + ducked mix for THE KID THEY CUT
+import numpy as np, soundfile as sf, json, subprocess
+SR=48000; TL=json.load(open('tl.json')); EV=TL['tl']; DUR=TL['dur']; N=int(DUR*SR)+SR
+for i,e in enumerate(EV): e['end']=EV[i+1]['t0'] if i+1<len(EV) else DUR
+rng=np.random.default_rng(5); SFX='/tmp/claude-0/pack/Stick3D-Pack/sfx-ep5/'
+def ld(n):
+    a,sr=sf.read(n if n.startswith('/') else SFX+n+'.wav',dtype='float32'); a=a.mean(1) if a.ndim>1 else a
+    if sr!=SR: a=np.interp(np.arange(int(len(a)*SR/sr))*sr/SR,np.arange(len(a)),a)
+    return a/max(1e-6,np.abs(a).max())
+def put(buf,sig,t,g=1.):
+    i=int(t*SR)
+    if i>=len(buf) or i+len(sig)<0: return
+    j=min(len(buf),i+len(sig)); s0=max(0,-i); buf[max(0,i):j]+=sig[s0:j-i]*g
+def loop(sig,d,fade=.05):
+    n=int(d*SR); out=np.tile(sig,n//len(sig)+2)[:n].copy(); f=min(n//2,int(fade*SR)); out[:f]*=np.linspace(0,1,f); out[-f:]*=np.linspace(1,0,f); return out
+def env(n,a=.01,r=.3):
+    e=np.ones(n); ai=min(n,int(a*SR)); ri=min(n,int(r*SR)); e[:ai]=np.linspace(0,1,ai); e[n-ri:]*=np.linspace(1,0,ri); return e
+def lp(x,c):  # one-pole lowpass
+    y=np.empty_like(x); a=np.exp(-2*np.pi*c/SR); s=0.
+    import scipy.signal as ss
+    return ss.lfilter([1-a],[1,-a],x)
+# ---------- instruments ----------
+def tone(f,d,h=(1,.5,.25,.12),dec=3.):
+    t=np.arange(int(d*SR))/SR; return sum(a*np.sin(2*np.pi*f*(k+1)*t) for k,a in enumerate(h))*np.exp(-t*dec)
+def piano(f,d): return tone(f,d,(1,.45,.2,.1,.05),2.2)*env(int(d*SR),.005,.2)*.5
+def pad(fs,d):
+    t=np.arange(int(d*SR))/SR; x=np.zeros(len(t))
+    for f in fs:
+        for dt in (-.4,.4): x+=2*((t*(f+dt))%1)-1
+    return lp(x,1200)*env(len(t),.6,.8)*.07
+def kick(): t=np.arange(int(.35*SR))/SR; return np.tanh(2*np.sin(2*np.pi*(45*t+(120/18)*(1-np.exp(-18*t)))))*np.exp(-t*9)
+def snare(): n=int(.22*SR); t=np.arange(n)/SR; return (rng.standard_normal(n)*.7+np.sin(2*np.pi*190*t))*np.exp(-t*20)*.6
+def hat(): n=int(.05*SR); return np.diff(np.r_[0,rng.standard_normal(n)])*np.exp(-np.arange(n)/SR*90)*.25
+def taiko(): t=np.arange(int(.9*SR))/SR; return (np.sin(2*np.pi*(62*t+20*(1-np.exp(-10*t))))*np.exp(-t*5)+rng.standard_normal(len(t))*np.exp(-t*40)*.3)
+def bass(f,d): t=np.arange(int(d*SR))/SR; return np.tanh(3*np.sin(2*np.pi*f*t))*env(len(t),.005,.1)*np.exp(-t*2)*.4
+def note(n): return 440*2**((n-69)/12)
+CH={'Am':[57,60,64],'F':[53,57,60],'C':[48,52,55],'G':[55,59,62],'Em':[52,55,59],'Dm':[50,53,57]}
+PROG={'sad':['Am','F','C','G'],'hope':['F','G','Am','C'],'emo':['C','G','Am','F'],'epic':['Am','F','C','G'],'tri':['C','G','Am','F']}
+def cue(style,d):
+    n=int(d*SR); x=np.zeros(n+SR*2)
+    if style in('sad','emo','hope','think'):
+        bpm={'sad':70,'emo':66,'hope':84,'think':90}[style]; b=60/bpm; prog=PROG['sad' if style=='think' else style]; k=0; t=0.
+        while t<d:
+            ch=CH[prog[(k//8)%4]];
+            if k%8==0: put(x,pad([note(m) for m in ch],8*b+1),t,1.2 if style!='think' else .7)
+            m=ch[[0,1,2,1][k%4]]+(12 if style!='think' else 0); put(x,piano(note(m),b*2),t,.55 if style!='think' else .35)
+            if style=='hope' and k%2==0: put(x,kick()*.35,t)
+            if style=='think': put(x,np.sin(2*np.pi*note(ch[0]-12)*np.arange(int(b*.5*SR))/SR)*np.exp(-np.arange(int(b*.5*SR))/SR*6)*.4,t)
+            if k%8==0: put(x,piano(note(ch[0]-12),b*4),t,.5)
+            t+=b; k+=1
+    elif style in('action','grind','epic','tri'):
+        bpm={'action':150,'grind':140,'epic':140,'tri':120}[style]; b=60/bpm; k=0; t=0.; prog=PROG['epic' if style!='tri' else 'tri']
+        while t<d:
+            ch=CH[prog[(k//16)%4]]
+            if style=='epic':
+                if k%4==0: put(x,taiko(),t,.9)
+                if k%8==6: put(x,taiko()*.6,t+b/2)
+                if k%16==0: put(x,pad([note(m) for m in ch]+[note(ch[0]-12)],16*b),t,1.4)
+            else:
+                put(x,kick(),t,.9 if (style!='grind' or k%2==0) else 0)
+                if k%2==1: put(x,snare(),t,.8)
+                put(x,hat(),t+b/2);
+                if style=='action': put(x,hat()*.6,t+b/4); put(x,hat()*.6,t+3*b/4)
+                put(x,bass(note(ch[0]-24),b*.9),t,.9);
+                if style=='action' and k%2==1: put(x,bass(note(ch[0]-12),b*.4),t+b/2,.6)
+                if k%16==0: put(x,pad([note(m) for m in ch],16*b),t,1.0 if style=='tri' else .7)
+            t+=b; k+=1
+    elif style=='tension':
+        t=np.arange(n)/SR; x[:n]+=lp(rng.standard_normal(n),180)*.6+np.sin(2*np.pi*55*t)*.12*(1+np.sin(2*np.pi*.25*t))
+        for tt in np.arange(0,d,.5): put(x,np.sin(2*np.pi*1800*np.arange(800)/SR)*np.exp(-np.arange(800)/SR*80)*.12,tt)
+    elif style=='pov':
+        t=np.arange(n)/SR; x[:n]+=lp(rng.standard_normal(n),120)*.9+np.sin(2*np.pi*41*t)*.25
+    x=x[:n]; return x/max(1e-6,np.abs(x).max())*.8 if style not in('silent',) else x
+def style_of(e,i):
+    k=e['s']['k']; v=e['v']; part=None
+    return k
+# assign a music style to every beat
+ST=[]; cur='tension'; part=0
+for i,e in enumerate(EV):
+    k=e['s']['k']
+    if e.get('card'): part=e['s']['n']
+    if part==0: st='silent' if k=='title' else 'tension'
+    elif e.get('card'): st='silent'
+    elif part==1: st='hope' if k in('walk','lone') else 'sad'
+    elif part==2: st='hope'
+    elif part==3: st='tension' if k in('lineup','face','warm','strides','blocks','react') and not any(x['s']['k']=='gun' for x in EV[:i] if x['t0']>EV[i-1]['t0']-60 and x.get('card') is False and False) else 'action'
+    elif part==4: st='think'
+    elif part==5: st='grind'
+    elif part==6: st='hope' if k=='times' else 'sad'
+    elif part==7: st='epic'
+    ST.append(st)
+# part 3 + 7 fine tuning: race music only from the gun to the board
+def first(k,after=0):
+    return next(i for i,e in enumerate(EV) if e['s']['k']==k and e['t0']>=after)
+g1=first('gun'); b1=first('board'); c4=next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==4)
+for i in range(next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==3)+1,c4): ST[i]='tension' if i<g1 else 'action' if i<b1 else 'sad'
+c7=next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==7); g2=first('gun',EV[c7]['t0']); p1=first('pov',EV[c7]['t0'])
+fin=first('finish',EV[c7]['t0']); bF=first('board',EV[c7]['t0']); sh=first('shadow',EV[bF]['t0']); bl=first('black',EV[c7]['t0'])
+for i in range(c7+1,len(EV)):
+    ST[i]=('epic' if EV[i]['s']['k'] not in('blocks',) else 'tension') if i<g2 else 'action' if i<p1 else 'pov' if i<fin else 'tension' if i<bF else 'tri' if i==bF else 'emo' if i<sh else 'tension' if i<bl else 'silent'
+ST[-1]='grind'
+music=np.zeros(N); i=0
+while i<len(EV):
+    j=i
+    while j+1<len(EV) and ST[j+1]==ST[i]: j+=1
+    t0,t1=EV[i]['t0'],EV[j]['end']
+    if ST[i]!='silent':
+        c=cue(ST[i],t1-t0+.4); c[:int(.15*SR)]*=np.linspace(0,1,int(.15*SR)); c[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))
+        put(music,c,t0,{'action':.95,'grind':.85,'epic':.9,'tri':1.,'pov':.8,'tension':.7}.get(ST[i],.75))
+    i=j+1
+# ---------- SFX ----------
+fx=np.zeros(N); amb=np.zeros(N)
+S={n:ld(n) for n in ['crowd','run','heartbeat','breath','rainamb','wind','whoosh','bigwhoosh','impact','boom','stamp','revswell','riser','camclick','tick','clang','notify','popin','ding','revwhoosh','subdrop']}
+S['braam']=ld('/tmp/claude-0/lp4/hx/_braam_brass.wav')
+def gun():
+    n=int(1.2*SR); t=np.arange(n)/SR; return np.tanh(4*(rng.standard_normal(n)*np.exp(-t*30)+np.sin(2*np.pi*70*t)*np.exp(-t*8)))*.9
+def whistle(d=.7):
+    t=np.arange(int(d*SR))/SR; return np.sin(2*np.pi*(2900+60*np.sin(2*np.pi*28*t))*t)*env(len(t),.02,.1)*.4
+def roar(d,lvl=1.):
+    n=int(d*SR); x=lp(rng.standard_normal(n),900)-lp(rng.standard_normal(n),200)*.5
+    m=1+.3*np.sin(2*np.pi*.7*np.arange(n)/SR); return x/np.abs(x).max()*m*lvl*env(n,.4,.6)
+for i,e in enumerate(EV):
+    s=e['s']; k=s['k']; t0=e['t0']; d=e['end']-t0
+    if e.get('card'): put(fx,S['bigwhoosh'],t0,.8); put(fx,S['impact'],t0+.3,.7)
+    elif k=='title': put(fx,S['boom'],t0,1.); put(fx,S['impact'],t0,.8); put(fx,S['revswell'],t0+d-1,.4)
+    elif k=='impact': put(fx,S['impact'],t0,1.); put(fx,S['subdrop'],t0,.8)
+    elif k=='roster' and s.get('stamp'): put(fx,S['stamp'],t0+(.1 if s.get('fast') else .6),1.); put(fx,S['boom'],t0+(.1 if s.get('fast') else .6),.5)
+    elif k=='football':
+        put(amb,roar(d,.25),t0)
+        if s['m']=='practice': put(fx,whistle(),t0+.3,.8)
+        if s['m'] in('forty','run'): put(fx,S['whoosh'],t0+.2,.6); put(amb,loop(S['run'],d),t0,.35)
+        if s['m']=='hit': put(fx,S['impact'],t0+.45*d,1.); put(fx,S['boom'],t0+.45*d,.8); put(fx,S['whoosh'],t0+.35*d,.6)
+    elif k=='coach' and s['m']=='call': put(fx,whistle(1.),t0+.2,.6)
+    elif k=='walk': put(amb,loop(S['wind'],d),t0,.25)
+    elif k=='lone': put(amb,loop(S['run'],d),t0,.3); put(amb,loop(S['wind'],d),t0,.15)
+    elif k in('stadium','lineup','warm','strides','crowd','hale'): put(amb,roar(d,.5 if k!='crowd' else 1.),t0); put(amb,loop(S['crowd'],d,.3),t0,.4 if k!='crowd' else .9)
+    elif k=='blocks': put(amb,roar(d,.2),t0); put(amb,loop(S['heartbeat'],d),t0,.5)
+    elif k=='gun': put(fx,gun(),t0+(.25*d),1.); put(fx,S['impact'],t0+.25*d,.7); put(amb,roar(d+2,1.),t0+.3*d)
+    elif k.startswith('race_'):
+        put(amb,roar(d,.85),t0); put(amb,loop(S['crowd'],d,.3),t0,.6); put(amb,loop(S['run'],d),t0,.55); put(amb,loop(S['wind'],d),t0,.35)
+        if s.get('fast'): put(fx,S['bigwhoosh'],t0,.8); put(fx,S['whoosh'],t0+d*.5,.6)
+        else: put(fx,S['whoosh'],t0,.5)
+    elif k=='pov':
+        put(amb,loop(S['heartbeat'],d),t0,.9); put(amb,loop(S['breath'],d),t0,.7); put(amb,lp(roar(d,.6),300),t0)
+        if s.get('enter'): put(fx,S['revwhoosh'],t0,.9); put(fx,S['subdrop'],t0+.4,.7)
+        if s.get('max'): put(fx,S['revswell'],t0,.8); put(fx,S['braam'],t0+.2,.7)
+    elif k=='face' and s.get('fx')=='red': put(amb,loop(S['heartbeat'],d),t0,.8); put(fx,S['revwhoosh'],t0,.5)
+    elif k=='face' and s['ex'] in('shock',): put(fx,S['stamp'],t0,.6); put(fx,S['whoosh'],t0,.5)
+    elif k=='finish':
+        put(amb,loop(S['heartbeat'],d*.55),t0,.8); put(fx,S['bigwhoosh'],t0+.5*d,1.); put(fx,S['camclick'],t0+.56*d,1.); put(fx,S['boom'],t0+.56*d,.6)
+    elif k=='photo': put(amb,loop(S['tick'],d),t0,.5); put(amb,roar(d,.2),t0)
+    elif k=='board':
+        put(fx,S['ding'],t0,.7)
+        if s['race']=='F': put(fx,S['boom'],t0,.9); put(amb,roar(d+3,1.2),t0); put(amb,loop(S['crowd'],d+3,.3),t0,1.)
+    elif k=='kneel': put(amb,roar(d,.4),t0); put(amb,loop(S['crowd'],d,.3),t0,.3)
+    elif k=='shadow': put(amb,roar(d,.15),t0)
+    elif k in('wo','montage','weeks'):
+        put(fx,S['whoosh'],t0,.7)
+        if k=='montage':
+            for tt in np.arange(0,d,.55): put(fx,S['impact'],t0+tt,.5); put(fx,S['whoosh'],t0+tt,.4)
+        if k=='wo' and s['m']=='lift':
+            for tt in np.arange(1,d,2.): put(fx,S['clang'][:SR],t0+tt,.4)
+        if k=='wo' and s['m'] in('blocks','fly','se','sled'): put(amb,loop(S['run'],d),t0,.35)
+    elif k=='night':
+        if s.get('rain'): put(amb,loop(S['rainamb'],d),t0,.6)
+        put(amb,loop(S['run'],d),t0,.3)
+    elif k=='meet': put(amb,roar(d,.4),t0); put(fx,S['camclick'],t0+.4*d,1.); put(fx,S['stamp'],t0+.45*d,.8)
+    elif k=='gossip':
+        for q in range(3): put(fx,S['notify'],t0+.4+q*1.1,.6)
+    elif k in('phases','times','plan','react','hundred','intro'):
+        put(fx,S['popin'],t0+.2,.6)
+        if k=='intro':
+            for q in range(4): put(fx,S['popin'],t0+.6+q*1.1,.6)
+    elif k=='versus': put(fx,S['braam'],t0,.8); put(fx,S['impact'],t0+.3,.8)
+    elif k=='room': put(amb,loop(S['wind'],d),t0,.08)
+    elif k=='callroom': put(amb,loop(S['heartbeat'],d),t0,.5)
+    elif k=='walkout': put(amb,roar(d,.6),t0)
+nar,_=sf.read('narr.wav',dtype='float32'); chs,_=sf.read('chars.wav',dtype='float32')
+nar=nar.mean(1) if nar.ndim>1 else nar; chs=chs.mean(1) if chs.ndim>1 else chs
+v=np.zeros(N); v[:len(nar)]+=nar[:N]; v[:len(chs)]+=chs[:N]
+# ducking envelope from voice
+e=np.abs(v); e=lp(e,6); e=e/max(1e-6,e.max()); duck=1-.6*np.clip(e*5,0,1)
+mix=v*1.0+music*.30*duck+amb*.22*(1-.45*np.clip(e*5,0,1))+fx*.45
+mix=mix/np.abs(mix).max()*.9
+sf.write('mix_raw.wav',np.stack([mix,mix],1).astype(np.float32),SR)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i','mix_raw.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=11,alimiter=limit=0.95','-ar','48000','mix.wav'],check=True)
+import os; os.remove('mix_raw.wav'); print('ok',DUR)
