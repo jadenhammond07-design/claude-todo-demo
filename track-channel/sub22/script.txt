@@ -1,0 +1,117 @@
+[INTRO]
+@hook
+You're running twenty two five, and you think you just need to run harder. Wrong.
+@leaks
+The two hundred is not a long hundred. You're leaking time on the curve, in your energy, and in the last fifty meters. Today we fix every single one.
+@lyles_tease
+Plus, the thing Noah Lyles does in the last fifty meters that nobody else can do. Stay for that.
+@title
+Sub twenty two. Let's get you there.
+
+[P1|THE MATH|Part one! The math.]
+@speed
+Sub twenty two means you average more than nine meters every second, for two hundred meters. Around a curve.
+@double
+Here's a quick test. Most sprinters run their two hundred in about double their hundred, plus a few tenths. So an eleven flat hundred usually means a twenty two four.
+@need
+For sub twenty two, you usually need about a ten nine hundred. Or you need to be the guy who doesn't slow down.
+@splits
+A good sub twenty two looks like this. About eleven one through the first hundred, because of the start and the curve. Then about ten eight coming home.
+@hand
+And just like the hundred, hand times lie. Add about point two four to that phone time.
+
+[P2|THE CURVE|Part two! Why the curve is slower.]
+@curve_why
+Here's the part nobody explains. Why is the curve slower than the straight?
+@chang
+In two thousand seven, scientists Young-Hui Chang and Rodger Kram tested sprinters running curves. The inside leg, your left leg, could not push as hard as the right one. And the tighter the curve, the weaker that left leg got.
+@churchill
+Then in twenty fifteen, Sarah Churchill and her team filmed sprinters on the bend. Their speed dropped about two point three percent. The left foot stayed on the ground longer, and the right step got shorter.
+@lanes
+That's why lanes one and two feel heavy. The curve is tighter, so your left leg works even harder. And lane eight? You can't see anybody. You're running blind.
+@force
+To run a curve, you have to push yourself toward the inside on every single step. If you don't, the curve throws you outside.
+
+[P3|RUN THE CURVE|Part three! How to run the curve.]
+@lean
+So lean in. But lean from your ankles, not your waist. Your whole body is one straight line, tilted toward the inside.
+@line
+Run close to the inside of your lane, about a foot from the line. Every step on the outside adds distance. But never step on the line. That can get you disqualified.
+@arms
+Your arms change too. The right arm swings a little across your body. The left arm stays tight to your side. That helps you turn.
+@feet
+And your feet. Think, push the track away to the right. The left leg holds the curve, the right leg drives you forward.
+@eyes
+Keep your eyes on the line about ten to fifteen meters ahead. Not on your feet. Your body goes where your eyes go.
+@curve_drill
+Train it. Do curve runs at practice. Sixty to eighty meters on the bend, at ninety five percent, full rest. In lane one and in lane eight.
+
+[P4|GET OUT|Part four! Getting out.]
+@blocks
+The two hundred starts on the curve. So set your blocks at the outside edge of your lane, pointed at the inside line. That way your first steps go straight, not into the curve.
+@drive
+Then drive. Same as the hundred. Low, patient, pushing back for about twenty to thirty meters.
+@stagger
+And don't panic about the stagger. People in lane three see lane eight way ahead and freak out. The stagger is fair. Everybody runs two hundred.
+@react
+Your reaction still matters. But a slow start costs you a tenth. Dying at the end costs you a full second.
+
+[P5|ENERGY|Part five! Save your energy.]
+@spencer
+Here's the science. In two thousand one, Spencer and Gastin measured where sprinters get their energy in the two hundred. About seventy percent comes from the anaerobic system. And almost thirty percent is aerobic.
+@tank
+That means your fast tank is small. Empty it in the first hundred, and you're running in sand at one fifty.
+@fastrelax
+So how hard do you run the curve? Fast, but relaxed. About ninety five percent. Hit your speed, then float.
+@float
+Floating is not slowing down. It's the same speed with less effort. Loose face, loose hands, no fighting.
+@slingshot
+Then the slingshot. Coming off the curve, you come out of the lean and attack the straight. That's where races are won.
+@last50
+The last fifty is where everybody dies. Your form breaks first. Knees drop, arms go wild, you lean back. Stay tall, knees up, and drive your arms.
+
+[P6|THE LEGENDS|Part six! The legends.]
+@bolt
+Usain Bolt holds the world record. Nineteen nineteen, in Berlin, in two thousand nine.
+@johnson
+Before him, Michael Johnson ran nineteen thirty two in nineteen ninety six. Straight up, short fast steps. That record lasted twelve years.
+@lyles
+And Noah Lyles. His best is nineteen thirty one, the American record, faster than Michael Johnson. In Tokyo in twenty twenty five, he won his fourth world title in a row in the two hundred, tying Usain Bolt.
+@lyles_how
+Here's what he does. He's often not leading off the curve. He just slows down less than everybody else in the last fifty meters, and runs them down.
+@felix
+And Allyson Felix. Three world titles in the two hundred, and Olympic gold in London. Smooth and relaxed, every single time.
+
+[P7|BUILD THE ENGINE|Part seven! How to train.]
+@speeddays
+Here's how to train for it. Two speed days a week. Block starts, flying thirties, and curve runs.
+@se
+One speed endurance day. One fifties or two hundreds at about ninety five percent, with eight to ten minutes rest. This is the workout that stops the dying.
+@special
+Once in a while, run a three hundred at race pace. After that, the two hundred feels short.
+@weights
+And the weight room. Squats, cleans, and single leg work. That left leg has to be strong for the curve.
+
+[P8|THE DAY BEFORE|Part eight! The day before.]
+@daybefore
+The day before the meet, go light. A short warm up, a few strides, and two or three starts out of a curve. That's it. You can't get faster the day before, but you can get tired.
+@food
+Eat food you know. Rice, pasta, chicken. Drink water all day. Nothing new.
+@pack
+Pack the night before. Spikes, the right pins, your bib, water, a snack. Check your heat and your lane.
+@sleep
+Sleep eight hours or more. Get off the phone.
+@visualize
+Before bed, run the race in your head. Blocks, curve, slingshot, stay tall, through the line.
+
+[P9|RACE DAY|Part nine! Race day cues.]
+@warmup
+Race day. Warm up thirty to forty five minutes before your race. Drills, strides, and a couple of starts on the curve.
+@cues
+Now the cues. Say them in your head. Blocks, push. First thirty, drive. The curve, fast and relaxed. Off the curve, slingshot. Last fifty, tall and loose. The line, run through it.
+@finish
+Don't lean early, and don't look at the guy next to you. Run five meters past the line.
+@recap
+So here's your sub twenty two checklist. Angle your blocks. Drive out low. Lean from the ankles. Hug the inside of your lane. Relax at ninety five percent. Slingshot off the curve. Stay tall in the last fifty. And sleep.
+@cta
+Comment your two hundred P R down below. Follow Slider Academy, or get caught on the straight.

@@ -1,0 +1,1241 @@
+{
+ "dur": 322.653,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "You're running twenty two five, and you think you just need to run harder.",
+     "t0": 0.2,
+     "t1": 2.998
+    },
+    {
+     "text": "Wrong.",
+     "t0": 3.158,
+     "t1": 3.565
+    }
+   ],
+   "t1": 3.725
+  },
+  {
+   "id": "leaks",
+   "part": "INTRO",
+   "t0": 3.725,
+   "sent": [
+    {
+     "text": "The two hundred is not a long hundred.",
+     "t0": 3.725,
+     "t1": 5.33
+    },
+    {
+     "text": "You're leaking time on the curve, in your energy, and in the last fifty meters.",
+     "t0": 5.49,
+     "t1": 8.661
+    },
+    {
+     "text": "Today we fix every single one.",
+     "t0": 8.821,
+     "t1": 10.354
+    }
+   ],
+   "t1": 10.514
+  },
+  {
+   "id": "lyles_tease",
+   "part": "INTRO",
+   "t0": 10.514,
+   "sent": [
+    {
+     "text": "Plus, the thing Noah Lyles does in the last fifty meters that nobody else can do.",
+     "t0": 10.514,
+     "t1": 14.166
+    },
+    {
+     "text": "Stay for that.",
+     "t0": 14.326,
+     "t1": 15.075
+    }
+   ],
+   "t1": 15.235
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 15.235,
+   "sent": [
+    {
+     "text": "Sub twenty two.",
+     "t0": 15.235,
+     "t1": 16.119
+    },
+    {
+     "text": "Let's get you there.",
+     "t0": 16.279,
+     "t1": 17.1
+    }
+   ],
+   "t1": 20.369
+  },
+  {
+   "id": "speed",
+   "part": "P1",
+   "t0": 20.369,
+   "sent": [
+    {
+     "text": "Sub twenty two means you average more than nine meters every second, for two hundred meters.",
+     "t0": 20.369,
+     "t1": 24.609
+    },
+    {
+     "text": "Around a curve.",
+     "t0": 24.769,
+     "t1": 25.525
+    }
+   ],
+   "t1": 25.685
+  },
+  {
+   "id": "double",
+   "part": "P1",
+   "t0": 25.685,
+   "sent": [
+    {
+     "text": "Here's a quick test.",
+     "t0": 25.685,
+     "t1": 26.556
+    },
+    {
+     "text": "Most sprinters run their two hundred in about double their hundred, plus a few tenths.",
+     "t0": 26.716,
+     "t1": 30.117
+    },
+    {
+     "text": "So an eleven flat hundred usually means a twenty two four.",
+     "t0": 30.277,
+     "t1": 33.062
+    }
+   ],
+   "t1": 33.222
+  },
+  {
+   "id": "need",
+   "part": "P1",
+   "t0": 33.222,
+   "sent": [
+    {
+     "text": "For sub twenty two, you usually need about a ten nine hundred.",
+     "t0": 33.222,
+     "t1": 35.912
+    },
+    {
+     "text": "Or you need to be the guy who doesn't slow down.",
+     "t0": 36.072,
+     "t1": 37.991
+    }
+   ],
+   "t1": 38.151
+  },
+  {
+   "id": "splits",
+   "part": "P1",
+   "t0": 38.151,
+   "sent": [
+    {
+     "text": "A good sub twenty two looks like this.",
+     "t0": 38.151,
+     "t1": 39.829
+    },
+    {
+     "text": "About eleven one through the first hundred, because of the start and the curve.",
+     "t0": 39.989,
+     "t1": 43.186
+    },
+    {
+     "text": "Then about ten eight coming home.",
+     "t0": 43.346,
+     "t1": 44.628
+    }
+   ],
+   "t1": 44.788
+  },
+  {
+   "id": "hand",
+   "part": "P1",
+   "t0": 44.788,
+   "sent": [
+    {
+     "text": "And just like the hundred, hand times lie.",
+     "t0": 44.788,
+     "t1": 46.729
+    },
+    {
+     "text": "Add about point two four to that phone time.",
+     "t0": 46.889,
+     "t1": 48.671
+    }
+   ],
+   "t1": 52.341
+  },
+  {
+   "id": "curve_why",
+   "part": "P2",
+   "t0": 52.341,
+   "sent": [
+    {
+     "text": "Here's the part nobody explains.",
+     "t0": 52.341,
+     "t1": 53.858
+    },
+    {
+     "text": "Why is the curve slower than the straight?",
+     "t0": 54.018,
+     "t1": 55.525
+    }
+   ],
+   "t1": 55.685
+  },
+  {
+   "id": "chang",
+   "part": "P2",
+   "t0": 55.685,
+   "sent": [
+    {
+     "text": "In two thousand seven, scientists Young-Hui Chang and Rodger Kram tested sprinters running curves.",
+     "t0": 55.685,
+     "t1": 60.298
+    },
+    {
+     "text": "The inside leg, your left leg, could not push as hard as the right one.",
+     "t0": 60.458,
+     "t1": 63.448
+    },
+    {
+     "text": "And the tighter the curve, the weaker that left leg got.",
+     "t0": 63.608,
+     "t1": 65.719
+    }
+   ],
+   "t1": 65.879
+  },
+  {
+   "id": "churchill",
+   "part": "P2",
+   "t0": 65.879,
+   "sent": [
+    {
+     "text": "Then in twenty fifteen, Sarah Churchill and her team filmed sprinters on the bend.",
+     "t0": 65.879,
+     "t1": 69.308
+    },
+    {
+     "text": "Their speed dropped about two point three percent.",
+     "t0": 69.468,
+     "t1": 71.299
+    },
+    {
+     "text": "The left foot stayed on the ground longer, and the right step got shorter.",
+     "t0": 71.459,
+     "t1": 74.43
+    }
+   ],
+   "t1": 74.59
+  },
+  {
+   "id": "lanes",
+   "part": "P2",
+   "t0": 74.59,
+   "sent": [
+    {
+     "text": "That's why lanes one and two feel heavy.",
+     "t0": 74.59,
+     "t1": 76.381
+    },
+    {
+     "text": "The curve is tighter, so your left leg works even harder.",
+     "t0": 76.541,
+     "t1": 79.022
+    },
+    {
+     "text": "And lane eight?",
+     "t0": 79.182,
+     "t1": 79.887
+    },
+    {
+     "text": "You can't see anybody.",
+     "t0": 80.047,
+     "t1": 81.04
+    },
+    {
+     "text": "You're running blind.",
+     "t0": 81.2,
+     "t1": 82.172
+    }
+   ],
+   "t1": 82.332
+  },
+  {
+   "id": "force",
+   "part": "P2",
+   "t0": 82.332,
+   "sent": [
+    {
+     "text": "To run a curve, you have to push yourself toward the inside on every single step.",
+     "t0": 82.332,
+     "t1": 85.786
+    },
+    {
+     "text": "If you don't, the curve throws you outside.",
+     "t0": 85.946,
+     "t1": 87.641
+    }
+   ],
+   "t1": 91.259
+  },
+  {
+   "id": "lean",
+   "part": "P3",
+   "t0": 91.259,
+   "sent": [
+    {
+     "text": "So lean in.",
+     "t0": 91.259,
+     "t1": 91.899
+    },
+    {
+     "text": "But lean from your ankles, not your waist.",
+     "t0": 92.059,
+     "t1": 93.693
+    },
+    {
+     "text": "Your whole body is one straight line, tilted toward the inside.",
+     "t0": 93.853,
+     "t1": 96.685
+    }
+   ],
+   "t1": 96.845
+  },
+  {
+   "id": "line",
+   "part": "P3",
+   "t0": 96.845,
+   "sent": [
+    {
+     "text": "Run close to the inside of your lane, about a foot from the line.",
+     "t0": 96.845,
+     "t1": 99.552
+    },
+    {
+     "text": "Every step on the outside adds distance.",
+     "t0": 99.712,
+     "t1": 101.474
+    },
+    {
+     "text": "But never step on the line.",
+     "t0": 101.634,
+     "t1": 102.866
+    },
+    {
+     "text": "That can get you disqualified.",
+     "t0": 103.026,
+     "t1": 104.315
+    }
+   ],
+   "t1": 104.475
+  },
+  {
+   "id": "arms",
+   "part": "P3",
+   "t0": 104.475,
+   "sent": [
+    {
+     "text": "Your arms change too.",
+     "t0": 104.475,
+     "t1": 105.586
+    },
+    {
+     "text": "The right arm swings a little across your body.",
+     "t0": 105.746,
+     "t1": 107.704
+    },
+    {
+     "text": "The left arm stays tight to your side.",
+     "t0": 107.864,
+     "t1": 109.478
+    },
+    {
+     "text": "That helps you turn.",
+     "t0": 109.638,
+     "t1": 110.468
+    }
+   ],
+   "t1": 110.628
+  },
+  {
+   "id": "feet",
+   "part": "P3",
+   "t0": 110.628,
+   "sent": [
+    {
+     "text": "And your feet.",
+     "t0": 110.628,
+     "t1": 111.307
+    },
+    {
+     "text": "Think, push the track away to the right.",
+     "t0": 111.467,
+     "t1": 112.84
+    },
+    {
+     "text": "The left leg holds the curve, the right leg drives you forward.",
+     "t0": 113.0,
+     "t1": 115.6
+    }
+   ],
+   "t1": 115.76
+  },
+  {
+   "id": "eyes",
+   "part": "P3",
+   "t0": 115.76,
+   "sent": [
+    {
+     "text": "Keep your eyes on the line about ten to fifteen meters ahead.",
+     "t0": 115.76,
+     "t1": 118.268
+    },
+    {
+     "text": "Not on your feet.",
+     "t0": 118.428,
+     "t1": 119.229
+    },
+    {
+     "text": "Your body goes where your eyes go.",
+     "t0": 119.389,
+     "t1": 120.872
+    }
+   ],
+   "t1": 121.032
+  },
+  {
+   "id": "curve_drill",
+   "part": "P3",
+   "t0": 121.032,
+   "sent": [
+    {
+     "text": "Train it.",
+     "t0": 121.032,
+     "t1": 121.577
+    },
+    {
+     "text": "Do curve runs at practice.",
+     "t0": 121.737,
+     "t1": 122.968
+    },
+    {
+     "text": "Sixty to eighty meters on the bend, at ninety five percent, full rest.",
+     "t0": 123.128,
+     "t1": 126.298
+    },
+    {
+     "text": "In lane one and in lane eight.",
+     "t0": 126.458,
+     "t1": 127.907
+    }
+   ],
+   "t1": 131.147
+  },
+  {
+   "id": "blocks",
+   "part": "P4",
+   "t0": 131.147,
+   "sent": [
+    {
+     "text": "The two hundred starts on the curve.",
+     "t0": 131.147,
+     "t1": 132.577
+    },
+    {
+     "text": "So set your blocks at the outside edge of your lane, pointed at the inside line.",
+     "t0": 132.737,
+     "t1": 136.076
+    },
+    {
+     "text": "That way your first steps go straight, not into the curve.",
+     "t0": 136.236,
+     "t1": 138.571
+    }
+   ],
+   "t1": 138.731
+  },
+  {
+   "id": "drive",
+   "part": "P4",
+   "t0": 138.731,
+   "sent": [
+    {
+     "text": "Then drive.",
+     "t0": 138.731,
+     "t1": 139.4
+    },
+    {
+     "text": "Same as the hundred.",
+     "t0": 139.56,
+     "t1": 140.461
+    },
+    {
+     "text": "Low, patient, pushing back for about twenty to thirty meters.",
+     "t0": 140.621,
+     "t1": 143.338
+    }
+   ],
+   "t1": 143.498
+  },
+  {
+   "id": "stagger",
+   "part": "P4",
+   "t0": 143.498,
+   "sent": [
+    {
+     "text": "And don't panic about the stagger.",
+     "t0": 143.498,
+     "t1": 144.812
+    },
+    {
+     "text": "People in lane three see lane eight way ahead and freak out.",
+     "t0": 144.972,
+     "t1": 147.535
+    },
+    {
+     "text": "The stagger is fair.",
+     "t0": 147.695,
+     "t1": 148.638
+    },
+    {
+     "text": "Everybody runs two hundred.",
+     "t0": 148.798,
+     "t1": 150.107
+    }
+   ],
+   "t1": 150.267
+  },
+  {
+   "id": "react",
+   "part": "P4",
+   "t0": 150.267,
+   "sent": [
+    {
+     "text": "Your reaction still matters.",
+     "t0": 150.267,
+     "t1": 151.512
+    },
+    {
+     "text": "But a slow start costs you a tenth.",
+     "t0": 151.672,
+     "t1": 153.029
+    },
+    {
+     "text": "Dying at the end costs you a full second.",
+     "t0": 153.189,
+     "t1": 154.909
+    }
+   ],
+   "t1": 158.472
+  },
+  {
+   "id": "spencer",
+   "part": "P5",
+   "t0": 158.472,
+   "sent": [
+    {
+     "text": "Here's the science.",
+     "t0": 158.472,
+     "t1": 159.286
+    },
+    {
+     "text": "In two thousand one, Spencer and Gastin measured where sprinters get their energy in the two hundred.",
+     "t0": 159.446,
+     "t1": 163.658
+    },
+    {
+     "text": "About seventy percent comes from the anaerobic system.",
+     "t0": 163.818,
+     "t1": 166.121
+    },
+    {
+     "text": "And almost thirty percent is aerobic.",
+     "t0": 166.281,
+     "t1": 167.979
+    }
+   ],
+   "t1": 168.139
+  },
+  {
+   "id": "tank",
+   "part": "P5",
+   "t0": 168.139,
+   "sent": [
+    {
+     "text": "That means your fast tank is small.",
+     "t0": 168.139,
+     "t1": 169.517
+    },
+    {
+     "text": "Empty it in the first hundred, and you're running in sand at one fifty.",
+     "t0": 169.677,
+     "t1": 172.619
+    }
+   ],
+   "t1": 172.779
+  },
+  {
+   "id": "fastrelax",
+   "part": "P5",
+   "t0": 172.779,
+   "sent": [
+    {
+     "text": "So how hard do you run the curve?",
+     "t0": 172.779,
+     "t1": 174.208
+    },
+    {
+     "text": "Fast, but relaxed.",
+     "t0": 174.368,
+     "t1": 175.309
+    },
+    {
+     "text": "About ninety five percent.",
+     "t0": 175.469,
+     "t1": 176.661
+    },
+    {
+     "text": "Hit your speed, then float.",
+     "t0": 176.821,
+     "t1": 177.947
+    }
+   ],
+   "t1": 178.107
+  },
+  {
+   "id": "float",
+   "part": "P5",
+   "t0": 178.107,
+   "sent": [
+    {
+     "text": "Floating is not slowing down.",
+     "t0": 178.107,
+     "t1": 179.413
+    },
+    {
+     "text": "It's the same speed with less effort.",
+     "t0": 179.573,
+     "t1": 181.069
+    },
+    {
+     "text": "Loose face, loose hands, no fighting.",
+     "t0": 181.229,
+     "t1": 182.775
+    }
+   ],
+   "t1": 182.935
+  },
+  {
+   "id": "slingshot",
+   "part": "P5",
+   "t0": 182.935,
+   "sent": [
+    {
+     "text": "Then the slingshot.",
+     "t0": 182.935,
+     "t1": 183.716
+    },
+    {
+     "text": "Coming off the curve, you come out of the lean and attack the straight.",
+     "t0": 183.876,
+     "t1": 186.246
+    },
+    {
+     "text": "That's where races are won.",
+     "t0": 186.406,
+     "t1": 187.518
+    }
+   ],
+   "t1": 187.678
+  },
+  {
+   "id": "last50",
+   "part": "P5",
+   "t0": 187.678,
+   "sent": [
+    {
+     "text": "The last fifty is where everybody dies.",
+     "t0": 187.678,
+     "t1": 189.564
+    },
+    {
+     "text": "Your form breaks first.",
+     "t0": 189.724,
+     "t1": 190.837
+    },
+    {
+     "text": "Knees drop, arms go wild, you lean back.",
+     "t0": 190.997,
+     "t1": 192.899
+    },
+    {
+     "text": "Stay tall, knees up, and drive your arms.",
+     "t0": 193.059,
+     "t1": 195.002
+    }
+   ],
+   "t1": 198.401
+  },
+  {
+   "id": "bolt",
+   "part": "P6",
+   "t0": 198.401,
+   "sent": [
+    {
+     "text": "Usain Bolt holds the world record.",
+     "t0": 198.401,
+     "t1": 200.137
+    },
+    {
+     "text": "Nineteen nineteen, in Berlin, in two thousand nine.",
+     "t0": 200.297,
+     "t1": 202.543
+    }
+   ],
+   "t1": 202.703
+  },
+  {
+   "id": "johnson",
+   "part": "P6",
+   "t0": 202.703,
+   "sent": [
+    {
+     "text": "Before him, Michael Johnson ran nineteen thirty two in nineteen ninety six.",
+     "t0": 202.703,
+     "t1": 206.071
+    },
+    {
+     "text": "Straight up, short fast steps.",
+     "t0": 206.231,
+     "t1": 207.463
+    },
+    {
+     "text": "That record lasted twelve years.",
+     "t0": 207.623,
+     "t1": 209.116
+    }
+   ],
+   "t1": 209.276
+  },
+  {
+   "id": "lyles",
+   "part": "P6",
+   "t0": 209.276,
+   "sent": [
+    {
+     "text": "And Noah Lyles.",
+     "t0": 209.276,
+     "t1": 210.134
+    },
+    {
+     "text": "His best is nineteen thirty one, the American record, faster than Michael Johnson.",
+     "t0": 210.294,
+     "t1": 214.002
+    },
+    {
+     "text": "In Tokyo in twenty twenty five, he won his fourth world title in a row in the two hundred, tying Usain Bolt.",
+     "t0": 214.162,
+     "t1": 219.347
+    }
+   ],
+   "t1": 219.507
+  },
+  {
+   "id": "lyles_how",
+   "part": "P6",
+   "t0": 219.507,
+   "sent": [
+    {
+     "text": "Here's what he does.",
+     "t0": 219.507,
+     "t1": 220.329
+    },
+    {
+     "text": "He's often not leading off the curve.",
+     "t0": 220.489,
+     "t1": 221.945
+    },
+    {
+     "text": "He just slows down less than everybody else in the last fifty meters, and runs them down.",
+     "t0": 222.105,
+     "t1": 226.162
+    }
+   ],
+   "t1": 226.322
+  },
+  {
+   "id": "felix",
+   "part": "P6",
+   "t0": 226.322,
+   "sent": [
+    {
+     "text": "And Allyson Felix.",
+     "t0": 226.322,
+     "t1": 227.287
+    },
+    {
+     "text": "Three world titles in the two hundred, and Olympic gold in London.",
+     "t0": 227.447,
+     "t1": 230.473
+    },
+    {
+     "text": "Smooth and relaxed, every single time.",
+     "t0": 230.633,
+     "t1": 232.478
+    }
+   ],
+   "t1": 235.925
+  },
+  {
+   "id": "speeddays",
+   "part": "P7",
+   "t0": 235.925,
+   "sent": [
+    {
+     "text": "Here's how to train for it.",
+     "t0": 235.925,
+     "t1": 236.976
+    },
+    {
+     "text": "Two speed days a week.",
+     "t0": 237.136,
+     "t1": 238.212
+    },
+    {
+     "text": "Block starts, flying thirties, and curve runs.",
+     "t0": 238.372,
+     "t1": 240.404
+    }
+   ],
+   "t1": 240.564
+  },
+  {
+   "id": "se",
+   "part": "P7",
+   "t0": 240.564,
+   "sent": [
+    {
+     "text": "One speed endurance day.",
+     "t0": 240.564,
+     "t1": 241.755
+    },
+    {
+     "text": "One fifties or two hundreds at about ninety five percent, with eight to ten minutes rest.",
+     "t0": 241.915,
+     "t1": 245.743
+    },
+    {
+     "text": "This is the workout that stops the dying.",
+     "t0": 245.903,
+     "t1": 247.645
+    }
+   ],
+   "t1": 247.805
+  },
+  {
+   "id": "special",
+   "part": "P7",
+   "t0": 247.805,
+   "sent": [
+    {
+     "text": "Once in a while, run a three hundred at race pace.",
+     "t0": 247.805,
+     "t1": 249.818
+    },
+    {
+     "text": "After that, the two hundred feels short.",
+     "t0": 249.978,
+     "t1": 251.59
+    }
+   ],
+   "t1": 251.75
+  },
+  {
+   "id": "weights",
+   "part": "P7",
+   "t0": 251.75,
+   "sent": [
+    {
+     "text": "And the weight room.",
+     "t0": 251.75,
+     "t1": 252.527
+    },
+    {
+     "text": "Squats, cleans, and single leg work.",
+     "t0": 252.687,
+     "t1": 254.309
+    },
+    {
+     "text": "That left leg has to be strong for the curve.",
+     "t0": 254.469,
+     "t1": 256.265
+    }
+   ],
+   "t1": 259.694
+  },
+  {
+   "id": "daybefore",
+   "part": "P8",
+   "t0": 259.694,
+   "sent": [
+    {
+     "text": "The day before the meet, go light.",
+     "t0": 259.694,
+     "t1": 261.02
+    },
+    {
+     "text": "A short warm up, a few strides, and two or three starts out of a curve.",
+     "t0": 261.18,
+     "t1": 264.162
+    },
+    {
+     "text": "That's it.",
+     "t0": 264.322,
+     "t1": 264.834
+    },
+    {
+     "text": "You can't get faster the day before, but you can get tired.",
+     "t0": 264.994,
+     "t1": 267.354
+    }
+   ],
+   "t1": 267.514
+  },
+  {
+   "id": "food",
+   "part": "P8",
+   "t0": 267.514,
+   "sent": [
+    {
+     "text": "Eat food you know.",
+     "t0": 267.514,
+     "t1": 268.366
+    },
+    {
+     "text": "Rice, pasta, chicken.",
+     "t0": 268.526,
+     "t1": 269.604
+    },
+    {
+     "text": "Drink water all day.",
+     "t0": 269.764,
+     "t1": 270.825
+    },
+    {
+     "text": "Nothing new.",
+     "t0": 270.985,
+     "t1": 271.646
+    }
+   ],
+   "t1": 271.806
+  },
+  {
+   "id": "pack",
+   "part": "P8",
+   "t0": 271.806,
+   "sent": [
+    {
+     "text": "Pack the night before.",
+     "t0": 271.806,
+     "t1": 272.726
+    },
+    {
+     "text": "Spikes, the right pins, your bib, water, a snack.",
+     "t0": 272.886,
+     "t1": 274.806
+    },
+    {
+     "text": "Check your heat and your lane.",
+     "t0": 274.966,
+     "t1": 276.154
+    }
+   ],
+   "t1": 276.314
+  },
+  {
+   "id": "sleep",
+   "part": "P8",
+   "t0": 276.314,
+   "sent": [
+    {
+     "text": "Sleep eight hours or more.",
+     "t0": 276.314,
+     "t1": 277.443
+    },
+    {
+     "text": "Get off the phone.",
+     "t0": 277.603,
+     "t1": 278.395
+    }
+   ],
+   "t1": 278.555
+  },
+  {
+   "id": "visualize",
+   "part": "P8",
+   "t0": 278.555,
+   "sent": [
+    {
+     "text": "Before bed, run the race in your head.",
+     "t0": 278.555,
+     "t1": 280.064
+    },
+    {
+     "text": "Blocks, curve, slingshot, stay tall, through the line.",
+     "t0": 280.224,
+     "t1": 282.384
+    }
+   ],
+   "t1": 285.997
+  },
+  {
+   "id": "warmup",
+   "part": "P9",
+   "t0": 285.997,
+   "sent": [
+    {
+     "text": "Race day.",
+     "t0": 285.997,
+     "t1": 286.629
+    },
+    {
+     "text": "Warm up thirty to forty five minutes before your race.",
+     "t0": 286.789,
+     "t1": 289.09
+    },
+    {
+     "text": "Drills, strides, and a couple of starts on the curve.",
+     "t0": 289.25,
+     "t1": 291.361
+    }
+   ],
+   "t1": 291.521
+  },
+  {
+   "id": "cues",
+   "part": "P9",
+   "t0": 291.521,
+   "sent": [
+    {
+     "text": "Now the cues.",
+     "t0": 291.521,
+     "t1": 292.268
+    },
+    {
+     "text": "Say them in your head.",
+     "t0": 292.428,
+     "t1": 293.34
+    },
+    {
+     "text": "Blocks, push.",
+     "t0": 293.5,
+     "t1": 294.21
+    },
+    {
+     "text": "First thirty, drive.",
+     "t0": 294.37,
+     "t1": 295.3
+    },
+    {
+     "text": "The curve, fast and relaxed.",
+     "t0": 295.46,
+     "t1": 296.695
+    },
+    {
+     "text": "Off the curve, slingshot.",
+     "t0": 296.855,
+     "t1": 297.897
+    },
+    {
+     "text": "Last fifty, tall and loose.",
+     "t0": 298.057,
+     "t1": 299.292
+    },
+    {
+     "text": "The line, run through it.",
+     "t0": 299.452,
+     "t1": 300.41
+    }
+   ],
+   "t1": 300.57
+  },
+  {
+   "id": "finish",
+   "part": "P9",
+   "t0": 300.57,
+   "sent": [
+    {
+     "text": "Don't lean early, and don't look at the guy next to you.",
+     "t0": 300.57,
+     "t1": 302.605
+    },
+    {
+     "text": "Run five meters past the line.",
+     "t0": 302.765,
+     "t1": 304.277
+    }
+   ],
+   "t1": 304.437
+  },
+  {
+   "id": "recap",
+   "part": "P9",
+   "t0": 304.437,
+   "sent": [
+    {
+     "text": "So here's your sub twenty two checklist.",
+     "t0": 304.437,
+     "t1": 306.13
+    },
+    {
+     "text": "Angle your blocks.",
+     "t0": 306.29,
+     "t1": 307.154
+    },
+    {
+     "text": "Drive out low.",
+     "t0": 307.314,
+     "t1": 308.099
+    },
+    {
+     "text": "Lean from the ankles.",
+     "t0": 308.259,
+     "t1": 309.286
+    },
+    {
+     "text": "Hug the inside of your lane.",
+     "t0": 309.446,
+     "t1": 310.684
+    },
+    {
+     "text": "Relax at ninety five percent.",
+     "t0": 310.844,
+     "t1": 312.184
+    },
+    {
+     "text": "Slingshot off the curve.",
+     "t0": 312.344,
+     "t1": 313.357
+    },
+    {
+     "text": "Stay tall in the last fifty.",
+     "t0": 313.517,
+     "t1": 314.846
+    },
+    {
+     "text": "And sleep.",
+     "t0": 315.006,
+     "t1": 315.573
+    }
+   ],
+   "t1": 315.733
+  },
+  {
+   "id": "cta",
+   "part": "P9",
+   "t0": 315.733,
+   "sent": [
+    {
+     "text": "Comment your two hundred P R down below.",
+     "t0": 315.733,
+     "t1": 317.645
+    },
+    {
+     "text": "Follow Slider Academy, or get caught on the straight.",
+     "t0": 317.805,
+     "t1": 319.993
+    }
+   ],
+   "t1": 322.653
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE MATH",
+   "say": "Part one! The math.",
+   "lead0": 17.51,
+   "t0": 18.769,
+   "t1": 20.369
+  },
+  {
+   "part": "P2",
+   "label": "THE CURVE",
+   "say": "Part two! Why the curve is slower.",
+   "lead0": 49.081,
+   "t0": 50.741,
+   "t1": 52.341
+  },
+  {
+   "part": "P3",
+   "label": "RUN THE CURVE",
+   "say": "Part three! How to run the curve.",
+   "lead0": 88.051,
+   "t0": 89.659,
+   "t1": 91.259
+  },
+  {
+   "part": "P4",
+   "label": "GET OUT",
+   "say": "Part four! Getting out.",
+   "lead0": 128.317,
+   "t0": 129.547,
+   "t1": 131.147
+  },
+  {
+   "part": "P5",
+   "label": "ENERGY",
+   "say": "Part five! Save your energy.",
+   "lead0": 155.319,
+   "t0": 156.872,
+   "t1": 158.472
+  },
+  {
+   "part": "P6",
+   "label": "THE LEGENDS",
+   "say": "Part six! The legends.",
+   "lead0": 195.412,
+   "t0": 196.801,
+   "t1": 198.401
+  },
+  {
+   "part": "P7",
+   "label": "BUILD THE ENGINE",
+   "say": "Part seven! How to train.",
+   "lead0": 232.888,
+   "t0": 234.325,
+   "t1": 235.925
+  },
+  {
+   "part": "P8",
+   "label": "THE DAY BEFORE",
+   "say": "Part eight! The day before.",
+   "lead0": 256.675,
+   "t0": 258.094,
+   "t1": 259.694
+  },
+  {
+   "part": "P9",
+   "label": "RACE DAY",
+   "say": "Part nine! Race day cues.",
+   "lead0": 282.794,
+   "t0": 284.397,
+   "t1": 285.997
+  }
+ ]
+}
