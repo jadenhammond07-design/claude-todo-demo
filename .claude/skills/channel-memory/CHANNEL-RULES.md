@@ -2,6 +2,8 @@
 
 Apply these to EVERY regular video (scripts, titles, Shorts, thumbnails) from now on.
 Where they clash with older notes in LESSONS.md, THESE WIN.
+
+**NEW (Dec 17 2026, all channels): STOP MAKING SHORTS.** Do not make Shorts with long videos (or at all) unless the user asks for one by name. This overrides every "2 Shorts per long video" rule below and in other skills.
 The other saved rules still apply: voices, the monster look, lip sync, first-person paralysis, the braam, and the forest sign-off tail.
 
 ## NEW DEFAULT LOOK: real 3D (three.js) — user, Dec 2026
