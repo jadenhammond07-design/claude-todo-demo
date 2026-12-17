@@ -1,0 +1,131 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Ten of you are about to get faster.",
+   "t0": 0.05,
+   "t1": 1.565
+  },
+  {
+   "part": "HOOK",
+   "text": "For free.",
+   "t0": 1.665,
+   "t1": 2.231
+  },
+  {
+   "part": "WHAT",
+   "text": "Send me your race film.",
+   "t0": 2.451,
+   "t1": 3.473
+  },
+  {
+   "part": "WHAT",
+   "text": "I'll find the one thing slowing you down.",
+   "t0": 3.573,
+   "t1": 5.235
+  },
+  {
+   "part": "WHO",
+   "text": "Sprints.",
+   "t0": 5.455,
+   "t1": 5.849
+  },
+  {
+   "part": "WHO",
+   "text": "Hurdles.",
+   "t0": 5.949,
+   "t1": 6.457
+  },
+  {
+   "part": "WHO",
+   "text": "Jumps.",
+   "t0": 6.557,
+   "t1": 7.011
+  },
+  {
+   "part": "WHO",
+   "text": "Distance.",
+   "t0": 7.111,
+   "t1": 7.61
+  },
+  {
+   "part": "WHO",
+   "text": "Any level.",
+   "t0": 7.71,
+   "t1": 8.278
+  },
+  {
+   "part": "WHO",
+   "text": "Even if your form is ugly.",
+   "t0": 8.378,
+   "t1": 9.634
+  },
+  {
+   "part": "HOW",
+   "text": "Here's how you get in.",
+   "t0": 9.854,
+   "t1": 10.729
+  },
+  {
+   "part": "HOW",
+   "text": "Comment the word film, your event, and your P R.",
+   "t0": 10.829,
+   "t1": 12.87
+  },
+  {
+   "part": "HOW",
+   "text": "Subscribe, so you don't miss your breakdown.",
+   "t0": 12.97,
+   "t1": 14.705
+  },
+  {
+   "part": "HOW",
+   "text": "The first ten comments get picked.",
+   "t0": 14.805,
+   "t1": 16.258
+  },
+  {
+   "part": "GET",
+   "text": "You'll get a real fix to work on for the next two to three weeks.",
+   "t0": 16.478,
+   "t1": 19.163
+  },
+  {
+   "part": "WHY",
+   "text": "Most athletes never get anyone to actually watch their form.",
+   "t0": 19.383,
+   "t1": 22.184
+  },
+  {
+   "part": "WHY",
+   "text": "This is your shot.",
+   "t0": 22.284,
+   "t1": 23.06
+  },
+  {
+   "part": "OUTRO",
+   "text": "Ten spots.",
+   "t0": 23.28,
+   "t1": 23.912
+  },
+  {
+   "part": "OUTRO",
+   "text": "When they're gone, they're gone.",
+   "t0": 24.012,
+   "t1": 25.097
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment film.",
+   "t0": 25.197,
+   "t1": 25.924
+  },
+  {
+   "part": "OUTRO",
+   "text": "Right now.",
+   "t0": 26.024,
+   "t1": 26.559
+  }
+ ],
+ "dur": 27.58
+}
