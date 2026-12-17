@@ -292,6 +292,13 @@ window.renderSprite=(o={})=>{const D2=Math.PI/180; const W=o.w||800;
   sky.visible=false; Wg.visible=false; S.background=null; S.fog=null; R.setClearColor(0x000000,0); R.shadowMap.enabled=false;
   let P;
   if(o.pose==='run'){const ph=o.ph, LN=(o.lean??11)*D2; const sp=sprintPose(ph,LN), lift=liftF(ph)+(o.dl||0); P={lean:LN,lift,yaw:sp.yaw,leg:sp.legs,arm:sp.arms}; UK.value.set(lift,LN,sp.yaw);}
+  else if(o.pose==='walk'){const bump=(x,c,w)=>{let d=((x-c)%1+1.5)%1-.5;return Math.exp(-d*d/(2*w*w))};
+    const leg=ph=>{const a=((ph%1)+1)%1; const th=a<.6?lerp(22,-17,a/.6):lerp(-17,22,(1-Math.cos(Math.PI*(a-.6)/.4))/2);
+      return {th:th*D2,kf:(6+55*bump(a,.74,.09)+12*bump(a,.12,.06))*D2,pf:(22*bump(a,.6,.06)-8*bump(a,.0,.05))*D2}};
+    const ph=o.ph, legs=[leg(ph),leg(ph+.5)], ln=(o.lean??3)*D2;
+    const arms=[0,1].map(i=>({fw:-20*Math.cos(2*Math.PI*(ph+(i?0:.5)))*D2-ln,eb:(18+10*Math.max(0,Math.cos(2*Math.PI*(ph+(i?0:.5)))))*D2,ab:.08}));
+    buildPose({lean:ln,lift:0,leg:legs,arm:arms}); let m=9; for(const s of[-1,1]){const g=G['leg'+s];m=Math.min(m,g.heel[1]-.036,g.toe[1]-.024)}
+    P={lean:ln,lift:-m,yaw:0,headLean:(o.head??4)*D2,leg:legs,arm:arms}; UK.value.set(-m,ln,0);}
   else {const q=o.q; const lean=q.lean*D2; P={lean,lift:q.lift,yaw:0,headLean:(q.head??0)*D2,headYaw:0,
      leg:[{th:q.l[0]*D2,kf:q.l[1]*D2,pf:q.l[2]*D2},{th:q.r[0]*D2,kf:q.r[1]*D2,pf:q.r[2]*D2}],
      arm:[{fw:q.al[0]*D2-lean,eb:q.al[1]*D2,ab:q.al[2]},{fw:q.ar[0]*D2-lean,eb:q.ar[1]*D2,ab:q.ar[2]}]}; UK.value.set(q.lift,lean,0);}

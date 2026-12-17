@@ -71,42 +71,151 @@ def cue(style,d):
     elif style=='pov':
         t=np.arange(n)/SR; x[:n]+=lp(rng.standard_normal(n),120)*.9+np.sin(2*np.pi*41*t)*.25
     x=x[:n]; return x/max(1e-6,np.abs(x).max())*.8 if style not in('silent',) else x
-def style_of(e,i):
-    k=e['s']['k']; v=e['v']; part=None
-    return k
-# assign a music style to every beat
-ST=[]; cur='tension'; part=0
+
+# ---------- v2 energetic instruments ----------
+import scipy.signal as ss
+def saw(f,n,ph=0.): t=np.arange(n)/SR; return 2*((t*f+ph)%1)-1
+def supersaw(fs,d,cut=2400,a=.02,r=.3):
+    n=int(d*SR); x=np.zeros(n)
+    for f in fs:
+        for k,dt in enumerate((-.12,-.07,-.03,0,.03,.07,.12)): x+=saw(f*(1+dt*.01*3),n,hsh_(k+f))
+    return lp(x,cut)*env(n,a,r)*.05
+def hsh_(k): return (np.sin(k*12.9898)*43758.5)%1
+def e808(f0,d,glide=None):
+    n=int(d*SR); t=np.arange(n)/SR; f=np.full(n,f0) if glide is None else f0*(glide/f0)**np.clip((t-.08)/.12,0,1)
+    ph=np.cumsum(2*np.pi*(f+f0*1.5*np.exp(-t*40))/SR); return np.tanh(2.2*np.sin(ph))*np.exp(-t*1.3)*env(n,.003,.06)*.8
+def clap(): n=int(.25*SR); t=np.arange(n)/SR; x=rng.standard_normal(n)*(np.exp(-t*25)+.6*np.exp(-((t-.012)*400)**2)); return ss.lfilter(*ss.butter(2,[900/(SR/2),5000/(SR/2)],'band'),x)*.9
+def bell(f,d): t=np.arange(int(d*SR))/SR; return (np.sin(2*np.pi*f*t+1.2*np.sin(2*np.pi*f*3.5*t)*np.exp(-t*6)))*np.exp(-t*3.5)*.35
+def keys(f,d): return tone(f,d,(1,.3,.15,.05),1.6)*env(int(d*SR),.01,.2)*.45
+IR=None
+def verb(x,mix=.25,dec=1.8):
+    global IR
+    if IR is None: n=int(dec*SR); IR=rng.standard_normal(n)*np.exp(-np.arange(n)/SR*4/dec); IR=lp(IR,5000); IR/=np.abs(IR).sum()**.5*40
+    return x*(1-mix)+ss.fftconvolve(x,IR)[:len(x)]*mix*8
+MINOR={'Am':[57,60,64],'F':[53,57,60],'Dm':[50,53,57],'E':[52,56,59],'G':[55,59,62],'C':[48,52,55],'Em':[52,55,59],'Bb':[46,50,53],'Gm':[55,58,62],'Cm':[48,51,55],'Ab':[44,48,51],'Eb':[51,55,58],'D':[50,54,57]}
+def cue2(style,d):
+    n=int(d*SR); x=np.zeros(n+SR*3)
+    if style in('trap','drill','hype'):
+        bpm={'trap':140,'drill':142,'hype':145}[style]; b=60/bpm; prog={'trap':['Am','F','Dm','E'],'drill':['Cm','Ab','Fm' if False else 'Cm','G'],'hype':['Am','F','C','G']}[style]
+        t=0.; k=0  # k counts 8th notes
+        while t<d:
+            bar=k//8; ch=MINOR[prog[(bar//1)%4]]; pos=k%8
+            if style=='drill':
+                if pos in(0,) or (pos==3 and bar%2==0) or (pos==6 and bar%2==1): put(x,e808(note(ch[0]-24),b*1.4,glide=note(ch[0]-24)*(1.12 if pos==3 else 1)),t,1.)
+                if pos in(2,6): put(x,clap(),t,.8)
+                for h in range(3): put(x,hat(),t+h*b/3,.7 if h==0 else .4)
+                if pos%2==0: put(x,bell(note(ch[(k//2)%3]+12),b*1.5),t,.4)
+            else:
+                if pos in(0,3) or (pos==7 and bar%2==1): put(x,e808(note(ch[0]-24),b*2,glide=note(ch[0]-24)*(1.5 if pos==7 else 1)),t,1.)
+                if pos==4: put(x,clap(),t,.9); put(x,snare(),t,.4)
+                put(x,hat(),t,.6)
+                if bar%4==3 and pos>=4:
+                    for h in range(4): put(x,hat(),t+h*b/4,.4)
+                else: put(x,hat(),t+b/2,.35)
+                mel=[2,1,0,1,2,2,1,0]
+                if pos%2==0: put(x,bell(note(ch[mel[(k//2)%8]]+12+(12 if style=='hype' else 0)),b*1.6),t,.45)
+                if style=='hype' and pos==0: put(x,supersaw([note(m) for m in ch],8*b*.95,1800),t,.8)
+            t+=b/2; k+=1
+        x=verb(x,.15)
+    elif style=='lofi':
+        bpm=86; b=60/bpm; prog=['Dm','G','C','Am']; t=0.; k=0
+        while t<d:
+            ch=MINOR[prog[(k//8)%4]]; sw=b/2*(1.16 if k%2 else .84) if False else 0
+            pos=k%8
+            if pos in(0,5): put(x,kick()*.7,t)
+            if pos in(2,6): put(x,snare()*.5,t)
+            put(x,hat(),t+(b*.08 if k%2 else 0),.25)
+            if pos==0:
+                for j,m in enumerate(ch+[ch[0]+12]): put(x,keys(note(m+12),b*4),t+j*.03,.5)
+                put(x,bass(note(ch[0]-12),b*3),t,.7)
+            if pos==4: put(x,keys(note(ch[2]+24),b*1.5),t,.35)
+            t+=b/2; k+=1
+        nn=len(x); x+=lp(rng.standard_normal(nn),3000)*.015; x=lp(x,5200)
+    elif style=='edm':
+        bpm=128; b=60/bpm; prog=['Am','F','C','G']; t=0.; k=0
+        while t<d:
+            ch=MINOR[prog[(k//4)%4]]; pos=k%4
+            put(x,kick(),t,1.)
+            if pos in(1,3): put(x,clap(),t,.7)
+            put(x,hat(),t+b/2,.5)
+            put(x,bass(note(ch[0]-24),b*.45),t+b/2,.9)
+            if pos==0: put(x,supersaw([note(m+12) for m in ch],4*b,3200,.005,.1),t,1.)
+            for h in (0,.5): put(x,bell(note(ch[(k+int(h*2))%3]+24),b*.6),t+h*b,.25)
+            t+=b; k+=1
+        # sidechain pump
+        tt=np.arange(len(x))/SR; pump=1-.55*np.exp(-((tt%b))*12); x*=pump
+        x=verb(x,.12)
+    elif style=='dnb':
+        bpm=174; b=60/bpm; prog=['Am','F','C','G']; t=0.; k=0
+        while t<d:
+            ch=MINOR[prog[(k//8)%4]]; pos=k%8
+            if pos in(0,5): put(x,kick(),t,1.)
+            if pos in(2,6): put(x,snare(),t,1.); put(x,clap(),t,.5)
+            put(x,hat(),t,.5); put(x,hat(),t+b/4,.3)
+            if pos==0: put(x,e808(note(ch[0]-24),b*3.5),t,.9); put(x,supersaw([note(m) for m in ch],8*b/2*1.9,2000,.01,.2),t,.6)
+            t+=b/2; k+=1
+        x=verb(x,.1)
+    elif style=='epic':
+        bpm=90; b=60/bpm; prog=['Am','F','C','E']; t=0.; k=0
+        while t<d:
+            ch=MINOR[prog[(k//4)%4]]; pos=k%4
+            put(x,taiko(),t,.9 if pos in(0,2) else .5)
+            if pos==3: put(x,taiko()*.6,t+b/2); put(x,taiko()*.5,t+3*b/4)
+            if pos==0: put(x,supersaw([note(m) for m in ch]+[note(ch[0]-12)],4*b,1600,.1,.3),t,1.2); put(x,e808(note(ch[0]-24),b*3),t,.7)
+            for h in range(4): put(x,hat(),t+h*b/4,.2)
+            t+=b; k+=1
+        x=verb(x,.3,2.5)
+    elif style=='tri':
+        bpm=120; b=60/bpm; prog=['C','G','Am','F']; t=0.; k=0
+        while t<d:
+            ch=MINOR[prog[(k//4)%4]]; pos=k%4
+            put(x,kick(),t,.9)
+            if pos in(1,3): put(x,snare(),t,.8); put(x,clap(),t,.5)
+            put(x,hat(),t+b/2,.4)
+            if pos==0: put(x,supersaw([note(m+12) for m in ch]+[note(ch[0])],4*b,4000,.01,.4),t,1.1); put(x,bass(note(ch[0]-24),4*b),t,.8)
+            put(x,bell(note(ch[pos%3]+24),b),t,.3)
+            t+=b; k+=1
+        x=verb(x,.25,2.2)
+    elif style=='emo':
+        x=cue('emo',d)
+    else: x=cue(style,d)
+    x=x[:n]; return x/max(1e-6,np.abs(x).max())*.8
+ST=[]; part=0
+def kof(i): return EV[i]['s']['k']
 for i,e in enumerate(EV):
-    k=e['s']['k']
     if e.get('card'): part=e['s']['n']
-    if part==0: st='silent' if k=='title' else 'tension'
-    elif e.get('card'): st='silent'
-    elif part==1: st='hope' if k in('walk','lone') else 'sad'
-    elif part==2: st='hope'
-    elif part==3: st='tension' if k in('lineup','face','warm','strides','blocks','react') and not any(x['s']['k']=='gun' for x in EV[:i] if x['t0']>EV[i-1]['t0']-60 and x.get('card') is False and False) else 'action'
-    elif part==4: st='think'
-    elif part==5: st='grind'
-    elif part==6: st='hope' if k=='times' else 'sad'
-    elif part==7: st='epic'
-    ST.append(st)
-# part 3 + 7 fine tuning: race music only from the gun to the board
-def first(k,after=0):
-    return next(i for i,e in enumerate(EV) if e['s']['k']==k and e['t0']>=after)
-g1=first('gun'); b1=first('board'); c4=next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==4)
-for i in range(next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==3)+1,c4): ST[i]='tension' if i<g1 else 'action' if i<b1 else 'sad'
-c7=next(i for i,e in enumerate(EV) if e.get('card') and e['s']['n']==7); g2=first('gun',EV[c7]['t0']); p1=first('pov',EV[c7]['t0'])
-fin=first('finish',EV[c7]['t0']); bF=first('board',EV[c7]['t0']); sh=first('shadow',EV[bF]['t0']); bl=first('black',EV[c7]['t0'])
-for i in range(c7+1,len(EV)):
-    ST[i]=('epic' if EV[i]['s']['k'] not in('blocks',) else 'tension') if i<g2 else 'action' if i<p1 else 'pov' if i<fin else 'tension' if i<bF else 'tri' if i==bF else 'emo' if i<sh else 'tension' if i<bl else 'silent'
-ST[-1]='grind'
+    ST.append(part)
+PST=list(ST); ST=[None]*len(EV)
+def idx(k,after=0,before=10**9):
+    return next((i for i in range(after,min(before,len(EV))) if kof(i)==k),None)
+cards={EV[i]['s']['n']:i for i in range(len(EV)) if EV[i].get('card')}
+for i in range(len(EV)):
+    p=PST[i]; k=kof(i)
+    if EV[i].get('card') or k in('title','black'): ST[i]='silent'; continue
+    if p==0: ST[i]='pov' if k in('pov','face','impact') else 'trap'
+    elif p==1:
+        g=idx('gun',cards[1]); bd=idx('board',cards[1])
+        ST[i]='tension' if k=='blocks' else 'trap' if i<g else 'dnb' if i<bd else 'drill'
+    elif p==2: ST[i]='lofi'
+    elif p==3: ST[i]='drill' if k not in('lights',) else 'tension'
+    elif p==4:
+        cr=idx('cramp',cards[4]); nt=idx('note',cr)
+        ST[i]='edm' if (i<cr or i>=nt) and k!='watcher' else ('tension' if k in('cramp','sitalone','watcher') else 'lofi')
+    elif p==5: ST[i]='hype'
+    elif p==6:
+        c=cards[6]; g=idx('gun',c); p1=idx('pov',c); fi=idx('finish',c); bF=idx('board',c); kn=idx('kneel',c); sh=idx('shadow',c); bl=idx('black',c)
+        ST[i]=('tension' if k=='blocks' else 'epic') if i<g else 'dnb' if i<p1 else 'pov' if i<fi else 'tension' if i<bF else 'tri' if i<kn else 'emo' if i<sh else 'tension' if i<bl else 'trap'
+    if k=='gun': ST[i]='silent'
+ST[-1]='trap'
+print(sorted(set(ST)))
 music=np.zeros(N); i=0
 while i<len(EV):
     j=i
     while j+1<len(EV) and ST[j+1]==ST[i]: j+=1
     t0,t1=EV[i]['t0'],EV[j]['end']
     if ST[i]!='silent':
-        c=cue(ST[i],t1-t0+.4); c[:int(.15*SR)]*=np.linspace(0,1,int(.15*SR)); c[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))
-        put(music,c,t0,{'action':.95,'grind':.85,'epic':.9,'tri':1.,'pov':.8,'tension':.7}.get(ST[i],.75))
+        c=cue2(ST[i],t1-t0+.4); c[:int(.15*SR)]*=np.linspace(0,1,int(.15*SR)); c[-int(.4*SR):]*=np.linspace(1,0,int(.4*SR))
+        put(music,c,t0,{'trap':.95,'drill':.95,'hype':1.,'edm':1.,'dnb':1.,'epic':1.,'tri':1.,'pov':.8,'tension':.7,'lofi':.8,'emo':.7}.get(ST[i],.8))
     i=j+1
 # ---------- SFX ----------
 fx=np.zeros(N); amb=np.zeros(N)
@@ -133,7 +242,7 @@ for i,e in enumerate(EV):
     elif k=='coach' and s['m']=='call': put(fx,whistle(1.),t0+.2,.6)
     elif k=='walk': put(amb,loop(S['wind'],d),t0,.25)
     elif k=='lone': put(amb,loop(S['run'],d),t0,.3); put(amb,loop(S['wind'],d),t0,.15)
-    elif k in('stadium','lineup','warm','strides','crowd','hale'): put(amb,roar(d,.5 if k!='crowd' else 1.),t0); put(amb,loop(S['crowd'],d,.3),t0,.4 if k!='crowd' else .9)
+    elif k in('stadium','lineup','warm','strides','crowd','hale','intro'): put(amb,roar(d,.5 if k!='crowd' else 1.),t0); put(amb,loop(S['crowd'],d,.3),t0,.4 if k!='crowd' else .9)
     elif k=='blocks': put(amb,roar(d,.2),t0); put(amb,loop(S['heartbeat'],d),t0,.5)
     elif k=='gun': put(fx,gun(),t0+(.25*d),1.); put(fx,S['impact'],t0+.25*d,.7); put(amb,roar(d+2,1.),t0+.3*d)
     elif k.startswith('race_'):
@@ -175,12 +284,26 @@ for i,e in enumerate(EV):
     elif k=='room': put(amb,loop(S['wind'],d),t0,.08)
     elif k=='callroom': put(amb,loop(S['heartbeat'],d),t0,.5)
     elif k=='walkout': put(amb,roar(d,.6),t0)
+    elif k=='void': put(fx,S['bigwhoosh'],t0,.9); put(fx,S['impact'],t0+.05,.6); put(amb,loop(S['run'],d),t0,.5)
+    elif k=='mock': put(amb,roar(d,.3),t0); put(fx,S['popin'],t0+.1,.6)
+    elif k=='phone': put(fx,S['notify'],t0+.2,.6); put(fx,S['notify'],t0+1.4,.4)
+    elif k=='dq': put(fx,gun(),t0+.25*d,.9); put(fx,gun(),t0+.3*d,.7); put(fx,whistle(1.),t0+.4*d,.7); put(fx,S['stamp'],t0+.3*d,.8)
+    elif k=='note': put(fx,S['stamp'] if s['m']=='cross' else S['popin'],t0+(.8 if s['m']=='cross' else .2),.6)
+    elif k=='walkup': put(amb,loop(S['wind'],d),t0,.25); put(amb,loop(S['run'],d)*0,t0)
+    elif k=='flash': put(fx,whistle(),t0+.2,.6); put(fx,S['stamp'],t0+1.2,1.); put(fx,S['boom'],t0+1.2,.5)
+    elif k=='versus1': put(fx,S['braam'],t0,.7); put(fx,S['impact'],t0+.3,.8)
+    elif k=='cramp': put(amb,loop(S['run'],d*.45),t0,.4); put(fx,S['impact'],t0+.45*d,1.); put(fx,S['subdrop'],t0+.45*d,.7); put(amb,loop(S['heartbeat'],d*.55),t0+.45*d,.7)
+    elif k in('sitalone','watcher'): put(amb,loop(S['wind'],d),t0,.3)
+    elif k=='countdown':
+        for q in range(7): put(fx,S['tick'][:int(.3*SR)],t0+q*d/7.5,.8)
+    elif k=='ignore': put(amb,roar(d,.25),t0)
+    elif k=='dlg' and s.get('punch'): put(fx,S['impact'],t0,.5); put(fx,S['whoosh'],t0,.4)
 nar,_=sf.read('narr.wav',dtype='float32'); chs,_=sf.read('chars.wav',dtype='float32')
 nar=nar.mean(1) if nar.ndim>1 else nar; chs=chs.mean(1) if chs.ndim>1 else chs
 v=np.zeros(N); v[:len(nar)]+=nar[:N]; v[:len(chs)]+=chs[:N]
 # ducking envelope from voice
 e=np.abs(v); e=lp(e,6); e=e/max(1e-6,e.max()); duck=1-.6*np.clip(e*5,0,1)
-mix=v*1.0+music*.30*duck+amb*.22*(1-.45*np.clip(e*5,0,1))+fx*.45
+mix=v*1.0+music*.33*duck+amb*.22*(1-.45*np.clip(e*5,0,1))+fx*.45
 mix=mix/np.abs(mix).max()*.9
 sf.write('mix_raw.wav',np.stack([mix,mix],1).astype(np.float32),SR)
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i','mix_raw.wav','-af','loudnorm=I=-14:TP=-1.2:LRA=11,alimiter=limit=0.95','-ar','48000','mix.wav'],check=True)

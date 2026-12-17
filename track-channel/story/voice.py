@@ -4,8 +4,11 @@ from story import B
 SR=24000
 k=Kokoro('/root/.tts-models/kokoro-v1.0.onnx','/root/.tts-models/voices-v1.0.bin')
 NV=.6*k.get_voice_style('am_onyx')+.4*k.get_voice_style('am_fenrir')
-VO={'N':(NV,1.12),'M':('am_puck',1.0),'MI':('am_puck',.96),'MS':('am_puck',1.08),'C':('am_michael',.92),'T':('am_eric',.98),'D':('am_liam',.9),'A':('am_adam',.95)}
+VO={'N':(NV,1.2),'CO':('am_michael',.98),'K1':('am_echo',1.12),'K2':('am_adam',1.12),'M':('am_puck',1.0),'MI':('am_puck',.96),'MS':('am_puck',1.08),'C':('am_michael',.92),'T':('am_eric',.98),'D':('am_liam',.9),'A':('am_adam',.95)}
 FX={'N':None,
+ 'CO':'rubberband=pitch=0.9:formant=preserved,highpass=f=70,equalizer=f=150:t=q:w=1:g=4,acompressor=threshold=-20dB:ratio=3:makeup=3',
+ 'K1':'rubberband=pitch=1.1:formant=preserved,highpass=f=120,acompressor=threshold=-20dB:ratio=3:makeup=3,aecho=0.8:0.6:120:0.2',
+ 'K2':'rubberband=pitch=1.15:formant=preserved,highpass=f=120,acompressor=threshold=-20dB:ratio=3:makeup=3,aecho=0.8:0.6:120:0.2',
  'M':'highpass=f=80,equalizer=f=3000:t=q:w=1.5:g=2,acompressor=threshold=-20dB:ratio=3:makeup=3',
  'MI':'highpass=f=90,equalizer=f=200:t=q:w=1:g=3,acompressor=threshold=-22dB:ratio=4:makeup=4,aecho=0.8:0.55:70|140:0.3|0.18,lowpass=f=7500',
  'MS':'asetrate=24000*1.04,aresample=24000,volume=2.2,asoftclip=type=tanh,acompressor=threshold=-24dB:ratio=6:makeup=6,aecho=0.8:0.7:90|180|300:0.45|0.3|0.2',
@@ -34,8 +37,8 @@ for i,x in enumerate(B):
         for s in sents:
             a,wet=tts(x['v'],s); d=len(a)/SR
             (narr if x['v']=='N' else chars).append((T,wet))
-            ev['sub'].append({'text':s,'t0':round(T,3),'t1':round(T+d,3)}); T+=d+.38
-        T+=.5
+            ev['sub'].append({'text':s,'t0':round(T,3),'t1':round(T+d,3)}); T+=d+.24
+        T+=.3
     T+=x['post']; ev['t1']=round(T,3); tl.append(ev)
 T+=1.0
 def bake(L,fn):

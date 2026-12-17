@@ -1,13 +1,14 @@
 import json, sys, os, math, subprocess
 from multiprocessing import Pool
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageChops
+NOCAM={'card','black','follow','board','pov','title','phone','note','countdown','times','phases','plan'}
 import eng
 from eng import W,H,FPS,F,OR
-from scenes import SC
+from scenes2 import SC
 TL=json.load(open('tl.json')); EV=TL['tl']; DUR=TL['dur']
 for i,e in enumerate(EV): e['end']=EV[i+1]['t0'] if i+1<len(EV) else DUR
-WHO={'M':'M','MI':'M','MS':'M','D':'D','C':'C','T':'T'}
-COL={'N':(255,255,255),'M':(255,170,90),'MI':(255,150,60),'MS':(255,90,40),'D':(255,120,130),'C':(255,230,120),'T':(255,230,120),'A':(150,210,255)}
+WHO={'M':'M','MI':'M','MS':'M','D':'D','C':'C','T':'T','CO':'T'}
+COL={'N':(255,255,255),'M':(255,170,90),'MI':(255,150,60),'MS':(255,90,40),'D':(255,120,130),'C':(255,230,120),'T':(255,230,120),'A':(150,210,255),'CO':(140,200,255),'K1':(255,255,140),'K2':(255,255,140)}
 CAPS=[]
 for e in EV:
     for s in e.get('sub',[]):
@@ -31,7 +32,13 @@ def frame(f):
             ctx['text']=sb['text']; ctx['spk']=WHO.get(e['v']); ctx['talk']=abs(math.sin(t*17))*.8+.2*abs(math.sin(t*5.3))
     if s.get('sp'): ctx['text']=ctx.get('text') if e['v'] in ('T','M') else None
     cv=SC[s['k']](s,u,dur,ctx)
-    if u<.1 and not e.get('card') and s['k'] not in('black','pov','face'): cv=eng.flash(cv,.35*(1-u/.1))
+    k=s['k']; i=EV.index(e)
+    if k not in NOCAM:
+        pp=min(1,u/max(dur,.1)); cv=eng.zoom(cv,1.035+.045*pp,W/2+math.sin(i*1.7)*120*(pp-.5),H/2+math.cos(i*2.3)*50*(pp-.5))
+    if u<.22 and not e.get('card') and k not in('black','pov','face','impact','gun','title') and i%2==0:
+        q=1-u/.22; q=q*q; dx=int(q*620*(1 if i%4==0 else -1)); sm=cv.resize((max(8,int(W/(1+q*40))),H),Image.BILINEAR).resize((W,H),Image.BILINEAR)
+        cv=Image.blend(cv,sm,min(1,q*1.6)); cv=ImageChops.offset(cv,dx,0)
+    elif u<.1 and not e.get('card') and k not in('black','pov','face'): cv=eng.flash(cv,.35*(1-u/.1))
     bub=s['k']=='talk' or (s['k']=='shadow' and s.get('m')=='talk')
     for a,b,c,v,k in CAPS:
         if a<=t<b and not bub:

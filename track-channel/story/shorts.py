@@ -1,32 +1,31 @@
-# 2 vertical Shorts: manga-panel frame (black, orange slashes, speed lines) - new look
-import json, subprocess, math
+# v2 Shorts: blurred full-bleed backdrop + centered wide crop, bold yellow highlight hook at top, lower progress-style "story" tag (new look)
+import json, subprocess, os
 from PIL import Image, ImageDraw, ImageFont
 AN=lambda s:ImageFont.truetype('/root/.fonts/Anton.ttf',s); RU=lambda s:ImageFont.truetype('/root/.fonts/RussoOne.ttf',s)
-OR=(255,106,0); WHT=(250,250,250); BK=(8,6,10)
+OR=(255,106,0); WHT=(250,250,250); BK=(10,10,14); YL=(255,226,40)
 SRC='../../sliderA-the-kid-they-cut-LONG.mp4'
 EV=json.load(open('tl.json'))['tl']
-def overlay(fn,l1,l2,tag):
+def overlay(fn,l1,l2):
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
-    for y0,y1 in ((0,585),(1335,1920)):
-        d.rectangle((0,y0,1080,y1),fill=BK+(255,))
-        for i in range(40):
-            a=i/40*2*math.pi; d.line([(540,(y0+y1)/2),(540+math.cos(a)*1400,(y0+y1)/2+math.sin(a)*1400)],fill=(40,30,30,255),width=6)
-        d.rectangle((0,y0 if y0 else 0,1080,y1),outline=None)
-    d.rectangle((0,585,1080,1335),fill=(0,0,0,0))
-    d.polygon([(0,560),(1080,520),(1080,585),(0,605)],fill=OR+(255,)); d.polygon([(0,1315),(1080,1355),(1080,1335),(0,1300)],fill=OR+(255,))
-    d.polygon([(0,1335),(1080,1355),(1080,1380),(0,1360)],fill=WHT+(255,))
-    d.rounded_rectangle((300,150,780,215),12,fill=(232,40,60,255)); d.text((540,183),tag,font=AN(42),fill=WHT,anchor='mm')
-    d.text((540,320),l1,font=AN(96),fill=WHT,anchor='mm',stroke_width=6,stroke_fill=BK)
-    d.text((540,445),l2,font=AN(120),fill=OR,anchor='mm',stroke_width=6,stroke_fill=BK)
-    d.text((540,1500),'FULL STORY: THE KID THEY CUT',font=RU(44),fill=WHT,anchor='mm')
-    d.polygon([(150,1590),(950,1590),(910,1720),(110,1720)],fill=OR+(255,)); d.text((530,1655),'FOLLOW SLIDER ACADEMY',font=AN(66),fill=BK,anchor='mm')
-    d.text((60,80),'SLIDER ACADEMY',font=AN(46),fill=WHT,anchor='lm')
+    d.rectangle((0,0,1080,430),fill=(0,0,0,150))
+    for i,(txt,sz,fg,bgc,y) in enumerate(((l1,92,BK,WHT,150),(l2,118,BK,YL,300))):
+        f=AN(sz)
+        while d.textlength(txt,font=f)>960: sz-=4; f=AN(sz)
+        bb=d.textbbox((540,y),txt,font=f,anchor='mm'); d.rectangle((bb[0]-26,bb[1]-16,bb[2]+26,bb[3]+16),fill=bgc+(255,))
+        d.text((540,y),txt,font=f,fill=fg,anchor='mm')
+    d.rectangle((0,1640,1080,1920),fill=(0,0,0,170))
+    d.text((540,1700),'SLIDER ACADEMY  ·  THE KID THEY CUT',font=RU(42),fill=WHT,anchor='mm')
+    d.rounded_rectangle((240,1760,840,1850),45,fill=OR+(255,)); d.text((540,1805),'FULL STORY ON CHANNEL',font=AN(54),fill=BK,anchor='mm')
     im.save(fn)
-def cut(out,a,b,l1,l2,tag):
-    overlay('ov.png',l1,l2,tag)
+def cut(out,a,b,l1,l2):
+    overlay('ov.png',l1,l2)
     subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{a:.2f}','-to',f'{b:.2f}','-i',SRC,'-i','ov.png','-filter_complex',
-      '[0:v]scale=1340:-2,crop=1080:ih,pad=1080:1920:0:(1920-ih)/2:color=0x08060a[v];[v][1:v]overlay=0:0,format=yuv420p[o]',
-      '-map','[o]','-map','0:a','-c:v','libx264','-crf','20','-c:a','aac','-b:a','192k','-af',f'afade=t=in:d=0.2,afade=t=out:st={b-a-0.6:.2f}:d=0.6','-movflags','+faststart',out],check=True)
-    import os; os.remove('ov.png')
-cut('../../sliderA-kid-short-1-last-20m.mp4',EV[105]['t0']-.2,EV[114]['t0']+EV[114].get('sub')[0]['t1']-EV[114]['t0']+.8,'THEY SAID HE WAS','TOO SMALL','LAST 20 METERS')
-cut('../../sliderA-kid-short-2-first-race.mp4',EV[37]['t0'],EV[49]['t0']+5.2,'HE LED FOR 30M.','THEN THIS.','FIRST RACE EVER')
+      '[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];[b]scale=1080:-2,scale=1180:-2,crop=1080:ih[fg];[bg][fg]overlay=0:(H-h)/2+40[v];[v][1:v]overlay=0:0,format=yuv420p[o]',
+      '-map','[o]','-map','0:a','-c:v','libx264','-crf','20','-c:a','aac','-b:a','192k','-af',f'afade=t=in:d=0.15,afade=t=out:st={b-a-0.6:.2f}:d=0.6','-movflags','+faststart',out],check=True)
+    os.remove('ov.png')
+i97=next(i for i,e in enumerate(EV) if e['s']['k']=='race_side' and e['s'].get('close') and e['s']['race']=='F')
+cr=next(i for i,e in enumerate(EV) if e['s']['k']=='crowd')
+cut('../../sliderA-kid-short-1-last-20m.mp4',EV[i97]['t0'],EV[cr]['t1'],'DEAD LAST IN HIS 1ST RACE.','LAST 20M OF THE FINAL:')
+st=[i for i,e in enumerate(EV) if e['s']['k']=='blocks' and e['s']['race']=='A'][1]
+fc=next(i for i,e in enumerate(EV) if i>st and e['s']['k']=='face')
+cut('../../sliderA-kid-short-2-first-race.mp4',EV[st]['t0'],EV[fc]['t1'],'HE LED FOR 30 METERS.','THEN THIS HAPPENED')

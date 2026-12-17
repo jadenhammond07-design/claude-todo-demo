@@ -6,13 +6,13 @@
    "s": {
     "k": "pov",
     "race": "F",
-    "d0": 74,
-    "d1": 84,
+    "d0": 80,
+    "d1": 88,
     "cold": 1
    },
    "t0": 0.3,
    "card": false,
-   "t1": 3.9
+   "t1": 2.7
   },
   {
    "i": 1,
@@ -20,2539 +20,2020 @@
    "s": {
     "k": "face",
     "who": "M",
-    "ex": "pain",
+    "ex": "scream",
     "fx": "red"
    },
-   "t0": 3.9,
-   "card": false,
-   "sub": [
-    {
-     "text": "I have to do this.",
-     "t0": 3.9,
-     "t1": 4.822
-    }
-   ],
-   "t1": 5.902
-  },
-  {
-   "i": 2,
-   "v": "MI",
-   "s": {
-    "k": "pov",
-    "race": "F",
-    "d0": 84,
-    "d1": 92,
-    "cold": 1
-   },
-   "t0": 5.902,
+   "t0": 2.7,
    "card": false,
    "sub": [
     {
      "text": "Nobody got faith in me.",
-     "t0": 5.902,
-     "t1": 7.138
+     "t0": 2.7,
+     "t1": 3.936
     }
    ],
-   "t1": 8.318
+   "t1": 4.576
   },
   {
-   "i": 3,
+   "i": 2,
    "v": null,
    "s": {
     "k": "impact",
     "who": "M"
    },
-   "t0": 8.318,
+   "t0": 4.576,
    "card": false,
-   "t1": 9.018
+   "t1": 5.076
+  },
+  {
+   "i": 3,
+   "v": "N",
+   "s": {
+    "k": "race_back",
+    "race": "A",
+    "d0": 55,
+    "d1": 75,
+    "tag": "DEAD LAST"
+   },
+   "t0": 5.076,
+   "card": false,
+   "sub": [
+    {
+     "text": "Eight months ago, this kid finished dead last in his first race.",
+     "t0": 5.076,
+     "t1": 7.949
+    }
+   ],
+   "t1": 8.489
   },
   {
    "i": 4,
    "v": "N",
    "s": {
-    "k": "roster",
-    "stamp": 1,
-    "fast": 1
+    "k": "board",
+    "race": "F",
+    "glitch": 1
    },
-   "t0": 9.018,
+   "t0": 8.489,
    "card": false,
    "sub": [
     {
-     "text": "Eleven months ago, this kid couldn't even make a football team.",
-     "t0": 9.018,
-     "t1": 12.018
+     "text": "By the end of the season, he ran ten point three.",
+     "t0": 8.489,
+     "t1": 10.701
     }
    ],
-   "t1": 13.298
+   "t1": 11.241
   },
   {
    "i": 5,
-   "v": null,
+   "v": "N",
    "s": {
-    "k": "title"
+    "k": "void",
+    "who": "M",
+    "col": "orange"
    },
-   "t0": 13.298,
+   "t0": 11.241,
    "card": false,
-   "t1": 18.297
+   "sub": [
+    {
+     "text": "This is how.",
+     "t0": 11.241,
+     "t1": 11.981
+    }
+   ],
+   "t1": 12.621
   },
   {
    "i": 6,
    "v": null,
    "s": {
-    "k": "card",
-    "n": 1,
-    "top": "TOO SMALL",
-    "bot": "THE TRYOUT"
+    "k": "title"
    },
-   "t0": 18.297,
-   "card": true,
-   "t1": 21.497
+   "t0": 12.621,
+   "card": false,
+   "t1": 15.421
   },
   {
    "i": 7,
-   "v": "N",
+   "v": null,
    "s": {
-    "k": "intro"
+    "k": "card",
+    "n": 1,
+    "top": "DEAD LAST",
+    "bot": "FIRST RACE EVER"
    },
-   "t0": 21.497,
-   "card": false,
-   "sub": [
-    {
-     "text": "This is Micah.",
-     "t0": 21.497,
-     "t1": 22.469
-    },
-    {
-     "text": "Fifteen years old.",
-     "t0": 22.849,
-     "t1": 23.97
-    },
-    {
-     "text": "Five foot four.",
-     "t0": 24.35,
-     "t1": 25.316
-    },
-    {
-     "text": "A hundred and twenty pounds, soaking wet.",
-     "t0": 25.696,
-     "t1": 27.736
-    }
-   ],
-   "t1": 28.616
+   "t0": 15.421,
+   "card": true,
+   "t1": 17.821
   },
   {
    "i": 8,
    "v": "N",
    "s": {
-    "k": "football",
-    "m": "practice"
+    "k": "intro"
    },
-   "t0": 28.616,
+   "t0": 17.821,
    "card": false,
    "sub": [
     {
-     "text": "He played football since he was seven.",
-     "t0": 28.616,
-     "t1": 30.372
+     "text": "Micah Carter.",
+     "t0": 17.821,
+     "t1": 18.663
     },
     {
-     "text": "Every Saturday.",
-     "t0": 30.752,
-     "t1": 31.679
+     "text": "Freshman.",
+     "t0": 18.903,
+     "t1": 19.468
     },
     {
-     "text": "Every summer.",
-     "t0": 32.059,
-     "t1": 32.852
-    },
-    {
-     "text": "Every bruise.",
-     "t0": 33.232,
-     "t1": 34.065
+     "text": "Five foot four.",
+     "t0": 19.708,
+     "t1": 20.618
     }
    ],
-   "t1": 34.945
+   "t1": 21.158
   },
   {
    "i": 9,
    "v": "N",
    "s": {
-    "k": "football",
-    "m": "run"
+    "k": "flash",
+    "m": "football"
    },
-   "t0": 34.945,
+   "t0": 21.158,
    "card": false,
    "sub": [
     {
-     "text": "Running back.",
-     "t0": 34.945,
-     "t1": 35.666
+     "text": "The football coach told him he was too small.",
+     "t0": 21.158,
+     "t1": 23.226
     },
     {
-     "text": "Kick returns.",
-     "t0": 36.046,
-     "t1": 36.918
-    },
-    {
-     "text": "Anything with the ball in his hands.",
-     "t0": 37.298,
-     "t1": 39.006
-    },
-    {
-     "text": "His dad used to tell him, small dogs bite the hardest.",
-     "t0": 39.386,
-     "t1": 42.23
+     "text": "So he showed up at the track instead.",
+     "t0": 23.466,
+     "t1": 25.191
     }
    ],
-   "t1": 43.11
+   "t1": 25.731
   },
   {
    "i": 10,
    "v": "N",
    "s": {
-    "k": "football",
-    "m": "forty"
+    "k": "versus1"
    },
-   "t0": 43.11,
+   "t0": 25.731,
    "card": false,
    "sub": [
     {
-     "text": "He was fast.",
-     "t0": 43.11,
-     "t1": 43.858
-    },
-    {
-     "text": "Faster than anybody on the field.",
-     "t0": 44.238,
-     "t1": 45.977
-    },
-    {
-     "text": "But in football, fast is not the only thing they look at.",
-     "t0": 46.357,
-     "t1": 49.086
-    }
-   ],
-   "t1": 49.966
-  },
-  {
-   "i": 11,
-   "v": "N",
-   "s": {
-    "k": "football",
-    "m": "hit"
-   },
-   "t0": 49.966,
-   "card": false,
-   "sub": [
-    {
-     "text": "Tryout day.",
-     "t0": 49.966,
-     "t1": 50.802
-    },
-    {
-     "text": "Micah ran the forty, caught every ball, and hit kids twice his size.",
-     "t0": 51.182,
-     "t1": 54.785
-    }
-   ],
-   "t1": 55.665
-  },
-  {
-   "i": 12,
-   "v": "N",
-   "s": {
-    "k": "coach",
-    "m": "call"
-   },
-   "t0": 55.665,
-   "card": false,
-   "sub": [
-    {
-     "text": "Then the coach called him over.",
-     "t0": 55.665,
-     "t1": 57.041
-    }
-   ],
-   "t1": 57.921
-  },
-  {
-   "i": 13,
-   "v": "C",
-   "s": {
-    "k": "coach",
-    "m": "talk"
-   },
-   "t0": 57.921,
-   "card": false,
-   "sub": [
-    {
-     "text": "Look, kid. You got wheels. But you're too small. Come back when you grow.",
-     "t0": 57.921,
-     "t1": 62.077
-    }
-   ],
-   "t1": 63.457
-  },
-  {
-   "i": 14,
-   "v": "N",
-   "s": {
-    "k": "roster"
-   },
-   "t0": 63.457,
-   "card": false,
-   "sub": [
-    {
-     "text": "The roster went up on Friday.",
-     "t0": 63.457,
-     "t1": 65.068
-    },
-    {
-     "text": "Fifty three names.",
-     "t0": 65.448,
-     "t1": 66.598
-    },
-    {
-     "text": "Micah read it three times.",
-     "t0": 66.978,
-     "t1": 68.514
-    }
-   ],
-   "t1": 69.394
-  },
-  {
-   "i": 15,
-   "v": "N",
-   "s": {
-    "k": "roster",
-    "stamp": 1
-   },
-   "t0": 69.394,
-   "card": false,
-   "sub": [
-    {
-     "text": "His name wasn't on it.",
-     "t0": 69.394,
-     "t1": 70.608
-    }
-   ],
-   "t1": 72.088
-  },
-  {
-   "i": 16,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "sad"
-   },
-   "t0": 72.088,
-   "card": false,
-   "sub": [
-    {
-     "text": "Kids around him were jumping, yelling, slapping hands.",
-     "t0": 72.088,
-     "t1": 74.845
-    },
-    {
-     "text": "Micah just stood there.",
-     "t0": 75.225,
-     "t1": 76.502
-    }
-   ],
-   "t1": 77.382
-  },
-  {
-   "i": 17,
-   "v": "N",
-   "s": {
-    "k": "walk"
-   },
-   "t0": 77.382,
-   "card": false,
-   "sub": [
-    {
-     "text": "He walked home the long way.",
-     "t0": 77.382,
-     "t1": 78.787
-    },
-    {
-     "text": "Past the field.",
-     "t0": 79.167,
-     "t1": 80.084
-    },
-    {
-     "text": "Past the bleachers.",
-     "t0": 80.464,
-     "t1": 81.46
-    },
-    {
-     "text": "Past the track.",
-     "t0": 81.84,
-     "t1": 82.671
-    }
-   ],
-   "t1": 83.551
-  },
-  {
-   "i": 18,
-   "v": "N",
-   "s": {
-    "k": "lone"
-   },
-   "t0": 83.551,
-   "card": false,
-   "sub": [
-    {
-     "text": "And on that track, somebody was running.",
-     "t0": 83.551,
-     "t1": 85.403
-    }
-   ],
-   "t1": 86.683
-  },
-  {
-   "i": 19,
-   "v": null,
-   "s": {
-    "k": "card",
-    "n": 2,
-    "top": "THE TRACK",
-    "bot": "A NEW START"
-   },
-   "t0": 86.683,
-   "card": true,
-   "t1": 89.883
-  },
-  {
-   "i": 20,
-   "v": "N",
-   "s": {
-    "k": "lone",
-    "close": 1
-   },
-   "t0": 89.883,
-   "card": false,
-   "sub": [
-    {
-     "text": "A sprinter.",
-     "t0": 89.883,
-     "t1": 90.64
-    },
-    {
-     "text": "Alone.",
-     "t0": 91.02,
-     "t1": 91.576
-    },
-    {
-     "text": "Exploding out of the blocks, again and again.",
-     "t0": 91.956,
-     "t1": 94.099
-    }
-   ],
-   "t1": 94.979
-  },
-  {
-   "i": 21,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "wonder"
-   },
-   "t0": 94.979,
-   "card": false,
-   "sub": [
-    {
-     "text": "No pads.",
-     "t0": 94.979,
-     "t1": 95.696
-    },
-    {
-     "text": "No helmet.",
-     "t0": 96.076,
-     "t1": 96.872
-    },
-    {
-     "text": "No coach deciding if you're big enough.",
-     "t0": 97.252,
-     "t1": 99.185
-    }
-   ],
-   "t1": 100.065
-  },
-  {
-   "i": 22,
-   "v": "N",
-   "s": {
-    "k": "hundred"
-   },
-   "t0": 100.065,
-   "card": false,
-   "sub": [
-    {
-     "text": "Just a line, a gun, and a hundred meters.",
-     "t0": 100.065,
-     "t1": 102.307
-    },
-    {
-     "text": "Fastest one wins.",
-     "t0": 102.687,
-     "t1": 103.816
-    },
-    {
-     "text": "That's it.",
-     "t0": 104.196,
-     "t1": 104.757
-    }
-   ],
-   "t1": 105.637
-  },
-  {
-   "i": 23,
-   "v": "N",
-   "s": {
-    "k": "talk",
-    "who": "T"
-   },
-   "t0": 105.637,
-   "card": false,
-   "sub": [
-    {
-     "text": "The next Monday, Micah walked up to the track coach.",
-     "t0": 105.637,
-     "t1": 108.051
-    }
-   ],
-   "t1": 108.931
-  },
-  {
-   "i": 24,
-   "v": "T",
-   "s": {
-    "k": "talk",
-    "who": "T",
-    "sp": "T"
-   },
-   "t0": 108.931,
-   "card": false,
-   "sub": [
-    {
-     "text": "You ever run the hundred?",
-     "t0": 108.931,
-     "t1": 110.348
-    }
-   ],
-   "t1": 111.228
-  },
-  {
-   "i": 25,
-   "v": "M",
-   "s": {
-    "k": "talk",
-    "who": "T",
-    "sp": "M"
-   },
-   "t0": 111.228,
-   "card": false,
-   "sub": [
-    {
-     "text": "No. But I'm fast.",
-     "t0": 111.228,
-     "t1": 112.219
-    }
-   ],
-   "t1": 113.099
-  },
-  {
-   "i": 26,
-   "v": "T",
-   "s": {
-    "k": "talk",
-    "who": "T",
-    "sp": "T"
-   },
-   "t0": 113.099,
-   "card": false,
-   "sub": [
-    {
-     "text": "Everybody's fast till the gun goes off. First meet is in two weeks.",
-     "t0": 113.099,
-     "t1": 116.737
-    }
-   ],
-   "t1": 117.917
-  },
-  {
-   "i": 27,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "smirk"
-   },
-   "t0": 117.917,
-   "card": false,
-   "sub": [
-    {
-     "text": "Micah figured that would be easy.",
-     "t0": 117.917,
-     "t1": 119.663
-    },
-    {
-     "text": "He was the fastest kid in his whole neighborhood.",
-     "t0": 120.043,
-     "t1": 122.318
-    }
-   ],
-   "t1": 123.198
-  },
-  {
-   "i": 28,
-   "v": "N",
-   "s": {
-    "k": "stadium",
-    "m": "meet1"
-   },
-   "t0": 123.198,
-   "card": false,
-   "sub": [
-    {
-     "text": "He was about to learn what fast really means.",
-     "t0": 123.198,
-     "t1": 125.431
-    }
-   ],
-   "t1": 126.811
-  },
-  {
-   "i": 29,
-   "v": null,
-   "s": {
-    "k": "card",
-    "n": 3,
-    "top": "FIRST MEET",
-    "bot": "12.4 SECONDS"
-   },
-   "t0": 126.811,
-   "card": true,
-   "t1": 130.011
-  },
-  {
-   "i": 30,
-   "v": "N",
-   "s": {
-    "k": "lineup",
-    "race": "A"
-   },
-   "t0": 130.011,
-   "card": false,
-   "sub": [
-    {
-     "text": "Two weeks later.",
-     "t0": 130.011,
-     "t1": 130.933
+     "text": "His first meet.",
+     "t0": 25.731,
+     "t1": 26.667
     },
     {
      "text": "Lane seven.",
-     "t0": 131.313,
-     "t1": 132.223
+     "t0": 26.907,
+     "t1": 27.703
     },
     {
-     "text": "Eight boys in the one hundred meter dash.",
-     "t0": 132.603,
-     "t1": 134.738
+     "text": "And in lane four, Damon Price.",
+     "t0": 27.943,
+     "t1": 29.54
+    },
+    {
+     "text": "Senior.",
+     "t0": 29.78,
+     "t1": 30.268
+    },
+    {
+     "text": "Undefeated.",
+     "t0": 30.508,
+     "t1": 31.282
+    },
+    {
+     "text": "Ten point five.",
+     "t0": 31.522,
+     "t1": 32.428
     }
    ],
-   "t1": 135.619
+   "t1": 32.968
   },
   {
-   "i": 31,
-   "v": "N",
-   "s": {
-    "k": "warm"
-   },
-   "t0": 135.619,
-   "card": false,
-   "sub": [
-    {
-     "text": "Warmups.",
-     "t0": 135.619,
-     "t1": 136.276
-    },
-    {
-     "text": "Everybody else had spikes, matching team gear, and a routine.",
-     "t0": 136.656,
-     "t1": 139.832
-    },
-    {
-     "text": "Micah had borrowed shoes and a whole lot of nerves.",
-     "t0": 140.212,
-     "t1": 142.786
-    }
-   ],
-   "t1": 143.666
-  },
-  {
-   "i": 32,
-   "v": "N",
-   "s": {
-    "k": "strides"
-   },
-   "t0": 143.666,
-   "card": false,
-   "sub": [
-    {
-     "text": "He watched Damon do his strides.",
-     "t0": 143.666,
-     "t1": 145.37
-    },
-    {
-     "text": "Smooth.",
-     "t0": 145.75,
-     "t1": 146.328
-    },
-    {
-     "text": "Relaxed.",
-     "t0": 146.708,
-     "t1": 147.351
-    },
-    {
-     "text": "Like the track belonged to him.",
-     "t0": 147.731,
-     "t1": 149.184
-    }
-   ],
-   "t1": 150.064
-  },
-  {
-   "i": 33,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "D",
-    "ex": "cool"
-   },
-   "t0": 150.064,
-   "card": false,
-   "sub": [
-    {
-     "text": "In lane four, Damon Price.",
-     "t0": 150.064,
-     "t1": 151.685
-    },
-    {
-     "text": "A senior.",
-     "t0": 152.065,
-     "t1": 152.752
-    },
-    {
-     "text": "Ten point eight.",
-     "t0": 153.132,
-     "t1": 154.022
-    },
-    {
-     "text": "The kid everybody came to watch.",
-     "t0": 154.402,
-     "t1": 156.246
-    }
-   ],
-   "t1": 157.126
-  },
-  {
-   "i": 34,
+   "i": 11,
    "v": "A",
    "s": {
     "k": "blocks",
     "race": "A",
     "ph": "marks"
    },
-   "t0": 157.126,
+   "t0": 32.968,
    "card": false,
    "sub": [
     {
      "text": "Runners, on your marks.",
-     "t0": 157.126,
-     "t1": 158.351
+     "t0": 32.968,
+     "t1": 34.194
     }
    ],
-   "t1": 159.231
+   "t1": 34.734
   },
   {
-   "i": 35,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "nervous"
-   },
-   "t0": 159.231,
-   "card": false,
-   "sub": [
-    {
-     "text": "Micah's legs were shaking.",
-     "t0": 159.231,
-     "t1": 160.685
-    },
-    {
-     "text": "He'd never even used starting blocks before.",
-     "t0": 161.065,
-     "t1": 163.237
-    }
-   ],
-   "t1": 164.117
-  },
-  {
-   "i": 36,
-   "v": "N",
-   "s": {
-    "k": "react"
-   },
-   "t0": 164.117,
-   "card": false,
-   "sub": [
-    {
-     "text": "Quick fact.",
-     "t0": 164.117,
-     "t1": 164.818
-    },
-    {
-     "text": "If you react faster than one tenth of a second after the gun, it counts as a false start.",
-     "t0": 165.198,
-     "t1": 169.713
-    },
-    {
-     "text": "Science says no human can truly react that fast.",
-     "t0": 170.093,
-     "t1": 172.807
-    }
-   ],
-   "t1": 173.687
-  },
-  {
-   "i": 37,
+   "i": 12,
    "v": "A",
    "s": {
     "k": "blocks",
     "race": "A",
     "ph": "set"
    },
-   "t0": 173.687,
+   "t0": 34.734,
    "card": false,
    "sub": [
     {
      "text": "Set.",
-     "t0": 173.687,
-     "t1": 174.135
+     "t0": 34.734,
+     "t1": 35.182
     }
    ],
-   "t1": 175.515
+   "t1": 36.072
   },
   {
-   "i": 38,
+   "i": 13,
    "v": null,
    "s": {
     "k": "gun"
    },
-   "t0": 175.515,
+   "t0": 36.072,
    "card": false,
-   "t1": 176.515
+   "t1": 36.972
   },
   {
-   "i": 39,
-   "v": null,
-   "s": {
-    "k": "race_side",
-    "race": "A",
-    "d0": 0,
-    "d1": 4,
-    "slow": 1
-   },
-   "t0": 176.515,
-   "card": false,
-   "t1": 178.515
-  },
-  {
-   "i": 40,
+   "i": 14,
    "v": "N",
    "s": {
     "k": "race_front",
     "race": "A",
     "d0": 0,
-    "d1": 12
+    "d1": 28
    },
-   "t0": 178.515,
+   "t0": 36.972,
    "card": false,
    "sub": [
     {
-     "text": "And Micah was gone.",
-     "t0": 178.515,
-     "t1": 179.626
-    }
-   ],
-   "t1": 180.706
-  },
-  {
-   "i": 41,
-   "v": "N",
-   "s": {
-    "k": "race_side",
-    "race": "A",
-    "d0": 12,
-    "d1": 30
-   },
-   "t0": 180.706,
-   "card": false,
-   "sub": [
-    {
-     "text": "Football taught him one thing.",
-     "t0": 180.706,
-     "t1": 182.147
+     "text": "Micah explodes out of the blocks.",
+     "t0": 36.972,
+     "t1": 38.632
     },
     {
-     "text": "How to explode.",
-     "t0": 182.526,
-     "t1": 183.568
-    },
-    {
-     "text": "For thirty meters, Micah was winning.",
-     "t0": 183.948,
-     "t1": 185.819
+     "text": "For thirty meters, he is winning.",
+     "t0": 38.872,
+     "t1": 40.405
     }
    ],
-   "t1": 186.699
+   "t1": 40.945
   },
   {
-   "i": 42,
+   "i": 15,
    "v": null,
    "s": {
-    "k": "race_side",
-    "race": "A",
-    "d0": 30,
-    "d1": 38,
-    "fast": 1
+    "k": "void",
+    "who": "M",
+    "col": "blue",
+    "view": "side"
    },
-   "t0": 186.699,
+   "t0": 40.945,
    "card": false,
-   "t1": 189.299
+   "t1": 42.245
   },
   {
-   "i": 43,
+   "i": 16,
    "v": "N",
    "s": {
     "k": "race_side",
     "race": "A",
-    "d0": 38,
-    "d1": 44
+    "d0": 36,
+    "d1": 46,
+    "cam": "D",
+    "close": 1
    },
-   "t0": 189.299,
+   "t0": 42.245,
    "card": false,
    "sub": [
     {
-     "text": "Then, at forty meters, everything changed.",
-     "t0": 189.299,
-     "t1": 191.511
+     "text": "Then Damon shifts gears.",
+     "t0": 42.245,
+     "t1": 43.567
     }
    ],
-   "t1": 192.391
+   "t1": 44.107
   },
   {
-   "i": 44,
+   "i": 17,
    "v": "N",
    "s": {
     "k": "race_back",
     "race": "A",
     "d0": 44,
-    "d1": 60
+    "d1": 64
    },
-   "t0": 192.391,
+   "t0": 44.107,
    "card": false,
    "sub": [
     {
-     "text": "Damon didn't speed up.",
-     "t0": 192.391,
-     "t1": 193.664
+     "text": "Lane four passes him.",
+     "t0": 44.107,
+     "t1": 45.37
     },
     {
-     "text": "He just kept going.",
-     "t0": 194.044,
-     "t1": 195.113
+     "text": "Lane three.",
+     "t0": 45.61,
+     "t1": 46.329
     },
     {
-     "text": "Lane four passed him.",
-     "t0": 195.493,
-     "t1": 196.732
+     "text": "Lane five.",
+     "t0": 46.569,
+     "t1": 47.263
     },
     {
-     "text": "Then lane three.",
-     "t0": 197.112,
-     "t1": 198.142
-    },
-    {
-     "text": "Then lane five.",
-     "t0": 198.522,
-     "t1": 199.48
+     "text": "Lane six.",
+     "t0": 47.503,
+     "t1": 48.204
     }
    ],
-   "t1": 200.361
+   "t1": 48.744
   },
   {
-   "i": 45,
+   "i": 18,
+   "v": null,
+   "s": {
+    "k": "race_low",
+    "race": "A",
+    "d0": 64,
+    "d1": 72,
+    "cam": "D"
+   },
+   "t0": 48.744,
+   "card": false,
+   "t1": 50.344
+  },
+  {
+   "i": 19,
+   "v": "N",
+   "s": {
+    "k": "race_top",
+    "race": "A",
+    "d0": 70,
+    "d1": 90
+   },
+   "t0": 50.344,
+   "card": false,
+   "sub": [
+    {
+     "text": "By eighty meters, he is dead last.",
+     "t0": 50.344,
+     "t1": 52.059
+    },
+    {
+     "text": "And the gap gets bigger with every step.",
+     "t0": 52.299,
+     "t1": 54.105
+    }
+   ],
+   "t1": 54.645
+  },
+  {
+   "i": 20,
    "v": null,
    "s": {
     "k": "race_side",
     "race": "A",
-    "d0": 60,
-    "d1": 66,
-    "fast": 1,
-    "cam": "D"
+    "d0": 88,
+    "d1": 100,
+    "cam": "D",
+    "fast": 1
    },
-   "t0": 200.361,
+   "t0": 54.645,
    "card": false,
-   "t1": 202.96
+   "t1": 56.445
   },
   {
-   "i": 46,
+   "i": 21,
    "v": "N",
+   "s": {
+    "k": "board",
+    "race": "A"
+   },
+   "t0": 56.445,
+   "card": false,
+   "sub": [
+    {
+     "text": "Twelve point four.",
+     "t0": 56.445,
+     "t1": 57.44
+    },
+    {
+     "text": "Almost two full seconds behind.",
+     "t0": 57.68,
+     "t1": 59.375
+    }
+   ],
+   "t1": 59.915
+  },
+  {
+   "i": 22,
+   "v": "K1",
+   "s": {
+    "k": "mock",
+    "n": 0
+   },
+   "t0": 59.915,
+   "card": false,
+   "sub": [
+    {
+     "text": "Bro ran like he had ankle weights!",
+     "t0": 59.915,
+     "t1": 61.93
+    }
+   ],
+   "t1": 62.57
+  },
+  {
+   "i": 23,
+   "v": "K2",
+   "s": {
+    "k": "mock",
+    "n": 1
+   },
+   "t0": 62.57,
+   "card": false,
+   "sub": [
+    {
+     "text": "Lane seven still running!",
+     "t0": 62.57,
+     "t1": 63.873
+    }
+   ],
+   "t1": 64.513
+  },
+  {
+   "i": 24,
+   "v": "N",
+   "s": {
+    "k": "pass"
+   },
+   "t0": 64.513,
+   "card": false,
+   "sub": [
+    {
+     "text": "Damon walks right past him.",
+     "t0": 64.513,
+     "t1": 65.934
+    }
+   ],
+   "t1": 66.474
+  },
+  {
+   "i": 25,
+   "v": "D",
+   "s": {
+    "k": "dlg",
+    "who": "D",
+    "ex": "smirk",
+    "ots": "M",
+    "loc": "day"
+   },
+   "t0": 66.474,
+   "card": false,
+   "sub": [
+    {
+     "text": "Track ain't for everybody, little man.",
+     "t0": 66.474,
+     "t1": 68.646
+    }
+   ],
+   "t1": 69.386
+  },
+  {
+   "i": 26,
+   "v": null,
    "s": {
     "k": "face",
     "who": "M",
     "ex": "shock",
     "fx": "lines"
    },
-   "t0": 202.96,
+   "t0": 69.386,
+   "card": false,
+   "t1": 70.386
+  },
+  {
+   "i": 27,
+   "v": "N",
+   "s": {
+    "k": "phone",
+    "m": "post"
+   },
+   "t0": 70.386,
    "card": false,
    "sub": [
     {
-     "text": "It felt like Micah was running in sand.",
-     "t0": 202.96,
-     "t1": 205.082
-    },
-    {
-     "text": "Like they had another gear he didn't even know existed.",
-     "t0": 205.462,
-     "t1": 207.988
+     "text": "By the time he got home, somebody had already posted the race.",
+     "t0": 70.386,
+     "t1": 73.321
     }
    ],
-   "t1": 208.868
+   "t1": 73.861
+  },
+  {
+   "i": 28,
+   "v": "K2",
+   "s": {
+    "k": "phone",
+    "m": "post",
+    "cm": 1
+   },
+   "t0": 73.861,
+   "card": false,
+   "sub": [
+    {
+     "text": "Lane seven moving in slow motion, no edit.",
+     "t0": 73.861,
+     "t1": 76.377
+    }
+   ],
+   "t1": 77.017
+  },
+  {
+   "i": 29,
+   "v": "N",
+   "s": {
+    "k": "phone",
+    "m": "views"
+   },
+   "t0": 77.017,
+   "card": false,
+   "sub": [
+    {
+     "text": "Four thousand views.",
+     "t0": 77.017,
+     "t1": 78.154
+    },
+    {
+     "text": "Every single one of them laughing at him.",
+     "t0": 78.394,
+     "t1": 80.144
+    }
+   ],
+   "t1": 80.684
+  },
+  {
+   "i": 30,
+   "v": null,
+   "s": {
+    "k": "card",
+    "n": 2,
+    "top": "THE COACH",
+    "bot": "3 RACES IN 1"
+   },
+   "t0": 80.684,
+   "card": true,
+   "t1": 83.084
+  },
+  {
+   "i": 31,
+   "v": "N",
+   "s": {
+    "k": "walkup"
+   },
+   "t0": 83.084,
+   "card": false,
+   "sub": [
+    {
+     "text": "After the meet, everybody went home.",
+     "t0": 83.084,
+     "t1": 84.838
+    },
+    {
+     "text": "Micah walked straight up to the coach.",
+     "t0": 85.078,
+     "t1": 86.701
+    }
+   ],
+   "t1": 87.241
+  },
+  {
+   "i": 32,
+   "v": "M",
+   "s": {
+    "k": "dlg",
+    "who": "M",
+    "ex": "sad",
+    "ots": "CO",
+    "loc": "dusk"
+   },
+   "t0": 87.241,
+   "card": false,
+   "sub": [
+    {
+     "text": "Coach. What am I doing wrong?",
+     "t0": 87.241,
+     "t1": 88.427
+    }
+   ],
+   "t1": 88.967
+  },
+  {
+   "i": 33,
+   "v": "CO",
+   "s": {
+    "k": "dlg",
+    "who": "CO",
+    "ex": "neutral",
+    "ots": "M",
+    "loc": "dusk"
+   },
+   "t0": 88.967,
+   "card": false,
+   "sub": [
+    {
+     "text": "Nothing wrong with your start, kid. You run the first thirty like a beast.",
+     "t0": 88.967,
+     "t1": 93.284
+    }
+   ],
+   "t1": 93.824
+  },
+  {
+   "i": 34,
+   "v": "CO",
+   "s": {
+    "k": "dlg",
+    "who": "CO",
+    "ex": "stern",
+    "ots": "M",
+    "loc": "dusk",
+    "punch": 1
+   },
+   "t0": 93.824,
+   "card": false,
+   "sub": [
+    {
+     "text": "Then you die.",
+     "t0": 93.824,
+     "t1": 94.706
+    }
+   ],
+   "t1": 95.446
+  },
+  {
+   "i": 35,
+   "v": "CO",
+   "s": {
+    "k": "phases",
+    "st": 0
+   },
+   "t0": 95.446,
+   "card": false,
+   "sub": [
+    {
+     "text": "The hundred isn't one race. It's three.",
+     "t0": 95.446,
+     "t1": 97.76
+    }
+   ],
+   "t1": 98.3
+  },
+  {
+   "i": 36,
+   "v": "CO",
+   "s": {
+    "k": "phases",
+    "st": 9
+   },
+   "t0": 98.3,
+   "card": false,
+   "sub": [
+    {
+     "text": "The drive, zero to thirty. Top speed, thirty to sixty. And speed endurance, sixty to the line.",
+     "t0": 98.3,
+     "t1": 104.913
+    }
+   ],
+   "t1": 105.453
+  },
+  {
+   "i": 37,
+   "v": "CO",
+   "s": {
+    "k": "phases",
+    "st": 4
+   },
+   "t0": 105.453,
+   "card": false,
+   "sub": [
+    {
+     "text": "Everybody slows down at the end. Even Usain Bolt. Winners just slow down the least.",
+     "t0": 105.453,
+     "t1": 111.286
+    }
+   ],
+   "t1": 111.826
+  },
+  {
+   "i": 38,
+   "v": "CO",
+   "s": {
+    "k": "dlg",
+    "who": "CO",
+    "ex": "stern",
+    "ots": "M",
+    "loc": "dusk"
+   },
+   "t0": 111.826,
+   "card": false,
+   "sub": [
+    {
+     "text": "Most kids quit after a race like today.",
+     "t0": 111.826,
+     "t1": 114.154
+    }
+   ],
+   "t1": 114.894
+  },
+  {
+   "i": 39,
+   "v": "M",
+   "s": {
+    "k": "dlg",
+    "who": "M",
+    "ex": "focus",
+    "ots": "CO",
+    "loc": "dusk",
+    "punch": 1
+   },
+   "t0": 114.894,
+   "card": false,
+   "sub": [
+    {
+     "text": "I'm not most kids.",
+     "t0": 114.894,
+     "t1": 115.857
+    }
+   ],
+   "t1": 116.697
+  },
+  {
+   "i": 40,
+   "v": "CO",
+   "s": {
+    "k": "dlg",
+    "who": "CO",
+    "ex": "neutral",
+    "ots": "M",
+    "loc": "dusk"
+   },
+   "t0": 116.697,
+   "card": false,
+   "sub": [
+    {
+     "text": "Then show me. Six workouts. You don't skip, you don't complain, and you don't quit.",
+     "t0": 116.697,
+     "t1": 121.164
+    }
+   ],
+   "t1": 121.704
+  },
+  {
+   "i": 41,
+   "v": "N",
+   "s": {
+    "k": "plan"
+   },
+   "t0": 121.704,
+   "card": false,
+   "sub": [
+    {
+     "text": "So the coach handed him a plan.",
+     "t0": 121.704,
+     "t1": 123.309
+    },
+    {
+     "text": "Six workouts.",
+     "t0": 123.549,
+     "t1": 124.395
+    }
+   ],
+   "t1": 124.935
+  },
+  {
+   "i": 42,
+   "v": null,
+   "s": {
+    "k": "card",
+    "n": 3,
+    "top": "GETTING COOKED",
+    "bot": "EVERY. SINGLE. MEET."
+   },
+   "t0": 124.935,
+   "card": true,
+   "t1": 127.335
+  },
+  {
+   "i": 43,
+   "v": "N",
+   "s": {
+    "k": "void",
+    "who": "M",
+    "col": "red",
+    "view": "f3q"
+   },
+   "t0": 127.335,
+   "card": false,
+   "sub": [
+    {
+     "text": "But a plan doesn't make you fast overnight.",
+     "t0": 127.335,
+     "t1": 129.25
+    }
+   ],
+   "t1": 129.79
+  },
+  {
+   "i": 44,
+   "v": "N",
+   "s": {
+    "k": "meet",
+    "n": 2,
+    "t": "12.1",
+    "p": 7
+   },
+   "t0": 129.79,
+   "card": false,
+   "sub": [
+    {
+     "text": "Meet two.",
+     "t0": 129.79,
+     "t1": 130.49
+    },
+    {
+     "text": "Twelve point one.",
+     "t0": 130.73,
+     "t1": 131.713
+    },
+    {
+     "text": "Seventh.",
+     "t0": 131.953,
+     "t1": 132.461
+    }
+   ],
+   "t1": 133.001
+  },
+  {
+   "i": 45,
+   "v": "K1",
+   "s": {
+    "k": "mock",
+    "n": 2
+   },
+   "t0": 133.001,
+   "card": false,
+   "sub": [
+    {
+     "text": "Turtle in lane four!",
+     "t0": 133.001,
+     "t1": 134.379
+    }
+   ],
+   "t1": 135.019
+  },
+  {
+   "i": 46,
+   "v": "N",
+   "s": {
+    "k": "meet",
+    "n": 3,
+    "t": "11.9",
+    "p": 6
+   },
+   "t0": 135.019,
+   "card": false,
+   "sub": [
+    {
+     "text": "Meet three.",
+     "t0": 135.019,
+     "t1": 135.778
+    },
+    {
+     "text": "Eleven point nine.",
+     "t0": 136.018,
+     "t1": 137.06
+    },
+    {
+     "text": "Sixth.",
+     "t0": 137.3,
+     "t1": 137.789
+    }
+   ],
+   "t1": 138.329
   },
   {
    "i": 47,
    "v": "N",
    "s": {
-    "k": "race_top",
-    "race": "A",
-    "d0": 66,
-    "d1": 86
+    "k": "dq"
    },
-   "t0": 208.868,
+   "t0": 138.329,
    "card": false,
    "sub": [
     {
-     "text": "At sixty meters, he was fifth.",
-     "t0": 208.868,
-     "t1": 210.368
+     "text": "Meet four.",
+     "t0": 138.329,
+     "t1": 139.035
     },
     {
-     "text": "At eighty, he was dead last.",
-     "t0": 210.748,
-     "t1": 212.156
+     "text": "He jumped the gun.",
+     "t0": 139.275,
+     "t1": 140.171
+    },
+    {
+     "text": "False start.",
+     "t0": 140.411,
+     "t1": 141.162
+    },
+    {
+     "text": "Disqualified before the race even started.",
+     "t0": 141.402,
+     "t1": 143.619
     }
    ],
-   "t1": 213.037
+   "t1": 144.159
   },
   {
    "i": 48,
-   "v": null,
+   "v": "K1",
    "s": {
-    "k": "race_side",
-    "race": "A",
-    "d0": 86,
-    "d1": 100,
-    "cam": "D",
-    "fast": 1
+    "k": "mock",
+    "n": 3
    },
-   "t0": 213.037,
+   "t0": 144.159,
    "card": false,
-   "t1": 216.037
+   "sub": [
+    {
+     "text": "He can't even start right!",
+     "t0": 144.159,
+     "t1": 145.669
+    }
+   ],
+   "t1": 146.309
   },
   {
    "i": 49,
    "v": "N",
    "s": {
-    "k": "board",
-    "race": "A"
+    "k": "gossip",
+    "n": 0
    },
-   "t0": 216.037,
+   "t0": 146.309,
    "card": false,
    "sub": [
     {
-     "text": "Damon crossed the line in ten point nine.",
-     "t0": 216.037,
-     "t1": 218.19
-    },
-    {
-     "text": "Micah crossed it in twelve point four.",
-     "t0": 218.57,
-     "t1": 220.606
+     "text": "The group chat had jokes.",
+     "t0": 146.309,
+     "t1": 147.642
     }
    ],
-   "t1": 221.486
+   "t1": 148.182
   },
   {
    "i": 50,
    "v": "N",
    "s": {
-    "k": "gap",
-    "race": "A"
+    "k": "ignore"
    },
-   "t0": 221.486,
+   "t0": 148.182,
    "card": false,
    "sub": [
     {
-     "text": "One and a half seconds.",
-     "t0": 221.486,
-     "t1": 222.586
-    },
-    {
-     "text": "In a one hundred meter race, that's not a loss.",
-     "t0": 222.966,
-     "t1": 225.225
-    },
-    {
-     "text": "That's a different zip code.",
-     "t0": 225.605,
-     "t1": 226.841
+     "text": "And Damon didn't even look at him anymore.",
+     "t0": 148.182,
+     "t1": 150.16
     }
    ],
-   "t1": 227.721
+   "t1": 150.7
   },
   {
    "i": 51,
    "v": "N",
    "s": {
-    "k": "pass",
-    "race": "A"
+    "k": "note",
+    "m": "write"
    },
-   "t0": 227.721,
+   "t0": 150.7,
    "card": false,
    "sub": [
     {
-     "text": "Damon walked past him, breathing easy.",
-     "t0": 227.721,
-     "t1": 229.714
-    },
-    {
-     "text": "He didn't say a word.",
-     "t0": 230.094,
-     "t1": 231.251
-    },
-    {
-     "text": "He didn't have to.",
-     "t0": 231.631,
-     "t1": 232.607
+     "text": "That night, he wrote twelve point four on a sticky note and stuck it on his wall.",
+     "t0": 150.7,
+     "t1": 154.202
     }
    ],
-   "t1": 234.087
+   "t1": 154.742
   },
   {
    "i": 52,
+   "v": "N",
+   "s": {
+    "k": "lights"
+   },
+   "t0": 154.742,
+   "card": false,
+   "sub": [
+    {
+     "text": "But nobody saw what Micah was doing after everybody went home.",
+     "t0": 154.742,
+     "t1": 157.907
+    }
+   ],
+   "t1": 158.647
+  },
+  {
+   "i": 53,
    "v": null,
    "s": {
     "k": "card",
     "n": 4,
-    "top": "WHY HE LOST",
-    "bot": "THE 3 PHASES"
+    "top": "THE GRIND",
+    "bot": "NOBODY WATCHING"
    },
-   "t0": 234.087,
+   "t0": 158.647,
    "card": true,
-   "t1": 237.287
-  },
-  {
-   "i": 53,
-   "v": "N",
-   "s": {
-    "k": "room",
-    "m": "phone"
-   },
-   "t0": 237.287,
-   "card": false,
-   "sub": [
-    {
-     "text": "That night, Micah couldn't sleep.",
-     "t0": 237.287,
-     "t1": 238.725
-    },
-    {
-     "text": "So he did what nobody on his team did.",
-     "t0": 239.105,
-     "t1": 241.175
-    },
-    {
-     "text": "He studied.",
-     "t0": 241.555,
-     "t1": 242.327
-    }
-   ],
-   "t1": 243.207
+   "t1": 161.047
   },
   {
    "i": 54,
-   "v": "N",
+   "v": null,
    "s": {
-    "k": "room",
-    "m": "screen"
+    "k": "montage",
+    "n": 0
    },
-   "t0": 243.207,
+   "t0": 161.047,
    "card": false,
-   "sub": [
-    {
-     "text": "He watched his race on his phone, frame by frame.",
-     "t0": 243.207,
-     "t1": 245.821
-    },
-    {
-     "text": "Then he watched the fastest sprinters on Earth.",
-     "t0": 246.201,
-     "t1": 248.106
-    }
-   ],
-   "t1": 248.986
+   "t1": 164.347
   },
   {
    "i": 55,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 0
+    "k": "wo",
+    "m": "blocks"
    },
-   "t0": 248.986,
+   "t0": 164.347,
    "card": false,
    "sub": [
     {
-     "text": "And he found it.",
-     "t0": 248.986,
-     "t1": 249.9
+     "text": "Block starts.",
+     "t0": 164.347,
+     "t1": 165.094
     },
     {
-     "text": "The one hundred meters is not one race.",
-     "t0": 250.28,
-     "t1": 252.533
+     "text": "Burst after burst out of the blocks.",
+     "t0": 165.334,
+     "t1": 166.92
     },
     {
-     "text": "It's three.",
-     "t0": 252.913,
-     "t1": 253.625
+     "text": "Full rest.",
+     "t0": 167.16,
+     "t1": 167.803
+    },
+    {
+     "text": "Again.",
+     "t0": 168.043,
+     "t1": 168.538
     }
    ],
-   "t1": 254.505
+   "t1": 169.078
   },
   {
    "i": 56,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 1
+    "k": "wo",
+    "m": "fly"
    },
-   "t0": 254.505,
+   "t0": 169.078,
    "card": false,
    "sub": [
     {
-     "text": "Phase one, the drive.",
-     "t0": 254.505,
-     "t1": 255.648
+     "text": "Flying thirties.",
+     "t0": 169.078,
+     "t1": 170.004
     },
     {
-     "text": "Zero to thirty meters.",
-     "t0": 256.028,
-     "t1": 257.448
+     "text": "Twenty meter build, then thirty at max speed.",
+     "t0": 170.244,
+     "t1": 172.437
     },
     {
-     "text": "Head down, pushing the ground back, building speed.",
-     "t0": 257.828,
-     "t1": 260.223
-    },
-    {
-     "text": "Micah was great at this.",
-     "t0": 260.603,
-     "t1": 261.985
-    },
-    {
-     "text": "Football made him strong here.",
-     "t0": 262.365,
-     "t1": 263.763
+     "text": "Teaching his body a new top speed.",
+     "t0": 172.677,
+     "t1": 174.482
     }
    ],
-   "t1": 264.643
+   "t1": 175.022
   },
   {
    "i": 57,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 2
+    "k": "wo",
+    "m": "se"
    },
-   "t0": 264.643,
+   "t0": 175.022,
    "card": false,
    "sub": [
     {
-     "text": "Phase two, top speed.",
-     "t0": 264.643,
-     "t1": 265.958
+     "text": "Speed endurance.",
+     "t0": 175.022,
+     "t1": 175.988
     },
     {
-     "text": "Thirty to sixty meters.",
-     "t0": 266.338,
-     "t1": 267.688
+     "text": "One fifties at ninety five percent.",
+     "t0": 176.228,
+     "t1": 178.13
     },
     {
-     "text": "Tall, upright, fast legs.",
-     "t0": 268.068,
-     "t1": 269.527
+     "text": "The workout that makes you want to throw up.",
+     "t0": 178.37,
+     "t1": 180.249
     },
     {
-     "text": "Micah had never trained this at all.",
-     "t0": 269.907,
-     "t1": 271.783
+     "text": "The workout that wins races.",
+     "t0": 180.488,
+     "t1": 181.908
     }
    ],
-   "t1": 272.663
+   "t1": 182.448
   },
   {
    "i": 58,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 2,
-    "mph": 1
+    "k": "wo",
+    "m": "sled"
    },
-   "t0": 272.663,
+   "t0": 182.448,
    "card": false,
    "sub": [
     {
-     "text": "The best in the world hit over twelve meters per second here.",
-     "t0": 272.663,
-     "t1": 275.564
+     "text": "Sleds.",
+     "t0": 182.448,
+     "t1": 182.956
     },
     {
-     "text": "That is about twenty seven miles per hour, on foot.",
-     "t0": 275.944,
-     "t1": 278.448
+     "text": "Hills.",
+     "t0": 183.196,
+     "t1": 183.641
+    },
+    {
+     "text": "Bounds.",
+     "t0": 183.881,
+     "t1": 184.357
+    },
+    {
+     "text": "Power in every single step.",
+     "t0": 184.597,
+     "t1": 186.044
     }
    ],
-   "t1": 279.328
+   "t1": 186.584
   },
   {
    "i": 59,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 3
+    "k": "wo",
+    "m": "lift"
    },
-   "t0": 279.328,
+   "t0": 186.584,
    "card": false,
    "sub": [
     {
-     "text": "Phase three, speed endurance.",
-     "t0": 279.328,
-     "t1": 280.856
+     "text": "The weight room.",
+     "t0": 186.584,
+     "t1": 187.342
     },
     {
-     "text": "Sixty to one hundred.",
-     "t0": 281.236,
-     "t1": 282.563
+     "text": "Squats, cleans, hip thrusts.",
+     "t0": 187.582,
+     "t1": 189.058
     },
     {
-     "text": "Here's the secret.",
-     "t0": 282.943,
-     "t1": 283.908
-    },
-    {
-     "text": "Everybody slows down at the end.",
-     "t0": 284.288,
-     "t1": 286.032
-    },
-    {
-     "text": "Even Usain Bolt.",
-     "t0": 286.412,
-     "t1": 287.638
-    },
-    {
-     "text": "The winner is just the one who slows down the least.",
-     "t0": 288.018,
-     "t1": 290.511
+     "text": "Stronger push, faster stride.",
+     "t0": 189.298,
+     "t1": 190.822
     }
    ],
-   "t1": 291.391
+   "t1": 191.362
   },
   {
    "i": 60,
    "v": "N",
    "s": {
-    "k": "phases",
-    "st": 4
+    "k": "wo",
+    "m": "rest"
    },
-   "t0": 291.391,
+   "t0": 191.362,
    "card": false,
    "sub": [
     {
-     "text": "Micah didn't lose at the start.",
-     "t0": 291.391,
-     "t1": 292.902
+     "text": "And the one everybody skips.",
+     "t0": 191.362,
+     "t1": 192.832
     },
     {
-     "text": "He lost in the last fifty meters.",
-     "t0": 293.282,
-     "t1": 295.004
+     "text": "Sleep.",
+     "t0": 193.072,
+     "t1": 193.547
     },
     {
-     "text": "So that's where he would go to work.",
-     "t0": 295.384,
-     "t1": 296.941
+     "text": "You don't get faster while you train.",
+     "t0": 193.787,
+     "t1": 195.361
+    },
+    {
+     "text": "You get faster while you recover.",
+     "t0": 195.601,
+     "t1": 197.059
     }
    ],
-   "t1": 298.421
+   "t1": 197.599
   },
   {
    "i": 61,
    "v": null,
    "s": {
-    "k": "card",
-    "n": 5,
-    "top": "THE GRIND",
-    "bot": "6 WORKOUTS"
+    "k": "montage",
+    "n": 1
    },
-   "t0": 298.421,
-   "card": true,
-   "t1": 301.621
+   "t0": 197.599,
+   "card": false,
+   "t1": 201.999
   },
   {
    "i": 62,
    "v": "N",
    "s": {
-    "k": "plan"
+    "k": "night",
+    "rain": 1
    },
-   "t0": 301.621,
+   "t0": 201.999,
    "card": false,
    "sub": [
     {
-     "text": "He wrote out a plan.",
-     "t0": 301.621,
-     "t1": 302.721
+     "text": "Five in the morning, before school.",
+     "t0": 201.999,
+     "t1": 203.433
     },
     {
-     "text": "Taped it to his wall.",
-     "t0": 303.101,
-     "t1": 304.263
+     "text": "Nine at night, under the lights.",
+     "t0": 203.673,
+     "t1": 205.078
     },
     {
-     "text": "And he started that Saturday.",
-     "t0": 304.643,
-     "t1": 306.008
+     "text": "In the rain.",
+     "t0": 205.318,
+     "t1": 205.993
     }
    ],
-   "t1": 306.888
+   "t1": 206.533
   },
   {
    "i": 63,
    "v": "N",
    "s": {
-    "k": "wo",
-    "m": "blocks"
+    "k": "night",
+    "alone": 1
    },
-   "t0": 306.888,
+   "t0": 206.533,
    "card": false,
    "sub": [
     {
-     "text": "Workout one.",
-     "t0": 306.888,
-     "t1": 307.753
+     "text": "Nobody watching.",
+     "t0": 206.533,
+     "t1": 207.52
     },
     {
-     "text": "Block starts.",
-     "t0": 308.133,
-     "t1": 308.915
+     "text": "Nobody cheering.",
+     "t0": 207.76,
+     "t1": 208.655
     },
     {
-     "text": "Twenty and thirty meter bursts out of the blocks.",
-     "t0": 309.295,
-     "t1": 311.698
-    },
-    {
-     "text": "Push.",
-     "t0": 312.078,
-     "t1": 312.501
-    },
-    {
-     "text": "Push.",
-     "t0": 312.881,
-     "t1": 313.304
-    },
-    {
-     "text": "Push.",
-     "t0": 313.684,
-     "t1": 314.107
-    },
-    {
-     "text": "Full rest between every rep.",
-     "t0": 314.487,
-     "t1": 316.004
+     "text": "Just him, the track, and the clock.",
+     "t0": 208.895,
+     "t1": 210.39
     }
    ],
-   "t1": 316.884
+   "t1": 210.93
   },
   {
    "i": 64,
    "v": "N",
    "s": {
-    "k": "wo",
-    "m": "fly"
+    "k": "watcher"
    },
-   "t0": 316.884,
+   "t0": 210.93,
    "card": false,
    "sub": [
     {
-     "text": "Workout two.",
-     "t0": 316.884,
-     "t1": 317.767
-    },
-    {
-     "text": "Flying thirties.",
-     "t0": 318.147,
-     "t1": 319.123
-    },
-    {
-     "text": "Build up for twenty meters, then sprint thirty at max speed.",
-     "t0": 319.503,
-     "t1": 322.545
-    },
-    {
-     "text": "This is how you teach your body a new top speed.",
-     "t0": 322.925,
-     "t1": 325.387
+     "text": "Except one person.",
+     "t0": 210.93,
+     "t1": 212.035
     }
    ],
-   "t1": 326.267
+   "t1": 212.875
   },
   {
    "i": 65,
    "v": "N",
    "s": {
-    "k": "wo",
-    "m": "se"
+    "k": "cramp"
    },
-   "t0": 326.267,
+   "t0": 212.875,
    "card": false,
    "sub": [
     {
-     "text": "Workout three.",
-     "t0": 326.267,
-     "t1": 327.185
+     "text": "Week six.",
+     "t0": 212.875,
+     "t1": 213.502
     },
     {
-     "text": "Speed endurance.",
-     "t0": 327.565,
-     "t1": 328.597
+     "text": "Nine at night.",
+     "t0": 213.742,
+     "t1": 214.564
     },
     {
-     "text": "One fifty meter runs at ninety five percent, with long rest.",
-     "t0": 328.977,
-     "t1": 332.342
-    },
-    {
-     "text": "This is the part that hurts.",
-     "t0": 332.722,
-     "t1": 334.018
-    },
-    {
-     "text": "This is the part that wins races.",
-     "t0": 334.398,
-     "t1": 336.235
+     "text": "His hamstring grabbed in the middle of a rep.",
+     "t0": 214.804,
+     "t1": 216.614
     }
    ],
-   "t1": 337.115
+   "t1": 217.154
   },
   {
    "i": 66,
    "v": "N",
    "s": {
-    "k": "wo",
-    "m": "sled"
+    "k": "sitalone"
    },
-   "t0": 337.115,
+   "t0": 217.154,
    "card": false,
    "sub": [
     {
-     "text": "Workout four.",
-     "t0": 337.115,
-     "t1": 337.975
-    },
-    {
-     "text": "Sleds, hills, and bounds.",
-     "t0": 338.355,
-     "t1": 339.676
-    },
-    {
-     "text": "Dragging weight.",
-     "t0": 340.056,
-     "t1": 340.904
-    },
-    {
-     "text": "Running uphill.",
-     "t0": 341.284,
-     "t1": 342.176
-    },
-    {
-     "text": "Bounding for distance.",
-     "t0": 342.556,
-     "t1": 343.766
-    },
-    {
-     "text": "Building power in every single step.",
-     "t0": 344.146,
-     "t1": 345.967
+     "text": "He sat on the track alone, and for the first time, he thought about quitting.",
+     "t0": 217.154,
+     "t1": 220.376
     }
    ],
-   "t1": 346.847
+   "t1": 221.116
   },
   {
    "i": 67,
    "v": "N",
    "s": {
-    "k": "wo",
-    "m": "lift"
+    "k": "walkup",
+    "who": "CO",
+    "night": 1
    },
-   "t0": 346.847,
+   "t0": 221.116,
    "card": false,
    "sub": [
     {
-     "text": "Workout five.",
-     "t0": 346.847,
-     "t1": 347.729
-    },
-    {
-     "text": "The weight room.",
-     "t0": 348.109,
-     "t1": 348.907
-    },
-    {
-     "text": "Squats.",
-     "t0": 349.287,
-     "t1": 349.812
-    },
-    {
-     "text": "Cleans.",
-     "t0": 350.192,
-     "t1": 350.805
-    },
-    {
-     "text": "Hip thrusts.",
-     "t0": 351.185,
-     "t1": 351.974
-    },
-    {
-     "text": "Stronger legs push harder into the ground, and harder pushes mean faster strides.",
-     "t0": 352.354,
-     "t1": 356.5
+     "text": "Then he heard footsteps.",
+     "t0": 221.116,
+     "t1": 222.238
     }
    ],
-   "t1": 357.38
+   "t1": 222.878
   },
   {
    "i": 68,
-   "v": "N",
+   "v": "CO",
    "s": {
-    "k": "wo",
-    "m": "rest"
+    "k": "dlg",
+    "who": "CO",
+    "ex": "neutral",
+    "ots": "M",
+    "loc": "night"
    },
-   "t0": 357.38,
+   "t0": 222.878,
    "card": false,
    "sub": [
     {
-     "text": "And workout six, the one most kids skip.",
-     "t0": 357.38,
-     "t1": 359.444
-    },
-    {
-     "text": "Rest.",
-     "t0": 359.824,
-     "t1": 360.352
-    },
-    {
-     "text": "Sleep.",
-     "t0": 360.732,
-     "t1": 361.228
-    },
-    {
-     "text": "Recovery.",
-     "t0": 361.608,
-     "t1": 362.386
-    },
-    {
-     "text": "You don't get faster while you train.",
-     "t0": 362.766,
-     "t1": 364.522
-    },
-    {
-     "text": "You get faster while you recover.",
-     "t0": 364.902,
-     "t1": 366.557
+     "text": "Nine o'clock at night. You know how many kids I've seen out here this late? One.",
+     "t0": 222.878,
+     "t1": 227.826
     }
    ],
-   "t1": 367.437
+   "t1": 228.366
   },
   {
    "i": 69,
-   "v": "N",
+   "v": "M",
    "s": {
-    "k": "weeks",
-    "w": 1
+    "k": "dlg",
+    "who": "M",
+    "ex": "sad",
+    "ots": "CO",
+    "loc": "night"
    },
-   "t0": 367.437,
+   "t0": 228.366,
    "card": false,
    "sub": [
     {
-     "text": "Week one, his legs were so sore he could barely walk up the stairs.",
-     "t0": 367.437,
-     "t1": 370.821
+     "text": "Is that enough?",
+     "t0": 228.366,
+     "t1": 229.102
     }
    ],
-   "t1": 371.701
+   "t1": 229.842
   },
   {
    "i": 70,
-   "v": "N",
+   "v": "CO",
    "s": {
-    "k": "weeks",
-    "w": 4
+    "k": "dlg",
+    "who": "CO",
+    "ex": "smirk",
+    "ots": "M",
+    "loc": "night"
    },
-   "t0": 371.701,
+   "t0": 229.842,
    "card": false,
    "sub": [
     {
-     "text": "Week four, his flying thirty dropped from three point six seconds to three point four.",
-     "t0": 371.701,
-     "t1": 376.031
+     "text": "Ask me at the county final. Ice it. Sleep. Come back Monday.",
+     "t0": 229.842,
+     "t1": 233.751
     }
    ],
-   "t1": 376.911
+   "t1": 234.491
   },
   {
    "i": 71,
    "v": "N",
    "s": {
-    "k": "weeks",
-    "w": 8
+    "k": "note",
+    "m": "cross"
    },
-   "t0": 376.911,
+   "t0": 234.491,
    "card": false,
    "sub": [
     {
-     "text": "Week eight, he stopped dying at the end of his one fifties.",
-     "t0": 376.911,
-     "t1": 379.693
+     "text": "He came back Monday.",
+     "t0": 234.491,
+     "t1": 235.59
+    },
+    {
+     "text": "And he crossed out twelve point four.",
+     "t0": 235.83,
+     "t1": 237.508
     }
    ],
-   "t1": 380.573
+   "t1": 238.048
   },
   {
    "i": 72,
    "v": null,
    "s": {
     "k": "montage",
-    "n": 0
+    "n": 2
    },
-   "t0": 380.573,
+   "t0": 238.048,
    "card": false,
-   "t1": 387.573
+   "t1": 241.348
   },
   {
    "i": 73,
-   "v": "N",
+   "v": null,
    "s": {
-    "k": "night",
-    "rain": 1
+    "k": "card",
+    "n": 5,
+    "top": "GETTING CLOSER",
+    "bot": "NOBODY'S LAUGHING"
    },
-   "t0": 387.573,
-   "card": false,
-   "sub": [
-    {
-     "text": "His teammates went home at five.",
-     "t0": 387.573,
-     "t1": 389.151
-    },
-    {
-     "text": "Micah stayed.",
-     "t0": 389.531,
-     "t1": 390.411
-    },
-    {
-     "text": "Under the lights.",
-     "t0": 390.791,
-     "t1": 391.639
-    },
-    {
-     "text": "In the rain.",
-     "t0": 392.019,
-     "t1": 392.783
-    },
-    {
-     "text": "On an empty track.",
-     "t0": 393.163,
-     "t1": 394.287
-    }
-   ],
-   "t1": 395.167
+   "t0": 241.348,
+   "card": true,
+   "t1": 243.748
   },
   {
    "i": 74,
    "v": "N",
    "s": {
-    "k": "night",
-    "rain": 0,
-    "alone": 1
+    "k": "meet",
+    "n": 5,
+    "t": "11.5",
+    "p": 4
    },
-   "t0": 395.167,
+   "t0": 243.748,
    "card": false,
    "sub": [
     {
-     "text": "Nobody came to practice with him.",
-     "t0": 395.167,
-     "t1": 396.924
+     "text": "Meet five.",
+     "t0": 243.748,
+     "t1": 244.482
     },
     {
-     "text": "Nobody asked how it was going.",
-     "t0": 397.304,
-     "t1": 398.939
+     "text": "Eleven point five.",
+     "t0": 244.722,
+     "t1": 245.828
+    },
+    {
+     "text": "Fourth.",
+     "t0": 246.068,
+     "t1": 246.53
     }
    ],
-   "t1": 399.819
+   "t1": 247.07
   },
   {
    "i": 75,
    "v": "N",
    "s": {
-    "k": "night",
-    "rain": 1,
-    "close": 1
+    "k": "meet",
+    "n": 6,
+    "t": "11.1",
+    "p": 3
    },
-   "t0": 399.819,
+   "t0": 247.07,
    "card": false,
    "sub": [
     {
-     "text": "He ran anyway.",
-     "t0": 399.819,
-     "t1": 400.833
+     "text": "Meet six.",
+     "t0": 247.07,
+     "t1": 247.746
+    },
+    {
+     "text": "Eleven point one.",
+     "t0": 247.986,
+     "t1": 249.023
+    },
+    {
+     "text": "Third.",
+     "t0": 249.263,
+     "t1": 249.72
+    },
+    {
+     "text": "People stopped laughing.",
+     "t0": 249.96,
+     "t1": 251.159
     }
    ],
-   "t1": 402.313
+   "t1": 251.699
   },
   {
    "i": 76,
-   "v": null,
+   "v": "N",
    "s": {
-    "k": "montage",
-    "n": 1
+    "k": "meet",
+    "n": 7,
+    "t": "10.7",
+    "p": 2
    },
-   "t0": 402.313,
+   "t0": 251.699,
    "card": false,
-   "t1": 408.313
+   "sub": [
+    {
+     "text": "Meet seven.",
+     "t0": 251.699,
+     "t1": 252.477
+    },
+    {
+     "text": "Ten point seven.",
+     "t0": 252.717,
+     "t1": 253.676
+    },
+    {
+     "text": "Second.",
+     "t0": 253.916,
+     "t1": 254.423
+    },
+    {
+     "text": "Two tenths behind Damon.",
+     "t0": 254.663,
+     "t1": 256.0
+    }
+   ],
+   "t1": 256.54
   },
   {
    "i": 77,
    "v": null,
    "s": {
-    "k": "card",
-    "n": 6,
-    "top": "STILL LOSING",
-    "bot": "NOT 1ST. NOT 2ND."
+    "k": "race_side",
+    "race": "F",
+    "d0": 70,
+    "d1": 88,
+    "cam": "D",
+    "fast": 1,
+    "tag": "MEET 7"
    },
-   "t0": 408.313,
-   "card": true,
-   "t1": 411.513
+   "t0": 256.54,
+   "card": false,
+   "t1": 258.34
   },
   {
    "i": 78,
-   "v": "N",
+   "v": "D",
    "s": {
-    "k": "meet",
-    "n": 2,
-    "t": "12.1",
-    "p": 6
+    "k": "dlg",
+    "who": "D",
+    "ex": "look",
+    "ots": null,
+    "loc": "day"
    },
-   "t0": 411.513,
+   "t0": 258.34,
    "card": false,
    "sub": [
     {
-     "text": "Meet two.",
-     "t0": 411.513,
-     "t1": 412.233
-    },
-    {
-     "text": "Twelve point one.",
-     "t0": 412.613,
-     "t1": 413.659
-    },
-    {
-     "text": "Sixth place.",
-     "t0": 414.039,
-     "t1": 414.879
+     "text": "Who is that kid?",
+     "t0": 258.34,
+     "t1": 259.638
     }
    ],
-   "t1": 415.759
+   "t1": 260.378
   },
   {
    "i": 79,
    "v": "N",
    "s": {
-    "k": "meet",
-    "n": 3,
-    "t": "11.8",
-    "p": 5
+    "k": "gossip",
+    "n": 1
    },
-   "t0": 415.759,
+   "t0": 260.378,
    "card": false,
    "sub": [
     {
-     "text": "Meet three.",
-     "t0": 415.759,
-     "t1": 416.576
-    },
-    {
-     "text": "Eleven point eight.",
-     "t0": 416.956,
-     "t1": 418.064
-    },
-    {
-     "text": "Fifth.",
-     "t0": 418.444,
-     "t1": 418.904
+     "text": "Damon's whole team was talking about it.",
+     "t0": 260.378,
+     "t1": 262.178
     }
    ],
-   "t1": 419.784
+   "t1": 262.718
   },
   {
    "i": 80,
    "v": "N",
    "s": {
-    "k": "meet",
-    "n": 4,
-    "t": "11.5",
-    "p": 4
+    "k": "times"
    },
-   "t0": 419.784,
+   "t0": 262.718,
    "card": false,
    "sub": [
     {
-     "text": "Meet four.",
-     "t0": 419.784,
-     "t1": 420.539
-    },
-    {
-     "text": "Eleven point five.",
-     "t0": 420.919,
-     "t1": 422.05
-    },
-    {
-     "text": "Fourth.",
-     "t0": 422.43,
-     "t1": 422.912
-    },
-    {
-     "text": "Damon won again.",
-     "t0": 423.292,
-     "t1": 424.288
+     "text": "For the first time all season, Damon Price was looking over his shoulder.",
+     "t0": 262.718,
+     "t1": 266.036
     }
    ],
-   "t1": 425.168
+   "t1": 266.576
   },
   {
    "i": 81,
    "v": "N",
    "s": {
-    "k": "meet",
-    "n": 5,
-    "t": "11.2",
-    "p": 3
+    "k": "countdown"
    },
-   "t0": 425.168,
+   "t0": 266.576,
    "card": false,
    "sub": [
     {
-     "text": "Meet five.",
-     "t0": 425.168,
-     "t1": 425.948
-    },
-    {
-     "text": "Eleven point two.",
-     "t0": 426.328,
-     "t1": 427.408
-    },
-    {
-     "text": "Third.",
-     "t0": 427.788,
-     "t1": 428.289
-    },
-    {
-     "text": "A bronze medal.",
-     "t0": 428.669,
-     "t1": 429.606
-    },
-    {
-     "text": "People clapped, politely.",
-     "t0": 429.986,
-     "t1": 431.279
+     "text": "And the county final was one week away.",
+     "t0": 266.576,
+     "t1": 268.526
     }
    ],
-   "t1": 432.159
+   "t1": 269.266
   },
   {
    "i": 82,
-   "v": "N",
+   "v": null,
    "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "sad",
-    "fx": "rain"
+    "k": "card",
+    "n": 6,
+    "top": "THE FINAL",
+    "bot": "COUNTY CHAMPIONSHIP"
    },
-   "t0": 432.159,
-   "card": false,
-   "sub": [
-    {
-     "text": "But third isn't first.",
-     "t0": 432.159,
-     "t1": 433.343
-    },
-    {
-     "text": "Third isn't even second.",
-     "t0": 433.723,
-     "t1": 435.057
-    }
-   ],
-   "t1": 435.937
+   "t0": 269.266,
+   "card": true,
+   "t1": 271.666
   },
   {
    "i": 83,
    "v": "N",
    "s": {
-    "k": "gossip",
-    "n": 0
+    "k": "stadium",
+    "m": "final"
    },
-   "t0": 435.937,
+   "t0": 271.666,
    "card": false,
    "sub": [
     {
-     "text": "At school, people started talking.",
-     "t0": 435.937,
-     "t1": 437.672
+     "text": "County final.",
+     "t0": 271.666,
+     "t1": 272.563
     },
     {
-     "text": "Why is he even trying?",
-     "t0": 438.052,
-     "t1": 439.303
-    },
-    {
-     "text": "He's never gonna beat Damon.",
-     "t0": 439.683,
-     "t1": 441.266
+     "text": "The biggest crowd of the year.",
+     "t0": 272.803,
+     "t1": 274.056
     }
    ],
-   "t1": 442.146
+   "t1": 274.596
   },
   {
    "i": 84,
    "v": "N",
    "s": {
-    "k": "gossip",
-    "n": 1
-   },
-   "t0": 442.146,
-   "card": false,
-   "sub": [
-    {
-     "text": "Even his old football teammates laughed.",
-     "t0": 442.146,
-     "t1": 444.087
-    },
-    {
-     "text": "Should have stayed on the bench, little man.",
-     "t0": 444.467,
-     "t1": 446.208
-    }
-   ],
-   "t1": 447.088
-  },
-  {
-   "i": 85,
-   "v": "N",
-   "s": {
-    "k": "room",
-    "m": "lace"
-   },
-   "t0": 447.088,
-   "card": false,
-   "sub": [
-    {
-     "text": "Some nights, Micah believed them.",
-     "t0": 447.088,
-     "t1": 448.682
-    },
-    {
-     "text": "But every morning, he laced up anyway.",
-     "t0": 449.062,
-     "t1": 450.937
-    }
-   ],
-   "t1": 451.817
-  },
-  {
-   "i": 86,
-   "v": "N",
-   "s": {
-    "k": "times"
-   },
-   "t0": 451.817,
-   "card": false,
-   "sub": [
-    {
-     "text": "Because the clock didn't lie.",
-     "t0": 451.817,
-     "t1": 453.239
-    },
-    {
-     "text": "Twelve point four.",
-     "t0": 453.619,
-     "t1": 454.651
-    },
-    {
-     "text": "Eleven point two.",
-     "t0": 455.031,
-     "t1": 456.111
-    },
-    {
-     "text": "He was getting faster.",
-     "t0": 456.491,
-     "t1": 457.68
-    },
-    {
-     "text": "Every single meet.",
-     "t0": 458.06,
-     "t1": 459.15
-    }
-   ],
-   "t1": 460.23
-  },
-  {
-   "i": 87,
-   "v": "N",
-   "s": {
-    "k": "times",
-    "gap": 1
-   },
-   "t0": 460.23,
-   "card": false,
-   "sub": [
-    {
-     "text": "Damon was still running ten point eight.",
-     "t0": 460.23,
-     "t1": 461.936
-    },
-    {
-     "text": "The gap was getting smaller.",
-     "t0": 462.316,
-     "t1": 463.642
-    },
-    {
-     "text": "But it was still there.",
-     "t0": 464.022,
-     "t1": 465.038
-    }
-   ],
-   "t1": 466.518
-  },
-  {
-   "i": 88,
-   "v": null,
-   "s": {
-    "k": "card",
-    "n": 7,
-    "top": "THE FINAL",
-    "bot": "COUNTY CHAMPIONSHIP"
-   },
-   "t0": 466.518,
-   "card": true,
-   "t1": 469.718
-  },
-  {
-   "i": 89,
-   "v": "N",
-   "s": {
-    "k": "stadium",
-    "m": "final"
-   },
-   "t0": 469.718,
-   "card": false,
-   "sub": [
-    {
-     "text": "Championship day.",
-     "t0": 469.718,
-     "t1": 470.774
-    },
-    {
-     "text": "The county final.",
-     "t0": 471.154,
-     "t1": 472.249
-    },
-    {
-     "text": "The biggest crowd Micah had ever seen.",
-     "t0": 472.629,
-     "t1": 474.505
-    }
-   ],
-   "t1": 475.385
-  },
-  {
-   "i": 90,
-   "v": "N",
-   "s": {
     "k": "versus"
    },
-   "t0": 475.385,
+   "t0": 274.596,
    "card": false,
    "sub": [
     {
-     "text": "Lane four, Micah.",
-     "t0": 475.385,
-     "t1": 476.509
+     "text": "Lane four, Micah Carter.",
+     "t0": 274.596,
+     "t1": 275.914
     },
     {
      "text": "Lane five, Damon Price.",
-     "t0": 476.889,
-     "t1": 478.391
-    },
-    {
-     "text": "Undefeated all season.",
-     "t0": 478.771,
-     "t1": 480.153
+     "t0": 276.154,
+     "t1": 277.527
     }
    ],
-   "t1": 481.033
+   "t1": 278.067
   },
   {
-   "i": 91,
-   "v": "N",
+   "i": 85,
+   "v": "D",
    "s": {
-    "k": "face",
+    "k": "dlg",
     "who": "D",
-    "ex": "look"
+    "ex": "smirk",
+    "ots": "M",
+    "loc": "night"
    },
-   "t0": 481.033,
+   "t0": 278.067,
    "card": false,
    "sub": [
     {
-     "text": "Damon looked over.",
-     "t0": 481.033,
-     "t1": 482.102
-    },
-    {
-     "text": "And for the first time, he looked at Micah like he was actually there.",
-     "t0": 482.482,
-     "t1": 485.693
+     "text": "Freshman. You got lucky last week.",
+     "t0": 278.067,
+     "t1": 280.09
     }
    ],
-   "t1": 486.573
+   "t1": 280.73
   },
   {
-   "i": 92,
-   "v": "N",
-   "s": {
-    "k": "callroom"
-   },
-   "t0": 486.573,
-   "card": false,
-   "sub": [
-    {
-     "text": "In the call room, nobody talked.",
-     "t0": 486.573,
-     "t1": 488.274
-    },
-    {
-     "text": "Micah closed his eyes and saw every rep.",
-     "t0": 488.654,
-     "t1": 490.869
-    },
-    {
-     "text": "Every flying thirty.",
-     "t0": 491.249,
-     "t1": 492.452
-    },
-    {
-     "text": "Every one fifty in the rain.",
-     "t0": 492.832,
-     "t1": 494.325
-    }
-   ],
-   "t1": 495.205
-  },
-  {
-   "i": 93,
-   "v": "N",
-   "s": {
-    "k": "walkout"
-   },
-   "t0": 495.205,
-   "card": false,
-   "sub": [
-    {
-     "text": "He walked out to the line, and for the first time, he felt like he belonged there.",
-     "t0": 495.205,
-     "t1": 498.756
-    }
-   ],
-   "t1": 499.636
-  },
-  {
-   "i": 94,
-   "v": "A",
-   "s": {
-    "k": "blocks",
-    "race": "F",
-    "ph": "marks"
-   },
-   "t0": 499.636,
-   "card": false,
-   "sub": [
-    {
-     "text": "Runners, on your marks.",
-     "t0": 499.636,
-     "t1": 500.862
-    }
-   ],
-   "t1": 501.742
-  },
-  {
-   "i": 95,
+   "i": 86,
    "v": "N",
    "s": {
     "k": "face",
     "who": "M",
     "ex": "focus"
    },
-   "t0": 501.742,
+   "t0": 280.73,
    "card": false,
    "sub": [
     {
-     "text": "Micah's legs weren't shaking this time.",
-     "t0": 501.742,
-     "t1": 503.735
+     "text": "Micah didn't say a word.",
+     "t0": 280.73,
+     "t1": 282.058
     }
    ],
-   "t1": 504.615
+   "t1": 282.598
   },
   {
-   "i": 96,
+   "i": 87,
+   "v": "N",
+   "s": {
+    "k": "note",
+    "m": "spike"
+   },
+   "t0": 282.598,
+   "card": false,
+   "sub": [
+    {
+     "text": "He just looked down at his spikes.",
+     "t0": 282.598,
+     "t1": 284.089
+    },
+    {
+     "text": "Inside the tongue, a sticky note.",
+     "t0": 284.329,
+     "t1": 285.753
+    },
+    {
+     "text": "Twelve point four, crossed out.",
+     "t0": 285.993,
+     "t1": 287.453
+    }
+   ],
+   "t1": 287.993
+  },
+  {
+   "i": 88,
+   "v": "CO",
+   "s": {
+    "k": "dlg",
+    "who": "CO",
+    "ex": "stern",
+    "ots": "M",
+    "loc": "night"
+   },
+   "t0": 287.993,
+   "card": false,
+   "sub": [
+    {
+     "text": "Run your race, kid. All hundred meters.",
+     "t0": 287.993,
+     "t1": 290.606
+    }
+   ],
+   "t1": 291.346
+  },
+  {
+   "i": 89,
+   "v": "A",
+   "s": {
+    "k": "blocks",
+    "race": "F",
+    "ph": "marks"
+   },
+   "t0": 291.346,
+   "card": false,
+   "sub": [
+    {
+     "text": "Runners, on your marks.",
+     "t0": 291.346,
+     "t1": 292.571
+    }
+   ],
+   "t1": 293.111
+  },
+  {
+   "i": 90,
    "v": "A",
    "s": {
     "k": "blocks",
     "race": "F",
     "ph": "set"
    },
-   "t0": 504.615,
+   "t0": 293.111,
    "card": false,
    "sub": [
     {
      "text": "Set.",
-     "t0": 504.615,
-     "t1": 505.063
+     "t0": 293.111,
+     "t1": 293.56
     }
    ],
-   "t1": 506.643
+   "t1": 294.6
   },
   {
-   "i": 97,
+   "i": 91,
    "v": null,
    "s": {
     "k": "gun",
     "big": 1
    },
-   "t0": 506.643,
+   "t0": 294.6,
    "card": false,
-   "t1": 507.643
+   "t1": 295.5
   },
   {
-   "i": 98,
-   "v": null,
-   "s": {
-    "k": "race_side",
-    "race": "F",
-    "d0": 0,
-    "d1": 5,
-    "slow": 1
-   },
-   "t0": 507.643,
-   "card": false,
-   "t1": 510.043
-  },
-  {
-   "i": 99,
+   "i": 92,
    "v": "N",
    "s": {
     "k": "race_front",
     "race": "F",
     "d0": 0,
-    "d1": 18
+    "d1": 20
    },
-   "t0": 510.043,
+   "t0": 295.5,
    "card": false,
    "sub": [
     {
-     "text": "The gun fires, and the whole line explodes.",
-     "t0": 510.043,
-     "t1": 512.305
+     "text": "Everybody explodes.",
+     "t0": 295.5,
+     "t1": 296.655
     },
     {
-     "text": "Eight sprinters, all out fast.",
-     "t0": 512.685,
-     "t1": 514.256
+     "text": "Eight sprinters, shoulder to shoulder.",
+     "t0": 296.895,
+     "t1": 298.521
     }
    ],
-   "t1": 515.136
+   "t1": 299.061
   },
   {
-   "i": 100,
+   "i": 93,
+   "v": null,
+   "s": {
+    "k": "void",
+    "who": "M",
+    "col": "orange",
+    "view": "side",
+    "two": 1
+   },
+   "t0": 299.061,
+   "card": false,
+   "t1": 300.461
+  },
+  {
+   "i": 94,
    "v": "N",
    "s": {
     "k": "race_side",
     "race": "F",
-    "d0": 18,
-    "d1": 32
+    "d0": 24,
+    "d1": 52
    },
-   "t0": 515.136,
+   "t0": 300.461,
    "card": false,
    "sub": [
     {
      "text": "Thirty meters.",
-     "t0": 515.136,
-     "t1": 516.02
+     "t0": 300.461,
+     "t1": 301.296
     },
     {
-     "text": "Micah is in it.",
-     "t0": 516.4,
-     "t1": 517.391
+     "text": "He's with them.",
+     "t0": 301.536,
+     "t1": 302.383
     },
     {
-     "text": "Shoulder to shoulder.",
-     "t0": 517.771,
-     "t1": 518.841
-    }
-   ],
-   "t1": 519.721
-  },
-  {
-   "i": 101,
-   "v": null,
-   "s": {
-    "k": "race_side",
-    "race": "F",
-    "d0": 32,
-    "d1": 42,
-    "fast": 1
-   },
-   "t0": 519.721,
-   "card": false,
-   "t1": 522.321
-  },
-  {
-   "i": 102,
-   "v": "N",
-   "s": {
-    "k": "race_front",
-    "race": "F",
-    "d0": 42,
-    "d1": 56
-   },
-   "t0": 522.321,
-   "card": false,
-   "sub": [
-    {
-     "text": "Fifty meters.",
-     "t0": 522.321,
-     "t1": 523.265
+     "text": "Fifty.",
+     "t0": 302.623,
+     "t1": 303.152
     },
     {
-     "text": "Tall.",
-     "t0": 523.645,
-     "t1": 524.072
-    },
-    {
-     "text": "Upright.",
-     "t0": 524.452,
-     "t1": 524.962
-    },
-    {
-     "text": "The top speed he built from a thousand flying thirties.",
-     "t0": 525.342,
-     "t1": 528.183
+     "text": "Top speed.",
+     "t0": 303.392,
+     "t1": 304.126
     },
     {
      "text": "Nobody is pulling away.",
-     "t0": 528.563,
-     "t1": 529.9
+     "t0": 304.366,
+     "t1": 305.606
     }
    ],
-   "t1": 530.78
+   "t1": 306.146
   },
   {
-   "i": 103,
+   "i": 95,
    "v": null,
+   "s": {
+    "k": "race_low",
+    "race": "F",
+    "d0": 52,
+    "d1": 60
+   },
+   "t0": 306.146,
+   "card": false,
+   "t1": 307.546
+  },
+  {
+   "i": 96,
+   "v": "N",
    "s": {
     "k": "race_top",
     "race": "F",
-    "d0": 56,
-    "d1": 62
+    "d0": 60,
+    "d1": 72
    },
-   "t0": 530.78,
-   "card": false,
-   "t1": 533.38
-  },
-  {
-   "i": 104,
-   "v": "N",
-   "s": {
-    "k": "race_side",
-    "race": "F",
-    "d0": 62,
-    "d1": 72,
-    "cam": "M"
-   },
-   "t0": 533.38,
+   "t0": 307.546,
    "card": false,
    "sub": [
     {
      "text": "Sixty.",
-     "t0": 533.38,
-     "t1": 533.947
+     "t0": 307.546,
+     "t1": 308.059
     },
     {
      "text": "Seventy.",
-     "t0": 534.327,
-     "t1": 534.989
+     "t0": 308.299,
+     "t1": 308.924
     },
     {
-     "text": "This is where he died last time.",
-     "t0": 535.369,
-     "t1": 537.016
-    },
-    {
-     "text": "This is where everybody dies.",
-     "t0": 537.396,
-     "t1": 538.983
+     "text": "This is where he died at his first meet.",
+     "t0": 309.164,
+     "t1": 310.871
     }
    ],
-   "t1": 539.863
+   "t1": 311.411
   },
   {
-   "i": 105,
+   "i": 97,
    "v": "N",
    "s": {
     "k": "race_side",
@@ -2562,24 +2043,19 @@
     "cam": "M",
     "close": 1
    },
-   "t0": 539.863,
+   "t0": 311.411,
    "card": false,
    "sub": [
     {
-     "text": "Damon is right there.",
-     "t0": 539.863,
-     "t1": 541.005
-    },
-    {
-     "text": "Half a step ahead.",
-     "t0": 541.385,
-     "t1": 542.395
+     "text": "Damon is half a step ahead.",
+     "t0": 311.411,
+     "t1": 312.811
     }
    ],
-   "t1": 543.475
+   "t1": 313.351
   },
   {
-   "i": 106,
+   "i": 98,
    "v": null,
    "s": {
     "k": "pov",
@@ -2588,32 +2064,32 @@
     "d1": 80,
     "enter": 1
    },
-   "t0": 543.475,
+   "t0": 313.351,
    "card": false,
-   "t1": 545.675
+   "t1": 314.751
   },
   {
-   "i": 107,
+   "i": 99,
    "v": "MI",
    "s": {
     "k": "pov",
     "race": "F",
     "d0": 80,
-    "d1": 83
+    "d1": 82.5
    },
-   "t0": 545.675,
+   "t0": 314.751,
    "card": false,
    "sub": [
     {
      "text": "I have to do this.",
-     "t0": 545.675,
-     "t1": 546.597
+     "t0": 314.751,
+     "t1": 315.673
     }
    ],
-   "t1": 547.627
+   "t1": 316.313
   },
   {
-   "i": 108,
+   "i": 100,
    "v": "MI",
    "s": {
     "k": "face",
@@ -2621,40 +2097,40 @@
     "ex": "pain",
     "fx": "red"
    },
-   "t0": 547.627,
+   "t0": 316.313,
    "card": false,
    "sub": [
     {
      "text": "I got to prove everybody wrong.",
-     "t0": 547.627,
-     "t1": 549.204
+     "t0": 316.313,
+     "t1": 317.89
     }
    ],
-   "t1": 550.234
+   "t1": 318.53
   },
   {
-   "i": 109,
+   "i": 101,
    "v": "MI",
    "s": {
     "k": "pov",
     "race": "F",
-    "d0": 83,
-    "d1": 87,
+    "d0": 82.5,
+    "d1": 86,
     "flash": "coach"
    },
-   "t0": 550.234,
+   "t0": 318.53,
    "card": false,
    "sub": [
     {
      "text": "Prove the coach wrong.",
-     "t0": 550.234,
-     "t1": 551.241
+     "t0": 318.53,
+     "t1": 319.537
     }
    ],
-   "t1": 552.271
+   "t1": 320.177
   },
   {
-   "i": 110,
+   "i": 102,
    "v": "MI",
    "s": {
     "k": "face",
@@ -2662,344 +2138,259 @@
     "ex": "scream",
     "fx": "red"
    },
-   "t0": 552.271,
+   "t0": 320.177,
    "card": false,
    "sub": [
     {
      "text": "Nobody knew I can do this. Nobody got faith in me.",
-     "t0": 552.271,
-     "t1": 555.245
+     "t0": 320.177,
+     "t1": 323.151
     }
    ],
-   "t1": 556.275
+   "t1": 323.791
   },
   {
-   "i": 111,
+   "i": 103,
    "v": "MS",
    "s": {
     "k": "pov",
     "race": "F",
-    "d0": 87,
+    "d0": 86,
     "d1": 96,
     "max": 1
    },
-   "t0": 556.275,
+   "t0": 323.791,
    "card": false,
    "sub": [
     {
      "text": "Not today! Not today!",
-     "t0": 556.275,
-     "t1": 557.367
+     "t0": 323.791,
+     "t1": 324.883
     }
    ],
-   "t1": 558.347
+   "t1": 325.473
   },
   {
-   "i": 112,
+   "i": 104,
    "v": null,
    "s": {
     "k": "finish",
     "race": "F"
    },
-   "t0": 558.347,
+   "t0": 325.473,
    "card": false,
-   "t1": 563.347
+   "t1": 329.673
   },
   {
-   "i": 113,
+   "i": 105,
    "v": "A",
    "s": {
     "k": "photo",
-    "race": "F",
-    "m": "wait"
+    "race": "F"
    },
-   "t0": 563.347,
+   "t0": 329.673,
    "card": false,
    "sub": [
     {
-     "text": "Too close to call. Checking the photo.",
-     "t0": 563.347,
-     "t1": 565.41
+     "text": "Too close to call!",
+     "t0": 329.673,
+     "t1": 330.776
     }
    ],
-   "t1": 567.09
+   "t1": 332.016
   },
   {
-   "i": 114,
+   "i": 106,
    "v": "A",
    "s": {
     "k": "board",
     "race": "F"
    },
-   "t0": 567.09,
+   "t0": 332.016,
    "card": false,
    "sub": [
     {
-     "text": "In first place, from lane four. Micah Carter!",
-     "t0": 567.09,
-     "t1": 569.808
+     "text": "In first place, Micah Carter! Ten point three one!",
+     "t0": 332.016,
+     "t1": 334.996
     }
    ],
-   "t1": 571.888
+   "t1": 335.936
   },
   {
-   "i": 115,
+   "i": 107,
    "v": null,
    "s": {
     "k": "crowd",
     "roar": 1
    },
-   "t0": 571.888,
+   "t0": 335.936,
    "card": false,
-   "t1": 574.888
+   "t1": 338.136
   },
   {
-   "i": 116,
+   "i": 108,
+   "v": "N",
+   "s": {
+    "k": "times",
+    "final": 1
+   },
+   "t0": 338.136,
+   "card": false,
+   "sub": [
+    {
+     "text": "Ten point three one.",
+     "t0": 338.136,
+     "t1": 339.27
+    },
+    {
+     "text": "From twelve point four.",
+     "t0": 339.51,
+     "t1": 340.603
+    }
+   ],
+   "t1": 341.143
+  },
+  {
+   "i": 109,
    "v": "N",
    "s": {
     "k": "kneel",
     "m": "drop"
    },
-   "t0": 574.888,
+   "t0": 341.143,
    "card": false,
    "sub": [
     {
-     "text": "Ten point eight nine.",
-     "t0": 574.888,
-     "t1": 575.986
-    }
-   ],
-   "t1": 577.266
-  },
-  {
-   "i": 117,
-   "v": "N",
-   "s": {
-    "k": "kneel",
-    "m": "wide"
-   },
-   "t0": 577.266,
-   "card": false,
-   "sub": [
-    {
-     "text": "Micah dropped to his knees.",
-     "t0": 577.266,
-     "t1": 578.71
-    },
-    {
-     "text": "Right there on the track.",
-     "t0": 579.09,
-     "t1": 580.251
+     "text": "Micah drops to his knees.",
+     "t0": 341.143,
+     "t1": 342.54
     },
     {
      "text": "Head down.",
-     "t0": 580.631,
-     "t1": 581.326
-    }
-   ],
-   "t1": 582.206
-  },
-  {
-   "i": 118,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "M",
-    "ex": "cry"
-   },
-   "t0": 582.206,
-   "card": false,
-   "sub": [
+     "t0": 342.78,
+     "t1": 343.427
+    },
     {
-     "text": "And for the first time all season, he let it all out.",
-     "t0": 582.206,
-     "t1": 584.687
+     "text": "Crying the happiest tears of his life.",
+     "t0": 343.667,
+     "t1": 345.376
     }
    ],
-   "t1": 585.567
+   "t1": 345.916
   },
   {
-   "i": 119,
+   "i": 110,
    "v": "N",
    "s": {
     "k": "kneel",
     "m": "memories"
    },
-   "t0": 585.567,
+   "t0": 345.916,
    "card": false,
    "sub": [
     {
-     "text": "Every rejection.",
-     "t0": 585.567,
-     "t1": 586.545
+     "text": "Every laugh.",
+     "t0": 345.916,
+     "t1": 346.523
     },
     {
      "text": "Every rep alone in the dark.",
-     "t0": 586.925,
-     "t1": 588.481
+     "t0": 346.763,
+     "t1": 348.225
     },
     {
-     "text": "Every race he lost.",
-     "t0": 588.861,
-     "t1": 590.0
-    },
-    {
-     "text": "It was all worth it.",
-     "t0": 590.38,
-     "t1": 591.31
+     "text": "All of it was worth it.",
+     "t0": 348.465,
+     "t1": 349.45
     }
    ],
-   "t1": 592.19
+   "t1": 349.99
   },
   {
-   "i": 120,
-   "v": "N",
-   "s": {
-    "k": "crowd"
-   },
-   "t0": 592.19,
-   "card": false,
-   "sub": [
-    {
-     "text": "The whole stadium was on its feet.",
-     "t0": 592.19,
-     "t1": 594.004
-    },
-    {
-     "text": "His track coach was climbing the fence.",
-     "t0": 594.384,
-     "t1": 596.268
-    }
-   ],
-   "t1": 597.148
-  },
-  {
-   "i": 121,
-   "v": "N",
-   "s": {
-    "k": "hale"
-   },
-   "t0": 597.148,
-   "card": false,
-   "sub": [
-    {
-     "text": "And up in the bleachers, a football coach sat very still.",
-     "t0": 597.148,
-     "t1": 599.935
-    },
-    {
-     "text": "Coach Hale came to scout new players.",
-     "t0": 600.315,
-     "t1": 602.211
-    },
-    {
-     "text": "He saw something else.",
-     "t0": 602.591,
-     "t1": 603.714
-    }
-   ],
-   "t1": 605.094
-  },
-  {
-   "i": 122,
+   "i": 111,
    "v": "N",
    "s": {
     "k": "shadow"
    },
-   "t0": 605.094,
+   "t0": 349.99,
    "card": false,
    "sub": [
     {
-     "text": "Then a shadow fell over him.",
-     "t0": 605.094,
-     "t1": 606.535
+     "text": "Then a shadow falls over him.",
+     "t0": 349.99,
+     "t1": 351.432
     }
    ],
-   "t1": 607.715
+   "t1": 352.172
   },
   {
-   "i": 123,
-   "v": "N",
-   "s": {
-    "k": "face",
-    "who": "D",
-    "ex": "look"
-   },
-   "t0": 607.715,
-   "card": false,
-   "sub": [
-    {
-     "text": "Damon Price.",
-     "t0": 607.715,
-     "t1": 608.561
-    }
-   ],
-   "t1": 609.841
-  },
-  {
-   "i": 124,
+   "i": 112,
    "v": "D",
    "s": {
     "k": "shadow",
     "m": "talk"
    },
-   "t0": 609.841,
+   "t0": 352.172,
    "card": false,
    "sub": [
     {
      "text": "Good race.",
-     "t0": 609.841,
-     "t1": 610.748
+     "t0": 352.172,
+     "t1": 353.079
     }
    ],
-   "t1": 612.128
+   "t1": 354.019
   },
   {
-   "i": 125,
+   "i": 113,
    "v": "D",
    "s": {
-    "k": "face",
+    "k": "dlg",
     "who": "D",
-    "ex": "smirk"
+    "ex": "smirk",
+    "ots": "M",
+    "loc": "night",
+    "low": 1
    },
-   "t0": 612.128,
+   "t0": 354.019,
    "card": false,
    "sub": [
     {
      "text": "I'll see you next meet.",
-     "t0": 612.128,
-     "t1": 613.615
+     "t0": 354.019,
+     "t1": 355.506
     }
    ],
-   "t1": 614.495
+   "t1": 356.046
   },
   {
-   "i": 126,
+   "i": 114,
    "v": null,
    "s": {
     "k": "black"
    },
-   "t0": 614.495,
+   "t0": 356.046,
    "card": false,
-   "t1": 617.895
+   "t1": 358.846
   },
   {
-   "i": 127,
+   "i": 115,
    "v": "N",
    "s": {
     "k": "follow"
    },
-   "t0": 617.895,
+   "t0": 358.846,
    "card": false,
    "sub": [
     {
      "text": "Follow Slider Academy, or get caught on the straight.",
-     "t0": 617.895,
-     "t1": 620.492
+     "t0": 358.846,
+     "t1": 361.246
     }
    ],
-   "t1": 622.372
+   "t1": 362.586
   }
  ],
- "dur": 623.372
+ "dur": 363.586
 }
