@@ -1,0 +1,155 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "I'm going to watch your race film.",
+   "t0": 0.25,
+   "t1": 1.596
+  },
+  {
+   "part": "HOOK",
+   "text": "For free.",
+   "t0": 1.776,
+   "t1": 2.342
+  },
+  {
+   "part": "HOOK",
+   "text": "But only ten of you.",
+   "t0": 2.522,
+   "t1": 3.484
+  },
+  {
+   "card": "FREE FILM REVIEW \u00b7 10 SPOTS",
+   "t": 3.884
+  },
+  {
+   "part": "WHO",
+   "text": "Sprints.",
+   "t0": 4.614,
+   "t1": 5.008
+  },
+  {
+   "part": "WHO",
+   "text": "Hurdles.",
+   "t0": 5.188,
+   "t1": 5.696
+  },
+  {
+   "part": "WHO",
+   "text": "Jumps.",
+   "t0": 5.876,
+   "t1": 6.33
+  },
+  {
+   "part": "WHO",
+   "text": "Distance.",
+   "t0": 6.51,
+   "t1": 7.009
+  },
+  {
+   "part": "WHO",
+   "text": "Any event, any level.",
+   "t0": 7.189,
+   "t1": 8.19
+  },
+  {
+   "part": "WHO",
+   "text": "Even if you think your form is ugly.",
+   "t0": 8.37,
+   "t1": 9.839
+  },
+  {
+   "card": "HOW TO GET A SPOT \u00b7 3 STEPS",
+   "t": 10.239
+  },
+  {
+   "part": "HOW",
+   "text": "Step one.",
+   "t0": 10.969,
+   "t1": 11.615
+  },
+  {
+   "part": "HOW",
+   "text": "Comment the word film, plus your event and your P R.",
+   "t0": 11.795,
+   "t1": 14.182
+  },
+  {
+   "part": "HOW",
+   "text": "Step two.",
+   "t0": 14.362,
+   "t1": 14.979
+  },
+  {
+   "part": "HOW",
+   "text": "Subscribe, so you don't miss your breakdown.",
+   "t0": 15.159,
+   "t1": 16.894
+  },
+  {
+   "part": "HOW",
+   "text": "Step three.",
+   "t0": 17.074,
+   "t1": 17.772
+  },
+  {
+   "part": "HOW",
+   "text": "I pick the first ten, and tell you where to send your clip.",
+   "t0": 17.952,
+   "t1": 20.025
+  },
+  {
+   "card": "WHAT YOU GET \u00b7 YOUR FIX",
+   "t": 20.425
+  },
+  {
+   "part": "GET",
+   "text": "I'll find the one thing slowing you down.",
+   "t0": 21.155,
+   "t1": 22.817
+  },
+  {
+   "part": "GET",
+   "text": "And give you a fix to work on for the next two to three weeks.",
+   "t0": 22.997,
+   "t1": 25.457
+  },
+  {
+   "part": "WHY",
+   "text": "Most athletes never get anyone to actually watch their form.",
+   "t0": 25.837,
+   "t1": 28.638
+  },
+  {
+   "part": "WHY",
+   "text": "This is your shot.",
+   "t0": 28.818,
+   "t1": 29.594
+  },
+  {
+   "part": "OUTRO",
+   "text": "Ten spots.",
+   "t0": 29.974,
+   "t1": 30.606
+  },
+  {
+   "part": "OUTRO",
+   "text": "When they're gone, they're gone.",
+   "t0": 30.786,
+   "t1": 31.871
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment film.",
+   "t0": 32.051,
+   "t1": 32.778
+  },
+  {
+   "part": "OUTRO",
+   "text": "Right now.",
+   "t0": 32.958,
+   "t1": 33.494
+  }
+ ],
+ "dur": 34.674
+}
