@@ -1,0 +1,135 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Track and field has the worst drip in all of sports.",
+   "t0": 0.25,
+   "t1": 2.534
+  },
+  {
+   "part": "HOOK",
+   "text": "And I can prove it.",
+   "t0": 2.714,
+   "t1": 3.604
+  },
+  {
+   "card": "EXHIBIT A \u00b7 FOOTBALL",
+   "t": 4.004
+  },
+  {
+   "part": "FOOT",
+   "text": "Football players get visors, gloves, eye black, towels, and arm sleeves.",
+   "t0": 4.734,
+   "t1": 7.977
+  },
+  {
+   "part": "FOOT",
+   "text": "That's a whole outfit.",
+   "t0": 8.157,
+   "t1": 9.046
+  },
+  {
+   "card": "EXHIBIT B \u00b7 BASKETBALL",
+   "t": 9.446
+  },
+  {
+   "part": "HOOP",
+   "text": "Basketball gets headbands, shooting sleeves, tights, and a new signature shoe every month.",
+   "t0": 10.176,
+   "t1": 14.036
+  },
+  {
+   "card": "EXHIBIT C \u00b7 TRACK",
+   "t": 14.436
+  },
+  {
+   "part": "TRACK",
+   "text": "Track?",
+   "t0": 15.166,
+   "t1": 15.557
+  },
+  {
+   "part": "TRACK",
+   "text": "A tank top.",
+   "t0": 15.737,
+   "t1": 16.344
+  },
+  {
+   "part": "TRACK",
+   "text": "Some shorts.",
+   "t0": 16.524,
+   "t1": 17.116
+  },
+  {
+   "part": "TRACK",
+   "text": "And four safety pins holding a piece of paper to your chest.",
+   "t0": 17.296,
+   "t1": 19.81
+  },
+  {
+   "part": "TRACK",
+   "text": "Maybe an arm sleeve, if you're feeling crazy.",
+   "t0": 19.99,
+   "t1": 21.853
+  },
+  {
+   "card": "WAIT \u00b7 PLOT TWIST",
+   "t": 22.253
+  },
+  {
+   "part": "TWIST",
+   "text": "But hold on.",
+   "t0": 22.983,
+   "t1": 23.674
+  },
+  {
+   "part": "TWIST",
+   "text": "Flo Jo raced in a one legged suit with long painted nails.",
+   "t0": 23.854,
+   "t1": 26.881
+  },
+  {
+   "part": "TWIST",
+   "text": "Michael Johnson won Olympic gold in gold spikes.",
+   "t0": 27.061,
+   "t1": 29.309
+  },
+  {
+   "part": "TWIST",
+   "text": "Sha'Carri ran with bright orange hair.",
+   "t0": 29.489,
+   "t1": 31.21
+  },
+  {
+   "part": "OUTRO",
+   "text": "So which is it?",
+   "t0": 31.59,
+   "t1": 32.409
+  },
+  {
+   "part": "OUTRO",
+   "text": "Is track the worst drip in sports, or the cleanest?",
+   "t0": 32.589,
+   "t1": 34.689
+  },
+  {
+   "part": "OUTRO",
+   "text": "Fire or trash.",
+   "t0": 34.869,
+   "t1": 35.674
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment below.",
+   "t0": 35.854,
+   "t1": 36.633
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy.",
+   "t0": 36.813,
+   "t1": 38.053
+  }
+ ],
+ "dur": 39.233
+}

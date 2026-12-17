@@ -1,0 +1,147 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Usain Bolt does not move his legs faster than you.",
+   "t0": 0.25,
+   "t1": 2.526
+  },
+  {
+   "part": "HOOK",
+   "text": "Scientists proved it.",
+   "t0": 2.706,
+   "t1": 3.648
+  },
+  {
+   "card": "THE EXPERIMENT \u00b7 HARVARD 2000",
+   "t": 4.048
+  },
+  {
+   "part": "EXP",
+   "text": "In two thousand, Peter Weyand put thirty three runners on a special treadmill that measured every single step.",
+   "t0": 4.778,
+   "t1": 9.546
+  },
+  {
+   "part": "EXP",
+   "text": "Fast runners and slow runners.",
+   "t0": 9.726,
+   "t1": 11.127
+  },
+  {
+   "part": "EXP",
+   "text": "So what was different?",
+   "t0": 11.307,
+   "t1": 12.19
+  },
+  {
+   "card": "THE SHOCK \u00b7 SAME LEG SPEED",
+   "t": 12.59
+  },
+  {
+   "part": "SAME",
+   "text": "Not the legs.",
+   "t0": 13.32,
+   "t1": 13.988
+  },
+  {
+   "part": "SAME",
+   "text": "Fast or slow, everybody swung their leg back through in about the same time.",
+   "t0": 14.168,
+   "t1": 17.425
+  },
+  {
+   "part": "SAME",
+   "text": "About a third of a second.",
+   "t0": 17.605,
+   "t1": 18.81
+  },
+  {
+   "part": "SAME",
+   "text": "So how are fast people faster?",
+   "t0": 18.99,
+   "t1": 20.402
+  },
+  {
+   "card": "THE SECRET \u00b7 FORCE",
+   "t": 20.802
+  },
+  {
+   "part": "FORCE",
+   "text": "They hit the ground harder.",
+   "t0": 21.532,
+   "t1": 22.555
+  },
+  {
+   "part": "FORCE",
+   "text": "Way harder.",
+   "t0": 22.735,
+   "t1": 23.378
+  },
+  {
+   "part": "FORCE",
+   "text": "Fast runners push down with way more force, and they do it in less time.",
+   "t0": 23.558,
+   "t1": 26.57
+  },
+  {
+   "part": "FORCE",
+   "text": "At top speed, elite sprinters hit the ground with about four to five times their body weight.",
+   "t0": 26.75,
+   "t1": 30.565
+  },
+  {
+   "card": "HOW TO USE IT \u00b7 HIT HARDER",
+   "t": 30.965
+  },
+  {
+   "part": "USE",
+   "text": "So stop trying to pitter patter your feet.",
+   "t0": 31.695,
+   "t1": 33.307
+  },
+  {
+   "part": "USE",
+   "text": "Get strong.",
+   "t0": 33.487,
+   "t1": 34.111
+  },
+  {
+   "part": "USE",
+   "text": "Squats, bounds, hops.",
+   "t0": 34.291,
+   "t1": 35.33
+  },
+  {
+   "part": "USE",
+   "text": "Then attack the ground on every step.",
+   "t0": 35.51,
+   "t1": 37.039
+  },
+  {
+   "part": "OUTRO",
+   "text": "So be honest.",
+   "t0": 37.419,
+   "t1": 38.107
+  },
+  {
+   "part": "OUTRO",
+   "text": "Are you actually fast, or just busy?",
+   "t0": 38.287,
+   "t1": 39.805
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment your hundred time.",
+   "t0": 39.985,
+   "t1": 41.208
+  },
+  {
+   "part": "OUTRO",
+   "text": "Follow Slider Academy.",
+   "t0": 41.388,
+   "t1": 42.627
+  }
+ ],
+ "dur": 43.807
+}
