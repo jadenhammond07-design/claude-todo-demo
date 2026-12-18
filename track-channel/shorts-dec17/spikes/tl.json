@@ -1,0 +1,107 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Some people say today's track records shouldn't count.",
+   "t0": 0.05,
+   "t1": 2.246
+  },
+  {
+   "part": "HOOK",
+   "text": "Because of these.",
+   "t0": 2.346,
+   "t1": 3.243
+  },
+  {
+   "part": "WHAT",
+   "text": "They're called super spikes.",
+   "t0": 3.463,
+   "t1": 4.646
+  },
+  {
+   "part": "WHAT",
+   "text": "Old spikes were basically nails on a shoe.",
+   "t0": 4.746,
+   "t1": 6.632
+  },
+  {
+   "part": "WHAT",
+   "text": "These have a trampoline built in.",
+   "t0": 6.732,
+   "t1": 8.14
+  },
+  {
+   "part": "HOW",
+   "text": "Super bouncy foam that gives your energy back.",
+   "t0": 8.36,
+   "t1": 10.455
+  },
+  {
+   "part": "HOW",
+   "text": "Plus a stiff carbon plate that snaps you forward like a springboard.",
+   "t0": 10.555,
+   "t1": 13.452
+  },
+  {
+   "part": "PROOF",
+   "text": "Once they showed up, records started falling everywhere.",
+   "t0": 13.672,
+   "t1": 15.819
+  },
+  {
+   "part": "PROOF",
+   "text": "It got so crazy, World Athletics had to make a rule.",
+   "t0": 15.919,
+   "t1": 18.264
+  },
+  {
+   "part": "PROOF",
+   "text": "Twenty millimeters of sole.",
+   "t0": 18.364,
+   "t1": 19.503
+  },
+  {
+   "part": "PROOF",
+   "text": "That's the max for sprints.",
+   "t0": 19.603,
+   "t1": 20.752
+  },
+  {
+   "part": "DEBATE",
+   "text": "So be honest.",
+   "t0": 20.972,
+   "t1": 21.661
+  },
+  {
+   "part": "DEBATE",
+   "text": "Are today's times real?",
+   "t0": 21.761,
+   "t1": 22.924
+  },
+  {
+   "part": "DEBATE",
+   "text": "Or is it the shoes?",
+   "t0": 23.024,
+   "t1": 23.957
+  },
+  {
+   "part": "OUTRO",
+   "text": "Would Bolt run nine point four in these?",
+   "t0": 24.177,
+   "t1": 25.886
+  },
+  {
+   "part": "OUTRO",
+   "text": "Yes or no.",
+   "t0": 25.986,
+   "t1": 26.658
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment it.",
+   "t0": 26.758,
+   "t1": 27.339
+  }
+ ],
+ "dur": 28.359
+}
