@@ -1,0 +1,107 @@
+[INTRO]
+@hook
+You're running fifty two, and you think you just need to be tougher in the last hundred. Wrong.
+@leaks
+You're losing the race way before the last hundred. You're leaking time in three places. The first two hundred, the third hundred, and your form at the end.
+@tease
+Plus, how Wayde van Niekerk broke the world record from lane eight, without seeing a single runner. Stay for that.
+@hardest
+And settle this in the comments. Is the four hundred the hardest race in track? Yes or no?
+@title
+Sub fifty. Let's get you there.
+
+[P1|THE MATH|Part one! The math.]
+@speed
+Sub fifty means you average eight meters every second. For a full lap.
+@double
+Quick test. Take your two hundred time, double it, and add about four seconds. That's roughly what your four hundred should be.
+@need
+So for sub fifty, you usually need about a twenty three flat two hundred. If you don't have that speed yet, no plan will save you.
+@splits
+A good sub fifty looks like this. About twenty three eight through two hundred. Then about twenty six coming home.
+@diff
+That's a two second drop. Everybody slows down. The winner just slows down the least.
+@hand
+And hand times lie. Add about point two four to that phone time. Sorry.
+
+[P2|THE ENERGY|Part two! Why it hurts so bad.]
+@spencer
+Here's the science. In two thousand one, Spencer and Gastin measured where runners get their energy. In the four hundred, about sixty percent is anaerobic. And about forty percent is aerobic.
+@sprintq
+So be honest. Is the four hundred a sprint? Or is it a distance race? Comment sprint or distance.
+@tank
+Your fastest energy runs low in about ten seconds. After that, you're running on borrowed time.
+@burn
+That burn at three hundred meters is acid building up in your muscles. Your legs feel like concrete. Your arms get short. Your face tightens up.
+@hanon
+And here's the part nobody tells you. In two thousand nine, Hanon and Gajer studied world class four hundred runners. Every single one slowed down in the last hundred. Even the best.
+
+[P3|THE PLAN|Part three! The race plan.]
+@plan
+So you need a plan. Break the race into four hundreds.
+@p1
+First hundred. Attack. Drive out of the blocks and get up to speed fast.
+@p2
+Second hundred. Float. Ninety five percent, loose face, loose hands. Same speed, less effort.
+@p3
+Third hundred. This is where races are lost. Most people fall asleep here. Push the curve and start your kick early.
+@p4
+Last hundred. Run tall, drive your arms, and finish through the line.
+@fastq
+Now the big argument. Should you go out fast and hold on? Or start smooth and run people down? Pick a side in the comments.
+@even
+Here's the answer. Go out too slow, and you can't make it up. Go out too fast, and you die at three hundred. The best plan is controlled fast.
+
+[P4|DON'T DIE|Part four! The last hundred.]
+@tieup
+At three hundred meters, your body starts to tie up. Shoulders rise. Arms get short. Knees drop. And you start leaning back.
+@arms
+Fix the arms first. Your legs follow your arms. Big, relaxed swings, elbows back.
+@tall
+Stay tall. Hips high, chest up, eyes on the finish line. Not on the guy next to you.
+@face
+And relax your face. A tight jaw makes tight shoulders. Some coaches even tell you to smile.
+
+[P5|THE LEGENDS|Part five! The legends.]
+@johnson
+Michael Johnson ran forty three eighteen in nineteen ninety nine. That world record lasted seventeen years.
+@wayde
+Then in Rio, in twenty sixteen, Wayde van Niekerk ran forty three oh three. From lane eight.
+@blind
+Lane eight means nobody in front of you. You can't see a single runner. He couldn't chase anybody. He just ran his own plan.
+@laneq
+So what's the worst lane in the four hundred? Lane one, or lane eight? Comment your answer.
+
+[P6|BUILD THE ENGINE|Part six! How to train.]
+@week
+Here's your training week. One speed day. One race pace day. One tempo day. Plus weights.
+@se
+Race pace day. Two or three three hundreds at your goal pace, with ten minutes rest. This teaches your body to hold speed while it hurts.
+@tempo
+Tempo day. Ten to twelve hundreds at about seventy percent, with short walks in between. Boring? Yes. But it builds the engine that stops the dying.
+@controversy
+And here's the hot take. A lot of four hundred runners need more distance, not less. If you're dying at three hundred, you might need more tempo, not more speed.
+
+[P7|RACE DAY|Part seven! Race day.]
+@daybefore
+The day before, go light. A few strides and two one fifties at race feel. That's it. You can't get faster the day before, but you can get tired.
+@sleep
+Sleep eight hours or more. Get off the phone.
+@warmup
+On race day, warm up thirty to forty five minutes before your race. Drills, strides, and one or two starts.
+@cues
+Now the cues. Say them in your head. First hundred, attack. Second hundred, float. Third hundred, push. Last hundred, tall and loose. The line, run through it.
+
+[BONUS|4 MISTAKES|Bonus! Four mistakes.]
+@m1
+Mistake one. Sprinting the first two hundred like it's a two hundred.
+@m2
+Mistake two. Falling asleep on the backstretch.
+@m3
+Mistake three. Looking at the other lanes.
+@m4
+Mistake four. Leaning way too early, and losing your form at the line.
+@recap
+So here's your sub fifty checklist. Get your two hundred to twenty three. Know your splits. Attack, float, push, finish. Fix your arms. Stay tall. Train tempo. And sleep.
+@cta
+Is the four hundred the hardest race in track? And what's your four hundred P R? Comment it below. Follow Slider Academy, or die at three hundred.
