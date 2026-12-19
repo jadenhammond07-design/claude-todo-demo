@@ -1,0 +1,1208 @@
+{
+ "dur": 274.819,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "She barely made it out of the semifinal.",
+     "t0": 0.2,
+     "t1": 1.981
+    },
+    {
+     "text": "She had one of the slowest reactions in the whole field.",
+     "t0": 2.141,
+     "t1": 4.341
+    },
+    {
+     "text": "A couple hours later, she was the fastest woman in the world.",
+     "t0": 4.501,
+     "t1": 6.953
+    }
+   ],
+   "t1": 7.113
+  },
+  {
+   "id": "who",
+   "part": "INTRO",
+   "t0": 7.113,
+   "sent": [
+    {
+     "text": "That's Sha'Carri Richardson.",
+     "t0": 7.113,
+     "t1": 8.284
+    },
+    {
+     "text": "World champion.",
+     "t0": 8.444,
+     "t1": 9.261
+    },
+    {
+     "text": "Ten point six five.",
+     "t0": 9.421,
+     "t1": 10.501
+    },
+    {
+     "text": "Olympic silver.",
+     "t0": 10.661,
+     "t1": 11.465
+    },
+    {
+     "text": "Relay gold medals.",
+     "t0": 11.625,
+     "t1": 12.745
+    }
+   ],
+   "t1": 12.905
+  },
+  {
+   "id": "how",
+   "part": "INTRO",
+   "t0": 12.905,
+   "sent": [
+    {
+     "text": "Today you'll learn how she got that fast, the drills that build her kind of speed, and how to train like her.",
+     "t0": 12.905,
+     "t1": 17.367
+    }
+   ],
+   "t1": 17.527
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 17.527,
+   "sent": [
+    {
+     "text": "And at the end, I'll show you the ten minutes that changed her career.",
+     "t0": 17.527,
+     "t1": 20.222
+    },
+    {
+     "text": "It's the biggest secret in this video, and you can use it this week.",
+     "t0": 20.382,
+     "t1": 22.945
+    }
+   ],
+   "t1": 23.105
+  },
+  {
+   "id": "goatq",
+   "part": "INTRO",
+   "t0": 23.105,
+   "sent": [
+    {
+     "text": "Real quick.",
+     "t0": 23.105,
+     "t1": 23.77
+    },
+    {
+     "text": "Is Sha'Carri the most exciting sprinter alive?",
+     "t0": 23.93,
+     "t1": 25.975
+    },
+    {
+     "text": "Yes or no?",
+     "t0": 26.135,
+     "t1": 26.829
+    },
+    {
+     "text": "Comment now.",
+     "t0": 26.989,
+     "t1": 27.667
+    }
+   ],
+   "t1": 27.827
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 27.827,
+   "sent": [
+    {
+     "text": "Let's break down Sha'Carri.",
+     "t0": 27.827,
+     "t1": 28.962
+    }
+   ],
+   "t1": 32.181
+  },
+  {
+   "id": "top",
+   "part": "P1",
+   "t0": 32.181,
+   "sent": [
+    {
+     "text": "Here's what makes her special.",
+     "t0": 32.181,
+     "t1": 33.314
+    },
+    {
+     "text": "Most sprinters win with the start.",
+     "t0": 33.474,
+     "t1": 34.81
+    },
+    {
+     "text": "Sha'Carri wins at the end.",
+     "t0": 34.97,
+     "t1": 36.143
+    },
+    {
+     "text": "Her top speed is ridiculous, and she holds it longer than almost anyone.",
+     "t0": 36.303,
+     "t1": 39.62
+    }
+   ],
+   "t1": 39.78
+  },
+  {
+   "id": "pass",
+   "part": "P1",
+   "t0": 39.78,
+   "sent": [
+    {
+     "text": "In the world final, she was behind early.",
+     "t0": 39.78,
+     "t1": 41.615
+    },
+    {
+     "text": "Then from sixty to a hundred, she just kept going while everyone else faded.",
+     "t0": 41.775,
+     "t1": 45.065
+    }
+   ],
+   "t1": 45.225
+  },
+  {
+   "id": "paris",
+   "part": "P1",
+   "t0": 45.225,
+   "sent": [
+    {
+     "text": "In Paris, in the rain, she ran ten eight seven for Olympic silver.",
+     "t0": 45.225,
+     "t1": 48.086
+    },
+    {
+     "text": "Then she anchored the relay to gold.",
+     "t0": 48.246,
+     "t1": 49.675
+    }
+   ],
+   "t1": 49.835
+  },
+  {
+   "id": "fast",
+   "part": "P1",
+   "t0": 49.835,
+   "sent": [
+    {
+     "text": "Her secret weapon is fast legs.",
+     "t0": 49.835,
+     "t1": 51.375
+    },
+    {
+     "text": "Quick ground contacts.",
+     "t0": 51.535,
+     "t1": 52.615
+    },
+    {
+     "text": "Her feet hit the track and leave almost right away.",
+     "t0": 52.775,
+     "t1": 54.852
+    },
+    {
+     "text": "Like the ground is hot lava.",
+     "t0": 55.012,
+     "t1": 56.439
+    }
+   ],
+   "t1": 56.599
+  },
+  {
+   "id": "drill1",
+   "part": "P1",
+   "t0": 56.599,
+   "sent": [
+    {
+     "text": "Here's your first drill.",
+     "t0": 56.599,
+     "t1": 57.579
+    },
+    {
+     "text": "Fast leg drills.",
+     "t0": 57.739,
+     "t1": 58.657
+    },
+    {
+     "text": "Jog, then cycle one leg as fast as you can for three steps.",
+     "t0": 58.817,
+     "t1": 61.73
+    },
+    {
+     "text": "Switch.",
+     "t0": 61.89,
+     "t1": 62.388
+    },
+    {
+     "text": "Four reps each leg.",
+     "t0": 62.548,
+     "t1": 63.553
+    }
+   ],
+   "t1": 63.713
+  },
+  {
+   "id": "drill1b",
+   "part": "P1",
+   "t0": 63.713,
+   "sent": [
+    {
+     "text": "Then flying thirties.",
+     "t0": 63.713,
+     "t1": 64.797
+    },
+    {
+     "text": "Build up for twenty meters, then sprint thirty meters all out.",
+     "t0": 64.957,
+     "t1": 67.395
+    },
+    {
+     "text": "Three to four reps, full rest.",
+     "t0": 67.555,
+     "t1": 68.9
+    },
+    {
+     "text": "That's how you build top speed.",
+     "t0": 69.06,
+     "t1": 70.356
+    }
+   ],
+   "t1": 73.602
+  },
+  {
+   "id": "rem1",
+   "part": "P2",
+   "t0": 73.602,
+   "sent": [
+    {
+     "text": "And remember, the ten minutes that changed her career are coming at the end.",
+     "t0": 73.602,
+     "t1": 76.557
+    },
+    {
+     "text": "Stay with me.",
+     "t0": 76.717,
+     "t1": 77.44
+    }
+   ],
+   "t1": 77.6
+  },
+  {
+   "id": "ncaa",
+   "part": "P2",
+   "t0": 77.6,
+   "sent": [
+    {
+     "text": "In twenty nineteen, as a freshman at LSU, she ran ten seventy five and won the NCAA title.",
+     "t0": 77.6,
+     "t1": 82.417
+    },
+    {
+     "text": "Nineteen years old.",
+     "t0": 82.577,
+     "t1": 83.517
+    }
+   ],
+   "t1": 83.677
+  },
+  {
+   "id": "trials",
+   "part": "P2",
+   "t0": 83.677,
+   "sent": [
+    {
+     "text": "In twenty twenty one, she won the Olympic Trials.",
+     "t0": 83.677,
+     "t1": 85.85
+    },
+    {
+     "text": "Then a positive test for marijuana, right after learning her mom had died, kept her out of the Tokyo Olympics.",
+     "t0": 86.01,
+     "t1": 90.997
+    }
+   ],
+   "t1": 91.157
+  },
+  {
+   "id": "low",
+   "part": "P2",
+   "t0": 91.157,
+   "sent": [
+    {
+     "text": "The next year was rough.",
+     "t0": 91.157,
+     "t1": 92.114
+    },
+    {
+     "text": "She didn't even make the team for the world championships.",
+     "t0": 92.274,
+     "t1": 94.436
+    },
+    {
+     "text": "A lot of people said she was done.",
+     "t0": 94.596,
+     "t1": 96.143
+    }
+   ],
+   "t1": 96.303
+  },
+  {
+   "id": "better",
+   "part": "P2",
+   "t0": 96.303,
+   "sent": [
+    {
+     "text": "Then she came back, and said it best herself.",
+     "t0": 96.303,
+     "t1": 97.962
+    },
+    {
+     "text": "I'm not back.",
+     "t0": 98.122,
+     "t1": 98.764
+    },
+    {
+     "text": "I'm better.",
+     "t0": 98.924,
+     "t1": 99.474
+    }
+   ],
+   "t1": 99.634
+  },
+  {
+   "id": "style",
+   "part": "P2",
+   "t0": 99.634,
+   "sent": [
+    {
+     "text": "And she does it her way.",
+     "t0": 99.634,
+     "t1": 100.545
+    },
+    {
+     "text": "The hair, the nails, the energy.",
+     "t0": 100.705,
+     "t1": 101.932
+    },
+    {
+     "text": "She shows you can be yourself and still be the fastest woman alive.",
+     "t0": 102.092,
+     "t1": 104.881
+    }
+   ],
+   "t1": 105.041
+  },
+  {
+   "id": "commentq",
+   "part": "P2",
+   "t0": 105.041,
+   "sent": [
+    {
+     "text": "So tell me.",
+     "t0": 105.041,
+     "t1": 105.755
+    },
+    {
+     "text": "Is Sha'Carri the best comeback story in track?",
+     "t0": 105.915,
+     "t1": 107.766
+    },
+    {
+     "text": "Yes or no?",
+     "t0": 107.926,
+     "t1": 108.62
+    },
+    {
+     "text": "Comment it.",
+     "t0": 108.78,
+     "t1": 109.361
+    }
+   ],
+   "t1": 112.655
+  },
+  {
+   "id": "science",
+   "part": "P3",
+   "t0": 112.655,
+   "sent": [
+    {
+     "text": "Now the science, quick.",
+     "t0": 112.655,
+     "t1": 113.681
+    },
+    {
+     "text": "Speed is how long your steps are, times how fast you take them.",
+     "t0": 113.841,
+     "t1": 116.604
+    },
+    {
+     "text": "That's it.",
+     "t0": 116.764,
+     "t1": 117.276
+    },
+    {
+     "text": "Class dismissed.",
+     "t0": 117.436,
+     "t1": 118.285
+    }
+   ],
+   "t1": 118.445
+  },
+  {
+   "id": "arms",
+   "part": "P3",
+   "t0": 118.445,
+   "sent": [
+    {
+     "text": "Watch her arms.",
+     "t0": 118.445,
+     "t1": 119.251
+    },
+    {
+     "text": "Hands drive from her hip to her chin.",
+     "t0": 119.411,
+     "t1": 120.973
+    },
+    {
+     "text": "Big, fast, relaxed.",
+     "t0": 121.133,
+     "t1": 122.134
+    },
+    {
+     "text": "Your legs can only go as fast as your arms.",
+     "t0": 122.294,
+     "t1": 124.341
+    }
+   ],
+   "t1": 124.501
+  },
+  {
+   "id": "tall",
+   "part": "P3",
+   "t0": 124.501,
+   "sent": [
+    {
+     "text": "At top speed she runs tall.",
+     "t0": 124.501,
+     "t1": 125.871
+    },
+    {
+     "text": "Hips high, chest up, no sitting down.",
+     "t0": 126.031,
+     "t1": 127.741
+    },
+    {
+     "text": "If your hips drop, your speed drops.",
+     "t0": 127.901,
+     "t1": 129.564
+    }
+   ],
+   "t1": 129.724
+  },
+  {
+   "id": "relax",
+   "part": "P3",
+   "t0": 129.724,
+   "sent": [
+    {
+     "text": "And her face stays loose.",
+     "t0": 129.724,
+     "t1": 130.88
+    },
+    {
+     "text": "Tight face, tight shoulders, slow legs.",
+     "t0": 131.04,
+     "t1": 132.755
+    },
+    {
+     "text": "Relax to go fast.",
+     "t0": 132.915,
+     "t1": 133.919
+    }
+   ],
+   "t1": 134.079
+  },
+  {
+   "id": "start",
+   "part": "P3",
+   "t0": 134.079,
+   "sent": [
+    {
+     "text": "Her one weakness?",
+     "t0": 134.079,
+     "t1": 134.904
+    },
+    {
+     "text": "The start.",
+     "t0": 135.064,
+     "t1": 135.579
+    },
+    {
+     "text": "Her reactions are often slower than her rivals.",
+     "t0": 135.739,
+     "t1": 137.794
+    },
+    {
+     "text": "She has worked on it with her training partner Christian Coleman, who has one of the best starts in the world.",
+     "t0": 137.954,
+     "t1": 142.172
+    }
+   ],
+   "t1": 142.332
+  },
+  {
+   "id": "drill_start",
+   "part": "P3",
+   "t0": 142.332,
+   "sent": [
+    {
+     "text": "If your start is your weakness too, do reaction starts.",
+     "t0": 142.332,
+     "t1": 144.686
+    },
+    {
+     "text": "A partner claps, you go.",
+     "t0": 144.846,
+     "t1": 145.913
+    },
+    {
+     "text": "Ten meters.",
+     "t0": 146.073,
+     "t1": 146.764
+    },
+    {
+     "text": "Eight reps.",
+     "t0": 146.924,
+     "t1": 147.471
+    }
+   ],
+   "t1": 147.631
+  },
+  {
+   "id": "drill2",
+   "part": "P3",
+   "t0": 147.631,
+   "sent": [
+    {
+     "text": "Drill two.",
+     "t0": 147.631,
+     "t1": 148.261
+    },
+    {
+     "text": "Wicket runs.",
+     "t0": 148.421,
+     "t1": 149.112
+    },
+    {
+     "text": "Put small hurdles or cones about six feet apart.",
+     "t0": 149.272,
+     "t1": 151.383
+    },
+    {
+     "text": "Run through them tall and fast.",
+     "t0": 151.543,
+     "t1": 152.892
+    },
+    {
+     "text": "Four to six reps.",
+     "t0": 153.052,
+     "t1": 153.967
+    }
+   ],
+   "t1": 154.127
+  },
+  {
+   "id": "drill2b",
+   "part": "P3",
+   "t0": 154.127,
+   "sent": [
+    {
+     "text": "They teach you to run tall and fast with the right stride length.",
+     "t0": 154.127,
+     "t1": 156.592
+    },
+    {
+     "text": "You can't cheat them.",
+     "t0": 156.752,
+     "t1": 157.581
+    }
+   ],
+   "t1": 161.083
+  },
+  {
+   "id": "coach",
+   "part": "P4",
+   "t0": 161.083,
+   "sent": [
+    {
+     "text": "She trains with coach Dennis Mitchell, a former Olympic sprinter.",
+     "t0": 161.083,
+     "t1": 164.027
+    },
+    {
+     "text": "His group runs fast, but they train smart.",
+     "t0": 164.187,
+     "t1": 165.989
+    }
+   ],
+   "t1": 166.149
+  },
+  {
+   "id": "week",
+   "part": "P4",
+   "t0": 166.149,
+   "sent": [
+    {
+     "text": "A sprinter week like hers looks like this.",
+     "t0": 166.149,
+     "t1": 167.854
+    },
+    {
+     "text": "Day one, acceleration.",
+     "t0": 168.014,
+     "t1": 169.251
+    },
+    {
+     "text": "Day two, weights.",
+     "t0": 169.411,
+     "t1": 170.223
+    },
+    {
+     "text": "Day three, recovery.",
+     "t0": 170.383,
+     "t1": 171.388
+    },
+    {
+     "text": "Day four, top speed.",
+     "t0": 171.548,
+     "t1": 172.66
+    },
+    {
+     "text": "Day five, speed endurance like one fifties.",
+     "t0": 172.82,
+     "t1": 174.828
+    }
+   ],
+   "t1": 174.988
+  },
+  {
+   "id": "lift",
+   "part": "P4",
+   "t0": 174.988,
+   "sent": [
+    {
+     "text": "In the weight room, it's about power.",
+     "t0": 174.988,
+     "t1": 176.383
+    },
+    {
+     "text": "Squats, cleans, jumps.",
+     "t0": 176.543,
+     "t1": 177.66
+    },
+    {
+     "text": "Move fast.",
+     "t0": 177.82,
+     "t1": 178.457
+    },
+    {
+     "text": "Not bodybuilding.",
+     "t0": 178.617,
+     "t1": 179.468
+    }
+   ],
+   "t1": 179.628
+  },
+  {
+   "id": "se",
+   "part": "P4",
+   "t0": 179.628,
+   "sent": [
+    {
+     "text": "And speed endurance is what lets her hold that speed at the end.",
+     "t0": 179.628,
+     "t1": 182.153
+    },
+    {
+     "text": "One twenties and one fifties at ninety five percent, with long rest.",
+     "t0": 182.313,
+     "t1": 185.488
+    }
+   ],
+   "t1": 185.648
+  },
+  {
+   "id": "mind",
+   "part": "P4",
+   "t0": 185.648,
+   "sent": [
+    {
+     "text": "And the mental side.",
+     "t0": 185.648,
+     "t1": 186.564
+    },
+    {
+     "text": "She talks about blocking out the noise and running her own race.",
+     "t0": 186.724,
+     "t1": 189.503
+    },
+    {
+     "text": "Eyes in your own lane.",
+     "t0": 189.663,
+     "t1": 190.679
+    }
+   ],
+   "t1": 190.839
+  },
+  {
+   "id": "drill3",
+   "part": "P4",
+   "t0": 190.839,
+   "sent": [
+    {
+     "text": "Drill three.",
+     "t0": 190.839,
+     "t1": 191.513
+    },
+    {
+     "text": "Three times one fifty at about ninety percent.",
+     "t0": 191.673,
+     "t1": 193.772
+    },
+    {
+     "text": "Rest eight to ten minutes.",
+     "t0": 193.932,
+     "t1": 195.083
+    },
+    {
+     "text": "Focus on staying relaxed at the end.",
+     "t0": 195.243,
+     "t1": 196.891
+    }
+   ],
+   "t1": 197.051
+  },
+  {
+   "id": "hotq",
+   "part": "P4",
+   "t0": 197.051,
+   "sent": [
+    {
+     "text": "Hot take.",
+     "t0": 197.051,
+     "t1": 197.574
+    },
+    {
+     "text": "Top speed matters more than the start in the hundred.",
+     "t0": 197.734,
+     "t1": 199.936
+    },
+    {
+     "text": "Agree or disagree?",
+     "t0": 200.096,
+     "t1": 201.097
+    },
+    {
+     "text": "Comment.",
+     "t0": 201.257,
+     "t1": 201.71
+    }
+   ],
+   "t1": 204.989
+  },
+  {
+   "id": "rem2",
+   "part": "P5",
+   "t0": 204.989,
+   "sent": [
+    {
+     "text": "We're almost at the ten minutes.",
+     "t0": 204.989,
+     "t1": 206.283
+    },
+    {
+     "text": "Don't leave.",
+     "t0": 206.443,
+     "t1": 207.08
+    }
+   ],
+   "t1": 207.24
+  },
+  {
+   "id": "plan",
+   "part": "P5",
+   "t0": 207.24,
+   "sent": [
+    {
+     "text": "So here's your Sha'Carri plan.",
+     "t0": 207.24,
+     "t1": 208.547
+    },
+    {
+     "text": "Fast leg drills and flying thirties for top speed.",
+     "t0": 208.707,
+     "t1": 211.116
+    },
+    {
+     "text": "Wicket runs for form.",
+     "t0": 211.276,
+     "t1": 212.383
+    },
+    {
+     "text": "One fifties for holding speed.",
+     "t0": 212.543,
+     "t1": 214.064
+    }
+   ],
+   "t1": 214.224
+  },
+  {
+   "id": "sample",
+   "part": "P5",
+   "t0": 214.224,
+   "sent": [
+    {
+     "text": "Sample top speed day.",
+     "t0": 214.224,
+     "t1": 215.359
+    },
+    {
+     "text": "Warm up.",
+     "t0": 215.519,
+     "t1": 216.058
+    },
+    {
+     "text": "Fast leg drills.",
+     "t0": 216.218,
+     "t1": 217.137
+    },
+    {
+     "text": "Three flying thirties.",
+     "t0": 217.297,
+     "t1": 218.371
+    },
+    {
+     "text": "Two wicket runs.",
+     "t0": 218.531,
+     "t1": 219.415
+    },
+    {
+     "text": "Done in under an hour.",
+     "t0": 219.575,
+     "t1": 220.51
+    }
+   ],
+   "t1": 220.67
+  },
+  {
+   "id": "cues",
+   "part": "P5",
+   "t0": 220.67,
+   "sent": [
+    {
+     "text": "And three cues.",
+     "t0": 220.67,
+     "t1": 221.489
+    },
+    {
+     "text": "Hands hip to chin.",
+     "t0": 221.649,
+     "t1": 222.616
+    },
+    {
+     "text": "Hips high.",
+     "t0": 222.776,
+     "t1": 223.338
+    },
+    {
+     "text": "Face loose.",
+     "t0": 223.498,
+     "t1": 224.157
+    }
+   ],
+   "t1": 224.317
+  },
+  {
+   "id": "film",
+   "part": "P5",
+   "t0": 224.317,
+   "sent": [
+    {
+     "text": "Film your race from the side.",
+     "t0": 224.317,
+     "t1": 225.508
+    },
+    {
+     "text": "Check the last forty meters.",
+     "t0": 225.668,
+     "t1": 226.991
+    },
+    {
+     "text": "Are you tall?",
+     "t0": 227.151,
+     "t1": 227.735
+    },
+    {
+     "text": "Are you relaxed?",
+     "t0": 227.895,
+     "t1": 228.628
+    },
+    {
+     "text": "If not, that's your work.",
+     "t0": 228.788,
+     "t1": 229.831
+    }
+   ],
+   "t1": 232.81
+  },
+  {
+   "id": "secret",
+   "part": "P6",
+   "t0": 232.81,
+   "sent": [
+    {
+     "text": "Okay.",
+     "t0": 232.81,
+     "t1": 233.338
+    },
+    {
+     "text": "The ten minutes.",
+     "t0": 233.498,
+     "t1": 234.167
+    },
+    {
+     "text": "At the twenty twenty three world championships, Sha'Carri had one of the slowest reactions in her semifinal.",
+     "t0": 234.327,
+     "t1": 239.019
+    },
+    {
+     "text": "She barely made the final.",
+     "t0": 239.179,
+     "t1": 240.302
+    }
+   ],
+   "t1": 240.462
+  },
+  {
+   "id": "ten",
+   "part": "P6",
+   "t0": 240.462,
+   "sent": [
+    {
+     "text": "Between the semifinal and the final, her coach had about ten minutes with her.",
+     "t0": 240.462,
+     "t1": 243.619
+    },
+    {
+     "text": "He didn't change everything.",
+     "t0": 243.779,
+     "t1": 244.919
+    },
+    {
+     "text": "He worked on one thing.",
+     "t0": 245.079,
+     "t1": 246.117
+    },
+    {
+     "text": "Her start.",
+     "t0": 246.277,
+     "t1": 246.826
+    }
+   ],
+   "t1": 246.986
+  },
+  {
+   "id": "ten2",
+   "part": "P6",
+   "t0": 246.986,
+   "sent": [
+    {
+     "text": "Ten minutes.",
+     "t0": 246.986,
+     "t1": 247.59
+    },
+    {
+     "text": "That is shorter than your warm up.",
+     "t0": 247.75,
+     "t1": 249.017
+    }
+   ],
+   "t1": 249.177
+  },
+  {
+   "id": "final",
+   "part": "P6",
+   "t0": 249.177,
+   "sent": [
+    {
+     "text": "Then she went out and ran ten point six five, from lane nine, and won the world title.",
+     "t0": 249.177,
+     "t1": 252.921
+    },
+    {
+     "text": "A championship record.",
+     "t0": 253.081,
+     "t1": 254.222
+    }
+   ],
+   "t1": 254.382
+  },
+  {
+   "id": "payoff",
+   "part": "P6",
+   "t0": 254.382,
+   "sent": [
+    {
+     "text": "That's the secret.",
+     "t0": 254.382,
+     "t1": 255.15
+    },
+    {
+     "text": "Don't try to fix everything at once.",
+     "t0": 255.31,
+     "t1": 256.901
+    },
+    {
+     "text": "Find your one weak spot and fix that.",
+     "t0": 257.061,
+     "t1": 258.606
+    },
+    {
+     "text": "One thing, every week.",
+     "t0": 258.766,
+     "t1": 259.809
+    }
+   ],
+   "t1": 259.969
+  },
+  {
+   "id": "recap",
+   "part": "P6",
+   "t0": 259.969,
+   "sent": [
+    {
+     "text": "So remember.",
+     "t0": 259.969,
+     "t1": 260.662
+    },
+    {
+     "text": "Fast legs.",
+     "t0": 260.822,
+     "t1": 261.518
+    },
+    {
+     "text": "Flying thirties.",
+     "t0": 261.678,
+     "t1": 262.549
+    },
+    {
+     "text": "Run tall.",
+     "t0": 262.709,
+     "t1": 263.292
+    },
+    {
+     "text": "Arms hip to chin.",
+     "t0": 263.452,
+     "t1": 264.406
+    },
+    {
+     "text": "Stay loose.",
+     "t0": 264.566,
+     "t1": 265.155
+    },
+    {
+     "text": "And fix one thing at a time.",
+     "t0": 265.315,
+     "t1": 266.625
+    }
+   ],
+   "t1": 266.785
+  },
+  {
+   "id": "cta",
+   "part": "P6",
+   "t0": 266.785,
+   "sent": [
+    {
+     "text": "Comment if Sha'Carri is the most exciting sprinter alive.",
+     "t0": 266.785,
+     "t1": 269.338
+    },
+    {
+     "text": "Follow Slider Academy for more.",
+     "t0": 269.498,
+     "t1": 271.09
+    },
+    {
+     "text": "And go get faster.",
+     "t0": 271.25,
+     "t1": 272.159
+    }
+   ],
+   "t1": 274.819
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE SPEED",
+   "say": "Part one! The speed.",
+   "lead0": 29.372,
+   "t0": 30.581,
+   "t1": 32.181
+  },
+  {
+   "part": "P2",
+   "label": "THE STRUGGLE",
+   "say": "Part two! The comeback.",
+   "lead0": 70.766,
+   "t0": 72.002,
+   "t1": 73.602
+  },
+  {
+   "part": "P3",
+   "label": "THE FORM",
+   "say": "Part three! Her form.",
+   "lead0": 109.771,
+   "t0": 111.055,
+   "t1": 112.655
+  },
+  {
+   "part": "P4",
+   "label": "THE TRAINING",
+   "say": "Part four! How she trains.",
+   "lead0": 157.991,
+   "t0": 159.483,
+   "t1": 161.083
+  },
+  {
+   "part": "P5",
+   "label": "YOUR PLAN",
+   "say": "Part five! Your plan.",
+   "lead0": 202.12,
+   "t0": 203.389,
+   "t1": 204.989
+  },
+  {
+   "part": "P6",
+   "label": "THE SECRET",
+   "say": "The ten minutes.",
+   "lead0": 230.241,
+   "t0": 231.21,
+   "t1": 232.81
+  }
+ ]
+}
