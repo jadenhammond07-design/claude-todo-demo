@@ -1,0 +1,197 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "These are the seven best college sprinters and hurdlers right now.",
+   "t0": 0.05,
+   "t1": 2.817
+  },
+  {
+   "part": "HOOK",
+   "text": "Number one just broke a world record.",
+   "t0": 2.917,
+   "t1": 4.532
+  },
+  {
+   "part": "N7",
+   "text": "Number seven.",
+   "t0": 4.752,
+   "t1": 5.432
+  },
+  {
+   "part": "N7",
+   "text": "Ja'Shaun Lloyd, Texas State.",
+   "t0": 5.532,
+   "t1": 6.824
+  },
+  {
+   "part": "N7",
+   "text": "The pink bandana.",
+   "t0": 6.924,
+   "t1": 7.893
+  },
+  {
+   "part": "N7",
+   "text": "One ten hurdles, thirteen twenty eight.",
+   "t0": 7.993,
+   "t1": 9.557
+  },
+  {
+   "part": "N6",
+   "text": "Number six.",
+   "t0": 9.777,
+   "t1": 10.371
+  },
+  {
+   "part": "N6",
+   "text": "Tate Taylor, Texas Tech.",
+   "t0": 10.471,
+   "t1": 11.691
+  },
+  {
+   "part": "N6",
+   "text": "Nine ninety two in the hundred.",
+   "t0": 11.791,
+   "t1": 13.181
+  },
+  {
+   "part": "N6",
+   "text": "World under twenty champ.",
+   "t0": 13.281,
+   "t1": 14.444
+  },
+  {
+   "part": "N5",
+   "text": "Number five.",
+   "t0": 14.664,
+   "t1": 15.322
+  },
+  {
+   "part": "N5",
+   "text": "Quincy Wilson, Maryland.",
+   "t0": 15.422,
+   "t1": 16.667
+  },
+  {
+   "part": "N5",
+   "text": "The New Balance kid.",
+   "t0": 16.767,
+   "t1": 17.68
+  },
+  {
+   "part": "N5",
+   "text": "Olympic gold at sixteen.",
+   "t0": 17.78,
+   "t1": 19.047
+  },
+  {
+   "part": "N4",
+   "text": "Number four.",
+   "t0": 19.267,
+   "t1": 19.886
+  },
+  {
+   "part": "N4",
+   "text": "Kendrick Smallwood, Texas.",
+   "t0": 19.986,
+   "t1": 21.249
+  },
+  {
+   "part": "N4",
+   "text": "Twelve ninety five in the hurdles.",
+   "t0": 21.349,
+   "t1": 22.87
+  },
+  {
+   "part": "N4",
+   "text": "Number two in the world this year.",
+   "t0": 22.97,
+   "t1": 24.373
+  },
+  {
+   "part": "N3",
+   "text": "Number three.",
+   "t0": 24.593,
+   "t1": 25.245
+  },
+  {
+   "part": "N3",
+   "text": "Kanyinsola Ajayi, Auburn.",
+   "t0": 25.345,
+   "t1": 26.967
+  },
+  {
+   "part": "N3",
+   "text": "NCAA hundred meter champ.",
+   "t0": 27.067,
+   "t1": 28.818
+  },
+  {
+   "part": "N3",
+   "text": "Nine seventy two, wind aided.",
+   "t0": 28.918,
+   "t1": 30.312
+  },
+  {
+   "part": "N2",
+   "text": "Number two.",
+   "t0": 30.532,
+   "t1": 31.143
+  },
+  {
+   "part": "N2",
+   "text": "Jaiden Reid, LSU.",
+   "t0": 31.243,
+   "t1": 32.545
+  },
+  {
+   "part": "N2",
+   "text": "Nineteen sixty three in the two hundred.",
+   "t0": 32.645,
+   "t1": 34.434
+  },
+  {
+   "part": "N2",
+   "text": "The fastest college two hundred ever.",
+   "t0": 34.534,
+   "t1": 36.268
+  },
+  {
+   "part": "N1",
+   "text": "Number one.",
+   "t0": 36.488,
+   "t1": 37.044
+  },
+  {
+   "part": "N1",
+   "text": "Ja'Kobe Tharp, Auburn.",
+   "t0": 37.144,
+   "t1": 38.324
+  },
+  {
+   "part": "N1",
+   "text": "Twelve seventy five.",
+   "t0": 38.424,
+   "t1": 39.367
+  },
+  {
+   "part": "N1",
+   "text": "A world record in the one ten hurdles, in college.",
+   "t0": 39.466,
+   "t1": 41.798
+  },
+  {
+   "part": "OUTRO",
+   "text": "Who's ranked too low?",
+   "t0": 42.018,
+   "t1": 42.893
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment your number one.",
+   "t0": 42.993,
+   "t1": 43.979
+  }
+ ],
+ "dur": 44.999
+}

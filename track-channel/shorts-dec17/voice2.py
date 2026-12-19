@@ -10,7 +10,7 @@ for name,card,txt in S:
     if card: audio.append(Z(.75)); tl.append({'card':card,'t':round(T+.02,3)}); T+=.75
     for s in [x for x in re.split(r'(?<=[.!?])\s+',txt) if x.strip()]:
         say=s
-        for a_,b_ in {'Weyand':'Why-and',"Sha'Carri":'Shuh-Carey','Usain':'Yoo-sane'}.items(): say=say.replace(a_,b_)
+        for a_,b_ in {**{'Weyand':'Why-and',"Sha'Carri":'Shuh-Carey','Usain':'Yoo-sane'},**(json.load(open('say.json')) if __import__('os').path.exists('say.json') else {})}.items(): say=say.replace(a_,b_)
         ph=k.tokenizer.phonemize(say,'en-us')
         a,_=k.create(ph,voice=V,speed=SPD,lang='en-us',is_phonemes=True); a=a.astype(np.float32)
         nz=np.where(np.abs(a)>0.01)[0]; a=a[max(0,nz[0]-120):nz[-1]+240]; a=a/np.abs(a).max()*.9

@@ -1,0 +1,1315 @@
+{
+ "dur": 305.096,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Five foot eight.",
+     "t0": 0.2,
+     "t1": 0.85
+    },
+    {
+     "text": "Thirty one years old.",
+     "t0": 1.01,
+     "t1": 1.991
+    },
+    {
+     "text": "And he ran the first sixty meters faster than Usain Bolt did in his world record.",
+     "t0": 2.151,
+     "t1": 5.931
+    }
+   ],
+   "t1": 6.091
+  },
+  {
+   "id": "who",
+   "part": "INTRO",
+   "t0": 6.091,
+   "sent": [
+    {
+     "text": "His name is Su Bingtian.",
+     "t0": 6.091,
+     "t1": 7.396
+    },
+    {
+     "text": "Nine point eight three in the Olympic semifinal.",
+     "t0": 7.556,
+     "t1": 9.661
+    },
+    {
+     "text": "The Asian record.",
+     "t0": 9.821,
+     "t1": 10.684
+    },
+    {
+     "text": "And the first Asian born man in an Olympic hundred final in eighty nine years.",
+     "t0": 10.844,
+     "t1": 14.437
+    }
+   ],
+   "t1": 14.597
+  },
+  {
+   "id": "how",
+   "part": "INTRO",
+   "t0": 14.597,
+   "sent": [
+    {
+     "text": "He's not the tallest.",
+     "t0": 14.597,
+     "t1": 15.517
+    },
+    {
+     "text": "He's not the youngest.",
+     "t0": 15.677,
+     "t1": 16.649
+    },
+    {
+     "text": "He just starts better than almost anyone who ever lived.",
+     "t0": 16.809,
+     "t1": 19.126
+    },
+    {
+     "text": "Today you're gonna learn how he did it, and how to train like him.",
+     "t0": 19.286,
+     "t1": 21.945
+    }
+   ],
+   "t1": 22.105
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 22.105,
+   "sent": [
+    {
+     "text": "But his biggest secret?",
+     "t0": 22.105,
+     "t1": 23.047
+    },
+    {
+     "text": "It's not a drill.",
+     "t0": 23.207,
+     "t1": 24.036
+    },
+    {
+     "text": "It's not a lift.",
+     "t0": 24.196,
+     "t1": 25.019
+    },
+    {
+     "text": "It's something almost nobody is willing to do.",
+     "t0": 25.179,
+     "t1": 27.171
+    },
+    {
+     "text": "I'll tell you at the very end.",
+     "t0": 27.331,
+     "t1": 28.555
+    }
+   ],
+   "t1": 28.715
+  },
+  {
+   "id": "goatq",
+   "part": "INTRO",
+   "t0": 28.715,
+   "sent": [
+    {
+     "text": "Real quick.",
+     "t0": 28.715,
+     "t1": 29.38
+    },
+    {
+     "text": "Is Su Bingtian the best starter ever?",
+     "t0": 29.54,
+     "t1": 31.268
+    },
+    {
+     "text": "Yes or no?",
+     "t0": 31.428,
+     "t1": 32.122
+    },
+    {
+     "text": "Comment now.",
+     "t0": 32.282,
+     "t1": 32.96
+    }
+   ],
+   "t1": 33.12
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 33.12,
+   "sent": [
+    {
+     "text": "Let's break down the fastest start in history.",
+     "t0": 33.12,
+     "t1": 34.906
+    }
+   ],
+   "t1": 38.037
+  },
+  {
+   "id": "split",
+   "part": "P1",
+   "t0": 38.037,
+   "sent": [
+    {
+     "text": "First, the number that broke the internet.",
+     "t0": 38.037,
+     "t1": 39.515
+    },
+    {
+     "text": "Sixty meters in six point two nine.",
+     "t0": 39.675,
+     "t1": 41.446
+    },
+    {
+     "text": "Bolt, in his nine five eight, was six point three one.",
+     "t0": 41.606,
+     "t1": 43.929
+    },
+    {
+     "text": "Su was ahead.",
+     "t0": 44.089,
+     "t1": 44.803
+    }
+   ],
+   "t1": 44.963
+  },
+  {
+   "id": "lead",
+   "part": "P1",
+   "t0": 44.963,
+   "sent": [
+    {
+     "text": "In a hundred meter race, that is huge.",
+     "t0": 44.963,
+     "t1": 46.588
+    },
+    {
+     "text": "Win the first sixty, and everybody else spends the rest of the race chasing you.",
+     "t0": 46.748,
+     "t1": 50.002
+    }
+   ],
+   "t1": 50.162
+  },
+  {
+   "id": "low",
+   "part": "P1",
+   "t0": 50.162,
+   "sent": [
+    {
+     "text": "So what's he doing?",
+     "t0": 50.162,
+     "t1": 51.013
+    },
+    {
+     "text": "Watch his head.",
+     "t0": 51.173,
+     "t1": 51.948
+    },
+    {
+     "text": "When he pushes out of the blocks, his head stays down.",
+     "t0": 52.108,
+     "t1": 54.298
+    },
+    {
+     "text": "His hands stay low.",
+     "t0": 54.458,
+     "t1": 55.523
+    },
+    {
+     "text": "He stays low for a long time, like he's pushing a car.",
+     "t0": 55.683,
+     "t1": 58.05
+    }
+   ],
+   "t1": 58.21
+  },
+  {
+   "id": "rise",
+   "part": "P1",
+   "t0": 58.21,
+   "sent": [
+    {
+     "text": "He doesn't pop up.",
+     "t0": 58.21,
+     "t1": 59.071
+    },
+    {
+     "text": "He rises slowly, a little more every step, for about thirty meters.",
+     "t0": 59.231,
+     "t1": 62.192
+    }
+   ],
+   "t1": 62.352
+  },
+  {
+   "id": "steps",
+   "part": "P1",
+   "t0": 62.352,
+   "sent": [
+    {
+     "text": "And his first steps are short and violent.",
+     "t0": 62.352,
+     "t1": 64.112
+    },
+    {
+     "text": "No long reaching steps.",
+     "t0": 64.272,
+     "t1": 65.487
+    },
+    {
+     "text": "Quick pushes, each one a little longer than the last.",
+     "t0": 65.647,
+     "t1": 67.718
+    },
+    {
+     "text": "Like running up stairs.",
+     "t0": 67.878,
+     "t1": 68.87
+    }
+   ],
+   "t1": 69.03
+  },
+  {
+   "id": "drill1",
+   "part": "P1",
+   "t0": 69.03,
+   "sent": [
+    {
+     "text": "Here's your first drill.",
+     "t0": 69.03,
+     "t1": 70.01
+    },
+    {
+     "text": "Wall drives.",
+     "t0": 70.17,
+     "t1": 70.932
+    },
+    {
+     "text": "Lean into a wall at forty five degrees, one straight line from head to heel.",
+     "t0": 71.092,
+     "t1": 74.444
+    },
+    {
+     "text": "Drive one knee up, then switch, fast.",
+     "t0": 74.604,
+     "t1": 76.19
+    },
+    {
+     "text": "Three sets of ten.",
+     "t0": 76.35,
+     "t1": 77.276
+    }
+   ],
+   "t1": 77.436
+  },
+  {
+   "id": "drill1b",
+   "part": "P1",
+   "t0": 77.436,
+   "sent": [
+    {
+     "text": "That teaches you the lean.",
+     "t0": 77.436,
+     "t1": 78.439
+    },
+    {
+     "text": "Head, hips and ankles in one line.",
+     "t0": 78.599,
+     "t1": 80.142
+    },
+    {
+     "text": "That's the Su shape.",
+     "t0": 80.302,
+     "t1": 81.185
+    }
+   ],
+   "t1": 84.449
+  },
+  {
+   "id": "rem1",
+   "part": "P2",
+   "t0": 84.449,
+   "sent": [
+    {
+     "text": "And stay with me, because the biggest secret is still coming at the end.",
+     "t0": 84.449,
+     "t1": 87.249
+    }
+   ],
+   "t1": 87.409
+  },
+  {
+   "id": "push",
+   "part": "P2",
+   "t0": 87.409,
+   "sent": [
+    {
+     "text": "Now the science.",
+     "t0": 87.409,
+     "t1": 88.191
+    },
+    {
+     "text": "Quick, I promise.",
+     "t0": 88.351,
+     "t1": 89.189
+    },
+    {
+     "text": "To speed up, you push the ground back, not down.",
+     "t0": 89.349,
+     "t1": 91.378
+    },
+    {
+     "text": "Low body, more push back.",
+     "t0": 91.538,
+     "t1": 92.778
+    },
+    {
+     "text": "That's it.",
+     "t0": 92.938,
+     "t1": 93.45
+    },
+    {
+     "text": "That's the whole physics class.",
+     "t0": 93.61,
+     "t1": 94.808
+    },
+    {
+     "text": "You passed.",
+     "t0": 94.968,
+     "t1": 95.504
+    }
+   ],
+   "t1": 95.664
+  },
+  {
+   "id": "shin",
+   "part": "P2",
+   "t0": 95.664,
+   "sent": [
+    {
+     "text": "Watch his shins.",
+     "t0": 95.664,
+     "t1": 96.463
+    },
+    {
+     "text": "On every step out of the blocks, his shin leans forward at the same angle as his body.",
+     "t0": 96.623,
+     "t1": 100.459
+    },
+    {
+     "text": "Like an arrow.",
+     "t0": 100.619,
+     "t1": 101.341
+    }
+   ],
+   "t1": 101.501
+  },
+  {
+   "id": "hands",
+   "part": "P2",
+   "t0": 101.501,
+   "sent": [
+    {
+     "text": "And his hands stay low and drive back hard.",
+     "t0": 101.501,
+     "t1": 103.51
+    },
+    {
+     "text": "If your hands fly up to your face early, your body pops up with them.",
+     "t0": 103.67,
+     "t1": 106.497
+    }
+   ],
+   "t1": 106.657
+  },
+  {
+   "id": "eyes",
+   "part": "P2",
+   "t0": 106.657,
+   "sent": [
+    {
+     "text": "His eyes look at the track a few meters ahead, not at the finish line.",
+     "t0": 106.657,
+     "t1": 109.493
+    },
+    {
+     "text": "Look up too early, and your hips stop pushing.",
+     "t0": 109.653,
+     "t1": 111.5
+    }
+   ],
+   "t1": 111.66
+  },
+  {
+   "id": "drill2",
+   "part": "P2",
+   "t0": 111.66,
+   "sent": [
+    {
+     "text": "Drill two.",
+     "t0": 111.66,
+     "t1": 112.29
+    },
+    {
+     "text": "Sled pushes or sled pulls.",
+     "t0": 112.45,
+     "t1": 113.804
+    },
+    {
+     "text": "Ten to twenty meters, heavy enough that you have to stay low.",
+     "t0": 113.964,
+     "t1": 116.597
+    },
+    {
+     "text": "Four to six reps, full rest.",
+     "t0": 116.757,
+     "t1": 118.125
+    }
+   ],
+   "t1": 118.285
+  },
+  {
+   "id": "drill2b",
+   "part": "P2",
+   "t0": 118.285,
+   "sent": [
+    {
+     "text": "No sled?",
+     "t0": 118.285,
+     "t1": 118.939
+    },
+    {
+     "text": "A partner holds a band around your waist.",
+     "t0": 119.099,
+     "t1": 120.871
+    },
+    {
+     "text": "Same idea.",
+     "t0": 121.031,
+     "t1": 121.763
+    },
+    {
+     "text": "You'll feel it in two steps.",
+     "t0": 121.923,
+     "t1": 123.089
+    }
+   ],
+   "t1": 123.249
+  },
+  {
+   "id": "popq",
+   "part": "P2",
+   "t0": 123.249,
+   "sent": [
+    {
+     "text": "So be honest.",
+     "t0": 123.249,
+     "t1": 123.938
+    },
+    {
+     "text": "Do you pop up too early out of the blocks?",
+     "t0": 124.098,
+     "t1": 125.865
+    },
+    {
+     "text": "Comment yes or no.",
+     "t0": 126.025,
+     "t1": 127.052
+    },
+    {
+     "text": "I did.",
+     "t0": 127.212,
+     "t1": 127.723
+    }
+   ],
+   "t1": 131.281
+  },
+  {
+   "id": "legend",
+   "part": "P3",
+   "t0": 131.281,
+   "sent": [
+    {
+     "text": "Now let's talk about how crazy his career really is.",
+     "t0": 131.281,
+     "t1": 133.527
+    }
+   ],
+   "t1": 133.687
+  },
+  {
+   "id": "sub10",
+   "part": "P3",
+   "t0": 133.687,
+   "sent": [
+    {
+     "text": "In twenty fifteen, he ran nine point nine nine.",
+     "t0": 133.687,
+     "t1": 135.688
+    },
+    {
+     "text": "The first Asian born sprinter ever to break ten seconds.",
+     "t0": 135.848,
+     "t1": 138.525
+    }
+   ],
+   "t1": 138.685
+  },
+  {
+   "id": "indoor",
+   "part": "P3",
+   "t0": 138.685,
+   "sent": [
+    {
+     "text": "In twenty eighteen, he won silver at the World Indoors in the sixty.",
+     "t0": 138.685,
+     "t1": 141.577
+    },
+    {
+     "text": "Six point four two.",
+     "t0": 141.737,
+     "t1": 142.767
+    }
+   ],
+   "t1": 142.927
+  },
+  {
+   "id": "tokyo",
+   "part": "P3",
+   "t0": 142.927,
+   "sent": [
+    {
+     "text": "And then Tokyo.",
+     "t0": 142.927,
+     "t1": 143.789
+    },
+    {
+     "text": "Thirty one years old.",
+     "t0": 143.949,
+     "t1": 144.931
+    },
+    {
+     "text": "Nine point eight three in the semifinal.",
+     "t0": 145.091,
+     "t1": 146.81
+    },
+    {
+     "text": "He won his heat, against guys who were taller, younger and bigger.",
+     "t0": 146.97,
+     "t1": 149.638
+    }
+   ],
+   "t1": 149.798
+  },
+  {
+   "id": "final",
+   "part": "P3",
+   "t0": 149.798,
+   "sent": [
+    {
+     "text": "He finished sixth in the final.",
+     "t0": 149.798,
+     "t1": 151.052
+    },
+    {
+     "text": "But the whole world was talking about his start.",
+     "t0": 151.212,
+     "t1": 153.017
+    }
+   ],
+   "t1": 153.177
+  },
+  {
+   "id": "age",
+   "part": "P3",
+   "t0": 153.177,
+   "sent": [
+    {
+     "text": "Think about that.",
+     "t0": 153.177,
+     "t1": 153.892
+    },
+    {
+     "text": "Most sprinters peak in their mid twenties.",
+     "t0": 154.052,
+     "t1": 155.707
+    },
+    {
+     "text": "Su ran the fastest race of his life at thirty one.",
+     "t0": 155.867,
+     "t1": 158.233
+    },
+    {
+     "text": "That almost never happens.",
+     "t0": 158.393,
+     "t1": 159.571
+    }
+   ],
+   "t1": 159.731
+  },
+  {
+   "id": "legendq",
+   "part": "P3",
+   "t0": 159.731,
+   "sent": [
+    {
+     "text": "So tell me.",
+     "t0": 159.731,
+     "t1": 160.445
+    },
+    {
+     "text": "Should Su be named with the greatest sprinters ever?",
+     "t0": 160.605,
+     "t1": 162.518
+    },
+    {
+     "text": "Comment yes or no.",
+     "t0": 162.678,
+     "t1": 163.705
+    }
+   ],
+   "t1": 167.132
+  },
+  {
+   "id": "coach",
+   "part": "P4",
+   "t0": 167.132,
+   "sent": [
+    {
+     "text": "Around twenty seventeen, Su started working with American coach Randy Huntington.",
+     "t0": 167.132,
+     "t1": 170.719
+    },
+    {
+     "text": "And in his late twenties, when most sprinters stop improving, he got way faster.",
+     "t0": 170.879,
+     "t1": 174.261
+    }
+   ],
+   "t1": 174.421
+  },
+  {
+   "id": "cycle",
+   "part": "P4",
+   "t0": 174.421,
+   "sent": [
+    {
+     "text": "Huntington used short cycles.",
+     "t0": 174.421,
+     "t1": 175.776
+    },
+    {
+     "text": "One day for acceleration.",
+     "t0": 175.936,
+     "t1": 177.28
+    },
+    {
+     "text": "One day for heavy power lifting.",
+     "t0": 177.44,
+     "t1": 178.94
+    },
+    {
+     "text": "One day for short speed endurance.",
+     "t0": 179.1,
+     "t1": 180.59
+    },
+    {
+     "text": "Then upper body and recovery.",
+     "t0": 180.75,
+     "t1": 182.127
+    }
+   ],
+   "t1": 182.287
+  },
+  {
+   "id": "ankle",
+   "part": "P4",
+   "t0": 182.287,
+   "sent": [
+    {
+     "text": "And they trained his lower legs like crazy.",
+     "t0": 182.287,
+     "t1": 184.156
+    },
+    {
+     "text": "Strong, stiff ankles.",
+     "t0": 184.316,
+     "t1": 185.358
+    },
+    {
+     "text": "Think of a pogo stick.",
+     "t0": 185.518,
+     "t1": 186.536
+    },
+    {
+     "text": "A stiff spring gives the ground back to you faster.",
+     "t0": 186.696,
+     "t1": 188.773
+    }
+   ],
+   "t1": 188.933
+  },
+  {
+   "id": "lift",
+   "part": "P4",
+   "t0": 188.933,
+   "sent": [
+    {
+     "text": "In the weight room, think power, not size.",
+     "t0": 188.933,
+     "t1": 190.597
+    },
+    {
+     "text": "Squats and cleans, low reps, and move the bar fast.",
+     "t0": 190.757,
+     "t1": 193.062
+    }
+   ],
+   "t1": 193.222
+  },
+  {
+   "id": "drill3",
+   "part": "P4",
+   "t0": 193.222,
+   "sent": [
+    {
+     "text": "Drill three.",
+     "t0": 193.222,
+     "t1": 193.897
+    },
+    {
+     "text": "Pogo hops.",
+     "t0": 194.057,
+     "t1": 194.803
+    },
+    {
+     "text": "Stay on the balls of your feet, knees almost straight, bounce fast.",
+     "t0": 194.963,
+     "t1": 197.628
+    },
+    {
+     "text": "Three sets of twenty.",
+     "t0": 197.788,
+     "t1": 198.783
+    },
+    {
+     "text": "Then single leg hops.",
+     "t0": 198.943,
+     "t1": 200.106
+    }
+   ],
+   "t1": 200.266
+  },
+  {
+   "id": "smart",
+   "part": "P4",
+   "t0": 200.266,
+   "sent": [
+    {
+     "text": "And here's what Su says about training.",
+     "t0": 200.266,
+     "t1": 201.833
+    },
+    {
+     "text": "Training smart means doing the technique right, not doing a lot.",
+     "t0": 201.993,
+     "t1": 204.646
+    },
+    {
+     "text": "You save your strength, and you recover faster.",
+     "t0": 204.806,
+     "t1": 206.733
+    }
+   ],
+   "t1": 206.893
+  },
+  {
+   "id": "recover",
+   "part": "P4",
+   "t0": 206.893,
+   "sent": [
+    {
+     "text": "So recovery was part of the plan, not an afterthought.",
+     "t0": 206.893,
+     "t1": 209.199
+    },
+    {
+     "text": "Sleep, food, and easy days, so every fast day is actually fast.",
+     "t0": 209.359,
+     "t1": 212.331
+    }
+   ],
+   "t1": 212.491
+  },
+  {
+   "id": "prof",
+   "part": "P4",
+   "t0": 212.491,
+   "sent": [
+    {
+     "text": "Oh, and he's also a university professor.",
+     "t0": 212.491,
+     "t1": 214.418
+    },
+    {
+     "text": "He even wrote a science paper about his own sprinting.",
+     "t0": 214.578,
+     "t1": 216.797
+    },
+    {
+     "text": "Imagine getting graded by the guy who just beat you.",
+     "t0": 216.957,
+     "t1": 219.253
+    }
+   ],
+   "t1": 222.663
+  },
+  {
+   "id": "rem2",
+   "part": "P5",
+   "t0": 222.663,
+   "sent": [
+    {
+     "text": "Almost at the biggest secret.",
+     "t0": 222.663,
+     "t1": 223.843
+    },
+    {
+     "text": "Don't leave now.",
+     "t0": 224.003,
+     "t1": 224.777
+    }
+   ],
+   "t1": 224.937
+  },
+  {
+   "id": "week",
+   "part": "P5",
+   "t0": 224.937,
+   "sent": [
+    {
+     "text": "Here's your week.",
+     "t0": 224.937,
+     "t1": 225.617
+    },
+    {
+     "text": "Day one, starts and acceleration.",
+     "t0": 225.777,
+     "t1": 227.364
+    },
+    {
+     "text": "Day two, heavy lifting and pogo hops.",
+     "t0": 227.524,
+     "t1": 229.35
+    },
+    {
+     "text": "Day three, rest.",
+     "t0": 229.51,
+     "t1": 230.36
+    },
+    {
+     "text": "Day four, sleds and short sprints.",
+     "t0": 230.52,
+     "t1": 232.035
+    },
+    {
+     "text": "Day five, light.",
+     "t0": 232.195,
+     "t1": 232.913
+    }
+   ],
+   "t1": 233.073
+  },
+  {
+   "id": "starts",
+   "part": "P5",
+   "t0": 233.073,
+   "sent": [
+    {
+     "text": "On start days, keep it short and fast.",
+     "t0": 233.073,
+     "t1": 234.791
+    },
+    {
+     "text": "Six to eight starts, ten to thirty meters, full rest.",
+     "t0": 234.951,
+     "t1": 237.25
+    },
+    {
+     "text": "Quality over quantity.",
+     "t0": 237.41,
+     "t1": 238.505
+    }
+   ],
+   "t1": 238.665
+  },
+  {
+   "id": "fall",
+   "part": "P5",
+   "t0": 238.665,
+   "sent": [
+    {
+     "text": "No blocks?",
+     "t0": 238.665,
+     "t1": 239.357
+    },
+    {
+     "text": "Do falling starts.",
+     "t0": 239.517,
+     "t1": 240.476
+    },
+    {
+     "text": "Stand tall, lean forward until you have to catch yourself, then explode for twenty meters.",
+     "t0": 240.636,
+     "t1": 244.646
+    },
+    {
+     "text": "Same low shape.",
+     "t0": 244.806,
+     "t1": 245.683
+    },
+    {
+     "text": "Same push back.",
+     "t0": 245.843,
+     "t1": 246.658
+    }
+   ],
+   "t1": 246.818
+  },
+  {
+   "id": "cues",
+   "part": "P5",
+   "t0": 246.818,
+   "sent": [
+    {
+     "text": "And use his three cues.",
+     "t0": 246.818,
+     "t1": 247.943
+    },
+    {
+     "text": "Head down.",
+     "t0": 248.103,
+     "t1": 248.705
+    },
+    {
+     "text": "Hands low.",
+     "t0": 248.865,
+     "t1": 249.491
+    },
+    {
+     "text": "Push back.",
+     "t0": 249.651,
+     "t1": 250.116
+    }
+   ],
+   "t1": 250.276
+  },
+  {
+   "id": "film",
+   "part": "P5",
+   "t0": 250.276,
+   "sent": [
+    {
+     "text": "And film yourself.",
+     "t0": 250.276,
+     "t1": 251.144
+    },
+    {
+     "text": "Check your first three steps.",
+     "t0": 251.304,
+     "t1": 252.492
+    },
+    {
+     "text": "Head down?",
+     "t0": 252.652,
+     "t1": 253.243
+    },
+    {
+     "text": "Hands low?",
+     "t0": 253.403,
+     "t1": 254.021
+    },
+    {
+     "text": "If not, that is your next practice.",
+     "t0": 254.181,
+     "t1": 255.672
+    }
+   ],
+   "t1": 255.832
+  },
+  {
+   "id": "hotq",
+   "part": "P5",
+   "t0": 255.832,
+   "sent": [
+    {
+     "text": "Hot take.",
+     "t0": 255.832,
+     "t1": 256.356
+    },
+    {
+     "text": "Short sprinters should almost never run long reps in practice.",
+     "t0": 256.516,
+     "t1": 259.264
+    },
+    {
+     "text": "Agree or disagree?",
+     "t0": 259.424,
+     "t1": 260.425
+    },
+    {
+     "text": "Comment.",
+     "t0": 260.585,
+     "t1": 261.038
+    }
+   ],
+   "t1": 264.183
+  },
+  {
+   "id": "secret",
+   "part": "P6",
+   "t0": 264.183,
+   "sent": [
+    {
+     "text": "Okay.",
+     "t0": 264.183,
+     "t1": 264.712
+    },
+    {
+     "text": "The biggest secret.",
+     "t0": 264.872,
+     "t1": 265.708
+    },
+    {
+     "text": "Su changed which foot goes in front in the blocks.",
+     "t0": 265.868,
+     "t1": 268.002
+    },
+    {
+     "text": "His whole career was built on the other foot.",
+     "t0": 268.162,
+     "t1": 269.871
+    },
+    {
+     "text": "And he switched it.",
+     "t0": 270.031,
+     "t1": 270.813
+    }
+   ],
+   "t1": 270.973
+  },
+  {
+   "id": "worse",
+   "part": "P6",
+   "t0": 270.973,
+   "sent": [
+    {
+     "text": "And at first, he got slower.",
+     "t0": 270.973,
+     "t1": 272.169
+    },
+    {
+     "text": "A lot slower.",
+     "t0": 272.329,
+     "t1": 273.093
+    },
+    {
+     "text": "It looked like a huge mistake.",
+     "t0": 273.253,
+     "t1": 274.611
+    }
+   ],
+   "t1": 274.771
+  },
+  {
+   "id": "walk",
+   "part": "P6",
+   "t0": 274.771,
+   "sent": [
+    {
+     "text": "But he kept going.",
+     "t0": 274.771,
+     "t1": 275.653
+    },
+    {
+     "text": "His old coach said Su practiced his start even while walking around, and thought about it at night.",
+     "t0": 275.813,
+     "t1": 280.017
+    }
+   ],
+   "t1": 280.177
+  },
+  {
+   "id": "walk2",
+   "part": "P6",
+   "t0": 280.177,
+   "sent": [
+    {
+     "text": "Think about that.",
+     "t0": 280.177,
+     "t1": 280.892
+    },
+    {
+     "text": "Thousands of reps, just to make one new start feel normal.",
+     "t0": 281.052,
+     "t1": 283.571
+    }
+   ],
+   "t1": 283.731
+  },
+  {
+   "id": "payoff",
+   "part": "P6",
+   "t0": 283.731,
+   "sent": [
+    {
+     "text": "That's the secret.",
+     "t0": 283.731,
+     "t1": 284.5
+    },
+    {
+     "text": "He was willing to get worse to get better.",
+     "t0": 284.66,
+     "t1": 286.225
+    },
+    {
+     "text": "Most people quit when a change makes them slower.",
+     "t0": 286.385,
+     "t1": 288.408
+    },
+    {
+     "text": "Su didn't, and he ran the fastest start ever recorded.",
+     "t0": 288.568,
+     "t1": 290.926
+    }
+   ],
+   "t1": 291.086
+  },
+  {
+   "id": "recap",
+   "part": "P6",
+   "t0": 291.086,
+   "sent": [
+    {
+     "text": "So remember.",
+     "t0": 291.086,
+     "t1": 291.779
+    },
+    {
+     "text": "Stay low.",
+     "t0": 291.939,
+     "t1": 292.601
+    },
+    {
+     "text": "Hands low.",
+     "t0": 292.761,
+     "t1": 293.387
+    },
+    {
+     "text": "Push back.",
+     "t0": 293.547,
+     "t1": 294.012
+    },
+    {
+     "text": "Strong ankles.",
+     "t0": 294.172,
+     "t1": 295.002
+    },
+    {
+     "text": "Train smart, not a lot.",
+     "t0": 295.162,
+     "t1": 296.235
+    },
+    {
+     "text": "And don't quit when it gets worse.",
+     "t0": 296.395,
+     "t1": 297.727
+    }
+   ],
+   "t1": 297.887
+  },
+  {
+   "id": "cta",
+   "part": "P6",
+   "t0": 297.887,
+   "sent": [
+    {
+     "text": "Comment if Su is the best starter ever.",
+     "t0": 297.887,
+     "t1": 299.614
+    },
+    {
+     "text": "Follow Slider Academy for more.",
+     "t0": 299.774,
+     "t1": 301.366
+    },
+    {
+     "text": "And go get faster.",
+     "t0": 301.526,
+     "t1": 302.436
+    }
+   ],
+   "t1": 305.096
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE START",
+   "say": "Part one! The start.",
+   "lead0": 35.316,
+   "t0": 36.437,
+   "t1": 38.037
+  },
+  {
+   "part": "P2",
+   "label": "THE DRIVE",
+   "say": "Part two! The drive.",
+   "lead0": 81.595,
+   "t0": 82.849,
+   "t1": 84.449
+  },
+  {
+   "part": "P3",
+   "label": "THE LEGEND",
+   "say": "Part three! Why he's a legend.",
+   "lead0": 128.133,
+   "t0": 129.681,
+   "t1": 131.281
+  },
+  {
+   "part": "P4",
+   "label": "THE TRAINING",
+   "say": "Part four! How he trained.",
+   "lead0": 164.115,
+   "t0": 165.532,
+   "t1": 167.132
+  },
+  {
+   "part": "P5",
+   "label": "TRAIN LIKE SU",
+   "say": "Part five! Your Su week.",
+   "lead0": 219.663,
+   "t0": 221.063,
+   "t1": 222.663
+  },
+  {
+   "part": "P6",
+   "label": "THE SECRET",
+   "say": "The biggest secret.",
+   "lead0": 261.448,
+   "t0": 262.583,
+   "t1": 264.183
+  }
+ ]
+}
