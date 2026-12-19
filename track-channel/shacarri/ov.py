@@ -125,11 +125,12 @@ def listbox(img,title,items,tt_items,tt,side='R',gap=84):
         txt(d,(x0+off+100+(1-ki)*40,y),s,font('eb',46),fill=WH+(int(255*ki),),anchor='lm')
     img.alpha_composite(L)
 # ---------------- captions (chunked, highlighted word by proportional timing) ----------------
-NUMS=[('Five foot eight','5\'8"'),('Thirty one','31'),('thirty one','31'),('nine point eight three','9.83'),('Nine point eight three','9.83'),('nine point nine nine','9.99'),
- ('six point two nine','6.29'),('six point three one','6.31'),('six point four two','6.42'),('Six point four two','6.42'),('nine five eight','9.58'),('eighty nine','89'),
- ('twenty fifteen','2015'),('twenty eighteen','2018'),('twenty seventeen','2017'),('forty five','45'),('Four to six','4 to 6'),('Six to eight','6 to 8'),
- ('ten to thirty','10 to 30'),('Ten to twenty','10 to 20'),('sets of ten','sets of 10'),('sets of twenty','sets of 20'),('Three sets','3 sets'),
- ('hundred','100'),('sixty','60'),('thirty','30'),('twenty meters','20 meters'),('three cues','3 cues'),('three steps','3 steps'),('two steps','2 steps')]
+NUMS=[('Ten point six five','10.65'),('ten point six five','10.65'),('ten eight seven','10.87'),('ten seventy five','10.75'),('twenty nineteen','2019'),('twenty twenty one','2021'),
+ ('twenty twenty three','2023'),('sixty to a hundred','60 to 100'),('Nineteen years','19 years'),('Four reps','4 reps'),('Three to four','3 to 4'),('twenty meters','20 meters'),
+ ('thirty meters','30 meters'),('five to six feet','5 to 6 feet'),('Four to six','4 to 6'),('One twenties','120s'),('one fifties','150s'),('One fifties','150s'),('one fifty','150'),
+ ('ninety five percent','95%'),('ninety percent','90%'),('eight to ten','8 to 10'),('Ten meters','10 meters'),('Eight reps','8 reps'),('forty meters','40 meters'),
+ ('thirty','30'),('Three times','3 x'),('three cues','3 cues'),('Three flying','3 flying'),('Two wicket','2 wicket'),('Ten minutes','10 minutes'),('ten minutes','10 minutes'),
+ ('lane nine','lane 9'),('Lane nine','Lane 9'),('LSU','LSU'),('NCAA','NCAA')]
 def numify(s):
     for a,b in NUMS: s=re.sub(r'\b'+a+r'\b',b,s)
     return s
@@ -206,7 +207,7 @@ def ov3d(img,s,f,t):
         if ty=='pill' and tt>=0:
             k=back(cl(tt/.3)); pulse=1+.035*math.sin(tt*7); P2=Image.new('RGBA',(1120,190),(0,0,0,0)); g=ImageDraw.Draw(P2)
             g.rounded_rectangle([6,6,1114,184],92,fill=(10,10,14,235),outline=OR,width=7)
-            txt(g,(560,62),'COMING UP AT THE END',font('eb',40),fill=OR); txt(g,(560,128),'THE BIGGEST SECRET',font('an',78))
+            txt(g,(560,62),'COMING UP AT THE END',font('eb',40),fill=OR); txt(g,(560,128),'THE 10 MINUTES',font('an',78))
             scaled_paste(img,P2,k*pulse,W/2,200); continue
         if ty=='stamp': stamp(img,e[2],e[3],tt)
         elif ty=='card': card(img,e[2],e[3],tt,y=(e[4] if len(e)>4 else 150))
@@ -284,8 +285,8 @@ def ov3d(img,s,f,t):
             scaled_paste(img,L,.6+.4*k,W/2,330,alpha=cl(tt/.1))
             if tt>1.0: xmark(d,W/2-800+470+font('bi',84).getlength(e[3])+70,330+30,36*eo((tt-1)/.2),w=16)
         elif ty=='recap' and tt>=0:
-            items=['STAY LOW','HANDS LOW','PUSH BACK','STRONG ANKLES','TRAIN SMART, NOT A LOT',"DON'T QUIT WHEN IT GETS WORSE"]
-            listbox(img,'SU START CHECKLIST',items,[tb-st_t(s,i+1) for i in range(6)],tt,gap=78)
+            items=['FAST LEGS','FLYING 30s','RUN TALL','ARMS HIP TO CHIN','STAY LOOSE','FIX ONE THING AT A TIME']
+            listbox(img,"SHA'CARRI CHECKLIST",items,[tb-st_t(s,i+1) for i in range(6)],tt,gap=78)
         elif ty=='fly' and tt>=0:
             k=eo(tt/.4); y=230; x0,x1=260,1660; d.rounded_rectangle([x0-20,y-60,x1+20,y+70],20,fill=(10,10,14,220))
             xm=x0+(x1-x0)*.4; d.rectangle([x0,y-8,x0+(xm-x0)*min(1,k*2),y+8],fill=(120,120,130)); d.rectangle([xm,y-8,xm+(x1-xm)*cl(k*2-1),y+8],fill=OR)
@@ -475,7 +476,7 @@ def g_cta(img,tb,s):
         txt(d,(W/2,880),'OR GET CAUGHT ON THE STRAIGHT',font('bi',56),fill=WH,sw=6)
 GFX={'title':g_title,'speedo':g_speedo,'closer':g_closer,'watch':g_watch,'watch2':g_watch2,'splits':g_splits,'wind':g_wind,'react':g_react,'harvard':g_harvard,
      'steps':g_steps,'decel':g_decel,'race':g_race,'kerley':g_kerley,'powell':g_powell,'sleep':g_sleep,'nuggets':g_nuggets,'cta':g_cta}
-import gfxsu; gfxsu.__dict__.update({k:v for k,v in globals().items() if not k.startswith('__')}); GFX.update(gfxsu.GFXSU)
+import gfxsha; gfxsha.__dict__.update({k:v for k,v in globals().items() if not k.startswith('__')}); GFX.update(gfxsha.GFXSU)
 LOOKC={'P2':(170,60,255),'P4':(40,120,255),'P6':(40,230,160)}
 SST=[x['t0'] for b in TL['beats'] for x in b['sent']]
 FS=[None]*int(math.ceil(DUR*FPS)+2)

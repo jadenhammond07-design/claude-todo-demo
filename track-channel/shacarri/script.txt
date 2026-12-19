@@ -25,6 +25,8 @@ Her secret weapon is fast legs. Quick ground contacts. Her feet hit the track an
 Here's your first drill. Fast leg drills. Jog, then cycle one leg as fast as you can for three steps. Switch. Four reps each leg.
 @drill1b
 Then flying thirties. Build up for twenty meters, then sprint thirty meters all out. Three to four reps, full rest. That's how you build top speed.
+@drill1c
+Walk back between reps. Fresh legs only. Tired top speed work just teaches you to be slow.
 
 [P2|THE STRUGGLE|Part two! The comeback.]
 @rem1
@@ -35,6 +37,8 @@ In twenty nineteen, as a freshman at LSU, she ran ten seventy five and won the N
 In twenty twenty one, she won the Olympic Trials. Then a positive test for marijuana, right after learning her mom had died, kept her out of the Tokyo Olympics.
 @low
 The next year was rough. She didn't even make the team for the world championships. A lot of people said she was done.
+@low2
+She was getting roasted online. Every race, people waited for her to lose.
 @better
 Then she came back, and said it best herself. I'm not back. I'm better.
 @style
@@ -59,10 +63,14 @@ If your start is your weakness too, do reaction starts. A partner claps, you go.
 Drill two. Wicket runs. Put small hurdles or cones about six feet apart. Run through them tall and fast. Four to six reps.
 @drill2b
 They teach you to run tall and fast with the right stride length. You can't cheat them.
+@drill2c
+Start with the wickets about five to six feet apart. As you get faster, move them out a little.
 
 [P4|THE TRAINING|Part four! How she trains.]
 @coach
 She trains with coach Dennis Mitchell, a former Olympic sprinter. His group runs fast, but they train smart.
+@group
+And the training is simple. Run fast. Rest a lot. Do it again. No junk miles, no running until you puke.
 @week
 A sprinter week like hers looks like this. Day one, acceleration. Day two, weights. Day three, recovery. Day four, top speed. Day five, speed endurance like one fifties.
 @lift
@@ -73,6 +81,8 @@ And speed endurance is what lets her hold that speed at the end. One twenties an
 And the mental side. She talks about blocking out the noise and running her own race. Eyes in your own lane.
 @drill3
 Drill three. Three times one fifty at about ninety percent. Rest eight to ten minutes. Focus on staying relaxed at the end.
+@se2
+If your last thirty meters fall apart, the reps are too fast. Slow down a little, and stay smooth.
 @hotq
 Hot take. Top speed matters more than the start in the hundred. Agree or disagree? Comment.
 
@@ -87,6 +97,8 @@ Sample top speed day. Warm up. Fast leg drills. Three flying thirties. Two wicke
 And three cues. Hands hip to chin. Hips high. Face loose.
 @film
 Film your race from the side. Check the last forty meters. Are you tall? Are you relaxed? If not, that's your work.
+@check
+Then pick one thing to fix this week. Just one. You will see why in a second.
 
 [P6|THE SECRET|The ten minutes.]
 @secret
@@ -97,6 +109,8 @@ Between the semifinal and the final, her coach had about ten minutes with her. H
 Ten minutes. That is shorter than your warm up.
 @final
 Then she went out and ran ten point six five, from lane nine, and won the world title. A championship record.
+@lane9
+Lane nine is way out on the edge. She could barely see anyone. She just ran her own race.
 @payoff
 That's the secret. Don't try to fix everything at once. Find your one weak spot and fix that. One thing, every week.
 @recap

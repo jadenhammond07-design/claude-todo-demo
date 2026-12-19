@@ -243,3 +243,128 @@ def g_ctasu(img,tb,s):
         scaled_paste(img,B,kk*pulse,W/2,740); txt(d,(W/2,880),'HEAD DOWN. HANDS LOW. PUSH BACK.',font('bi',50),fill=WH,sw=6)
 GFXSU={'title':g_titlesu,'poll':g_poll,'split60':g_split60,'physics':g_physics,'career':g_career,'age':g_age,'cycle':g_cycle,'quote':g_quote,
        'paper':g_paper,'week':g_weeksu,'cues':g_cues,'hottake':g_hottake,'feet':g_feet,'curve':g_curve,'cta':g_ctasu}
+# ================= Sha'Carri graphics =================
+POLL.update({'excite':("MOST EXCITING SPRINTER ALIVE?",('YES',GRN),('NO',RED)),
+             'comeback':('BEST COMEBACK IN TRACK?',('YES',GRN),('NO',RED)),
+             'hot2':('TOP SPEED > START IN THE 100?',('AGREE',GRN),('DISAGREE',RED))})
+def g_poll2(img,tb,s):
+    m=s['ex']['m']; poll_draw(img,tb,s,m,st_t(s,1),st_t(s,2),st_t(s,2)+.5,st_t(s,3))
+def g_titlesha(img,tb,s):
+    k=back(tb/.3); L=Image.new('RGBA',(1800,620),(0,0,0,0)); g=ImageDraw.Draw(L)
+    txt(g,(900,180),"SHA'CARRI",font('an',260),fill=WH,sw=12)
+    scaled_paste(img,L,2.2-1.2*k if tb<.3 else 1,W/2,360,alpha=cl(tb/.1))
+    d=ImageDraw.Draw(img)
+    if tb>.4:
+        v=max(10.65,12.5-(tb-.4)*2.4) if tb<1.2 else 10.65
+        txt(d,(W/2,610),f'{v:.2f}',font('an',170),fill=OR,sw=8); txt(d,(W/2,720),'WORLD CHAMPION · 100m',font('bi',48),sw=5)
+    if tb>1.6: card(img,'HOW SHE GOT THAT FAST',None,tb-1.6,y=800)
+def g_pass(img,tb,s):
+    d=ImageDraw.Draw(img); title(d,'WORLD FINAL · 2023',120,100)
+    x0,x1=200,1700; u=cl(tb/4.2)
+    lanes=[('LANE 9 · SHA\'CARRI',OR,lambda u:u*(.92+.08*u*u)),('RIVAL',(150,150,160),lambda u:u*(1.0-.06*u*u)),('RIVAL',(150,150,160),lambda u:u*(.99-.07*u*u))]
+    for i,(nm,col,f) in enumerate(lanes):
+        y=330+i*170; d.line([(x0,y+40),(x1,y+40)],fill=(70,70,80),width=4)
+        x=x0+(x1-x0-80)*f(u); runner(d,x,y+38,col if i==0 else (160,160,170),.6,tb*14+i)
+        txt(d,(x0,y-40),nm,font('eb',36),fill=col,anchor='lm')
+    xm=x0+(x1-x0)*.6; dashed(d,(xm,270),(xm,800),TEAL); txt(d,(xm,240),'60 m',font('eb',40),fill=TEAL)
+    if tb>st_t(s,1): popbox(img,'60 TO 100: SHE KEPT GOING',GRN,tb-st_t(s,1),W/2,880,60)
+def g_formula(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb<st_t(s,1):
+        k=back(cl(tb/.3)); L=Image.new('RGBA',(1300,300),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(650,110),'SCIENCE TIME',font('an',200),sw=8); txt(g,(650,250),'(QUICK ONE)',font('bi',56),fill=OR,sw=5)
+        scaled_paste(img,L,(2-k) if tb<.3 else 1,W/2,450); return
+    t1=st_t(s,1)
+    parts=[('STEP LENGTH',TEAL,0),('X',WH,.4),('STEP RATE',OR,.8),('=',WH,1.2),('SPEED',GRN,1.6)]
+    xs=[380,700,1000,1300,1580]
+    for (w,col,dl),x in zip(parts,xs):
+        if tb>t1+dl: popbox(img,w,col,tb-t1-dl,x,470,70) if w not in 'X=' else txt(d,(x,470),w,font('an',140),fill=col,sw=6)
+    if tb>st_t(s,3): stamp(img,'CLASS DISMISSED',GRN,tb-st_t(s,3),y=760)
+def g_quote2(img,tb,s):
+    d=ImageDraw.Draw(img); t1=st_t(s,1); t2=st_t(s,2)
+    if tb<t1: txt(d,(W/2,300),'SHE CAME BACK',font('an',130),sw=8); return
+    k=back(cl((tb-t1)/.3)); L=Image.new('RGBA',(1600,300),(0,0,0,0)); g=ImageDraw.Draw(L)
+    txt(g,(800,150),"I'M NOT BACK.",font('an',210),fill=WH,sw=10); scaled_paste(img,L,(2-k) if tb-t1<.3 else 1,W/2,380)
+    if tb>t2:
+        k=back(cl((tb-t2)/.3)); L=Image.new('RGBA',(1600,300),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(800,150),"I'M BETTER.",font('an',230),fill=OR,sw=10); scaled_paste(img,L,(2-k) if tb-t2<.3 else 1,W/2,640)
+    txt(d,(W/2,830),"— SHA'CARRI RICHARDSON, 2023",font('eb',44),fill=(200,200,210))
+CAR2=[('2019','10.75','NCAA CHAMP · AGE 19'),('2021','10.86','WON TRIALS · MISSED TOKYO'),('2023','10.65','WORLD CHAMPION'),('2024','SILVER','PARIS 100m + RELAY GOLD')]
+def g_career2(img,tb,s):
+    m=s['ex']['m']; d=ImageDraw.Draw(img); title(d,"THE SHA'CARRI STORY",120,100)
+    x0,x1,y=330,1590,450; d.line([(x0-80,y),(x1+80,y)],fill=GRY,width=8)
+    for i,(yr,tm,lab) in enumerate(CAR2):
+        x=x0+(x1-x0)*i/3; cur=i==m
+        if i>m: d.ellipse([x-16,y-16,x+16,y+16],fill=(60,60,70)); txt(d,(x,y-60),yr,font('an',60),fill=(90,90,100)); continue
+        k=back(cl(tb/.3)) if cur else 1; r=22+8*cur
+        d.ellipse([x-r,y-r,x+r,y+r],fill=OR if cur else WH); txt(d,(x,y-70),yr,font('an',64),fill=OR if cur else WH,sw=4)
+        L=Image.new('RGBA',(520,280),(0,0,0,0)); g=ImageDraw.Draw(L)
+        panel(g,[8,8,512,272],edge=OR if cur else GRY); txt(g,(260,110),tm,font('an',130 if len(tm)<6 else 100),fill=OR if cur else WH,sw=5); txt(g,(260,225),lab,font('eb',30))
+        scaled_paste(img,L,(.6+.4*k)*(1 if cur else .62),x,y+200,alpha=1 if cur else .75)
+def g_weeksha(img,tb,s):
+    d=ImageDraw.Draw(img); title(d,'A SPRINTER WEEK LIKE HERS',150,96)
+    days=[('DAY 1','ACCEL',OR,1),('DAY 2','WEIGHTS',(120,120,255),2),('DAY 3','RECOVERY',(90,90,100),3),('DAY 4','TOP\nSPEED',PUR,4),('DAY 5','SPEED\nENDURANCE\n(150s)',GRN,5)]
+    for i,(dn,w,col,k0) in enumerate(days):
+        t0=st_t(s,k0)
+        if tb<t0-.1: continue
+        tt=tb-t0; k=back(cl(tt/.3)); x=W/2+(i-2)*330; hot=tb<(st_t(s,k0+1) if k0<5 else 99)
+        L=Image.new('RGBA',(300,400),(0,0,0,0)); g=ImageDraw.Draw(L)
+        panel(g,[5,5,295,395],edge=col if hot else (100,100,110),w=9 if hot else 4)
+        txt(g,(150,70),dn,font('an',72),fill=col if hot else WH)
+        g.multiline_text((150,250),w,font=font('eb',40),fill=WH,anchor='mm',align='center')
+        scaled_paste(img,L,k*(1.08 if hot else 1),x,560)
+def g_cues2(img,tb,s):
+    d=ImageDraw.Draw(img); title(d,"SHA'CARRI'S 3 CUES",140,100)
+    for i,(w,col) in enumerate([('HANDS HIP TO CHIN',OR),('HIPS HIGH',TEAL),('FACE LOOSE',GRN)]):
+        t0=st_t(s,i+1)
+        if tb<t0: continue
+        tt=tb-t0; k=back(cl(tt/.25)); L=Image.new('RGBA',(1600,200),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(800,100),f'{i+1}. {w}',font('an',140),fill=col,sw=8)
+        scaled_paste(img,L,(1.8-.8*k) if tt<.25 else 1,W/2,350+i*190)
+def g_hot2(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb<st_t(s,1):
+        k=back(cl(tb/.3)); L=Image.new('RGBA',(1300,330),(0,0,0,0)); g=ImageDraw.Draw(L); g.rounded_rectangle([10,10,1290,320],40,fill=RED+(240,),outline=WH,width=8)
+        txt(g,(650,165),'HOT TAKE',font('an',230),sw=8); scaled_paste(img,L.rotate(-4,expand=True,resample=Image.BICUBIC),(2-k) if tb<.3 else 1+.02*math.sin(tb*12),W/2,470); return
+    poll_draw(img,tb,s,'hot2',st_t(s,1),st_t(s,2),st_t(s,2)+.6,st_t(s,3))
+def g_clock(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb<st_t(s,1):
+        k=back(cl(tb/.3)); L=Image.new('RGBA',(1500,330),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(750,165),'THE 10 MINUTES',font('an',200),fill=OR,sw=10)
+        scaled_paste(img,L,(2-k) if tb<.3 else 1+.015*math.sin(tb*10),W/2,480); return
+    tt=tb-st_t(s,1); rem=max(0,600-tt*120); mm=int(rem//60); ss=int(rem%60)
+    txt(d,(W/2,420),f'{mm:02d}:{ss:02d}',font('an',320),fill=WH if rem>0 else OR,sw=12)
+    txt(d,(W/2,640),'SEMIFINAL → FINAL',font('bi',60),fill=OR,sw=5)
+    if tb>st_t(s,2): popbox(img,'SEMI: ONE OF THE SLOWEST REACTIONS',RED,tb-st_t(s,2),W/2,820,54)
+def g_onething(img,tb,s):
+    m=s['ex']['m']; d=ImageDraw.Draw(img)
+    if m==0:
+        title(d,'HE FIXED ONE THING',130,110)
+        items=['START','ARMS','STRIDE','MINDSET','FINISH']
+        for i,w in enumerate(items):
+            x=W/2+(i-2)*330; on=w=='START'; hit=tb>st_t(s,3)
+            col=OR if (on and hit) else ((70,70,80) if hit else (140,140,150))
+            L=Image.new('RGBA',(300,180),(0,0,0,0)); g=ImageDraw.Draw(L); panel(g,[5,5,295,175],edge=col,w=9 if on and hit else 4)
+            txt(g,(150,90),w,font('an',64),fill=WH if (on or not hit) else (110,110,120))
+            scaled_paste(img,L,(1.25 if on and hit else 1)*back(cl((tb-i*.12)/.3)),x,520)
+            if hit and not on: xmark(d,x,520,40,col=(120,40,40),w=10)
+    else:
+        k=back(cl(tb/.3)); L=Image.new('RGBA',(1600,420),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(800,150),'10.65',font('an',300),fill=OR,sw=12); txt(g,(800,340),'FROM LANE 9 · CHAMPIONSHIP RECORD',font('bi',60),sw=6)
+        scaled_paste(img,L,(2-k) if tb<.3 else 1,W/2,450)
+        if tb>st_t(s,1): stamp(img,'WORLD CHAMPION',GRN,tb-st_t(s,1),y=800)
+def g_ctasha(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb<st_t(s,1): poll_draw(img,tb,s,'excite',0,.6,1.0,1.5); return
+    k=back(cl((tb-st_t(s,1))/.35)); L=Image.new('RGBA',(1400,260),(0,0,0,0)); g=ImageDraw.Draw(L)
+    fa=font('an',200); w1=fa.getlength('SLIDER '); w2=fa.getlength('ACADEMY'); x=700-(w1+w2)/2
+    txt(g,(x,130),'SLIDER',fa,fill=WH,sw=8,anchor='lm'); txt(g,(x+w1,130),'ACADEMY',fa,fill=OR,sw=8,anchor='lm')
+    scaled_paste(img,L,.6+.4*k,W/2,330)
+    card(img,'COMMENT YOUR 100m PR ↓',None,tb-st_t(s,1),y=520)
+    if tb>st_t(s,2):
+        tt=tb-st_t(s,2); kk=back(tt/.3); pulse=1+.04*math.sin(tt*8)
+        B=Image.new('RGBA',(820,170),(0,0,0,0)); g=ImageDraw.Draw(B); g.rounded_rectangle([5,5,815,165],80,fill=RED); txt(g,(410,85),'FOLLOW',font('bi',90))
+        scaled_paste(img,B,kk*pulse,W/2,740); txt(d,(W/2,880),'FIX ONE THING AT A TIME.',font('bi',50),fill=WH,sw=6)
+GFXSU={'title':g_titlesha,'poll':g_poll2,'pass':g_pass,'formula':g_formula,'quote2':g_quote2,'career':g_career2,'week':g_weeksha,'cues':g_cues2,
+       'hottake':g_hot2,'clock':g_clock,'onething':g_onething,'cta':g_ctasha}
