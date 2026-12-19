@@ -1,0 +1,95 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "That long stretch you hold before your race?",
+   "t0": 0.05,
+   "t1": 1.755
+  },
+  {
+   "part": "HOOK",
+   "text": "It might be making you slower.",
+   "t0": 1.855,
+   "t1": 3.116
+  },
+  {
+   "part": "WHY",
+   "text": "Studies show long static stretches, about a minute or more per muscle, right before a sprint can cut your power a little.",
+   "t0": 3.336,
+   "t1": 8.376
+  },
+  {
+   "part": "WHY",
+   "text": "Short holds under thirty seconds are mostly fine.",
+   "t0": 8.476,
+   "t1": 10.699
+  },
+  {
+   "part": "WHY",
+   "text": "But nobody gets faster from them.",
+   "t0": 10.799,
+   "t1": 12.343
+  },
+  {
+   "part": "FIX",
+   "text": "So warm up moving instead.",
+   "t0": 12.563,
+   "t1": 13.856
+  },
+  {
+   "part": "FIX",
+   "text": "Five minutes of jogging.",
+   "t0": 13.956,
+   "t1": 15.15
+  },
+  {
+   "part": "FIX",
+   "text": "Leg swings.",
+   "t0": 15.25,
+   "t1": 15.927
+  },
+  {
+   "part": "FIX",
+   "text": "A skips and B skips.",
+   "t0": 16.027,
+   "t1": 17.111
+  },
+  {
+   "part": "FIX",
+   "text": "High knees and butt kicks.",
+   "t0": 17.211,
+   "t1": 18.384
+  },
+  {
+   "part": "FIX",
+   "text": "Then three build ups, and two starts.",
+   "t0": 18.484,
+   "t1": 20.05
+  },
+  {
+   "part": "OUTRO",
+   "text": "Save this for your next meet.",
+   "t0": 20.27,
+   "t1": 21.448
+  },
+  {
+   "part": "OUTRO",
+   "text": "And be honest, do you still stretch before you race?",
+   "t0": 21.548,
+   "t1": 23.626
+  },
+  {
+   "part": "OUTRO",
+   "text": "Yes or no?",
+   "t0": 23.726,
+   "t1": 24.419
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment it.",
+   "t0": 24.519,
+   "t1": 25.1
+  }
+ ],
+ "dur": 26.12
+}
