@@ -201,3 +201,4 @@ Newest rules win. Format: `- date: what happened → RULE`.
   2. Science = one quick line ("studies show you're 2.3% slower on the curve"), then straight to what to do. No long study sections.
   3. Every part should end in something they can do at practice (drill, reps, cue).
   4. Keep the checklist recap at the end; it re-hooks people.
+- (Dec 19 2026) User rule: every long video gets an END TEASER said early + reminded TWICE mid-video, paid off at the end. See CHANNEL-RULES.md.

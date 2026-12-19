@@ -86,3 +86,11 @@ The other saved rules still apply: voices, the monster look, lip sync, first-per
 - Put "Episode/Part N" in the main title.
 - Repeat the title in the thumbnail.
 - Thumbnail fonts (OFL, from @fontsource): `.claude/skills/midnight-static-video/reference/fonts/` (Anton, Bebas Neue). PIL loads the .woff directly.
+
+## Long-video END TEASER rule (user, Dec 19 2026) - every long video, both channels
+- Early (in the intro, first ~20 s): tease one important payoff that only comes at the END
+  (e.g. "stay to the end, I'll show you the one drill that took me from 22.5 to 21.9" / horror: the reveal).
+- Remind them about it TWICE during the video (about 1/3 and 2/3 of the way in), e.g.
+  "and don't forget, the #1 fix is coming at the end."
+- Pay it off for real at the end (never bait-and-switch). Put it right before the checklist/CTA.
+- Show it on screen too (a "COMING UP AT THE END" pill) each time it's mentioned.
