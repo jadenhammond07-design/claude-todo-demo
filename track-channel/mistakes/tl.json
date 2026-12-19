@@ -1,0 +1,1386 @@
+{
+ "dur": 299.56,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "There are ten mistakes that slow down almost every high school sprinter.",
+     "t0": 0.2,
+     "t1": 3.245
+    },
+    {
+     "text": "You are probably making at least three of them right now.",
+     "t0": 3.405,
+     "t1": 5.615
+    }
+   ],
+   "t1": 5.775
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 5.775,
+   "sent": [
+    {
+     "text": "Each one costs you time.",
+     "t0": 5.775,
+     "t1": 6.918
+    },
+    {
+     "text": "Fix a few, and you could drop tenths without getting any stronger.",
+     "t0": 7.078,
+     "t1": 9.651
+    },
+    {
+     "text": "No new spikes.",
+     "t0": 9.811,
+     "t1": 10.626
+    },
+    {
+     "text": "No new gym.",
+     "t0": 10.786,
+     "t1": 11.551
+    },
+    {
+     "text": "Just fixing what you already do.",
+     "t0": 11.711,
+     "t1": 13.117
+    }
+   ],
+   "t1": 13.277
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 13.277,
+   "sent": [
+    {
+     "text": "And the number one mistake?",
+     "t0": 13.277,
+     "t1": 14.382
+    },
+    {
+     "text": "Almost everybody makes it.",
+     "t0": 14.542,
+     "t1": 15.76
+    },
+    {
+     "text": "Even the fast kids.",
+     "t0": 15.92,
+     "t1": 16.905
+    },
+    {
+     "text": "Even college kids.",
+     "t0": 17.065,
+     "t1": 18.115
+    },
+    {
+     "text": "I'm saving it for the very end.",
+     "t0": 18.275,
+     "t1": 19.651
+    }
+   ],
+   "t1": 19.811
+  },
+  {
+   "id": "countq",
+   "part": "INTRO",
+   "t0": 19.811,
+   "sent": [
+    {
+     "text": "So keep count.",
+     "t0": 19.811,
+     "t1": 20.609
+    },
+    {
+     "text": "Every mistake you make, add one.",
+     "t0": 20.769,
+     "t1": 22.243
+    },
+    {
+     "text": "Comment your number at the end.",
+     "t0": 22.403,
+     "t1": 23.596
+    }
+   ],
+   "t1": 23.756
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 23.756,
+   "sent": [
+    {
+     "text": "Let's count them down.",
+     "t0": 23.756,
+     "t1": 24.742
+    }
+   ],
+   "t1": 28.145
+  },
+  {
+   "id": "m10",
+   "part": "P1",
+   "t0": 28.145,
+   "sent": [
+    {
+     "text": "Number ten.",
+     "t0": 28.145,
+     "t1": 28.76
+    },
+    {
+     "text": "A bad warm up.",
+     "t0": 28.92,
+     "t1": 29.746
+    },
+    {
+     "text": "Either you sit and stretch for half an hour, or you show up and jog one lap.",
+     "t0": 29.906,
+     "t1": 33.211
+    }
+   ],
+   "t1": 33.371
+  },
+  {
+   "id": "m10fix",
+   "part": "P1",
+   "t0": 33.371,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 33.371,
+     "t1": 33.842
+    },
+    {
+     "text": "Thirty minutes, all moving.",
+     "t0": 34.002,
+     "t1": 35.172
+    },
+    {
+     "text": "Jog, leg swings, skips, a few build ups, and two starts.",
+     "t0": 35.332,
+     "t1": 37.9
+    },
+    {
+     "text": "Finish about ten to fifteen minutes before your race.",
+     "t0": 38.06,
+     "t1": 40.2
+    }
+   ],
+   "t1": 40.36
+  },
+  {
+   "id": "m10fix_chk",
+   "part": "P1",
+   "t0": 40.36,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 40.36,
+     "t1": 40.956
+    },
+    {
+     "text": "If your first race of the day is always your worst, your warm up is the problem.",
+     "t0": 41.116,
+     "t1": 44.51
+    }
+   ],
+   "t1": 44.67
+  },
+  {
+   "id": "m9",
+   "part": "P1",
+   "t0": 44.67,
+   "sent": [
+    {
+     "text": "Number nine.",
+     "t0": 44.67,
+     "t1": 45.246
+    },
+    {
+     "text": "Eating wrong.",
+     "t0": 45.406,
+     "t1": 45.992
+    },
+    {
+     "text": "A big meal right before you run, or nothing at all.",
+     "t0": 46.152,
+     "t1": 48.295
+    }
+   ],
+   "t1": 48.455
+  },
+  {
+   "id": "m9fix",
+   "part": "P1",
+   "t0": 48.455,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 48.455,
+     "t1": 48.926
+    },
+    {
+     "text": "A real meal three to four hours before.",
+     "t0": 49.086,
+     "t1": 50.865
+    },
+    {
+     "text": "A small snack, like a banana, about an hour before.",
+     "t0": 51.025,
+     "t1": 53.324
+    },
+    {
+     "text": "Nothing heavy after that.",
+     "t0": 53.484,
+     "t1": 54.59
+    }
+   ],
+   "t1": 54.75
+  },
+  {
+   "id": "m9fix_chk",
+   "part": "P1",
+   "t0": 54.75,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 54.75,
+     "t1": 55.345
+    },
+    {
+     "text": "If you feel heavy or sick in the blocks, or empty by the third race, look at your food.",
+     "t0": 55.505,
+     "t1": 59.238
+    }
+   ],
+   "t1": 59.398
+  },
+  {
+   "id": "m8",
+   "part": "P1",
+   "t0": 59.398,
+   "sent": [
+    {
+     "text": "Number eight.",
+     "t0": 59.398,
+     "t1": 59.973
+    },
+    {
+     "text": "Copying someone else's blocks.",
+     "t0": 60.133,
+     "t1": 61.533
+    },
+    {
+     "text": "Their legs are not your legs.",
+     "t0": 61.693,
+     "t1": 62.937
+    }
+   ],
+   "t1": 63.097
+  },
+  {
+   "id": "m8fix",
+   "part": "P1",
+   "t0": 63.097,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 63.097,
+     "t1": 63.568
+    },
+    {
+     "text": "Front block about one and a half to two foot lengths from the line.",
+     "t0": 63.728,
+     "t1": 66.386
+    },
+    {
+     "text": "Back block about one more foot length behind it.",
+     "t0": 66.546,
+     "t1": 68.649
+    },
+    {
+     "text": "Then test it and adjust.",
+     "t0": 68.809,
+     "t1": 69.953
+    }
+   ],
+   "t1": 70.113
+  },
+  {
+   "id": "m8fix_chk",
+   "part": "P1",
+   "t0": 70.113,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 70.113,
+     "t1": 70.709
+    },
+    {
+     "text": "If you stumble on your first step, or your back leg barely pushes, your blocks are off.",
+     "t0": 70.869,
+     "t1": 74.442
+    }
+   ],
+   "t1": 74.602
+  },
+  {
+   "id": "m8fix_drill",
+   "part": "P1",
+   "t0": 74.602,
+   "sent": [
+    {
+     "text": "Quick drill.",
+     "t0": 74.602,
+     "t1": 75.207
+    },
+    {
+     "text": "Ten block starts at practice, only the first three steps.",
+     "t0": 75.367,
+     "t1": 77.912
+    },
+    {
+     "text": "Count your feet.",
+     "t0": 78.072,
+     "t1": 78.807
+    },
+    {
+     "text": "Same blocks every time.",
+     "t0": 78.967,
+     "t1": 80.218
+    }
+   ],
+   "t1": 83.359
+  },
+  {
+   "id": "rem1",
+   "part": "P2",
+   "t0": 83.359,
+   "sent": [
+    {
+     "text": "Quick check.",
+     "t0": 83.359,
+     "t1": 83.949
+    },
+    {
+     "text": "How many are you at so far?",
+     "t0": 84.109,
+     "t1": 85.315
+    },
+    {
+     "text": "And remember, the number one mistake is still coming at the end.",
+     "t0": 85.475,
+     "t1": 88.03
+    }
+   ],
+   "t1": 88.19
+  },
+  {
+   "id": "m7",
+   "part": "P2",
+   "t0": 88.19,
+   "sent": [
+    {
+     "text": "Number seven.",
+     "t0": 88.19,
+     "t1": 88.87
+    },
+    {
+     "text": "Rocking in the blocks.",
+     "t0": 89.03,
+     "t1": 89.969
+    },
+    {
+     "text": "You lean forward too early, and then you either false start, or you freeze.",
+     "t0": 90.129,
+     "t1": 93.097
+    }
+   ],
+   "t1": 93.257
+  },
+  {
+   "id": "m7fix",
+   "part": "P2",
+   "t0": 93.257,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 93.257,
+     "t1": 93.728
+    },
+    {
+     "text": "Get set, then get still.",
+     "t0": 93.888,
+     "t1": 94.974
+    },
+    {
+     "text": "Your weight should be over your hands, but not falling.",
+     "t0": 95.134,
+     "t1": 97.213
+    },
+    {
+     "text": "Practice holding a still set for two seconds before every start.",
+     "t0": 97.373,
+     "t1": 100.188
+    }
+   ],
+   "t1": 100.348
+  },
+  {
+   "id": "m7fix_chk",
+   "part": "P2",
+   "t0": 100.348,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 100.348,
+     "t1": 100.943
+    },
+    {
+     "text": "If you have false started, or you got left in the blocks, this is you.",
+     "t0": 101.103,
+     "t1": 103.867
+    }
+   ],
+   "t1": 104.027
+  },
+  {
+   "id": "m6",
+   "part": "P2",
+   "t0": 104.027,
+   "sent": [
+    {
+     "text": "Number six.",
+     "t0": 104.027,
+     "t1": 104.622
+    },
+    {
+     "text": "Popping straight up.",
+     "t0": 104.782,
+     "t1": 105.629
+    },
+    {
+     "text": "You stand up in two steps, and your acceleration is gone.",
+     "t0": 105.789,
+     "t1": 108.258
+    }
+   ],
+   "t1": 108.418
+  },
+  {
+   "id": "m6fix",
+   "part": "P2",
+   "t0": 108.418,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 108.418,
+     "t1": 108.89
+    },
+    {
+     "text": "Push the ground back, not down.",
+     "t0": 109.05,
+     "t1": 110.413
+    },
+    {
+     "text": "Stay low and rise a little every step for the first twenty to thirty meters.",
+     "t0": 110.573,
+     "t1": 113.925
+    },
+    {
+     "text": "Sled pushes or wall drives teach this fast.",
+     "t0": 114.085,
+     "t1": 116.138
+    }
+   ],
+   "t1": 116.298
+  },
+  {
+   "id": "m6fix_chk",
+   "part": "P2",
+   "t0": 116.298,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 116.298,
+     "t1": 116.893
+    },
+    {
+     "text": "Film your start from the side.",
+     "t0": 117.053,
+     "t1": 118.253
+    },
+    {
+     "text": "If you are standing tall by step three, you popped up.",
+     "t0": 118.413,
+     "t1": 120.625
+    }
+   ],
+   "t1": 120.785
+  },
+  {
+   "id": "m6fix_drill",
+   "part": "P2",
+   "t0": 120.785,
+   "sent": [
+    {
+     "text": "Quick drill.",
+     "t0": 120.785,
+     "t1": 121.39
+    },
+    {
+     "text": "Push a wall at a lean and drive your knees.",
+     "t0": 121.55,
+     "t1": 123.352
+    },
+    {
+     "text": "That is the angle you want out of the blocks.",
+     "t0": 123.512,
+     "t1": 125.301
+    }
+   ],
+   "t1": 125.461
+  },
+  {
+   "id": "m5",
+   "part": "P2",
+   "t0": 125.461,
+   "sent": [
+    {
+     "text": "Number five.",
+     "t0": 125.461,
+     "t1": 126.119
+    },
+    {
+     "text": "Looking at the finish line right away.",
+     "t0": 126.279,
+     "t1": 127.762
+    },
+    {
+     "text": "Your head goes up, your hips stop pushing.",
+     "t0": 127.922,
+     "t1": 129.547
+    }
+   ],
+   "t1": 129.707
+  },
+  {
+   "id": "m5fix",
+   "part": "P2",
+   "t0": 129.707,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 129.707,
+     "t1": 130.178
+    },
+    {
+     "text": "Eyes on the track a few meters ahead while you drive.",
+     "t0": 130.338,
+     "t1": 132.472
+    },
+    {
+     "text": "Let your head come up naturally with your body.",
+     "t0": 132.632,
+     "t1": 134.48
+    }
+   ],
+   "t1": 134.64
+  },
+  {
+   "id": "m5fix_chk",
+   "part": "P2",
+   "t0": 134.64,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 134.64,
+     "t1": 135.235
+    },
+    {
+     "text": "If your chin comes up before your hips, you looked up too soon.",
+     "t0": 135.395,
+     "t1": 137.771
+    }
+   ],
+   "t1": 141.047
+  },
+  {
+   "id": "m4",
+   "part": "P3",
+   "t0": 141.047,
+   "sent": [
+    {
+     "text": "Number four.",
+     "t0": 141.047,
+     "t1": 141.666
+    },
+    {
+     "text": "A tight face and tight shoulders.",
+     "t0": 141.826,
+     "t1": 143.314
+    },
+    {
+     "text": "You try harder, and you get slower.",
+     "t0": 143.474,
+     "t1": 144.942
+    },
+    {
+     "text": "Tension fights your own muscles.",
+     "t0": 145.102,
+     "t1": 146.485
+    }
+   ],
+   "t1": 146.645
+  },
+  {
+   "id": "m4fix",
+   "part": "P3",
+   "t0": 146.645,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 146.645,
+     "t1": 147.117
+    },
+    {
+     "text": "Loose jaw, loose hands.",
+     "t0": 147.277,
+     "t1": 148.389
+    },
+    {
+     "text": "Some sprinters even smile.",
+     "t0": 148.549,
+     "t1": 149.833
+    },
+    {
+     "text": "Practice running ninety five percent and staying relaxed.",
+     "t0": 149.993,
+     "t1": 152.463
+    }
+   ],
+   "t1": 152.623
+  },
+  {
+   "id": "m4fix_chk",
+   "part": "P3",
+   "t0": 152.623,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 152.623,
+     "t1": 153.219
+    },
+    {
+     "text": "Watch your race video.",
+     "t0": 153.379,
+     "t1": 154.391
+    },
+    {
+     "text": "If your shoulders are up by your ears at the end, you are tight.",
+     "t0": 154.551,
+     "t1": 156.892
+    }
+   ],
+   "t1": 157.052
+  },
+  {
+   "id": "m4fix_drill",
+   "part": "P3",
+   "t0": 157.052,
+   "sent": [
+    {
+     "text": "Quick drill.",
+     "t0": 157.052,
+     "t1": 157.657
+    },
+    {
+     "text": "Run a hundred at eighty percent and smile the whole way.",
+     "t0": 157.817,
+     "t1": 160.254
+    },
+    {
+     "text": "Sounds dumb.",
+     "t0": 160.414,
+     "t1": 161.063
+    },
+    {
+     "text": "It works.",
+     "t0": 161.223,
+     "t1": 161.729
+    },
+    {
+     "text": "Your shoulders drop.",
+     "t0": 161.889,
+     "t1": 162.874
+    }
+   ],
+   "t1": 163.034
+  },
+  {
+   "id": "funq",
+   "part": "P3",
+   "t0": 163.034,
+   "sent": [
+    {
+     "text": "Real question.",
+     "t0": 163.034,
+     "t1": 163.859
+    },
+    {
+     "text": "Do you make a weird face when you sprint?",
+     "t0": 164.019,
+     "t1": 165.589
+    },
+    {
+     "text": "Yes or no?",
+     "t0": 165.749,
+     "t1": 166.443
+    },
+    {
+     "text": "Be honest in the comments.",
+     "t0": 166.603,
+     "t1": 167.692
+    }
+   ],
+   "t1": 167.852
+  },
+  {
+   "id": "m3",
+   "part": "P3",
+   "t0": 167.852,
+   "sent": [
+    {
+     "text": "Number three.",
+     "t0": 167.852,
+     "t1": 168.504
+    },
+    {
+     "text": "Arms swinging across your body.",
+     "t0": 168.664,
+     "t1": 170.074
+    },
+    {
+     "text": "Every arm swing that goes sideways pulls your body sideways too.",
+     "t0": 170.234,
+     "t1": 173.177
+    }
+   ],
+   "t1": 173.337
+  },
+  {
+   "id": "m3fix",
+   "part": "P3",
+   "t0": 173.337,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 173.337,
+     "t1": 173.809
+    },
+    {
+     "text": "Hands go from your hip to your chin, straight forward and back.",
+     "t0": 173.969,
+     "t1": 176.519
+    },
+    {
+     "text": "Do seated arm swings for thirty seconds, fast, three times.",
+     "t0": 176.679,
+     "t1": 179.526
+    }
+   ],
+   "t1": 179.686
+  },
+  {
+   "id": "m3fix_chk",
+   "part": "P3",
+   "t0": 179.686,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 179.686,
+     "t1": 180.281
+    },
+    {
+     "text": "Film from the front.",
+     "t0": 180.441,
+     "t1": 181.282
+    },
+    {
+     "text": "If your hands cross the middle of your chest, your arms are leaking speed.",
+     "t0": 181.442,
+     "t1": 184.307
+    }
+   ],
+   "t1": 184.467
+  },
+  {
+   "id": "m3fix_drill",
+   "part": "P3",
+   "t0": 184.467,
+   "sent": [
+    {
+     "text": "Quick drill.",
+     "t0": 184.467,
+     "t1": 185.072
+    },
+    {
+     "text": "Stand in a mirror, swing your arms for twenty seconds.",
+     "t0": 185.232,
+     "t1": 187.438
+    },
+    {
+     "text": "Hip to chin.",
+     "t0": 187.598,
+     "t1": 188.28
+    },
+    {
+     "text": "Elbows at ninety.",
+     "t0": 188.44,
+     "t1": 189.397
+    },
+    {
+     "text": "No crossing.",
+     "t0": 189.557,
+     "t1": 190.346
+    }
+   ],
+   "t1": 190.506
+  },
+  {
+   "id": "m2",
+   "part": "P3",
+   "t0": 190.506,
+   "sent": [
+    {
+     "text": "Number two.",
+     "t0": 190.506,
+     "t1": 191.117
+    },
+    {
+     "text": "Reaching with your feet.",
+     "t0": 191.277,
+     "t1": 192.199
+    },
+    {
+     "text": "Long steps that land way out in front of you act like brakes.",
+     "t0": 192.359,
+     "t1": 194.994
+    }
+   ],
+   "t1": 195.154
+  },
+  {
+   "id": "m2fix",
+   "part": "P3",
+   "t0": 195.154,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 195.154,
+     "t1": 195.626
+    },
+    {
+     "text": "Land under your hips.",
+     "t0": 195.786,
+     "t1": 196.689
+    },
+    {
+     "text": "Wicket runs, small hurdles about six feet apart, train you to take quick steps that land under you.",
+     "t0": 196.849,
+     "t1": 201.263
+    }
+   ],
+   "t1": 201.423
+  },
+  {
+   "id": "m2fix_chk",
+   "part": "P3",
+   "t0": 201.423,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 201.423,
+     "t1": 202.018
+    },
+    {
+     "text": "If you hear a loud slap every step, and your heel hits first, you are reaching.",
+     "t0": 202.178,
+     "t1": 205.485
+    }
+   ],
+   "t1": 205.645
+  },
+  {
+   "id": "m2fix_drill",
+   "part": "P3",
+   "t0": 205.645,
+   "sent": [
+    {
+     "text": "Quick drill.",
+     "t0": 205.645,
+     "t1": 206.25
+    },
+    {
+     "text": "A skips and wicket runs.",
+     "t0": 206.41,
+     "t1": 207.598
+    },
+    {
+     "text": "Small steps, land under you, push the ground back.",
+     "t0": 207.758,
+     "t1": 209.921
+    }
+   ],
+   "t1": 210.081
+  },
+  {
+   "id": "hotq",
+   "part": "P3",
+   "t0": 210.081,
+   "sent": [
+    {
+     "text": "Hot take.",
+     "t0": 210.081,
+     "t1": 210.605
+    },
+    {
+     "text": "Most high school coaches teach sprinters to overstride.",
+     "t0": 210.765,
+     "t1": 213.207
+    },
+    {
+     "text": "Agree or disagree?",
+     "t0": 213.367,
+     "t1": 214.367
+    },
+    {
+     "text": "Comment it.",
+     "t0": 214.527,
+     "t1": 215.108
+    }
+   ],
+   "t1": 218.402
+  },
+  {
+   "id": "rem2",
+   "part": "P4",
+   "t0": 218.402,
+   "sent": [
+    {
+     "text": "Almost there.",
+     "t0": 218.402,
+     "t1": 219.123
+    },
+    {
+     "text": "The number one mistake is next.",
+     "t0": 219.283,
+     "t1": 220.634
+    },
+    {
+     "text": "But first, the finish.",
+     "t0": 220.794,
+     "t1": 221.776
+    }
+   ],
+   "t1": 221.936
+  },
+  {
+   "id": "lean",
+   "part": "P4",
+   "t0": 221.936,
+   "sent": [
+    {
+     "text": "A bonus one.",
+     "t0": 221.936,
+     "t1": 222.686
+    },
+    {
+     "text": "Leaning too early.",
+     "t0": 222.846,
+     "t1": 223.715
+    },
+    {
+     "text": "You start leaning ten meters out, your legs stop, and you lose at the line.",
+     "t0": 223.875,
+     "t1": 226.883
+    }
+   ],
+   "t1": 227.043
+  },
+  {
+   "id": "leanfix",
+   "part": "P4",
+   "t0": 227.043,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 227.043,
+     "t1": 227.514
+    },
+    {
+     "text": "Run tall through the line.",
+     "t0": 227.674,
+     "t1": 228.75
+    },
+    {
+     "text": "Lean only on your last step.",
+     "t0": 228.91,
+     "t1": 230.259
+    },
+    {
+     "text": "Practice it at the end of every sprint rep.",
+     "t0": 230.419,
+     "t1": 232.265
+    }
+   ],
+   "t1": 232.425
+  },
+  {
+   "id": "leanfix_chk",
+   "part": "P4",
+   "t0": 232.425,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 232.425,
+     "t1": 233.02
+    },
+    {
+     "text": "If people keep passing you in the last five meters, check your lean.",
+     "t0": 233.18,
+     "t1": 235.949
+    }
+   ],
+   "t1": 236.109
+  },
+  {
+   "id": "ease",
+   "part": "P4",
+   "t0": 236.109,
+   "sent": [
+    {
+     "text": "And slowing down before the line.",
+     "t0": 236.109,
+     "t1": 237.451
+    },
+    {
+     "text": "Always run through the finish, like it is ten meters further away.",
+     "t0": 237.611,
+     "t1": 240.412
+    }
+   ],
+   "t1": 243.745
+  },
+  {
+   "id": "one",
+   "part": "P5",
+   "t0": 243.745,
+   "sent": [
+    {
+     "text": "Okay.",
+     "t0": 243.745,
+     "t1": 244.274
+    },
+    {
+     "text": "The number one mistake.",
+     "t0": 244.434,
+     "t1": 245.456
+    },
+    {
+     "text": "You practice slow.",
+     "t0": 245.616,
+     "t1": 246.497
+    }
+   ],
+   "t1": 246.657
+  },
+  {
+   "id": "one2",
+   "part": "P5",
+   "t0": 246.657,
+   "sent": [
+    {
+     "text": "Most sprint practices are run tired.",
+     "t0": 246.657,
+     "t1": 248.297
+    },
+    {
+     "text": "Short rest.",
+     "t0": 248.457,
+     "t1": 249.121
+    },
+    {
+     "text": "Lots of reps.",
+     "t0": 249.281,
+     "t1": 249.993
+    },
+    {
+     "text": "Everyone is gasping.",
+     "t0": 250.153,
+     "t1": 251.215
+    },
+    {
+     "text": "And your body learns to sprint slow.",
+     "t0": 251.375,
+     "t1": 252.863
+    }
+   ],
+   "t1": 253.023
+  },
+  {
+   "id": "one3",
+   "part": "P5",
+   "t0": 253.023,
+   "sent": [
+    {
+     "text": "Speed needs fresh legs.",
+     "t0": 253.023,
+     "t1": 254.214
+    },
+    {
+     "text": "If you only sprint tired, you are practicing being slow.",
+     "t0": 254.374,
+     "t1": 256.704
+    }
+   ],
+   "t1": 256.864
+  },
+  {
+   "id": "one4",
+   "part": "P5",
+   "t0": 256.864,
+   "sent": [
+    {
+     "text": "The fix.",
+     "t0": 256.864,
+     "t1": 257.335
+    },
+    {
+     "text": "On speed days, keep the reps short, ten to forty meters.",
+     "t0": 257.495,
+     "t1": 260.026
+    },
+    {
+     "text": "Rest two to three minutes, or more.",
+     "t0": 260.186,
+     "t1": 261.586
+    },
+    {
+     "text": "Stop when you get slower.",
+     "t0": 261.746,
+     "t1": 262.826
+    },
+    {
+     "text": "Quality, not quantity.",
+     "t0": 262.986,
+     "t1": 264.025
+    }
+   ],
+   "t1": 264.185
+  },
+  {
+   "id": "one5",
+   "part": "P5",
+   "t0": 264.185,
+   "sent": [
+    {
+     "text": "Even the fastest sprinters in the world rest a long time between their speed reps.",
+     "t0": 264.185,
+     "t1": 267.647
+    },
+    {
+     "text": "Five, ten, even fifteen minutes.",
+     "t0": 267.807,
+     "t1": 269.252
+    }
+   ],
+   "t1": 269.412
+  },
+  {
+   "id": "one5_chk",
+   "part": "P5",
+   "t0": 269.412,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 269.412,
+     "t1": 270.007
+    },
+    {
+     "text": "If your speed workouts leave you throwing up, they are not speed workouts.",
+     "t0": 270.167,
+     "t1": 273.119
+    },
+    {
+     "text": "They are something else.",
+     "t0": 273.279,
+     "t1": 274.102
+    },
+    {
+     "text": "And that is fine sometimes.",
+     "t0": 274.262,
+     "t1": 275.514
+    },
+    {
+     "text": "But it is not how you get faster.",
+     "t0": 275.674,
+     "t1": 277.108
+    }
+   ],
+   "t1": 277.268
+  },
+  {
+   "id": "recap",
+   "part": "P5",
+   "t0": 277.268,
+   "sent": [
+    {
+     "text": "So here's your checklist.",
+     "t0": 277.268,
+     "t1": 278.232
+    },
+    {
+     "text": "Moving warm up.",
+     "t0": 278.392,
+     "t1": 279.275
+    },
+    {
+     "text": "Eat early.",
+     "t0": 279.435,
+     "t1": 280.049
+    },
+    {
+     "text": "Your own blocks.",
+     "t0": 280.209,
+     "t1": 281.001
+    },
+    {
+     "text": "Still set.",
+     "t0": 281.161,
+     "t1": 281.659
+    },
+    {
+     "text": "Stay low.",
+     "t0": 281.819,
+     "t1": 282.481
+    },
+    {
+     "text": "Eyes down.",
+     "t0": 282.641,
+     "t1": 283.252
+    },
+    {
+     "text": "Loose face.",
+     "t0": 283.412,
+     "t1": 284.096
+    },
+    {
+     "text": "Arms straight.",
+     "t0": 284.256,
+     "t1": 284.944
+    },
+    {
+     "text": "Feet under you.",
+     "t0": 285.104,
+     "t1": 285.85
+    },
+    {
+     "text": "Lean at the line.",
+     "t0": 286.01,
+     "t1": 286.766
+    },
+    {
+     "text": "And practice fast, with full rest.",
+     "t0": 286.926,
+     "t1": 288.464
+    }
+   ],
+   "t1": 288.624
+  },
+  {
+   "id": "cta",
+   "part": "P5",
+   "t0": 288.624,
+   "sent": [
+    {
+     "text": "Now comment your number.",
+     "t0": 288.624,
+     "t1": 289.662
+    },
+    {
+     "text": "How many of these were you making?",
+     "t0": 289.822,
+     "t1": 291.183
+    },
+    {
+     "text": "Follow Slider Academy, and go get faster.",
+     "t0": 291.343,
+     "t1": 293.405
+    },
+    {
+     "text": "Comment the mistake you make the most.",
+     "t0": 293.565,
+     "t1": 295.14
+    },
+    {
+     "text": "Be honest.",
+     "t0": 295.3,
+     "t1": 295.877
+    },
+    {
+     "text": "I read every one.",
+     "t0": 296.037,
+     "t1": 296.9
+    }
+   ],
+   "t1": 299.56
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "BEFORE THE GUN",
+   "say": "Part one! Before the gun.",
+   "lead0": 25.152,
+   "t0": 26.545,
+   "t1": 28.145
+  },
+  {
+   "part": "P2",
+   "label": "THE START",
+   "say": "Part two! The start.",
+   "lead0": 80.628,
+   "t0": 81.759,
+   "t1": 83.359
+  },
+  {
+   "part": "P3",
+   "label": "THE RACE",
+   "say": "Part three! The race.",
+   "lead0": 138.181,
+   "t0": 139.447,
+   "t1": 141.047
+  },
+  {
+   "part": "P4",
+   "label": "THE FINISH",
+   "say": "Part four! The finish.",
+   "lead0": 215.518,
+   "t0": 216.802,
+   "t1": 218.402
+  },
+  {
+   "part": "P5",
+   "label": "THE NUMBER ONE",
+   "say": "The number one mistake.",
+   "lead0": 240.822,
+   "t0": 242.145,
+   "t1": 243.745
+  }
+ ]
+}

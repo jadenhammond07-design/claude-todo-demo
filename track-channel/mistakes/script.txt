@@ -1,0 +1,119 @@
+[INTRO]
+@hook
+There are ten mistakes that slow down almost every high school sprinter. You are probably making at least three of them right now.
+@stakes
+Each one costs you time. Fix a few, and you could drop tenths without getting any stronger. No new spikes. No new gym. Just fixing what you already do.
+@tease
+And the number one mistake? Almost everybody makes it. Even the fast kids. Even college kids. I'm saving it for the very end.
+@countq
+So keep count. Every mistake you make, add one. Comment your number at the end.
+@title
+Let's count them down.
+
+[P1|BEFORE THE GUN|Part one! Before the gun.]
+@m10
+Number ten. A bad warm up. Either you sit and stretch for half an hour, or you show up and jog one lap.
+@m10fix
+The fix. Thirty minutes, all moving. Jog, leg swings, skips, a few build ups, and two starts. Finish about ten to fifteen minutes before your race.
+@m10fix_chk
+How to tell. If your first race of the day is always your worst, your warm up is the problem.
+@m9
+Number nine. Eating wrong. A big meal right before you run, or nothing at all.
+@m9fix
+The fix. A real meal three to four hours before. A small snack, like a banana, about an hour before. Nothing heavy after that.
+@m9fix_chk
+How to tell. If you feel heavy or sick in the blocks, or empty by the third race, look at your food.
+@m8
+Number eight. Copying someone else's blocks. Their legs are not your legs.
+@m8fix
+The fix. Front block about one and a half to two foot lengths from the line. Back block about one more foot length behind it. Then test it and adjust.
+@m8fix_chk
+How to tell. If you stumble on your first step, or your back leg barely pushes, your blocks are off.
+@m8fix_drill
+Quick drill. Ten block starts at practice, only the first three steps. Count your feet. Same blocks every time.
+
+[P2|THE START|Part two! The start.]
+@rem1
+Quick check. How many are you at so far? And remember, the number one mistake is still coming at the end.
+@m7
+Number seven. Rocking in the blocks. You lean forward too early, and then you either false start, or you freeze.
+@m7fix
+The fix. Get set, then get still. Your weight should be over your hands, but not falling. Practice holding a still set for two seconds before every start.
+@m7fix_chk
+How to tell. If you have false started, or you got left in the blocks, this is you.
+@m6
+Number six. Popping straight up. You stand up in two steps, and your acceleration is gone.
+@m6fix
+The fix. Push the ground back, not down. Stay low and rise a little every step for the first twenty to thirty meters. Sled pushes or wall drives teach this fast.
+@m6fix_chk
+How to tell. Film your start from the side. If you are standing tall by step three, you popped up.
+@m6fix_drill
+Quick drill. Push a wall at a lean and drive your knees. That is the angle you want out of the blocks.
+@m5
+Number five. Looking at the finish line right away. Your head goes up, your hips stop pushing.
+@m5fix
+The fix. Eyes on the track a few meters ahead while you drive. Let your head come up naturally with your body.
+@m5fix_chk
+How to tell. If your chin comes up before your hips, you looked up too soon.
+
+[P3|THE RACE|Part three! The race.]
+@m4
+Number four. A tight face and tight shoulders. You try harder, and you get slower. Tension fights your own muscles.
+@m4fix
+The fix. Loose jaw, loose hands. Some sprinters even smile. Practice running ninety five percent and staying relaxed.
+@m4fix_chk
+How to tell. Watch your race video. If your shoulders are up by your ears at the end, you are tight.
+@m4fix_drill
+Quick drill. Run a hundred at eighty percent and smile the whole way. Sounds dumb. It works. Your shoulders drop.
+@funq
+Real question. Do you make a weird face when you sprint? Yes or no? Be honest in the comments.
+@m3
+Number three. Arms swinging across your body. Every arm swing that goes sideways pulls your body sideways too.
+@m3fix
+The fix. Hands go from your hip to your chin, straight forward and back. Do seated arm swings for thirty seconds, fast, three times.
+@m3fix_chk
+How to tell. Film from the front. If your hands cross the middle of your chest, your arms are leaking speed.
+@m3fix_drill
+Quick drill. Stand in a mirror, swing your arms for twenty seconds. Hip to chin. Elbows at ninety. No crossing.
+@m2
+Number two. Reaching with your feet. Long steps that land way out in front of you act like brakes.
+@m2fix
+The fix. Land under your hips. Wicket runs, small hurdles about six feet apart, train you to take quick steps that land under you.
+@m2fix_chk
+How to tell. If you hear a loud slap every step, and your heel hits first, you are reaching.
+@m2fix_drill
+Quick drill. A skips and wicket runs. Small steps, land under you, push the ground back.
+@hotq
+Hot take. Most high school coaches teach sprinters to overstride. Agree or disagree? Comment it.
+
+[P4|THE FINISH|Part four! The finish.]
+@rem2
+Almost there. The number one mistake is next. But first, the finish.
+@lean
+A bonus one. Leaning too early. You start leaning ten meters out, your legs stop, and you lose at the line.
+@leanfix
+The fix. Run tall through the line. Lean only on your last step. Practice it at the end of every sprint rep.
+@leanfix_chk
+How to tell. If people keep passing you in the last five meters, check your lean.
+@ease
+And slowing down before the line. Always run through the finish, like it is ten meters further away.
+
+[P5|THE NUMBER ONE|The number one mistake.]
+@one
+Okay. The number one mistake. You practice slow.
+@one2
+Most sprint practices are run tired. Short rest. Lots of reps. Everyone is gasping. And your body learns to sprint slow.
+@one3
+Speed needs fresh legs. If you only sprint tired, you are practicing being slow.
+@one4
+The fix. On speed days, keep the reps short, ten to forty meters. Rest two to three minutes, or more. Stop when you get slower. Quality, not quantity.
+@one5
+Even the fastest sprinters in the world rest a long time between their speed reps. Five, ten, even fifteen minutes.
+@one5_chk
+How to tell. If your speed workouts leave you throwing up, they are not speed workouts. They are something else.
+And that is fine sometimes. But it is not how you get faster.
+@recap
+So here's your checklist. Moving warm up. Eat early. Your own blocks. Still set. Stay low. Eyes down. Loose face. Arms straight. Feet under you. Lean at the line. And practice fast, with full rest.
+@cta
+Now comment your number. How many of these were you making? Follow Slider Academy, and go get faster.
+Comment the mistake you make the most. Be honest. I read every one.

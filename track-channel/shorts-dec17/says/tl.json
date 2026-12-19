@@ -1,0 +1,125 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Things track athletes say, and what they really mean.",
+   "t0": 0.05,
+   "t1": 2.216
+  },
+  {
+   "part": "S1",
+   "text": "I'm just running it for fun.",
+   "t0": 2.436,
+   "t1": 3.647
+  },
+  {
+   "part": "S1",
+   "text": "Translation.",
+   "t0": 3.747,
+   "t1": 4.512
+  },
+  {
+   "part": "S1",
+   "text": "I want a PR so bad I can't sleep.",
+   "t0": 4.612,
+   "t1": 6.37
+  },
+  {
+   "part": "S2",
+   "text": "I didn't even warm up.",
+   "t0": 6.59,
+   "t1": 7.621
+  },
+  {
+   "part": "S2",
+   "text": "Translation.",
+   "t0": 7.721,
+   "t1": 8.486
+  },
+  {
+   "part": "S2",
+   "text": "I warmed up for an hour, and I'm scared.",
+   "t0": 8.586,
+   "t1": 10.09
+  },
+  {
+   "part": "S3",
+   "text": "My legs feel dead.",
+   "t0": 10.309,
+   "t1": 11.296
+  },
+  {
+   "part": "S3",
+   "text": "Translation.",
+   "t0": 11.396,
+   "t1": 12.16
+  },
+  {
+   "part": "S3",
+   "text": "I'm about to run my fastest time ever.",
+   "t0": 12.26,
+   "t1": 13.983
+  },
+  {
+   "part": "S4",
+   "text": "I'm not even tapered.",
+   "t0": 14.203,
+   "t1": 15.185
+  },
+  {
+   "part": "S4",
+   "text": "Translation.",
+   "t0": 15.285,
+   "t1": 16.049
+  },
+  {
+   "part": "S4",
+   "text": "Please lower your expectations.",
+   "t0": 16.149,
+   "t1": 17.61
+  },
+  {
+   "part": "REAL",
+   "text": "Now the real race day checklist.",
+   "t0": 17.83,
+   "t1": 19.35
+  },
+  {
+   "part": "REAL",
+   "text": "Sleep eight hours.",
+   "t0": 19.45,
+   "t1": 20.223
+  },
+  {
+   "part": "REAL",
+   "text": "Eat three hours before.",
+   "t0": 20.323,
+   "t1": 21.421
+  },
+  {
+   "part": "REAL",
+   "text": "Warm up for thirty minutes.",
+   "t0": 21.521,
+   "t1": 22.686
+  },
+  {
+   "part": "REAL",
+   "text": "Then just run.",
+   "t0": 22.786,
+   "t1": 23.53
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment the one you say the most.",
+   "t0": 23.75,
+   "t1": 25.077
+  },
+  {
+   "part": "OUTRO",
+   "text": "Save this for meet day.",
+   "t0": 25.177,
+   "t1": 26.296
+  }
+ ],
+ "dur": 27.316
+}
