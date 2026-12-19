@@ -125,12 +125,12 @@ def listbox(img,title,items,tt_items,tt,side='R',gap=84):
         txt(d,(x0+off+100+(1-ki)*40,y),s,font('eb',46),fill=WH+(int(255*ki),),anchor='lm')
     img.alpha_composite(L)
 # ---------------- captions (chunked, highlighted word by proportional timing) ----------------
-NUMS=[('Ten point six five','10.65'),('ten point six five','10.65'),('ten eight seven','10.87'),('ten seventy five','10.75'),('twenty nineteen','2019'),('twenty twenty one','2021'),
- ('twenty twenty three','2023'),('sixty to a hundred','60 to 100'),('Nineteen years','19 years'),('Four reps','4 reps'),('Three to four','3 to 4'),('twenty meters','20 meters'),
- ('thirty meters','30 meters'),('five to six feet','5 to 6 feet'),('Four to six','4 to 6'),('One twenties','120s'),('one fifties','150s'),('One fifties','150s'),('one fifty','150'),
- ('ninety five percent','95%'),('ninety percent','90%'),('eight to ten','8 to 10'),('Ten meters','10 meters'),('Eight reps','8 reps'),('forty meters','40 meters'),
- ('thirty','30'),('Three times','3 x'),('three cues','3 cues'),('Three flying','3 flying'),('Two wicket','2 wicket'),('Ten minutes','10 minutes'),('ten minutes','10 minutes'),
- ('lane nine','lane 9'),('Lane nine','Lane 9'),('LSU','LSU'),('NCAA','NCAA')]
+NUMS=[('ten mistakes','10 mistakes'),('Number ten','Number 10'),('Number nine','Number 9'),('Number eight','Number 8'),('Number seven','Number 7'),('Number six','Number 6'),
+ ('Number five','Number 5'),('Number four','Number 4'),('Number three','Number 3'),('Number two','Number 2'),('number one','#1'),('Thirty minutes','30 minutes'),
+ ('ten to fifteen','10 to 15'),('three to four hours','3 to 4 hours'),('one and a half to two','1.5 to 2'),('Ten block starts','10 block starts'),('two seconds','2 seconds'),
+ ('twenty to thirty meters','20 to 30 meters'),('ninety five percent','95%'),('eighty percent','80%'),('thirty seconds','30 seconds'),('twenty seconds','20 seconds'),
+ ('Elbows at ninety','Elbows at 90'),('six feet','6 feet'),('ten meters','10 meters'),('five meters','5 meters'),('ten to forty meters','10 to 40 meters'),
+ ('two to three minutes','2 to 3 minutes'),('Five, ten, even fifteen minutes','5, 10, even 15 minutes'),('a hundred','a 100'),('step three','step 3'),('third race','3rd race'),('A skips','A-skips')]
 def numify(s):
     for a,b in NUMS: s=re.sub(r'\b'+a+r'\b',b,s)
     return s
@@ -207,7 +207,7 @@ def ov3d(img,s,f,t):
         if ty=='pill' and tt>=0:
             k=back(cl(tt/.3)); pulse=1+.035*math.sin(tt*7); P2=Image.new('RGBA',(1120,190),(0,0,0,0)); g=ImageDraw.Draw(P2)
             g.rounded_rectangle([6,6,1114,184],92,fill=(10,10,14,235),outline=OR,width=7)
-            txt(g,(560,62),'COMING UP AT THE END',font('eb',40),fill=OR); txt(g,(560,128),'THE 10 MINUTES',font('an',78))
+            txt(g,(560,62),'COMING UP AT THE END',font('eb',40),fill=OR); txt(g,(560,128),'THE #1 MISTAKE',font('an',78))
             scaled_paste(img,P2,k*pulse,W/2,200); continue
         if ty=='stamp': stamp(img,e[2],e[3],tt)
         elif ty=='card': card(img,e[2],e[3],tt,y=(e[4] if len(e)>4 else 150))
@@ -285,8 +285,17 @@ def ov3d(img,s,f,t):
             scaled_paste(img,L,.6+.4*k,W/2,330,alpha=cl(tt/.1))
             if tt>1.0: xmark(d,W/2-800+470+font('bi',84).getlength(e[3])+70,330+30,36*eo((tt-1)/.2),w=16)
         elif ty=='recap' and tt>=0:
-            items=['FAST LEGS','FLYING 30s','RUN TALL','ARMS HIP TO CHIN','STAY LOOSE','FIX ONE THING AT A TIME']
-            listbox(img,"SHA'CARRI CHECKLIST",items,[tb-st_t(s,i+1) for i in range(6)],tt,gap=78)
+            items=['MOVING WARM UP','EAT EARLY','YOUR OWN BLOCKS','STILL SET','STAY LOW','EYES DOWN','LOOSE FACE','ARMS STRAIGHT','FEET UNDER YOU','LEAN AT THE LINE','PRACTICE FAST + FULL REST']
+            k=eo(tt/.35); L=layer(); g=ImageDraw.Draw(L); off=(1-k)*300
+            panel(g,[120,120+off,1800,860+off]); txt(g,(W/2,180+off),'SPRINT MISTAKE CHECKLIST',font('bi',58),fill=OR)
+            for i,it in enumerate(items):
+                ti=tb-st_t(s,i+1); ki=eo(ti/.3)
+                if ki<=0: continue
+                col=i//6; row=i%6; x=200+col*820; y=280+row*95+off
+                if i==10: x=200+820; y=280+5*95+off
+                check(g,x+20,y,20) if ki>.3 else None
+                txt(g,(x+60+(1-ki)*40,y),it,font('eb',46),fill=(OR if i==10 else WH)+(int(255*ki),),anchor='lm')
+            img.alpha_composite(L)
         elif ty=='fly' and tt>=0:
             k=eo(tt/.4); y=230; x0,x1=260,1660; d.rounded_rectangle([x0-20,y-60,x1+20,y+70],20,fill=(10,10,14,220))
             xm=x0+(x1-x0)*.4; d.rectangle([x0,y-8,x0+(xm-x0)*min(1,k*2),y+8],fill=(120,120,130)); d.rectangle([xm,y-8,xm+(x1-xm)*cl(k*2-1),y+8],fill=OR)

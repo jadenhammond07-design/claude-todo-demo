@@ -368,3 +368,75 @@ def g_ctasha(img,tb,s):
         scaled_paste(img,B,kk*pulse,W/2,740); txt(d,(W/2,880),'FIX ONE THING AT A TIME.',font('bi',50),fill=WH,sw=6)
 GFXSU={'title':g_titlesha,'poll':g_poll2,'pass':g_pass,'formula':g_formula,'quote2':g_quote2,'career':g_career2,'week':g_weeksha,'cues':g_cues2,
        'hottake':g_hot2,'clock':g_clock,'onething':g_onething,'cta':g_ctasha}
+# ================= Sprint mistakes graphics =================
+POLL.update({'face':('WEIRD SPRINT FACE?',('YES',GRN),('NO',RED)),
+             'hotm':('COACHES TEACH OVERSTRIDING?',('AGREE',GRN),('DISAGREE',RED))})
+def g_titlem(img,tb,s):
+    k=back(cl(tb/.3)); L=Image.new('RGBA',(1800,560),(0,0,0,0)); g=ImageDraw.Draw(L)
+    txt(g,(900,150),'10 SPRINT',font('an',230),fill=WH,sw=12); txt(g,(900,390),'MISTAKES',font('an',230),fill=OR,sw=12)
+    scaled_paste(img,L,(2.2-1.2*k) if tb<.3 else 1,W/2,330,alpha=cl(tb/.1))
+    d=ImageDraw.Draw(img); txt(d,(W/2,650),'AT HIGH SCHOOL MEETS',font('bi',60),sw=5)
+    for i in range(10):
+        n=10-i; t=.5+i*.12
+        if tb<t: continue
+        kk=back(cl((tb-t)/.25)); B=Image.new('RGBA',(130,130),(0,0,0,0)); gb=ImageDraw.Draw(B)
+        gb.rounded_rectangle([5,5,125,125],22,fill=(RED if n==1 else (30,30,38))+(235,),outline=WH,width=5); txt(gb,(65,65),str(n),font('an',76))
+        scaled_paste(img,B,kk,W/2+(i-4.5)*150,800)
+def g_count(img,tb,s):
+    d=ImageDraw.Draw(img); title(d,'KEEP COUNT',140,130)
+    n=0 if tb<st_t(s,1) else min(3,int((tb-st_t(s,1))/.6)+1)
+    B=Image.new('RGBA',(760,300),(0,0,0,0)); g=ImageDraw.Draw(B); panel(g,[5,5,755,295],edge=OR,w=8)
+    txt(g,(380,80),'YOUR COUNT',font('eb',56),fill=OR); txt(g,(380,200),str(n),font('an',170))
+    pop=1+(.12*max(0,1-((tb-st_t(s,1))%.6)/.2) if st_t(s,1)<=tb<st_t(s,1)+1.8 else 0)
+    scaled_paste(img,B,back(cl(tb/.3))*pop,W/2,450)
+    if tb>st_t(s,1): popbox(img,'+1 FOR EVERY MISTAKE YOU MAKE',GRN,tb-st_t(s,1),W/2,690,58)
+    if tb>st_t(s,2): card(img,'COMMENT YOUR NUMBER AT THE END',None,tb-st_t(s,2),y=800)
+def g_one(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb>=st_t(s,1):
+        tt=tb-st_t(s,1); k=back(cl(tt/.3)); L=Image.new('RGBA',(1200,520),(0,0,0,0)); g=ImageDraw.Draw(L)
+        txt(g,(600,260),'#1',font('an',480),fill=OR,sw=14)
+        scaled_paste(img,L,(2.4-1.4*k) if tt<.3 else 1+.02*math.sin(tt*9),W/2,380,alpha=cl(tt/.1))
+    else: txt(d,(W/2,420),'...',font('an',300),fill=WH,sw=10)
+    if tb>st_t(s,2): stamp(img,'YOU PRACTICE SLOW',RED,tb-st_t(s,2),y=760)
+def g_rest(img,tb,s):
+    d=ImageDraw.Draw(img); title(d,'THE FIX: SPEED DAYS',120,100)
+    for side,(hd,col,items) in enumerate([('TIRED PRACTICE',RED,['SHORT REST','LOTS OF REPS','GASPING']),('SPEED PRACTICE',GRN,['10-40 m REPS','REST 2-3+ MIN','STOP WHEN SLOWER'])]):
+        x0=150+side*840; t0=0 if side==0 else st_t(s,1)
+        if tb<t0: continue
+        k=back(cl((tb-t0)/.3)); L=Image.new('RGBA',(780,480),(0,0,0,0)); g=ImageDraw.Draw(L); panel(g,[5,5,775,475],edge=col,w=8)
+        txt(g,(390,70),hd,font('an',76),fill=col)
+        for i,it in enumerate(items):
+            ti=t0 if side==0 else st_t(s,min(3,i+1))
+            if tb<ti: continue
+            txt(g,(390,180+i*105),it,font('eb',56))
+        scaled_paste(img,L,k,x0+390,460)
+        if side==0 and tb>st_t(s,1): xmark(d,x0+390,460,120,w=18)
+    if tb>st_t(s,4): stamp(img,'QUALITY > QUANTITY',OR,tb-st_t(s,4),y=820)
+def g_ctam(img,tb,s):
+    d=ImageDraw.Draw(img)
+    if tb<st_t(s,2):
+        title(d,'HOW MANY WERE YOU?',150,110)
+        hi=int(tb*6)%12
+        for n in range(12):
+            x=W/2+(n-5.5)*140; t=n*.05
+            if tb<t: continue
+            B=Image.new('RGBA',(124,124),(0,0,0,0)); g=ImageDraw.Draw(B)
+            g.rounded_rectangle([4,4,120,120],20,fill=(OR if n==hi else (30,30,38))+(235,),outline=WH,width=5); txt(g,(62,62),str(n),font('an',70))
+            scaled_paste(img,B,back(cl((tb-t)/.25))*(1.15 if n==hi else 1),x,470)
+        if tb>st_t(s,0)+.6: card(img,'COMMENT YOUR NUMBER',None,tb-st_t(s,0)-.6,y=700)
+        return
+    k=back(cl((tb-st_t(s,2))/.35)); L=Image.new('RGBA',(1400,260),(0,0,0,0)); g=ImageDraw.Draw(L)
+    fa=font('an',200); w1=fa.getlength('SLIDER '); w2=fa.getlength('ACADEMY'); x=700-(w1+w2)/2
+    txt(g,(x,130),'SLIDER',fa,fill=WH,sw=8,anchor='lm'); txt(g,(x+w1,130),'ACADEMY',fa,fill=OR,sw=8,anchor='lm')
+    scaled_paste(img,L,.6+.4*k,W/2,300)
+    if tb>st_t(s,3): card(img,'COMMENT THE ONE YOU MAKE MOST',None,tb-st_t(s,3),y=490)
+    tt=tb-st_t(s,2); kk=back(cl(tt/.3)); pulse=1+.04*math.sin(tt*8)
+    B=Image.new('RGBA',(820,170),(0,0,0,0)); g=ImageDraw.Draw(B); g.rounded_rectangle([5,5,815,165],80,fill=RED); txt(g,(410,85),'FOLLOW',font('bi',90))
+    scaled_paste(img,B,kk*pulse,W/2,720); txt(d,(W/2,860),'PRACTICE FAST. REST FULL.',font('bi',50),fill=WH,sw=6)
+def g_hotm(img,tb,s):
+    if tb<st_t(s,1):
+        k=back(cl(tb/.3)); L=Image.new('RGBA',(1300,330),(0,0,0,0)); g=ImageDraw.Draw(L); g.rounded_rectangle([10,10,1290,320],40,fill=RED+(240,),outline=WH,width=8)
+        txt(g,(650,165),'HOT TAKE',font('an',230),sw=8); scaled_paste(img,L.rotate(-4,expand=True,resample=Image.BICUBIC),(2-k) if tb<.3 else 1+.02*math.sin(tb*12),W/2,470); return
+    poll_draw(img,tb,s,'hotm',st_t(s,1),st_t(s,2),st_t(s,2)+.6,st_t(s,3))
+GFXSU={'title':g_titlem,'poll':g_poll2,'count':g_count,'one':g_one,'rest':g_rest,'hottake':g_hotm,'cta':g_ctam}
