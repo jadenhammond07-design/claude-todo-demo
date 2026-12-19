@@ -202,3 +202,4 @@ Newest rules win. Format: `- date: what happened → RULE`.
   3. Every part should end in something they can do at practice (drill, reps, cue).
   4. Keep the checklist recap at the end; it re-hooks people.
 - (Dec 19 2026) User rule: every long video gets an END TEASER said early + reminded TWICE mid-video, paid off at the end. See CHANNEL-RULES.md.
+- Long 3D renders: launch with the Bash tool's run_in_background (tracked job), NOT setsid/nohup. Untracked jobs die when the container restarts while the session is idle (lost 2 h on Sha'Carri, Dec 19). run.sh resumes from existing frames.
