@@ -1,0 +1,113 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Usain Bolt slowed down and celebrated before the finish line.",
+   "t0": 0.05,
+   "t1": 2.978
+  },
+  {
+   "part": "HOOK",
+   "text": "At the Olympics.",
+   "t0": 3.078,
+   "t1": 3.801
+  },
+  {
+   "part": "HOOK",
+   "text": "And still broke the world record.",
+   "t0": 3.901,
+   "t1": 5.305
+  },
+  {
+   "part": "HOOK",
+   "text": "Disrespectful?",
+   "t0": 5.405,
+   "t1": 6.224
+  },
+  {
+   "part": "HOOK",
+   "text": "Or legendary?",
+   "t0": 6.324,
+   "t1": 7.165
+  },
+  {
+   "part": "DIS",
+   "text": "Team disrespect says you already won.",
+   "t0": 7.385,
+   "t1": 9.094
+  },
+  {
+   "part": "DIS",
+   "text": "Why rub it in?",
+   "t0": 9.194,
+   "t1": 9.987
+  },
+  {
+   "part": "DIS",
+   "text": "And celebrating early is how people get caught at the line.",
+   "t0": 10.087,
+   "t1": 12.674
+  },
+  {
+   "part": "HYPE",
+   "text": "Team hype says that's what track needs.",
+   "t0": 12.894,
+   "t1": 14.543
+  },
+  {
+   "part": "HYPE",
+   "text": "Trash talk and celebrations bring fans, views, and energy.",
+   "t0": 14.643,
+   "t1": 17.444
+  },
+  {
+   "part": "HYPE",
+   "text": "Nobody remembers a quiet winner.",
+   "t0": 17.544,
+   "t1": 19.05
+  },
+  {
+   "part": "RULE",
+   "text": "Here's the rule.",
+   "t0": 19.27,
+   "t1": 19.954
+  },
+  {
+   "part": "RULE",
+   "text": "Celebrate after the line.",
+   "t0": 20.054,
+   "t1": 21.27
+  },
+  {
+   "part": "RULE",
+   "text": "Never before.",
+   "t0": 21.37,
+   "t1": 22.169
+  },
+  {
+   "part": "RULE",
+   "text": "And never talk trash if you lose.",
+   "t0": 22.269,
+   "t1": 23.745
+  },
+  {
+   "part": "OUTRO",
+   "text": "So what is it?",
+   "t0": 23.965,
+   "t1": 24.703
+  },
+  {
+   "part": "OUTRO",
+   "text": "Disrespect, or hype?",
+   "t0": 24.803,
+   "t1": 25.787
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment it.",
+   "t0": 25.887,
+   "t1": 26.468
+  }
+ ],
+ "dur": 27.488
+}
