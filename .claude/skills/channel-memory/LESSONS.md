@@ -192,3 +192,12 @@ Newest rules win. Format: `- date: what happened → RULE`.
 ## Shorts per episode (user rule, Dec 2026)
 - From now on make ONLY 2 Shorts per episode (the best 2), not 5–6, unless the user asks for more.
   This overrides the "5–6 Shorts" line in CHANNEL-RULES.md.
+
+### Slider Academy retention data: Sub 22 video (Dec 19 2026, from the user's YouTube Studio) - APPLY TO EVERY FUTURE LONG VIDEO
+- Stats after 1 day: 800 views (250 -> 600 -> 800, YouTube pushing it), 6K impressions, ~4% CTR, 10.5 h watch time.
+- Retention: 76% at 0:30 (hook + math = good) -> 38% at 1:30 (curve science: studies, lanes, physics) -> 50% at 2:00 (the CURVE DRILL: "60-80 m on the bend at 95%, full rest") -> 38%/30% from 2:30 (reaction time + energy science, Spencer & Gastin) -> 50% at 5:20 (the end CHECKLIST recap).
+- Lesson: viewers skip science/studies and jump to DRILLS and CHECKLISTS.
+  1. Put the first real drill / how-to before 1:00.
+  2. Science = one quick line ("studies show you're 2.3% slower on the curve"), then straight to what to do. No long study sections.
+  3. Every part should end in something they can do at practice (drill, reps, cue).
+  4. Keep the checklist recap at the end; it re-hooks people.

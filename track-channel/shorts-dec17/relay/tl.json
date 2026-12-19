@@ -1,0 +1,95 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "At the 2008 Olympics, both American sprint relay teams dropped the baton.",
+   "t0": 0.05,
+   "t1": 3.763
+  },
+  {
+   "part": "HOOK",
+   "text": "On the same night.",
+   "t0": 3.863,
+   "t1": 4.61
+  },
+  {
+   "part": "HOOK",
+   "text": "So whose fault is a dropped baton?",
+   "t0": 4.71,
+   "t1": 6.242
+  },
+  {
+   "part": "GIV",
+   "text": "Team receiver says it's on the runner handing it off.",
+   "t0": 6.462,
+   "t1": 8.531
+  },
+  {
+   "part": "GIV",
+   "text": "You have one job.",
+   "t0": 8.631,
+   "t1": 9.543
+  },
+  {
+   "part": "GIV",
+   "text": "Put it in the hand.",
+   "t0": 9.643,
+   "t1": 10.367
+  },
+  {
+   "part": "REC",
+   "text": "Team giver says it's on the runner taking it.",
+   "t0": 10.587,
+   "t1": 12.409
+  },
+  {
+   "part": "REC",
+   "text": "You left too early, or your hand was moving all over the place.",
+   "t0": 12.509,
+   "t1": 15.156
+  },
+  {
+   "part": "TRUTH",
+   "text": "Here's the truth.",
+   "t0": 15.376,
+   "t1": 16.096
+  },
+  {
+   "part": "TRUTH",
+   "text": "The incoming runner is in charge.",
+   "t0": 16.196,
+   "t1": 17.802
+  },
+  {
+   "part": "TRUTH",
+   "text": "They call stick, and they place it.",
+   "t0": 17.902,
+   "t1": 19.209
+  },
+  {
+   "part": "TRUTH",
+   "text": "But the receiver has to keep that hand still, inside the thirty meter zone.",
+   "t0": 19.309,
+   "t1": 22.636
+  },
+  {
+   "part": "OUTRO",
+   "text": "So who takes the blame?",
+   "t0": 22.856,
+   "t1": 23.94
+  },
+  {
+   "part": "OUTRO",
+   "text": "Giver, or receiver?",
+   "t0": 24.04,
+   "t1": 24.983
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment it.",
+   "t0": 25.083,
+   "t1": 25.663
+  }
+ ],
+ "dur": 26.683
+}
