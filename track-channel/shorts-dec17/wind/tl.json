@@ -1,0 +1,89 @@
+{
+ "tl": [
+  {
+   "part": "HOOK",
+   "text": "Tyson Gay once ran a nine point six eight in the hundred.",
+   "t0": 0.05,
+   "t1": 2.647
+  },
+  {
+   "part": "HOOK",
+   "text": "Faster than the world record at the time.",
+   "t0": 2.747,
+   "t1": 4.362
+  },
+  {
+   "part": "HOOK",
+   "text": "And it didn't count.",
+   "t0": 4.462,
+   "t1": 5.257
+  },
+  {
+   "part": "WHY",
+   "text": "The wind.",
+   "t0": 5.477,
+   "t1": 5.991
+  },
+  {
+   "part": "WHY",
+   "text": "It was blowing plus four point one at his back.",
+   "t0": 6.091,
+   "t1": 8.089
+  },
+  {
+   "part": "WHY",
+   "text": "For a time to count, the tailwind has to be two meters per second or less.",
+   "t0": 8.189,
+   "t1": 11.376
+  },
+  {
+   "part": "YES",
+   "text": "Team it counts says he still ran it.",
+   "t0": 11.596,
+   "t1": 13.068
+  },
+  {
+   "part": "YES",
+   "text": "Everybody in that race had the same wind, and he beat them all.",
+   "t0": 13.168,
+   "t1": 15.814
+  },
+  {
+   "part": "NO",
+   "text": "Team asterisk says a wind that big can be worth about two tenths.",
+   "t0": 16.034,
+   "t1": 18.906
+  },
+  {
+   "part": "NO",
+   "text": "That's not speed.",
+   "t0": 19.006,
+   "t1": 19.817
+  },
+  {
+   "part": "NO",
+   "text": "That's weather.",
+   "t0": 19.917,
+   "t1": 20.542
+  },
+  {
+   "part": "OUTRO",
+   "text": "So should wind aided times count?",
+   "t0": 20.762,
+   "t1": 22.256
+  },
+  {
+   "part": "OUTRO",
+   "text": "Yes, or no?",
+   "t0": 22.356,
+   "t1": 23.045
+  },
+  {
+   "part": "OUTRO",
+   "text": "Comment it.",
+   "t0": 23.145,
+   "t1": 23.725
+  }
+ ],
+ "dur": 24.745
+}
