@@ -1,0 +1,1102 @@
+{
+ "dur": 306.853,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "You can get faster in thirty days.",
+     "t0": 0.2,
+     "t1": 1.753
+    },
+    {
+     "text": "Not by running more.",
+     "t0": 1.913,
+     "t1": 2.899
+    },
+    {
+     "text": "Most people get slower because they run too much, too tired, too often.",
+     "t0": 3.059,
+     "t1": 6.05
+    }
+   ],
+   "t1": 6.21
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 6.21,
+   "sent": [
+    {
+     "text": "Today I'm giving you a full thirty day plan to drop real time off your sprint.",
+     "t0": 6.21,
+     "t1": 9.828
+    },
+    {
+     "text": "Week by week, day by day.",
+     "t0": 9.988,
+     "t1": 11.31
+    },
+    {
+     "text": "What to do, what to skip, and why it works.",
+     "t0": 11.47,
+     "t1": 13.139
+    }
+   ],
+   "t1": 13.299
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 13.299,
+   "sent": [
+    {
+     "text": "And there's one thing in week four that most people never do, and it's the reason they show up to the big meet slower than they practiced.",
+     "t0": 13.299,
+     "t1": 18.976
+    }
+   ],
+   "t1": 19.136
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 19.136,
+   "sent": [
+    {
+     "text": "Thirty days.",
+     "t0": 19.136,
+     "t1": 19.801
+    },
+    {
+     "text": "Four weeks.",
+     "t0": 19.961,
+     "t1": 20.553
+    },
+    {
+     "text": "One goal.",
+     "t0": 20.713,
+     "t1": 21.279
+    },
+    {
+     "text": "Get faster.",
+     "t0": 21.439,
+     "t1": 22.111
+    }
+   ],
+   "t1": 25.421
+  },
+  {
+   "id": "ru1",
+   "part": "P1",
+   "t0": 25.421,
+   "sent": [
+    {
+     "text": "Rule number one.",
+     "t0": 25.421,
+     "t1": 26.249
+    },
+    {
+     "text": "Speed only grows when you're fresh.",
+     "t0": 26.409,
+     "t1": 27.818
+    },
+    {
+     "text": "If you sprint tired, your body learns to run slow.",
+     "t0": 27.978,
+     "t1": 30.178
+    },
+    {
+     "text": "So every sprint in this plan gets full rest.",
+     "t0": 30.338,
+     "t1": 32.306
+    },
+    {
+     "text": "Two to four minutes between reps.",
+     "t0": 32.466,
+     "t1": 33.947
+    }
+   ],
+   "t1": 34.107
+  },
+  {
+   "id": "ru2",
+   "part": "P1",
+   "t0": 34.107,
+   "sent": [
+    {
+     "text": "Rule number two.",
+     "t0": 34.107,
+     "t1": 34.975
+    },
+    {
+     "text": "Quality over quantity.",
+     "t0": 35.135,
+     "t1": 36.23
+    },
+    {
+     "text": "Five great sprints beat twenty sloppy ones every time.",
+     "t0": 36.39,
+     "t1": 38.895
+    }
+   ],
+   "t1": 39.055
+  },
+  {
+   "id": "ru3",
+   "part": "P1",
+   "t0": 39.055,
+   "sent": [
+    {
+     "text": "Rule number three.",
+     "t0": 39.055,
+     "t1": 39.934
+    },
+    {
+     "text": "Sleep.",
+     "t0": 40.094,
+     "t1": 40.595
+    },
+    {
+     "text": "Eight to ten hours.",
+     "t0": 40.755,
+     "t1": 41.67
+    },
+    {
+     "text": "Your muscles don't get faster during practice.",
+     "t0": 41.83,
+     "t1": 43.777
+    },
+    {
+     "text": "They get faster while you sleep, when your body repairs and adapts.",
+     "t0": 43.937,
+     "t1": 46.727
+    }
+   ],
+   "t1": 46.887
+  },
+  {
+   "id": "ru4",
+   "part": "P1",
+   "t0": 46.887,
+   "sent": [
+    {
+     "text": "Rule number four.",
+     "t0": 46.887,
+     "t1": 47.756
+    },
+    {
+     "text": "Test yourself on day one.",
+     "t0": 47.916,
+     "t1": 49.244
+    },
+    {
+     "text": "Time a thirty meter sprint from a standing start, and a flying thirty.",
+     "t0": 49.404,
+     "t1": 52.424
+    },
+    {
+     "text": "Write it down.",
+     "t0": 52.584,
+     "t1": 53.247
+    },
+    {
+     "text": "You'll test again on day thirty.",
+     "t0": 53.407,
+     "t1": 54.791
+    }
+   ],
+   "t1": 58.645
+  },
+  {
+   "id": "w1a",
+   "part": "P2",
+   "t0": 58.645,
+   "sent": [
+    {
+     "text": "Week one is about how you move.",
+     "t0": 58.645,
+     "t1": 60.109
+    },
+    {
+     "text": "Most young sprinters waste speed with bad form, and fixing it is free time.",
+     "t0": 60.269,
+     "t1": 63.597
+    }
+   ],
+   "t1": 63.757
+  },
+  {
+   "id": "w1b",
+   "part": "P2",
+   "t0": 63.757,
+   "sent": [
+    {
+     "text": "Every day starts with a dynamic warm up.",
+     "t0": 63.757,
+     "t1": 65.638
+    },
+    {
+     "text": "Leg swings, skips, high knees, butt kicks.",
+     "t0": 65.798,
+     "t1": 67.599
+    },
+    {
+     "text": "Ten minutes.",
+     "t0": 67.759,
+     "t1": 68.362
+    },
+    {
+     "text": "Never sprint cold.",
+     "t0": 68.522,
+     "t1": 69.468
+    }
+   ],
+   "t1": 69.628
+  },
+  {
+   "id": "w1c",
+   "part": "P2",
+   "t0": 69.628,
+   "sent": [
+    {
+     "text": "Then drills.",
+     "t0": 69.628,
+     "t1": 70.297
+    },
+    {
+     "text": "A skips, B skips, and straight leg bounds.",
+     "t0": 70.457,
+     "t1": 72.384
+    },
+    {
+     "text": "Focus on three things.",
+     "t0": 72.544,
+     "t1": 73.672
+    },
+    {
+     "text": "Tall hips, toes pulled up, and the foot landing under your body, not way out in front.",
+     "t0": 73.832,
+     "t1": 77.425
+    }
+   ],
+   "t1": 77.585
+  },
+  {
+   "id": "w1d",
+   "part": "P2",
+   "t0": 77.585,
+   "sent": [
+    {
+     "text": "Arms matter too.",
+     "t0": 77.585,
+     "t1": 78.456
+    },
+    {
+     "text": "Elbows at about ninety degrees, hands go from your hip pocket to your chin.",
+     "t0": 78.616,
+     "t1": 81.958
+    },
+    {
+     "text": "Your arms set the rhythm for your legs.",
+     "t0": 82.118,
+     "t1": 83.76
+    },
+    {
+     "text": "Fast arms, fast legs.",
+     "t0": 83.92,
+     "t1": 85.109
+    }
+   ],
+   "t1": 85.269
+  },
+  {
+   "id": "w1e",
+   "part": "P2",
+   "t0": 85.269,
+   "sent": [
+    {
+     "text": "Sprint work this week is easy.",
+     "t0": 85.269,
+     "t1": 86.554
+    },
+    {
+     "text": "Six times forty meters at about eighty percent.",
+     "t0": 86.714,
+     "t1": 88.902
+    },
+    {
+     "text": "Smooth and relaxed.",
+     "t0": 89.062,
+     "t1": 89.955
+    },
+    {
+     "text": "If your face is tight, you're doing it wrong.",
+     "t0": 90.115,
+     "t1": 91.738
+    }
+   ],
+   "t1": 95.671
+  },
+  {
+   "id": "w2a",
+   "part": "P3",
+   "t0": 95.671,
+   "sent": [
+    {
+     "text": "Week two is all about your start.",
+     "t0": 95.671,
+     "t1": 97.045
+    },
+    {
+     "text": "The first ten meters decide a lot of races.",
+     "t0": 97.205,
+     "t1": 99.19
+    }
+   ],
+   "t1": 99.35
+  },
+  {
+   "id": "w2b",
+   "part": "P3",
+   "t0": 99.35,
+   "sent": [
+    {
+     "text": "Do falling starts.",
+     "t0": 99.35,
+     "t1": 100.309
+    },
+    {
+     "text": "Stand tall, lean forward until you have to catch yourself, then explode out.",
+     "t0": 100.469,
+     "t1": 103.727
+    },
+    {
+     "text": "This teaches the lean you need to accelerate.",
+     "t0": 103.887,
+     "t1": 105.715
+    }
+   ],
+   "t1": 105.875
+  },
+  {
+   "id": "w2c",
+   "part": "P3",
+   "t0": 105.875,
+   "sent": [
+    {
+     "text": "Then push sled or hill sprints.",
+     "t0": 105.875,
+     "t1": 107.272
+    },
+    {
+     "text": "Short, steep, ten to twenty meters.",
+     "t0": 107.432,
+     "t1": 108.996
+    },
+    {
+     "text": "Hills force you to push the ground back, which is exactly what acceleration is.",
+     "t0": 109.156,
+     "t1": 112.606
+    }
+   ],
+   "t1": 112.766
+  },
+  {
+   "id": "w2d",
+   "part": "P3",
+   "t0": 112.766,
+   "sent": [
+    {
+     "text": "Key tip.",
+     "t0": 112.766,
+     "t1": 113.308
+    },
+    {
+     "text": "In the first steps, push, don't reach.",
+     "t0": 113.468,
+     "t1": 114.948
+    },
+    {
+     "text": "Big pushes behind you, low heel recovery, and let your body rise slowly over about twenty meters.",
+     "t0": 115.108,
+     "t1": 119.779
+    },
+    {
+     "text": "Popping up too early kills your start.",
+     "t0": 119.939,
+     "t1": 121.522
+    }
+   ],
+   "t1": 121.682
+  },
+  {
+   "id": "w2e",
+   "part": "P3",
+   "t0": 121.682,
+   "sent": [
+    {
+     "text": "Twice this week, add the strength work.",
+     "t0": 121.682,
+     "t1": 123.258
+    },
+    {
+     "text": "Squats, hip thrusts, and Nordic curls.",
+     "t0": 123.418,
+     "t1": 125.157
+    },
+    {
+     "text": "Three sets.",
+     "t0": 125.317,
+     "t1": 125.895
+    },
+    {
+     "text": "Heavy enough to be hard, but always with perfect form.",
+     "t0": 126.055,
+     "t1": 128.412
+    }
+   ],
+   "t1": 132.262
+  },
+  {
+   "id": "w3a",
+   "part": "P4",
+   "t0": 132.262,
+   "sent": [
+    {
+     "text": "Week three is where it gets fun.",
+     "t0": 132.262,
+     "t1": 133.625
+    },
+    {
+     "text": "Top speed.",
+     "t0": 133.785,
+     "t1": 134.476
+    }
+   ],
+   "t1": 134.636
+  },
+  {
+   "id": "w3b",
+   "part": "P4",
+   "t0": 134.636,
+   "sent": [
+    {
+     "text": "The best drill for this is the flying sprint.",
+     "t0": 134.636,
+     "t1": 136.543
+    },
+    {
+     "text": "Build up over twenty meters, then sprint all out for twenty or thirty meters.",
+     "t0": 136.703,
+     "t1": 140.097
+    },
+    {
+     "text": "Then walk back and rest fully.",
+     "t0": 140.257,
+     "t1": 141.547
+    }
+   ],
+   "t1": 141.707
+  },
+  {
+   "id": "w3c",
+   "part": "P4",
+   "t0": 141.707,
+   "sent": [
+    {
+     "text": "At top speed, think tall and bouncy.",
+     "t0": 141.707,
+     "t1": 143.363
+    },
+    {
+     "text": "Hit the ground hard, right under your hips, and get off it fast.",
+     "t0": 143.523,
+     "t1": 146.004
+    },
+    {
+     "text": "Remember, fast sprinters don't move their legs faster.",
+     "t0": 146.164,
+     "t1": 148.327
+    },
+    {
+     "text": "They hit the ground harder.",
+     "t0": 148.487,
+     "t1": 149.509
+    }
+   ],
+   "t1": 149.669
+  },
+  {
+   "id": "w3d",
+   "part": "P4",
+   "t0": 149.669,
+   "sent": [
+    {
+     "text": "Add plyometrics two days this week.",
+     "t0": 149.669,
+     "t1": 151.348
+    },
+    {
+     "text": "Pogo hops, bounding, and box jumps.",
+     "t0": 151.508,
+     "t1": 153.294
+    },
+    {
+     "text": "Low reps, high quality.",
+     "t0": 153.454,
+     "t1": 154.598
+    },
+    {
+     "text": "You want quick, springy contacts, not slow grinding ones.",
+     "t0": 154.758,
+     "t1": 157.224
+    }
+   ],
+   "t1": 157.384
+  },
+  {
+   "id": "w3e",
+   "part": "P4",
+   "t0": 157.384,
+   "sent": [
+    {
+     "text": "And keep your easy days easy.",
+     "t0": 157.384,
+     "t1": 158.702
+    },
+    {
+     "text": "A light jog, stretching, and mobility work.",
+     "t0": 158.862,
+     "t1": 160.884
+    },
+    {
+     "text": "Recovery is where the speed shows up.",
+     "t0": 161.044,
+     "t1": 162.704
+    }
+   ],
+   "t1": 166.452
+  },
+  {
+   "id": "w4a",
+   "part": "P5",
+   "t0": 166.452,
+   "sent": [
+    {
+     "text": "Week four is the secret.",
+     "t0": 166.452,
+     "t1": 167.559
+    },
+    {
+     "text": "And it's the part almost everybody skips.",
+     "t0": 167.719,
+     "t1": 169.506
+    }
+   ],
+   "t1": 169.666
+  },
+  {
+   "id": "w4b",
+   "part": "P5",
+   "t0": 169.666,
+   "sent": [
+    {
+     "text": "You cut your volume in half.",
+     "t0": 169.666,
+     "t1": 170.893
+    },
+    {
+     "text": "Fewer reps, fewer sets, but the same speed.",
+     "t0": 171.053,
+     "t1": 173.023
+    },
+    {
+     "text": "This is called a taper.",
+     "t0": 173.183,
+     "t1": 174.23
+    }
+   ],
+   "t1": 174.39
+  },
+  {
+   "id": "w4c",
+   "part": "P5",
+   "t0": 174.39,
+   "sent": [
+    {
+     "text": "Here's why it works.",
+     "t0": 174.39,
+     "t1": 175.284
+    },
+    {
+     "text": "Hard training makes you tired, and tired hides your speed.",
+     "t0": 175.444,
+     "t1": 177.881
+    },
+    {
+     "text": "When you back off, the fatigue goes away, but the fitness stays.",
+     "t0": 178.041,
+     "t1": 180.711
+    },
+    {
+     "text": "And suddenly you're faster than you've ever been.",
+     "t0": 180.871,
+     "t1": 182.569
+    }
+   ],
+   "t1": 182.729
+  },
+  {
+   "id": "w4d",
+   "part": "P5",
+   "t0": 182.729,
+   "sent": [
+    {
+     "text": "That's why athletes who grind hard right before a big meet show up flat.",
+     "t0": 182.729,
+     "t1": 185.866
+    },
+    {
+     "text": "Their legs are heavy.",
+     "t0": 186.026,
+     "t1": 186.932
+    },
+    {
+     "text": "The fastest athletes come in fresh.",
+     "t0": 187.092,
+     "t1": 188.614
+    }
+   ],
+   "t1": 188.774
+  },
+  {
+   "id": "w4e",
+   "part": "P5",
+   "t0": 188.774,
+   "sent": [
+    {
+     "text": "On day thirty, retest.",
+     "t0": 188.774,
+     "t1": 189.832
+    },
+    {
+     "text": "Same thirty meter sprint.",
+     "t0": 189.992,
+     "t1": 191.215
+    },
+    {
+     "text": "Same flying thirty.",
+     "t0": 191.375,
+     "t1": 192.459
+    },
+    {
+     "text": "Same track, same shoes.",
+     "t0": 192.619,
+     "t1": 193.791
+    },
+    {
+     "text": "And compare.",
+     "t0": 193.951,
+     "t1": 194.609
+    }
+   ],
+   "t1": 198.306
+  },
+  {
+   "id": "fr1",
+   "part": "P6",
+   "t0": 198.306,
+   "sent": [
+    {
+     "text": "You can't out train bad recovery.",
+     "t0": 198.306,
+     "t1": 199.836
+    },
+    {
+     "text": "Eat real meals.",
+     "t0": 199.996,
+     "t1": 200.924
+    },
+    {
+     "text": "Protein at every meal, like chicken, eggs, fish, beans, or Greek yogurt.",
+     "t0": 201.084,
+     "t1": 204.377
+    },
+    {
+     "text": "Carbs on hard days, like rice, potatoes, and pasta.",
+     "t0": 204.537,
+     "t1": 207.089
+    }
+   ],
+   "t1": 207.249
+  },
+  {
+   "id": "fr2",
+   "part": "P6",
+   "t0": 207.249,
+   "sent": [
+    {
+     "text": "Drink water all day, not just at practice.",
+     "t0": 207.249,
+     "t1": 209.179
+    },
+    {
+     "text": "Even a little dehydration can make you feel slower and weaker.",
+     "t0": 209.339,
+     "t1": 212.07
+    }
+   ],
+   "t1": 212.23
+  },
+  {
+   "id": "fr3",
+   "part": "P6",
+   "t0": 212.23,
+   "sent": [
+    {
+     "text": "And put the phone down at night.",
+     "t0": 212.23,
+     "t1": 213.515
+    },
+    {
+     "text": "Screens late at night mess with your sleep, and sleep is the most powerful legal speed booster that exists.",
+     "t0": 213.675,
+     "t1": 218.227
+    }
+   ],
+   "t1": 218.387
+  },
+  {
+   "id": "fr4",
+   "part": "P6",
+   "t0": 218.387,
+   "sent": [
+    {
+     "text": "On race day, eat a normal meal three to four hours before you run.",
+     "t0": 218.387,
+     "t1": 221.198
+    },
+    {
+     "text": "Something simple like rice and chicken, or a bagel with peanut butter.",
+     "t0": 221.358,
+     "t1": 224.465
+    },
+    {
+     "text": "Then a small snack, like a banana, about an hour before.",
+     "t0": 224.625,
+     "t1": 227.057
+    },
+    {
+     "text": "Nothing new on race day.",
+     "t0": 227.217,
+     "t1": 228.324
+    },
+    {
+     "text": "Test your food in practice first.",
+     "t0": 228.484,
+     "t1": 229.993
+    }
+   ],
+   "t1": 230.153
+  },
+  {
+   "id": "fr5",
+   "part": "P6",
+   "t0": 230.153,
+   "sent": [
+    {
+     "text": "And after hard workouts, eat within about an hour.",
+     "t0": 230.153,
+     "t1": 232.271
+    },
+    {
+     "text": "Chocolate milk is a classic for a reason.",
+     "t0": 232.431,
+     "t1": 234.249
+    },
+    {
+     "text": "It has carbs and protein, and it's cheap.",
+     "t0": 234.409,
+     "t1": 236.173
+    }
+   ],
+   "t1": 240.174
+  },
+  {
+   "id": "sw1",
+   "part": "P7",
+   "t0": 240.174,
+   "sent": [
+    {
+     "text": "Let's put it all together.",
+     "t0": 240.174,
+     "t1": 241.266
+    },
+    {
+     "text": "Here's what one week looks like in the middle of the plan.",
+     "t0": 241.426,
+     "t1": 243.603
+    }
+   ],
+   "t1": 243.763
+  },
+  {
+   "id": "sw2",
+   "part": "P7",
+   "t0": 243.763,
+   "sent": [
+    {
+     "text": "Monday is acceleration.",
+     "t0": 243.763,
+     "t1": 245.056
+    },
+    {
+     "text": "Warm up, drills, then six times twenty meter sprints from a falling start, with two minutes rest.",
+     "t0": 245.216,
+     "t1": 249.551
+    },
+    {
+     "text": "Then strength in the weight room.",
+     "t0": 249.711,
+     "t1": 251.067
+    }
+   ],
+   "t1": 251.227
+  },
+  {
+   "id": "sw3",
+   "part": "P7",
+   "t0": 251.227,
+   "sent": [
+    {
+     "text": "Tuesday is easy.",
+     "t0": 251.227,
+     "t1": 252.123
+    },
+    {
+     "text": "A light jog, mobility, and stretching.",
+     "t0": 252.283,
+     "t1": 254.036
+    },
+    {
+     "text": "No hard running.",
+     "t0": 254.196,
+     "t1": 255.065
+    }
+   ],
+   "t1": 255.225
+  },
+  {
+   "id": "sw4",
+   "part": "P7",
+   "t0": 255.225,
+   "sent": [
+    {
+     "text": "Wednesday is top speed.",
+     "t0": 255.225,
+     "t1": 256.403
+    },
+    {
+     "text": "Warm up, drills, then four flying thirties with full rest.",
+     "t0": 256.563,
+     "t1": 259.059
+    },
+    {
+     "text": "Then plyometrics, like pogo hops and bounds.",
+     "t0": 259.219,
+     "t1": 261.481
+    }
+   ],
+   "t1": 261.641
+  },
+  {
+   "id": "sw5",
+   "part": "P7",
+   "t0": 261.641,
+   "sent": [
+    {
+     "text": "Thursday is easy again.",
+     "t0": 261.641,
+     "t1": 262.816
+    },
+    {
+     "text": "Friday is strength, plus a few relaxed build ups at about eighty percent.",
+     "t0": 262.976,
+     "t1": 266.124
+    },
+    {
+     "text": "And the weekend is rest, or a light game of something fun.",
+     "t0": 266.284,
+     "t1": 268.773
+    },
+    {
+     "text": "Real rest is part of the plan.",
+     "t0": 268.933,
+     "t1": 270.436
+    }
+   ],
+   "t1": 274.09
+  },
+  {
+   "id": "mi1",
+   "part": "P8",
+   "t0": 274.09,
+   "sent": [
+    {
+     "text": "The number one mistake?",
+     "t0": 274.09,
+     "t1": 275.089
+    },
+    {
+     "text": "Doing everything at medium.",
+     "t0": 275.249,
+     "t1": 276.472
+    },
+    {
+     "text": "Every run kind of hard, every rep kind of tired.",
+     "t0": 276.632,
+     "t1": 278.992
+    }
+   ],
+   "t1": 279.152
+  },
+  {
+   "id": "mi2",
+   "part": "P8",
+   "t0": 279.152,
+   "sent": [
+    {
+     "text": "Medium training makes medium athletes.",
+     "t0": 279.152,
+     "t1": 280.947
+    },
+    {
+     "text": "Your sprints should be truly fast.",
+     "t0": 281.107,
+     "t1": 282.471
+    },
+    {
+     "text": "Your easy days should be truly easy.",
+     "t0": 282.631,
+     "t1": 284.222
+    },
+    {
+     "text": "That's how you get faster.",
+     "t0": 284.382,
+     "t1": 285.409
+    }
+   ],
+   "t1": 285.569
+  },
+  {
+   "id": "mi3",
+   "part": "P8",
+   "t0": 285.569,
+   "sent": [
+    {
+     "text": "Most athletes who follow a plan like this, with real rest and a real taper, will see their times drop.",
+     "t0": 285.569,
+     "t1": 290.215
+    },
+    {
+     "text": "Some a little, some a lot.",
+     "t0": 290.375,
+     "t1": 291.355
+    },
+    {
+     "text": "But the only way to find out is to start.",
+     "t0": 291.515,
+     "t1": 293.416
+    }
+   ],
+   "t1": 293.576
+  },
+  {
+   "id": "cta",
+   "part": "P8",
+   "t0": 293.576,
+   "sent": [
+    {
+     "text": "Comment day one if you're starting today.",
+     "t0": 293.576,
+     "t1": 295.297
+    },
+    {
+     "text": "And follow Slider Academy, so you can check in on day thirty.",
+     "t0": 295.457,
+     "t1": 298.193
+    }
+   ],
+   "t1": 306.853
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE RULES",
+   "say": "Part one! The rules.",
+   "lead0": 22.521,
+   "t0": 23.821,
+   "t1": 25.421
+  },
+  {
+   "part": "P2",
+   "label": "WEEK ONE",
+   "say": "Part two! Week one. Fix your form.",
+   "lead0": 55.201,
+   "t0": 57.045,
+   "t1": 58.645
+  },
+  {
+   "part": "P3",
+   "label": "WEEK TWO",
+   "say": "Part three! Week two. Acceleration.",
+   "lead0": 92.148,
+   "t0": 94.071,
+   "t1": 95.671
+  },
+  {
+   "part": "P4",
+   "label": "WEEK THREE",
+   "say": "Part four! Week three. Top speed.",
+   "lead0": 128.822,
+   "t0": 130.662,
+   "t1": 132.262
+  },
+  {
+   "part": "P5",
+   "label": "WEEK FOUR",
+   "say": "Part five! Week four. The taper.",
+   "lead0": 163.114,
+   "t0": 164.852,
+   "t1": 166.452
+  },
+  {
+   "part": "P6",
+   "label": "FOOD AND RECOVERY",
+   "say": "Part six! Food and recovery.",
+   "lead0": 195.019,
+   "t0": 196.706,
+   "t1": 198.306
+  },
+  {
+   "part": "P7",
+   "label": "SAMPLE WEEK",
+   "say": "Part seven! What a full week looks like.",
+   "lead0": 236.583,
+   "t0": 238.574,
+   "t1": 240.174
+  },
+  {
+   "part": "P8",
+   "label": "THE NUMBER ONE MISTAKE",
+   "say": "Part eight! The number one mistake.",
+   "lead0": 270.846,
+   "t0": 272.49,
+   "t1": 274.09
+  }
+ ]
+}

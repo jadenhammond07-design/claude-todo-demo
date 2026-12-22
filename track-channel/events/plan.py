@@ -135,7 +135,7 @@ def hs(beat,slow=.35):
     b=BE[beat]; f0,f1=shot(beat,b['t0'],b['t1'],'one',{'hud':None})
     for i in range(f1-f0):
         tt=i/FPS*slow; zz=11.0+8.6*tt; zz=11.0+((zz-11.0)%(9.14*4)); p,key=runpose(1.3+tt); p=dict(p,zo=round(zz,4),hb=R.hb(zz))
-        st=base(f0+i,[-3.6,1.0,zz+.6],[0,.85,zz+.4],38); st.update(pose=p,_k=key+'h%.3f'%p['hb'],props={'hurd':{'x':0}}); frames.append(st)
+        st=base(f0+i,[-4.6,1.0,zz+.8],[0,.8,zz+.6],46); st.update(pose=p,_k=key+'h%.3f'%p['hb'],props={'hurd':{'x':0}}); frames.append(st)
 C=lambda beat,**ex: gfx(beat,'card',**ex)
 sm('hook','q',slow=.3)
 C('stakes',t='EVERY TRACK EVENT',items=[(0,'WHAT IT\'S REALLY LIKE','w'),(1,'1 REAL FACT','o'),(1,'1 REAL TIP','g')])
