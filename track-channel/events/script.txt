@@ -1,0 +1,95 @@
+[INTRO]
+@hook
+Every track team has the same people. The sprinter who never stops talking. The distance kid who runs ten miles for fun. And the thrower who brought a whole rotisserie chicken to the meet.
+@stakes
+Today we're explaining every track event, honestly. What it's really like, who does it, one real fact, and one tip that actually makes you better.
+@tease
+And stay to the end, because we're ranking the hardest event in track. And it's not the one you think.
+@title
+Let's go. Every event. No lies.
+
+[P1|THE SPRINTS|Part one! The sprints.]
+@s1
+The one hundred meters. Ten seconds of running. Forty five minutes of fixing your hair, adjusting your socks, and staring at the other lanes like it's a boxing match.
+@s2
+Real fact. Nobody speeds up for the whole race. Even Usain Bolt hit his top speed around sixty meters. After that, the winner is just the person who slows down the least.
+@s3
+Tip. Stop trying to run faster at the end. Stay relaxed. Loose face, loose hands. Tight shoulders make you slower.
+@s4
+The two hundred. Basically the one hundred, but with a curve and more attitude. Two hundred meter runners think they're the main character, and honestly, they kind of are.
+@s5
+Tip. Run the curve hard and lean in. Then come off the curve like you got shot out of a slingshot.
+
+[P2|THE 400|Part two! The four hundred.]
+@q1
+The four hundred meters. One lap. Sounds easy. It is not easy.
+@q2
+The first two hundred feels amazing. You're flying. Then around three hundred meters, a bear jumps on your back. Your legs turn to concrete. Your arms stop listening. Coaches call this the bear. Everybody else calls it pain.
+@q3
+Real fact. In the four hundred, your body uses up its quick energy so fast that almost everybody is slowing down over the last hundred meters. Even the world record holder.
+@q4
+Tip. Don't go all out in the first hundred. The person who wins usually isn't the fastest at the start. It's the one who dies last.
+
+[P3|DISTANCE|Part three! Distance.]
+@d1
+The eight hundred. Two laps of controlled suffering. Too long to be a sprint, too short to be a jog. Eight hundred runners are the most confused people on the team.
+@d2
+The mile, and the distance crew. They wake up at five a m to run, they eat pasta like it's a religion, and they say a six mile run is a recovery day.
+@d3
+Real fact. Distance runners can run for so long because their bodies get really good at using oxygen. The heart actually gets bigger and stronger with training, so it pumps more blood every beat.
+@d4
+Tip. Most of your runs should feel easy. Like, you could talk the whole time easy. The hard days only work if the easy days are actually easy.
+
+[P4|HURDLES|Part four! The hurdles.]
+@h1
+The hurdles. Sprinting is hard enough. Hurdlers said, let's put ten fences in the way.
+@h2
+Hurdlers are fearless. They will clip a hurdle, fall on their face, get up, and say they're good. They are not good. They're bleeding.
+@h3
+Real fact. Good hurdlers don't jump over the hurdle. They run over it. Their head barely moves up at all. Jumping high is slow, because the time you spend in the air is time you're not on the ground pushing.
+@h4
+Tip. Attack the hurdle with your lead leg, knee first. Then snap it down fast. The faster you get back on the ground, the faster you run.
+
+[P5|THE JUMPS|Part five! The jumps.]
+@j1
+Long jump. Run as fast as you can, jump into a sandbox, and get sand in places sand should never be.
+@j2
+Real fact. Your speed on the runway decides most of your jump. A faster approach means a longer jump. That's why so many great long jumpers are also great sprinters.
+@j3
+Triple jump. Hop, step, jump. It looks like someone tripped three times and called it a sport. It's actually one of the hardest events on your joints.
+@j4
+High jump. The only event where you run at a bar and then flip backwards over it on purpose. And it works. That style is called the Fosbury Flop, and it took over the whole sport after nineteen sixty eight.
+@j5
+Pole vault. Run with a giant stick, stab it into a box, and get launched over a bar higher than a house. The pole is a spring. It stores your running speed and fires you upward. Pole vaulters are either geniuses or completely crazy. Usually both.
+
+[P6|THE THROWS|Part six! The throws.]
+@t1
+The throwers. Shot put, discus, hammer, and javelin. They show up, eat the entire snack table, throw something really far, and go take a nap.
+@t2
+But here's the truth. Throwers are some of the most explosive athletes in the whole sport. A good shot putter can jump higher than a lot of sprinters.
+@t3
+Real fact. The power in a throw doesn't start in the arm. It starts in the legs and hips, goes through the core, and the arm is the last thing to move. Like cracking a whip.
+@t4
+Tip. Throw with your legs. If your arm is sore after practice, your legs aren't doing the work.
+
+[P7|THE RELAYS|Part seven! The relays.]
+@r1
+The four by one relay. Four fast people and one stick. What could go wrong? Everything. The baton gets dropped, someone leaves too early, and the whole team stares at each other in silence.
+@r2
+Real fact. Good relay teams can beat teams with faster runners, because the handoff happens at full speed. A smooth exchange can save almost a whole second.
+@r3
+Tip. The outgoing runner should not look back. Hit your mark, go, and trust the voice. Stick, stick, stick.
+@r4
+And the four by four. The last event of the meet. Everybody is tired, the sun is going down, and somehow it's the loudest race of the day.
+
+[P8|THE HARDEST EVENT|Part eight! The hardest event in track.]
+@x1
+So what's the hardest event in track? A lot of people say the four hundred. And it hurts the most, for sure.
+@x2
+But the hardest event is the decathlon. Ten events in two days. Sprints, hurdles, jumps, throws, pole vault, and then, at the very end, a fifteen hundred meter run when your body is completely destroyed.
+@x3
+Decathletes have to be good at everything. That's why the winner of the Olympic decathlon is often called the world's greatest athlete.
+@x4
+So whatever event you do, respect the others. The sprinter, the distance kid, the thrower with the chicken. Every event is hard in its own way.
+@cta
+Which event is the hardest? Comment yours. And follow Slider Academy.

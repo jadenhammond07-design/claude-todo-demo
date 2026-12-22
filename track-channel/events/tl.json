@@ -1,0 +1,1073 @@
+{
+ "dur": 301.973,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Every track team has the same people.",
+     "t0": 0.2,
+     "t1": 1.942
+    },
+    {
+     "text": "The sprinter who never stops talking.",
+     "t0": 2.102,
+     "t1": 3.719
+    },
+    {
+     "text": "The distance kid who runs ten miles for fun.",
+     "t0": 3.879,
+     "t1": 5.994
+    },
+    {
+     "text": "And the thrower who brought a whole rotisserie chicken to the meet.",
+     "t0": 6.154,
+     "t1": 8.709
+    }
+   ],
+   "t1": 8.869
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 8.869,
+   "sent": [
+    {
+     "text": "Today we're explaining every track event, honestly.",
+     "t0": 8.869,
+     "t1": 11.086
+    },
+    {
+     "text": "What it's really like, who does it, one real fact, and one tip that actually makes you better.",
+     "t0": 11.246,
+     "t1": 15.202
+    }
+   ],
+   "t1": 15.362
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 15.362,
+   "sent": [
+    {
+     "text": "And stay to the end, because we're ranking the hardest event in track.",
+     "t0": 15.362,
+     "t1": 18.112
+    },
+    {
+     "text": "And it's not the one you think.",
+     "t0": 18.272,
+     "t1": 19.399
+    }
+   ],
+   "t1": 19.559
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 19.559,
+   "sent": [
+    {
+     "text": "Let's go.",
+     "t0": 19.559,
+     "t1": 20.201
+    },
+    {
+     "text": "Every event.",
+     "t0": 20.361,
+     "t1": 21.048
+    },
+    {
+     "text": "No lies.",
+     "t0": 21.208,
+     "t1": 21.866
+    }
+   ],
+   "t1": 25.174
+  },
+  {
+   "id": "s1",
+   "part": "P1",
+   "t0": 25.174,
+   "sent": [
+    {
+     "text": "The one hundred meters.",
+     "t0": 25.174,
+     "t1": 26.345
+    },
+    {
+     "text": "Ten seconds of running.",
+     "t0": 26.505,
+     "t1": 27.595
+    },
+    {
+     "text": "Forty five minutes of fixing your hair, adjusting your socks, and staring at the other lanes like it's a boxing match.",
+     "t0": 27.755,
+     "t1": 32.401
+    }
+   ],
+   "t1": 32.561
+  },
+  {
+   "id": "s2",
+   "part": "P1",
+   "t0": 32.561,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 32.561,
+     "t1": 33.214
+    },
+    {
+     "text": "Nobody speeds up for the whole race.",
+     "t0": 33.374,
+     "t1": 35.113
+    },
+    {
+     "text": "Even Usain Bolt hit his top speed around sixty meters.",
+     "t0": 35.273,
+     "t1": 38.113
+    },
+    {
+     "text": "After that, the winner is just the person who slows down the least.",
+     "t0": 38.273,
+     "t1": 41.013
+    }
+   ],
+   "t1": 41.173
+  },
+  {
+   "id": "s3",
+   "part": "P1",
+   "t0": 41.173,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 41.173,
+     "t1": 41.596
+    },
+    {
+     "text": "Stop trying to run faster at the end.",
+     "t0": 41.756,
+     "t1": 43.395
+    },
+    {
+     "text": "Stay relaxed.",
+     "t0": 43.555,
+     "t1": 44.282
+    },
+    {
+     "text": "Loose face, loose hands.",
+     "t0": 44.442,
+     "t1": 45.52
+    },
+    {
+     "text": "Tight shoulders make you slower.",
+     "t0": 45.68,
+     "t1": 46.919
+    }
+   ],
+   "t1": 47.079
+  },
+  {
+   "id": "s4",
+   "part": "P1",
+   "t0": 47.079,
+   "sent": [
+    {
+     "text": "The two hundred.",
+     "t0": 47.079,
+     "t1": 47.862
+    },
+    {
+     "text": "Basically the one hundred, but with a curve and more attitude.",
+     "t0": 48.022,
+     "t1": 50.508
+    },
+    {
+     "text": "Two hundred meter runners think they're the main character, and honestly, they kind of are.",
+     "t0": 50.668,
+     "t1": 54.216
+    }
+   ],
+   "t1": 54.376
+  },
+  {
+   "id": "s5",
+   "part": "P1",
+   "t0": 54.376,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 54.376,
+     "t1": 54.799
+    },
+    {
+     "text": "Run the curve hard and lean in.",
+     "t0": 54.959,
+     "t1": 56.255
+    },
+    {
+     "text": "Then come off the curve like you got shot out of a slingshot.",
+     "t0": 56.415,
+     "t1": 58.693
+    }
+   ],
+   "t1": 62.137
+  },
+  {
+   "id": "q1",
+   "part": "P2",
+   "t0": 62.137,
+   "sent": [
+    {
+     "text": "The four hundred meters.",
+     "t0": 62.137,
+     "t1": 63.372
+    },
+    {
+     "text": "One lap.",
+     "t0": 63.532,
+     "t1": 64.061
+    },
+    {
+     "text": "Sounds easy.",
+     "t0": 64.221,
+     "t1": 64.886
+    },
+    {
+     "text": "It is not easy.",
+     "t0": 65.046,
+     "t1": 65.94
+    }
+   ],
+   "t1": 66.1
+  },
+  {
+   "id": "q2",
+   "part": "P2",
+   "t0": 66.1,
+   "sent": [
+    {
+     "text": "The first two hundred feels amazing.",
+     "t0": 66.1,
+     "t1": 67.699
+    },
+    {
+     "text": "You're flying.",
+     "t0": 67.859,
+     "t1": 68.514
+    },
+    {
+     "text": "Then around three hundred meters, a bear jumps on your back.",
+     "t0": 68.674,
+     "t1": 71.198
+    },
+    {
+     "text": "Your legs turn to concrete.",
+     "t0": 71.358,
+     "t1": 72.505
+    },
+    {
+     "text": "Your arms stop listening.",
+     "t0": 72.665,
+     "t1": 73.865
+    },
+    {
+     "text": "Coaches call this the bear.",
+     "t0": 74.025,
+     "t1": 75.212
+    },
+    {
+     "text": "Everybody else calls it pain.",
+     "t0": 75.372,
+     "t1": 76.76
+    }
+   ],
+   "t1": 76.92
+  },
+  {
+   "id": "q3",
+   "part": "P2",
+   "t0": 76.92,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 76.92,
+     "t1": 77.574
+    },
+    {
+     "text": "In the four hundred, your body uses up its quick energy so fast that almost everybody is slowing down over the last hundred meters.",
+     "t0": 77.734,
+     "t1": 83.63
+    },
+    {
+     "text": "Even the world record holder.",
+     "t0": 83.79,
+     "t1": 85.128
+    }
+   ],
+   "t1": 85.288
+  },
+  {
+   "id": "q4",
+   "part": "P2",
+   "t0": 85.288,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 85.288,
+     "t1": 85.711
+    },
+    {
+     "text": "Don't go all out in the first hundred.",
+     "t0": 85.871,
+     "t1": 87.344
+    },
+    {
+     "text": "The person who wins usually isn't the fastest at the start.",
+     "t0": 87.504,
+     "t1": 90.014
+    },
+    {
+     "text": "It's the one who dies last.",
+     "t0": 90.174,
+     "t1": 91.385
+    }
+   ],
+   "t1": 94.666
+  },
+  {
+   "id": "d1",
+   "part": "P3",
+   "t0": 94.666,
+   "sent": [
+    {
+     "text": "The eight hundred.",
+     "t0": 94.666,
+     "t1": 95.394
+    },
+    {
+     "text": "Two laps of controlled suffering.",
+     "t0": 95.554,
+     "t1": 96.987
+    },
+    {
+     "text": "Too long to be a sprint, too short to be a jog.",
+     "t0": 97.147,
+     "t1": 99.169
+    },
+    {
+     "text": "Eight hundred runners are the most confused people on the team.",
+     "t0": 99.329,
+     "t1": 101.806
+    }
+   ],
+   "t1": 101.966
+  },
+  {
+   "id": "d2",
+   "part": "P3",
+   "t0": 101.966,
+   "sent": [
+    {
+     "text": "The mile, and the distance crew.",
+     "t0": 101.966,
+     "t1": 103.268
+    },
+    {
+     "text": "They wake up at five a m to run, they eat pasta like it's a religion, and they say a six mile run is a recovery day.",
+     "t0": 103.428,
+     "t1": 108.81
+    }
+   ],
+   "t1": 108.97
+  },
+  {
+   "id": "d3",
+   "part": "P3",
+   "t0": 108.97,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 108.97,
+     "t1": 109.623
+    },
+    {
+     "text": "Distance runners can run for so long because their bodies get really good at using oxygen.",
+     "t0": 109.783,
+     "t1": 113.973
+    },
+    {
+     "text": "The heart actually gets bigger and stronger with training, so it pumps more blood every beat.",
+     "t0": 114.133,
+     "t1": 118.043
+    }
+   ],
+   "t1": 118.203
+  },
+  {
+   "id": "d4",
+   "part": "P3",
+   "t0": 118.203,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 118.203,
+     "t1": 118.626
+    },
+    {
+     "text": "Most of your runs should feel easy.",
+     "t0": 118.786,
+     "t1": 120.294
+    },
+    {
+     "text": "Like, you could talk the whole time easy.",
+     "t0": 120.454,
+     "t1": 122.035
+    },
+    {
+     "text": "The hard days only work if the easy days are actually easy.",
+     "t0": 122.195,
+     "t1": 124.874
+    }
+   ],
+   "t1": 128.255
+  },
+  {
+   "id": "h1",
+   "part": "P4",
+   "t0": 128.255,
+   "sent": [
+    {
+     "text": "The hurdles.",
+     "t0": 128.255,
+     "t1": 128.831
+    },
+    {
+     "text": "Sprinting is hard enough.",
+     "t0": 128.991,
+     "t1": 130.136
+    },
+    {
+     "text": "Hurdlers said, let's put ten fences in the way.",
+     "t0": 130.296,
+     "t1": 132.215
+    }
+   ],
+   "t1": 132.375
+  },
+  {
+   "id": "h2",
+   "part": "P4",
+   "t0": 132.375,
+   "sent": [
+    {
+     "text": "Hurdlers are fearless.",
+     "t0": 132.375,
+     "t1": 133.3
+    },
+    {
+     "text": "They will clip a hurdle, fall on their face, get up, and say they're good.",
+     "t0": 133.46,
+     "t1": 136.249
+    },
+    {
+     "text": "They are not good.",
+     "t0": 136.409,
+     "t1": 137.153
+    },
+    {
+     "text": "They're bleeding.",
+     "t0": 137.313,
+     "t1": 137.983
+    }
+   ],
+   "t1": 138.143
+  },
+  {
+   "id": "h3",
+   "part": "P4",
+   "t0": 138.143,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 138.143,
+     "t1": 138.796
+    },
+    {
+     "text": "Good hurdlers don't jump over the hurdle.",
+     "t0": 138.956,
+     "t1": 140.63
+    },
+    {
+     "text": "They run over it.",
+     "t0": 140.79,
+     "t1": 141.634
+    },
+    {
+     "text": "Their head barely moves up at all.",
+     "t0": 141.794,
+     "t1": 143.162
+    },
+    {
+     "text": "Jumping high is slow, because the time you spend in the air is time you're not on the ground pushing.",
+     "t0": 143.322,
+     "t1": 147.39
+    }
+   ],
+   "t1": 147.55
+  },
+  {
+   "id": "h4",
+   "part": "P4",
+   "t0": 147.55,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 147.55,
+     "t1": 147.973
+    },
+    {
+     "text": "Attack the hurdle with your lead leg, knee first.",
+     "t0": 148.133,
+     "t1": 150.03
+    },
+    {
+     "text": "Then snap it down fast.",
+     "t0": 150.19,
+     "t1": 151.323
+    },
+    {
+     "text": "The faster you get back on the ground, the faster you run.",
+     "t0": 151.483,
+     "t1": 153.73
+    }
+   ],
+   "t1": 157.059
+  },
+  {
+   "id": "j1",
+   "part": "P5",
+   "t0": 157.059,
+   "sent": [
+    {
+     "text": "Long jump.",
+     "t0": 157.059,
+     "t1": 157.717
+    },
+    {
+     "text": "Run as fast as you can, jump into a sandbox, and get sand in places sand should never be.",
+     "t0": 157.877,
+     "t1": 162.154
+    }
+   ],
+   "t1": 162.314
+  },
+  {
+   "id": "j2",
+   "part": "P5",
+   "t0": 162.314,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 162.314,
+     "t1": 162.968
+    },
+    {
+     "text": "Your speed on the runway decides most of your jump.",
+     "t0": 163.128,
+     "t1": 165.306
+    },
+    {
+     "text": "A faster approach means a longer jump.",
+     "t0": 165.466,
+     "t1": 167.151
+    },
+    {
+     "text": "That's why so many great long jumpers are also great sprinters.",
+     "t0": 167.311,
+     "t1": 170.319
+    }
+   ],
+   "t1": 170.479
+  },
+  {
+   "id": "j3",
+   "part": "P5",
+   "t0": 170.479,
+   "sent": [
+    {
+     "text": "Triple jump.",
+     "t0": 170.479,
+     "t1": 171.183
+    },
+    {
+     "text": "Hop, step, jump.",
+     "t0": 171.343,
+     "t1": 172.25
+    },
+    {
+     "text": "It looks like someone tripped three times and called it a sport.",
+     "t0": 172.41,
+     "t1": 174.822
+    },
+    {
+     "text": "It's actually one of the hardest events on your joints.",
+     "t0": 174.982,
+     "t1": 177.302
+    }
+   ],
+   "t1": 177.462
+  },
+  {
+   "id": "j4",
+   "part": "P5",
+   "t0": 177.462,
+   "sent": [
+    {
+     "text": "High jump.",
+     "t0": 177.462,
+     "t1": 178.108
+    },
+    {
+     "text": "The only event where you run at a bar and then flip backwards over it on purpose.",
+     "t0": 178.268,
+     "t1": 181.695
+    },
+    {
+     "text": "And it works.",
+     "t0": 181.855,
+     "t1": 182.478
+    },
+    {
+     "text": "That style is called the Fosbury Flop, and it took over the whole sport after nineteen sixty eight.",
+     "t0": 182.638,
+     "t1": 186.95
+    }
+   ],
+   "t1": 187.11
+  },
+  {
+   "id": "j5",
+   "part": "P5",
+   "t0": 187.11,
+   "sent": [
+    {
+     "text": "Pole vault.",
+     "t0": 187.11,
+     "t1": 187.736
+    },
+    {
+     "text": "Run with a giant stick, stab it into a box, and get launched over a bar higher than a house.",
+     "t0": 187.896,
+     "t1": 191.874
+    },
+    {
+     "text": "The pole is a spring.",
+     "t0": 192.034,
+     "t1": 193.025
+    },
+    {
+     "text": "It stores your running speed and fires you upward.",
+     "t0": 193.185,
+     "t1": 195.252
+    },
+    {
+     "text": "Pole vaulters are either geniuses or completely crazy.",
+     "t0": 195.412,
+     "t1": 198.023
+    },
+    {
+     "text": "Usually both.",
+     "t0": 198.183,
+     "t1": 198.979
+    }
+   ],
+   "t1": 202.373
+  },
+  {
+   "id": "t1",
+   "part": "P6",
+   "t0": 202.373,
+   "sent": [
+    {
+     "text": "The throwers.",
+     "t0": 202.373,
+     "t1": 203.044
+    },
+    {
+     "text": "Shot put, discus, hammer, and javelin.",
+     "t0": 203.204,
+     "t1": 204.939
+    },
+    {
+     "text": "They show up, eat the entire snack table, throw something really far, and go take a nap.",
+     "t0": 205.099,
+     "t1": 209.073
+    }
+   ],
+   "t1": 209.233
+  },
+  {
+   "id": "t2",
+   "part": "P6",
+   "t0": 209.233,
+   "sent": [
+    {
+     "text": "But here's the truth.",
+     "t0": 209.233,
+     "t1": 210.088
+    },
+    {
+     "text": "Throwers are some of the most explosive athletes in the whole sport.",
+     "t0": 210.248,
+     "t1": 212.901
+    },
+    {
+     "text": "A good shot putter can jump higher than a lot of sprinters.",
+     "t0": 213.061,
+     "t1": 215.502
+    }
+   ],
+   "t1": 215.662
+  },
+  {
+   "id": "t3",
+   "part": "P6",
+   "t0": 215.662,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 215.662,
+     "t1": 216.316
+    },
+    {
+     "text": "The power in a throw doesn't start in the arm.",
+     "t0": 216.476,
+     "t1": 218.391
+    },
+    {
+     "text": "It starts in the legs and hips, goes through the core, and the arm is the last thing to move.",
+     "t0": 218.551,
+     "t1": 221.995
+    },
+    {
+     "text": "Like cracking a whip.",
+     "t0": 222.155,
+     "t1": 223.046
+    }
+   ],
+   "t1": 223.206
+  },
+  {
+   "id": "t4",
+   "part": "P6",
+   "t0": 223.206,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 223.206,
+     "t1": 223.629
+    },
+    {
+     "text": "Throw with your legs.",
+     "t0": 223.789,
+     "t1": 224.713
+    },
+    {
+     "text": "If your arm is sore after practice, your legs aren't doing the work.",
+     "t0": 224.873,
+     "t1": 227.529
+    }
+   ],
+   "t1": 230.966
+  },
+  {
+   "id": "r1",
+   "part": "P7",
+   "t0": 230.966,
+   "sent": [
+    {
+     "text": "The four by one relay.",
+     "t0": 230.966,
+     "t1": 232.112
+    },
+    {
+     "text": "Four fast people and one stick.",
+     "t0": 232.272,
+     "t1": 233.772
+    },
+    {
+     "text": "What could go wrong?",
+     "t0": 233.932,
+     "t1": 234.704
+    },
+    {
+     "text": "Everything.",
+     "t0": 234.864,
+     "t1": 235.4
+    },
+    {
+     "text": "The baton gets dropped, someone leaves too early, and the whole team stares at each other in silence.",
+     "t0": 235.56,
+     "t1": 239.648
+    }
+   ],
+   "t1": 239.808
+  },
+  {
+   "id": "r2",
+   "part": "P7",
+   "t0": 239.808,
+   "sent": [
+    {
+     "text": "Real fact.",
+     "t0": 239.808,
+     "t1": 240.461
+    },
+    {
+     "text": "Good relay teams can beat teams with faster runners, because the handoff happens at full speed.",
+     "t0": 240.621,
+     "t1": 244.927
+    },
+    {
+     "text": "A smooth exchange can save almost a whole second.",
+     "t0": 245.087,
+     "t1": 247.352
+    }
+   ],
+   "t1": 247.512
+  },
+  {
+   "id": "r3",
+   "part": "P7",
+   "t0": 247.512,
+   "sent": [
+    {
+     "text": "Tip.",
+     "t0": 247.512,
+     "t1": 247.935
+    },
+    {
+     "text": "The outgoing runner should not look back.",
+     "t0": 248.095,
+     "t1": 249.825
+    },
+    {
+     "text": "Hit your mark, go, and trust the voice.",
+     "t0": 249.985,
+     "t1": 251.623
+    },
+    {
+     "text": "Stick, stick, stick.",
+     "t0": 251.783,
+     "t1": 252.687
+    }
+   ],
+   "t1": 252.847
+  },
+  {
+   "id": "r4",
+   "part": "P7",
+   "t0": 252.847,
+   "sent": [
+    {
+     "text": "And the four by four.",
+     "t0": 252.847,
+     "t1": 253.89
+    },
+    {
+     "text": "The last event of the meet.",
+     "t0": 254.05,
+     "t1": 255.025
+    },
+    {
+     "text": "Everybody is tired, the sun is going down, and somehow it's the loudest race of the day.",
+     "t0": 255.185,
+     "t1": 259.021
+    }
+   ],
+   "t1": 262.915
+  },
+  {
+   "id": "x1",
+   "part": "P8",
+   "t0": 262.915,
+   "sent": [
+    {
+     "text": "So what's the hardest event in track?",
+     "t0": 262.915,
+     "t1": 264.426
+    },
+    {
+     "text": "A lot of people say the four hundred.",
+     "t0": 264.586,
+     "t1": 266.237
+    },
+    {
+     "text": "And it hurts the most, for sure.",
+     "t0": 266.397,
+     "t1": 267.714
+    }
+   ],
+   "t1": 267.874
+  },
+  {
+   "id": "x2",
+   "part": "P8",
+   "t0": 267.874,
+   "sent": [
+    {
+     "text": "But the hardest event is the decathlon.",
+     "t0": 267.874,
+     "t1": 269.584
+    },
+    {
+     "text": "Ten events in two days.",
+     "t0": 269.744,
+     "t1": 270.975
+    },
+    {
+     "text": "Sprints, hurdles, jumps, throws, pole vault, and then, at the very end, a fifteen hundred meter run when your body is completely destroyed.",
+     "t0": 271.135,
+     "t1": 277.275
+    }
+   ],
+   "t1": 277.435
+  },
+  {
+   "id": "x3",
+   "part": "P8",
+   "t0": 277.435,
+   "sent": [
+    {
+     "text": "Decathletes have to be good at everything.",
+     "t0": 277.435,
+     "t1": 279.022
+    },
+    {
+     "text": "That's why the winner of the Olympic decathlon is often called the world's greatest athlete.",
+     "t0": 279.182,
+     "t1": 283.011
+    }
+   ],
+   "t1": 283.171
+  },
+  {
+   "id": "x4",
+   "part": "P8",
+   "t0": 283.171,
+   "sent": [
+    {
+     "text": "So whatever event you do, respect the others.",
+     "t0": 283.171,
+     "t1": 285.119
+    },
+    {
+     "text": "The sprinter, the distance kid, the thrower with the chicken.",
+     "t0": 285.279,
+     "t1": 287.682
+    },
+    {
+     "text": "Every event is hard in its own way.",
+     "t0": 287.842,
+     "t1": 289.536
+    }
+   ],
+   "t1": 289.696
+  },
+  {
+   "id": "cta",
+   "part": "P8",
+   "t0": 289.696,
+   "sent": [
+    {
+     "text": "Which event is the hardest?",
+     "t0": 289.696,
+     "t1": 290.882
+    },
+    {
+     "text": "Comment yours.",
+     "t0": 291.042,
+     "t1": 291.812
+    },
+    {
+     "text": "And follow Slider Academy.",
+     "t0": 291.972,
+     "t1": 293.313
+    }
+   ],
+   "t1": 301.973
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE SPRINTS",
+   "say": "Part one! The sprints.",
+   "lead0": 22.276,
+   "t0": 23.574,
+   "t1": 25.174
+  },
+  {
+   "part": "P2",
+   "label": "THE 400",
+   "say": "Part two! The four hundred.",
+   "lead0": 59.103,
+   "t0": 60.537,
+   "t1": 62.137
+  },
+  {
+   "part": "P3",
+   "label": "DISTANCE",
+   "say": "Part three! Distance.",
+   "lead0": 91.795,
+   "t0": 93.066,
+   "t1": 94.666
+  },
+  {
+   "part": "P4",
+   "label": "HURDLES",
+   "say": "Part four! The hurdles.",
+   "lead0": 125.284,
+   "t0": 126.655,
+   "t1": 128.255
+  },
+  {
+   "part": "P5",
+   "label": "THE JUMPS",
+   "say": "Part five! The jumps.",
+   "lead0": 154.14,
+   "t0": 155.459,
+   "t1": 157.059
+  },
+  {
+   "part": "P6",
+   "label": "THE THROWS",
+   "say": "Part six! The throws.",
+   "lead0": 199.389,
+   "t0": 200.773,
+   "t1": 202.373
+  },
+  {
+   "part": "P7",
+   "label": "THE RELAYS",
+   "say": "Part seven! The relays.",
+   "lead0": 227.939,
+   "t0": 229.366,
+   "t1": 230.966
+  },
+  {
+   "part": "P8",
+   "label": "THE HARDEST EVENT",
+   "say": "Part eight! The hardest event in track.",
+   "lead0": 259.431,
+   "t0": 261.315,
+   "t1": 262.915
+  }
+ ]
+}

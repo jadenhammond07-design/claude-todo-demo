@@ -1,0 +1,102 @@
+[INTRO]
+@hook
+You can get faster in thirty days. Not by running more. Most people get slower because they run too much, too tired, too often.
+@stakes
+Today I'm giving you a full thirty day plan to drop real time off your sprint. Week by week, day by day. What to do, what to skip, and why it works.
+@tease
+And there's one thing in week four that most people never do, and it's the reason they show up to the big meet slower than they practiced.
+@title
+Thirty days. Four weeks. One goal. Get faster.
+
+[P1|THE RULES|Part one! The rules.]
+@ru1
+Rule number one. Speed only grows when you're fresh. If you sprint tired, your body learns to run slow. So every sprint in this plan gets full rest. Two to four minutes between reps.
+@ru2
+Rule number two. Quality over quantity. Five great sprints beat twenty sloppy ones every time.
+@ru3
+Rule number three. Sleep. Eight to ten hours. Your muscles don't get faster during practice. They get faster while you sleep, when your body repairs and adapts.
+@ru4
+Rule number four. Test yourself on day one. Time a thirty meter sprint from a standing start, and a flying thirty. Write it down. You'll test again on day thirty.
+
+[P2|WEEK ONE|Part two! Week one. Fix your form.]
+@w1a
+Week one is about how you move. Most young sprinters waste speed with bad form, and fixing it is free time.
+@w1b
+Every day starts with a dynamic warm up. Leg swings, skips, high knees, butt kicks. Ten minutes. Never sprint cold.
+@w1c
+Then drills. A skips, B skips, and straight leg bounds. Focus on three things. Tall hips, toes pulled up, and the foot landing under your body, not way out in front.
+@w1d
+Arms matter too. Elbows at about ninety degrees, hands go from your hip pocket to your chin. Your arms set the rhythm for your legs. Fast arms, fast legs.
+@w1e
+Sprint work this week is easy. Six times forty meters at about eighty percent. Smooth and relaxed. If your face is tight, you're doing it wrong.
+
+[P3|WEEK TWO|Part three! Week two. Acceleration.]
+@w2a
+Week two is all about your start. The first ten meters decide a lot of races.
+@w2b
+Do falling starts. Stand tall, lean forward until you have to catch yourself, then explode out. This teaches the lean you need to accelerate.
+@w2c
+Then push sled or hill sprints. Short, steep, ten to twenty meters. Hills force you to push the ground back, which is exactly what acceleration is.
+@w2d
+Key tip. In the first steps, push, don't reach. Big pushes behind you, low heel recovery, and let your body rise slowly over about twenty meters. Popping up too early kills your start.
+@w2e
+Twice this week, add the strength work. Squats, hip thrusts, and Nordic curls. Three sets. Heavy enough to be hard, but always with perfect form.
+
+[P4|WEEK THREE|Part four! Week three. Top speed.]
+@w3a
+Week three is where it gets fun. Top speed.
+@w3b
+The best drill for this is the flying sprint. Build up over twenty meters, then sprint all out for twenty or thirty meters. Then walk back and rest fully.
+@w3c
+At top speed, think tall and bouncy. Hit the ground hard, right under your hips, and get off it fast. Remember, fast sprinters don't move their legs faster. They hit the ground harder.
+@w3d
+Add plyometrics two days this week. Pogo hops, bounding, and box jumps. Low reps, high quality. You want quick, springy contacts, not slow grinding ones.
+@w3e
+And keep your easy days easy. A light jog, stretching, and mobility work. Recovery is where the speed shows up.
+
+[P5|WEEK FOUR|Part five! Week four. The taper.]
+@w4a
+Week four is the secret. And it's the part almost everybody skips.
+@w4b
+You cut your volume in half. Fewer reps, fewer sets, but the same speed. This is called a taper.
+@w4c
+Here's why it works. Hard training makes you tired, and tired hides your speed. When you back off, the fatigue goes away, but the fitness stays. And suddenly you're faster than you've ever been.
+@w4d
+That's why athletes who grind hard right before a big meet show up flat. Their legs are heavy. The fastest athletes come in fresh.
+@w4e
+On day thirty, retest. Same thirty meter sprint. Same flying thirty. Same track, same shoes. And compare.
+
+[P6|FOOD AND RECOVERY|Part six! Food and recovery.]
+@fr1
+You can't out train bad recovery. Eat real meals. Protein at every meal, like chicken, eggs, fish, beans, or Greek yogurt. Carbs on hard days, like rice, potatoes, and pasta.
+@fr2
+Drink water all day, not just at practice. Even a little dehydration can make you feel slower and weaker.
+@fr3
+And put the phone down at night. Screens late at night mess with your sleep, and sleep is the most powerful legal speed booster that exists.
+
+@fr4
+On race day, eat a normal meal three to four hours before you run. Something simple like rice and chicken, or a bagel with peanut butter. Then a small snack, like a banana, about an hour before. Nothing new on race day. Test your food in practice first.
+@fr5
+And after hard workouts, eat within about an hour. Chocolate milk is a classic for a reason. It has carbs and protein, and it's cheap.
+
+[P7|SAMPLE WEEK|Part seven! What a full week looks like.]
+@sw1
+Let's put it all together. Here's what one week looks like in the middle of the plan.
+@sw2
+Monday is acceleration. Warm up, drills, then six times twenty meter sprints from a falling start, with two minutes rest. Then strength in the weight room.
+@sw3
+Tuesday is easy. A light jog, mobility, and stretching. No hard running.
+@sw4
+Wednesday is top speed. Warm up, drills, then four flying thirties with full rest. Then plyometrics, like pogo hops and bounds.
+@sw5
+Thursday is easy again. Friday is strength, plus a few relaxed build ups at about eighty percent. And the weekend is rest, or a light game of something fun. Real rest is part of the plan.
+
+[P8|THE NUMBER ONE MISTAKE|Part eight! The number one mistake.]
+@mi1
+The number one mistake? Doing everything at medium. Every run kind of hard, every rep kind of tired.
+@mi2
+Medium training makes medium athletes. Your sprints should be truly fast. Your easy days should be truly easy. That's how you get faster.
+@mi3
+Most athletes who follow a plan like this, with real rest and a real taper, will see their times drop. Some a little, some a lot. But the only way to find out is to start.
+@cta
+Comment day one if you're starting today. And follow Slider Academy, so you can check in on day thirty.
