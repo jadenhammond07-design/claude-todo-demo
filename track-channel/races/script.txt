@@ -1,0 +1,97 @@
+[INTRO]
+@hook
+What happens if you put the fastest people on earth, one on one, against the most famous athletes and influencers we all know? No excuses. Just their real personal records.
+@stakes
+Eight heats. Two in the hundred, two in the two hundred, two in the hurdles, and two in the long jump. Every race is a track star against somebody you'd never expect.
+@tease
+And one of these races comes down to three hundredths of a second. You'll know it when you see it. Let's go.
+@title
+Every race is based on real P R's. Where someone doesn't have an official time, we tell you it's our estimate.
+
+[P1|100 METERS|Heat one! The one hundred meters.]
+@h1a
+Lane four. Noah Lyles. Olympic champion, nine point seven nine. Lane five. I Show Speed. The most famous streamer on the planet.
+@h1b
+These two actually raced for real, fifty meters, for a hundred thousand dollars. Noah won. But it was closer than anybody thought.
+@h1c
+Speed has no official hundred meter time, so we're giving him an estimate of eleven flat. That's fast for a streamer. Let's see if it's fast enough.
+@h1race
+Set. Go! Speed gets out good! He's right there through twenty meters! But here comes Noah. Forty meters, Noah is pulling away. Sixty meters, it's over. Noah Lyles, top speed, and he's waving at the camera.
+@h1res
+Nine point seven nine against eleven flat. That's about eleven meters. Speed would still be eleven meters from the line when Noah finishes. Respect to Speed for getting out of the blocks, though.
+
+[P2|100 METERS|Heat two! Still the hundred.]
+@h2a
+Lane four. Jordan Anthony. Former football receiver, now an N C A A champion with a nine point nine five. Lane five. D K Metcalf. The N F L's biggest receiver, who ran a ten point three seven at a real track meet.
+@h2b
+This one's football against football. One of them switched to track full time. The other one just showed up one day and ran ten three seven.
+@h2race
+Set. Go! Metcalf is huge out of the blocks, but Anthony is quicker. Thirty meters, Anthony leads. Metcalf is moving, big strides! Seventy meters, Anthony is still clear. Jordan Anthony takes it.
+@h2res
+Nine point nine five against ten point three seven. About four meters. And D K ran that ten three seven with almost no track training. Imagine a full season.
+
+[P3|200 METERS|Heat three! The two hundred.]
+@h3a
+Lane four. Usain Bolt. World record, nineteen point one nine. Lane five. Tyreek Hill. The cheetah. As a high school senior, he ran twenty point one four. That's one of the fastest high school two hundreds ever.
+@h3b
+Everybody knows Tyreek is fast. But nineteen point one nine is a different planet.
+@h3race
+Set. Go! Tyreek gets out first! He's flying around the curve! Bolt is up now, and those long legs are eating up the track. Off the curve, Bolt is even. Bolt pulls away! Tyreek is still running hard! And Bolt is looking at the clock again. Usain Bolt wins.
+@h3res
+Nineteen one nine against twenty one four. Close to a second. That's about nine meters. And Tyreek ran his as a high school kid.
+
+[P4|200 METERS|Heat four! The two hundred again.]
+@h4a
+Lane four. Michael Johnson. Gold shoes. Nineteen point three two. Lane five. De'Von Achane. The Dolphins running back who ran twenty point two oh in college.
+@h4b
+Michael Johnson ran almost straight up. No big knee drive. Just ridiculous turnover. Achane is small and explosive. Two totally different styles.
+@h4race
+Set. Go! Achane is quick out! Johnson is running tall, short quick steps! Through the curve, Johnson takes the lead! Achane is fighting! Down the straight, Johnson keeps building. Michael Johnson takes it, and he's not even making a face.
+@h4res
+Nineteen three two against twenty two oh. That's about eight meters. Achane is a football player who can run with college sprinters. That's crazy on its own.
+
+[P5|110 HURDLES|Heat five! The hurdles.]
+@h5a
+Lane four. Grant Holloway. Twelve point eight one. Lane five. Devon Allen. Philadelphia Eagles receiver, and a twelve point eight four in the hurdles.
+@h5b
+Yes, an N F L player ran twelve eight four. That's three hundredths. This is the one I told you about.
+@h5race
+Set. Go! Holloway is the best starter in the world! First hurdle, Holloway leads! Allen is right there! Fifth hurdle, still a step! Allen is closing! Eighth hurdle, they're even! Last hurdle! Lean! Holloway! By a chest!
+@h5res
+Twelve eight one against twelve eight four. Three hundredths of a second. That's about thirty centimeters. About a foot. An N F L receiver lost to the best hurdler alive by one foot.
+
+[P6|110 HURDLES|Heat six! The hurdles again.]
+@h6a
+Lane four. Cordell Tinch. World champion. Twelve point eight seven. Lane five. Renaldo Nehemiah. In nineteen eighty one, he ran twelve point nine three. World record. Then he went to the N F L and played receiver for the forty niners.
+@h6b
+Old school against new school. Nehemiah was so far ahead of his time, his record lasted for years.
+@h6race
+Set. Go! Tinch gets out good! Nehemiah is smooth over the first hurdle! Third hurdle, Tinch has a small lead! Nehemiah isn't going away! Ninth hurdle, Tinch by a step! Tinch takes it!
+@h6res
+Twelve eight seven against twelve nine three. Six hundredths. About fifty centimeters. And Nehemiah ran his more than forty years ago, with old spikes and old tracks.
+
+[P7|LONG JUMP|Heat seven! The long jump.]
+@h7a
+Pit one. Mike Powell. The world record. Eight point nine five meters. That's twenty nine feet, four and a quarter inches. Pit two. Marquise Goodwin. N F L receiver, and an eight point four five meter long jumper. He was an Olympian.
+@h7b
+Each jumper gets one big jump. Same runway, side by side.
+@h7race
+Goodwin goes first. Fast down the runway, big takeoff, and he's flying! Huge jump! Now Powell. Same speed, same board. Look at the height on that. He keeps going, and going. That's the world record.
+@h7res
+Eight nine five against eight four five. Half a meter. About a foot and a half. Marquise Goodwin jumped twenty seven feet, and he still lost by a foot and a half.
+
+[P8|LONG JUMP|Heat eight! The last heat.]
+@h8a
+Pit one. Tara Davis Woodhall. Olympic champion. Seven point two oh meters. Pit two. Jalen Ramsey. One of the best defensive backs in the N F L. In high school, he jumped twenty five feet, three and a half. That's seven point eight one.
+@h8b
+Yes. Ramsey's high school jump is longer than the Olympic champion's best. Men against women, so it's not fair. But it's fun.
+@h8race
+Tara first. Fast, quick last steps, and up! Great jump! Ramsey now. He's big, he's fast. Takeoff! And he goes past her mark!
+@h8res
+Seven eight one against seven two oh. Ramsey by about sixty centimeters, two feet. But remember, Tara would beat almost every man in your high school by ten feet.
+
+[P9|FINAL SCORE|The final score.]
+@score
+Track stars, seven. Famous people, one. The only win came from a high school long jump. And the closest race was a foot. Devon Allen against Grant Holloway.
+@cta
+So who wins a real hundred? I Show Speed or Noah Lyles, rematch? And who should I race next? Comment it. And follow Slider Academy.

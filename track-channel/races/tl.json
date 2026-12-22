@@ -1,0 +1,1431 @@
+{
+ "dur": 354.608,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "What happens if you put the fastest people on earth, one on one, against the most famous athletes and influencers we all know?",
+     "t0": 0.2,
+     "t1": 5.467
+    },
+    {
+     "text": "No excuses.",
+     "t0": 5.627,
+     "t1": 6.495
+    },
+    {
+     "text": "Just their real personal records.",
+     "t0": 6.655,
+     "t1": 8.224
+    }
+   ],
+   "t1": 8.384
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 8.384,
+   "sent": [
+    {
+     "text": "Eight heats.",
+     "t0": 8.384,
+     "t1": 8.922
+    },
+    {
+     "text": "Two in the hundred, two in the two hundred, two in the hurdles, and two in the long jump.",
+     "t0": 9.082,
+     "t1": 12.493
+    },
+    {
+     "text": "Every race is a track star against somebody you'd never expect.",
+     "t0": 12.653,
+     "t1": 15.57
+    }
+   ],
+   "t1": 15.73
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 15.73,
+   "sent": [
+    {
+     "text": "And one of these races comes down to three hundredths of a second.",
+     "t0": 15.73,
+     "t1": 18.462
+    },
+    {
+     "text": "You'll know it when you see it.",
+     "t0": 18.622,
+     "t1": 19.525
+    },
+    {
+     "text": "Let's go.",
+     "t0": 19.685,
+     "t1": 20.327
+    }
+   ],
+   "t1": 20.487
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 20.487,
+   "sent": [
+    {
+     "text": "Every race is based on real P R's.",
+     "t0": 20.487,
+     "t1": 22.476
+    },
+    {
+     "text": "Where someone doesn't have an official time, we tell you it's our estimate.",
+     "t0": 22.636,
+     "t1": 25.395
+    }
+   ],
+   "t1": 29.166
+  },
+  {
+   "id": "h1a",
+   "part": "P1",
+   "t0": 29.166,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 29.166,
+     "t1": 29.817
+    },
+    {
+     "text": "Noah Lyles.",
+     "t0": 29.977,
+     "t1": 30.697
+    },
+    {
+     "text": "Olympic champion, nine point seven nine.",
+     "t0": 30.857,
+     "t1": 32.646
+    },
+    {
+     "text": "Lane five.",
+     "t0": 32.806,
+     "t1": 33.45
+    },
+    {
+     "text": "I Show Speed.",
+     "t0": 33.61,
+     "t1": 34.436
+    },
+    {
+     "text": "The most famous streamer on the planet.",
+     "t0": 34.596,
+     "t1": 36.101
+    }
+   ],
+   "t1": 36.261
+  },
+  {
+   "id": "h1b",
+   "part": "P1",
+   "t0": 36.261,
+   "sent": [
+    {
+     "text": "These two actually raced for real, fifty meters, for a hundred thousand dollars.",
+     "t0": 36.261,
+     "t1": 39.879
+    },
+    {
+     "text": "Noah won.",
+     "t0": 40.039,
+     "t1": 40.634
+    },
+    {
+     "text": "But it was closer than anybody thought.",
+     "t0": 40.794,
+     "t1": 42.394
+    }
+   ],
+   "t1": 42.554
+  },
+  {
+   "id": "h1c",
+   "part": "P1",
+   "t0": 42.554,
+   "sent": [
+    {
+     "text": "Speed has no official hundred meter time, so we're giving him an estimate of eleven flat.",
+     "t0": 42.554,
+     "t1": 46.603
+    },
+    {
+     "text": "That's fast for a streamer.",
+     "t0": 46.763,
+     "t1": 47.914
+    },
+    {
+     "text": "Let's see if it's fast enough.",
+     "t0": 48.074,
+     "t1": 49.166
+    }
+   ],
+   "t1": 49.326
+  },
+  {
+   "id": "h1race",
+   "part": "P1",
+   "t0": 49.326,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 49.326,
+     "t1": 49.757
+    },
+    {
+     "text": "Go!",
+     "t0": 49.917,
+     "t1": 50.315
+    },
+    {
+     "text": "Speed gets out good!",
+     "t0": 50.475,
+     "t1": 51.531
+    },
+    {
+     "text": "He's right there through twenty meters!",
+     "t0": 51.691,
+     "t1": 53.208
+    },
+    {
+     "text": "But here comes Noah.",
+     "t0": 53.368,
+     "t1": 54.344
+    },
+    {
+     "text": "Forty meters, Noah is pulling away.",
+     "t0": 54.504,
+     "t1": 56.123
+    },
+    {
+     "text": "Sixty meters, it's over.",
+     "t0": 56.283,
+     "t1": 57.483
+    },
+    {
+     "text": "Noah Lyles, top speed, and he's waving at the camera.",
+     "t0": 57.643,
+     "t1": 60.072
+    }
+   ],
+   "t1": 60.232
+  },
+  {
+   "id": "h1res",
+   "part": "P1",
+   "t0": 60.232,
+   "sent": [
+    {
+     "text": "Nine point seven nine against eleven flat.",
+     "t0": 60.232,
+     "t1": 62.2
+    },
+    {
+     "text": "That's about eleven meters.",
+     "t0": 62.36,
+     "t1": 63.62
+    },
+    {
+     "text": "Speed would still be eleven meters from the line when Noah finishes.",
+     "t0": 63.78,
+     "t1": 66.536
+    },
+    {
+     "text": "Respect to Speed for getting out of the blocks, though.",
+     "t0": 66.696,
+     "t1": 68.802
+    }
+   ],
+   "t1": 72.206
+  },
+  {
+   "id": "h2a",
+   "part": "P2",
+   "t0": 72.206,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 72.206,
+     "t1": 72.856
+    },
+    {
+     "text": "Jordan Anthony.",
+     "t0": 73.016,
+     "t1": 73.852
+    },
+    {
+     "text": "Former football receiver, now an N C A A champion with a nine point nine five.",
+     "t0": 74.012,
+     "t1": 77.485
+    },
+    {
+     "text": "Lane five.",
+     "t0": 77.645,
+     "t1": 78.289
+    },
+    {
+     "text": "D K Metcalf.",
+     "t0": 78.449,
+     "t1": 79.228
+    },
+    {
+     "text": "The N F L's biggest receiver, who ran a ten point three seven at a real track meet.",
+     "t0": 79.388,
+     "t1": 83.396
+    }
+   ],
+   "t1": 83.556
+  },
+  {
+   "id": "h2b",
+   "part": "P2",
+   "t0": 83.556,
+   "sent": [
+    {
+     "text": "This one's football against football.",
+     "t0": 83.556,
+     "t1": 85.026
+    },
+    {
+     "text": "One of them switched to track full time.",
+     "t0": 85.186,
+     "t1": 86.764
+    },
+    {
+     "text": "The other one just showed up one day and ran ten three seven.",
+     "t0": 86.924,
+     "t1": 89.514
+    }
+   ],
+   "t1": 89.674
+  },
+  {
+   "id": "h2race",
+   "part": "P2",
+   "t0": 89.674,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 89.674,
+     "t1": 90.104
+    },
+    {
+     "text": "Go!",
+     "t0": 90.264,
+     "t1": 90.663
+    },
+    {
+     "text": "Metcalf is huge out of the blocks, but Anthony is quicker.",
+     "t0": 90.823,
+     "t1": 93.321
+    },
+    {
+     "text": "Thirty meters, Anthony leads.",
+     "t0": 93.481,
+     "t1": 94.878
+    },
+    {
+     "text": "Metcalf is moving, big strides!",
+     "t0": 95.038,
+     "t1": 96.54
+    },
+    {
+     "text": "Seventy meters, Anthony is still clear.",
+     "t0": 96.7,
+     "t1": 98.293
+    },
+    {
+     "text": "Jordan Anthony takes it.",
+     "t0": 98.453,
+     "t1": 99.621
+    }
+   ],
+   "t1": 99.781
+  },
+  {
+   "id": "h2res",
+   "part": "P2",
+   "t0": 99.781,
+   "sent": [
+    {
+     "text": "Nine point nine five against ten point three seven.",
+     "t0": 99.781,
+     "t1": 102.112
+    },
+    {
+     "text": "About four meters.",
+     "t0": 102.272,
+     "t1": 103.176
+    },
+    {
+     "text": "And D K ran that ten three seven with almost no track training.",
+     "t0": 103.336,
+     "t1": 106.344
+    },
+    {
+     "text": "Imagine a full season.",
+     "t0": 106.504,
+     "t1": 107.649
+    }
+   ],
+   "t1": 111.115
+  },
+  {
+   "id": "h3a",
+   "part": "P3",
+   "t0": 111.115,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 111.115,
+     "t1": 111.766
+    },
+    {
+     "text": "Usain Bolt.",
+     "t0": 111.926,
+     "t1": 112.767
+    },
+    {
+     "text": "World record, nineteen point one nine.",
+     "t0": 112.927,
+     "t1": 114.589
+    },
+    {
+     "text": "Lane five.",
+     "t0": 114.749,
+     "t1": 115.393
+    },
+    {
+     "text": "Tyreek Hill.",
+     "t0": 115.553,
+     "t1": 116.276
+    },
+    {
+     "text": "The cheetah.",
+     "t0": 116.436,
+     "t1": 117.027
+    },
+    {
+     "text": "As a high school senior, he ran twenty point one four.",
+     "t0": 117.187,
+     "t1": 119.632
+    },
+    {
+     "text": "That's one of the fastest high school two hundreds ever.",
+     "t0": 119.792,
+     "t1": 122.007
+    }
+   ],
+   "t1": 122.167
+  },
+  {
+   "id": "h3b",
+   "part": "P3",
+   "t0": 122.167,
+   "sent": [
+    {
+     "text": "Everybody knows Tyreek is fast.",
+     "t0": 122.167,
+     "t1": 123.744
+    },
+    {
+     "text": "But nineteen point one nine is a different planet.",
+     "t0": 123.904,
+     "t1": 126.012
+    }
+   ],
+   "t1": 126.172
+  },
+  {
+   "id": "h3race",
+   "part": "P3",
+   "t0": 126.172,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 126.172,
+     "t1": 126.602
+    },
+    {
+     "text": "Go!",
+     "t0": 126.762,
+     "t1": 127.161
+    },
+    {
+     "text": "Tyreek gets out first!",
+     "t0": 127.321,
+     "t1": 128.533
+    },
+    {
+     "text": "He's flying around the curve!",
+     "t0": 128.693,
+     "t1": 129.885
+    },
+    {
+     "text": "Bolt is up now, and those long legs are eating up the track.",
+     "t0": 130.045,
+     "t1": 132.593
+    },
+    {
+     "text": "Off the curve, Bolt is even.",
+     "t0": 132.753,
+     "t1": 134.02
+    },
+    {
+     "text": "Bolt pulls away!",
+     "t0": 134.18,
+     "t1": 135.056
+    },
+    {
+     "text": "Tyreek is still running hard!",
+     "t0": 135.216,
+     "t1": 136.593
+    },
+    {
+     "text": "And Bolt is looking at the clock again.",
+     "t0": 136.753,
+     "t1": 138.306
+    },
+    {
+     "text": "Usain Bolt wins.",
+     "t0": 138.466,
+     "t1": 139.554
+    }
+   ],
+   "t1": 139.714
+  },
+  {
+   "id": "h3res",
+   "part": "P3",
+   "t0": 139.714,
+   "sent": [
+    {
+     "text": "Nineteen one nine against twenty one four.",
+     "t0": 139.714,
+     "t1": 141.725
+    },
+    {
+     "text": "Close to a second.",
+     "t0": 141.885,
+     "t1": 142.797
+    },
+    {
+     "text": "That's about nine meters.",
+     "t0": 142.957,
+     "t1": 144.145
+    },
+    {
+     "text": "And Tyreek ran his as a high school kid.",
+     "t0": 144.305,
+     "t1": 146.219
+    }
+   ],
+   "t1": 149.843
+  },
+  {
+   "id": "h4a",
+   "part": "P4",
+   "t0": 149.843,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 149.843,
+     "t1": 150.493
+    },
+    {
+     "text": "Michael Johnson.",
+     "t0": 150.653,
+     "t1": 151.543
+    },
+    {
+     "text": "Gold shoes.",
+     "t0": 151.703,
+     "t1": 152.435
+    },
+    {
+     "text": "Nineteen point three two.",
+     "t0": 152.595,
+     "t1": 153.789
+    },
+    {
+     "text": "Lane five.",
+     "t0": 153.949,
+     "t1": 154.593
+    },
+    {
+     "text": "De'Von Achane.",
+     "t0": 154.753,
+     "t1": 155.589
+    },
+    {
+     "text": "The Dolphins running back who ran twenty point two oh in college.",
+     "t0": 155.749,
+     "t1": 158.48
+    }
+   ],
+   "t1": 158.64
+  },
+  {
+   "id": "h4b",
+   "part": "P4",
+   "t0": 158.64,
+   "sent": [
+    {
+     "text": "Michael Johnson ran almost straight up.",
+     "t0": 158.64,
+     "t1": 160.29
+    },
+    {
+     "text": "No big knee drive.",
+     "t0": 160.45,
+     "t1": 161.508
+    },
+    {
+     "text": "Just ridiculous turnover.",
+     "t0": 161.668,
+     "t1": 162.867
+    },
+    {
+     "text": "Achane is small and explosive.",
+     "t0": 163.027,
+     "t1": 164.398
+    },
+    {
+     "text": "Two totally different styles.",
+     "t0": 164.558,
+     "t1": 165.888
+    }
+   ],
+   "t1": 166.048
+  },
+  {
+   "id": "h4race",
+   "part": "P4",
+   "t0": 166.048,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 166.048,
+     "t1": 166.478
+    },
+    {
+     "text": "Go!",
+     "t0": 166.638,
+     "t1": 167.037
+    },
+    {
+     "text": "Achane is quick out!",
+     "t0": 167.197,
+     "t1": 168.173
+    },
+    {
+     "text": "Johnson is running tall, short quick steps!",
+     "t0": 168.333,
+     "t1": 170.12
+    },
+    {
+     "text": "Through the curve, Johnson takes the lead!",
+     "t0": 170.28,
+     "t1": 171.962
+    },
+    {
+     "text": "Achane is fighting!",
+     "t0": 172.122,
+     "t1": 173.021
+    },
+    {
+     "text": "Down the straight, Johnson keeps building.",
+     "t0": 173.181,
+     "t1": 174.819
+    },
+    {
+     "text": "Michael Johnson takes it, and he's not even making a face.",
+     "t0": 174.979,
+     "t1": 177.625
+    }
+   ],
+   "t1": 177.785
+  },
+  {
+   "id": "h4res",
+   "part": "P4",
+   "t0": 177.785,
+   "sent": [
+    {
+     "text": "Nineteen three two against twenty two oh.",
+     "t0": 177.785,
+     "t1": 179.623
+    },
+    {
+     "text": "That's about eight meters.",
+     "t0": 179.783,
+     "t1": 180.874
+    },
+    {
+     "text": "Achane is a football player who can run with college sprinters.",
+     "t0": 181.034,
+     "t1": 183.616
+    },
+    {
+     "text": "That's crazy on its own.",
+     "t0": 183.776,
+     "t1": 184.876
+    }
+   ],
+   "t1": 188.245
+  },
+  {
+   "id": "h5a",
+   "part": "P5",
+   "t0": 188.245,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 188.245,
+     "t1": 188.895
+    },
+    {
+     "text": "Grant Holloway.",
+     "t0": 189.055,
+     "t1": 189.826
+    },
+    {
+     "text": "Twelve point eight one.",
+     "t0": 189.986,
+     "t1": 191.026
+    },
+    {
+     "text": "Lane five.",
+     "t0": 191.186,
+     "t1": 191.83
+    },
+    {
+     "text": "Devon Allen.",
+     "t0": 191.99,
+     "t1": 192.634
+    },
+    {
+     "text": "Philadelphia Eagles receiver, and a twelve point eight four in the hurdles.",
+     "t0": 192.794,
+     "t1": 196.067
+    }
+   ],
+   "t1": 196.227
+  },
+  {
+   "id": "h5b",
+   "part": "P5",
+   "t0": 196.227,
+   "sent": [
+    {
+     "text": "Yes, an N F L player ran twelve eight four.",
+     "t0": 196.227,
+     "t1": 198.318
+    },
+    {
+     "text": "That's three hundredths.",
+     "t0": 198.478,
+     "t1": 199.428
+    },
+    {
+     "text": "This is the one I told you about.",
+     "t0": 199.588,
+     "t1": 201.029
+    }
+   ],
+   "t1": 201.189
+  },
+  {
+   "id": "h5race",
+   "part": "P5",
+   "t0": 201.189,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 201.189,
+     "t1": 201.619
+    },
+    {
+     "text": "Go!",
+     "t0": 201.779,
+     "t1": 202.178
+    },
+    {
+     "text": "Holloway is the best starter in the world!",
+     "t0": 202.338,
+     "t1": 204.086
+    },
+    {
+     "text": "First hurdle, Holloway leads!",
+     "t0": 204.246,
+     "t1": 205.644
+    },
+    {
+     "text": "Allen is right there!",
+     "t0": 205.804,
+     "t1": 206.749
+    },
+    {
+     "text": "Fifth hurdle, still a step!",
+     "t0": 206.909,
+     "t1": 208.079
+    },
+    {
+     "text": "Allen is closing!",
+     "t0": 208.239,
+     "t1": 209.082
+    },
+    {
+     "text": "Eighth hurdle, they're even!",
+     "t0": 209.242,
+     "t1": 210.345
+    },
+    {
+     "text": "Last hurdle!",
+     "t0": 210.505,
+     "t1": 211.235
+    },
+    {
+     "text": "Lean!",
+     "t0": 211.395,
+     "t1": 211.832
+    },
+    {
+     "text": "Holloway!",
+     "t0": 211.992,
+     "t1": 212.495
+    },
+    {
+     "text": "By a chest!",
+     "t0": 212.655,
+     "t1": 213.32
+    }
+   ],
+   "t1": 213.48
+  },
+  {
+   "id": "h5res",
+   "part": "P5",
+   "t0": 213.48,
+   "sent": [
+    {
+     "text": "Twelve eight one against twelve eight four.",
+     "t0": 213.48,
+     "t1": 215.158
+    },
+    {
+     "text": "Three hundredths of a second.",
+     "t0": 215.318,
+     "t1": 216.523
+    },
+    {
+     "text": "That's about thirty centimeters.",
+     "t0": 216.683,
+     "t1": 218.004
+    },
+    {
+     "text": "About a foot.",
+     "t0": 218.164,
+     "t1": 218.769
+    },
+    {
+     "text": "An N F L receiver lost to the best hurdler alive by one foot.",
+     "t0": 218.929,
+     "t1": 222.085
+    }
+   ],
+   "t1": 225.659
+  },
+  {
+   "id": "h6a",
+   "part": "P6",
+   "t0": 225.659,
+   "sent": [
+    {
+     "text": "Lane four.",
+     "t0": 225.659,
+     "t1": 226.31
+    },
+    {
+     "text": "Cordell Tinch.",
+     "t0": 226.47,
+     "t1": 227.245
+    },
+    {
+     "text": "World champion.",
+     "t0": 227.405,
+     "t1": 228.222
+    },
+    {
+     "text": "Twelve point eight seven.",
+     "t0": 228.382,
+     "t1": 229.419
+    },
+    {
+     "text": "Lane five.",
+     "t0": 229.579,
+     "t1": 230.222
+    },
+    {
+     "text": "Renaldo Nehemiah.",
+     "t0": 230.382,
+     "t1": 231.359
+    },
+    {
+     "text": "In nineteen eighty one, he ran twelve point nine three.",
+     "t0": 231.519,
+     "t1": 233.777
+    },
+    {
+     "text": "World record.",
+     "t0": 233.937,
+     "t1": 234.671
+    },
+    {
+     "text": "Then he went to the N F L and played receiver for the forty niners.",
+     "t0": 234.831,
+     "t1": 237.872
+    }
+   ],
+   "t1": 238.032
+  },
+  {
+   "id": "h6b",
+   "part": "P6",
+   "t0": 238.032,
+   "sent": [
+    {
+     "text": "Old school against new school.",
+     "t0": 238.032,
+     "t1": 239.355
+    },
+    {
+     "text": "Nehemiah was so far ahead of his time, his record lasted for years.",
+     "t0": 239.515,
+     "t1": 242.818
+    }
+   ],
+   "t1": 242.978
+  },
+  {
+   "id": "h6race",
+   "part": "P6",
+   "t0": 242.978,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 242.978,
+     "t1": 243.409
+    },
+    {
+     "text": "Go!",
+     "t0": 243.569,
+     "t1": 243.967
+    },
+    {
+     "text": "Tinch gets out good!",
+     "t0": 244.127,
+     "t1": 245.138
+    },
+    {
+     "text": "Nehemiah is smooth over the first hurdle!",
+     "t0": 245.298,
+     "t1": 247.105
+    },
+    {
+     "text": "Third hurdle, Tinch has a small lead!",
+     "t0": 247.265,
+     "t1": 248.807
+    },
+    {
+     "text": "Nehemiah isn't going away!",
+     "t0": 248.967,
+     "t1": 250.33
+    },
+    {
+     "text": "Ninth hurdle, Tinch by a step!",
+     "t0": 250.49,
+     "t1": 251.82
+    },
+    {
+     "text": "Tinch takes it!",
+     "t0": 251.98,
+     "t1": 252.734
+    }
+   ],
+   "t1": 252.894
+  },
+  {
+   "id": "h6res",
+   "part": "P6",
+   "t0": 252.894,
+   "sent": [
+    {
+     "text": "Twelve eight seven against twelve nine three.",
+     "t0": 252.894,
+     "t1": 254.739
+    },
+    {
+     "text": "Six hundredths.",
+     "t0": 254.899,
+     "t1": 255.652
+    },
+    {
+     "text": "About fifty centimeters.",
+     "t0": 255.812,
+     "t1": 256.942
+    },
+    {
+     "text": "And Nehemiah ran his more than forty years ago, with old spikes and old tracks.",
+     "t0": 257.102,
+     "t1": 260.704
+    }
+   ],
+   "t1": 264.201
+  },
+  {
+   "id": "h7a",
+   "part": "P7",
+   "t0": 264.201,
+   "sent": [
+    {
+     "text": "Pit one.",
+     "t0": 264.201,
+     "t1": 264.739
+    },
+    {
+     "text": "Mike Powell.",
+     "t0": 264.899,
+     "t1": 265.56
+    },
+    {
+     "text": "The world record.",
+     "t0": 265.72,
+     "t1": 266.545
+    },
+    {
+     "text": "Eight point nine five meters.",
+     "t0": 266.705,
+     "t1": 268.092
+    },
+    {
+     "text": "That's twenty nine feet, four and a quarter inches.",
+     "t0": 268.252,
+     "t1": 270.415
+    },
+    {
+     "text": "Pit two.",
+     "t0": 270.575,
+     "t1": 271.095
+    },
+    {
+     "text": "Marquise Goodwin.",
+     "t0": 271.255,
+     "t1": 272.15
+    },
+    {
+     "text": "N F L receiver, and an eight point four five meter long jumper.",
+     "t0": 272.31,
+     "t1": 275.395
+    },
+    {
+     "text": "He was an Olympian.",
+     "t0": 275.555,
+     "t1": 276.361
+    }
+   ],
+   "t1": 276.521
+  },
+  {
+   "id": "h7b",
+   "part": "P7",
+   "t0": 276.521,
+   "sent": [
+    {
+     "text": "Each jumper gets one big jump.",
+     "t0": 276.521,
+     "t1": 278.042
+    },
+    {
+     "text": "Same runway, side by side.",
+     "t0": 278.202,
+     "t1": 279.622
+    }
+   ],
+   "t1": 279.782
+  },
+  {
+   "id": "h7race",
+   "part": "P7",
+   "t0": 279.782,
+   "sent": [
+    {
+     "text": "Goodwin goes first.",
+     "t0": 279.782,
+     "t1": 280.732
+    },
+    {
+     "text": "Fast down the runway, big takeoff, and he's flying!",
+     "t0": 280.892,
+     "t1": 283.105
+    },
+    {
+     "text": "Huge jump!",
+     "t0": 283.265,
+     "t1": 283.943
+    },
+    {
+     "text": "Now Powell.",
+     "t0": 284.103,
+     "t1": 284.737
+    },
+    {
+     "text": "Same speed, same board.",
+     "t0": 284.897,
+     "t1": 286.172
+    },
+    {
+     "text": "Look at the height on that.",
+     "t0": 286.332,
+     "t1": 287.283
+    },
+    {
+     "text": "He keeps going, and going.",
+     "t0": 287.443,
+     "t1": 288.657
+    },
+    {
+     "text": "That's the world record.",
+     "t0": 288.817,
+     "t1": 289.81
+    }
+   ],
+   "t1": 289.97
+  },
+  {
+   "id": "h7res",
+   "part": "P7",
+   "t0": 289.97,
+   "sent": [
+    {
+     "text": "Eight nine five against eight four five.",
+     "t0": 289.97,
+     "t1": 291.73
+    },
+    {
+     "text": "Half a meter.",
+     "t0": 291.89,
+     "t1": 292.516
+    },
+    {
+     "text": "About a foot and a half.",
+     "t0": 292.676,
+     "t1": 293.641
+    },
+    {
+     "text": "Marquise Goodwin jumped twenty seven feet, and he still lost by a foot and a half.",
+     "t0": 293.801,
+     "t1": 297.369
+    }
+   ],
+   "t1": 300.673
+  },
+  {
+   "id": "h8a",
+   "part": "P8",
+   "t0": 300.673,
+   "sent": [
+    {
+     "text": "Pit one.",
+     "t0": 300.673,
+     "t1": 301.21
+    },
+    {
+     "text": "Tara Davis Woodhall.",
+     "t0": 301.37,
+     "t1": 302.494
+    },
+    {
+     "text": "Olympic champion.",
+     "t0": 302.654,
+     "t1": 303.562
+    },
+    {
+     "text": "Seven point two oh meters.",
+     "t0": 303.722,
+     "t1": 304.986
+    },
+    {
+     "text": "Pit two.",
+     "t0": 305.146,
+     "t1": 305.665
+    },
+    {
+     "text": "Jalen Ramsey.",
+     "t0": 305.825,
+     "t1": 306.738
+    },
+    {
+     "text": "One of the best defensive backs in the N F L.",
+     "t0": 306.898,
+     "t1": 308.932
+    },
+    {
+     "text": "In high school, he jumped twenty five feet, three and a half.",
+     "t0": 309.092,
+     "t1": 311.517
+    },
+    {
+     "text": "That's seven point eight one.",
+     "t0": 311.677,
+     "t1": 312.86
+    }
+   ],
+   "t1": 313.02
+  },
+  {
+   "id": "h8b",
+   "part": "P8",
+   "t0": 313.02,
+   "sent": [
+    {
+     "text": "Yes.",
+     "t0": 313.02,
+     "t1": 313.457
+    },
+    {
+     "text": "Ramsey's high school jump is longer than the Olympic champion's best.",
+     "t0": 313.617,
+     "t1": 316.651
+    },
+    {
+     "text": "Men against women, so it's not fair.",
+     "t0": 316.811,
+     "t1": 318.416
+    },
+    {
+     "text": "But it's fun.",
+     "t0": 318.576,
+     "t1": 319.24
+    }
+   ],
+   "t1": 319.4
+  },
+  {
+   "id": "h8race",
+   "part": "P8",
+   "t0": 319.4,
+   "sent": [
+    {
+     "text": "Tara first.",
+     "t0": 319.4,
+     "t1": 320.159
+    },
+    {
+     "text": "Fast, quick last steps, and up!",
+     "t0": 320.319,
+     "t1": 321.62
+    },
+    {
+     "text": "Great jump!",
+     "t0": 321.78,
+     "t1": 322.433
+    },
+    {
+     "text": "Ramsey now.",
+     "t0": 322.593,
+     "t1": 323.273
+    },
+    {
+     "text": "He's big, he's fast.",
+     "t0": 323.433,
+     "t1": 324.432
+    },
+    {
+     "text": "Takeoff!",
+     "t0": 324.592,
+     "t1": 325.048
+    },
+    {
+     "text": "And he goes past her mark!",
+     "t0": 325.208,
+     "t1": 326.414
+    }
+   ],
+   "t1": 326.574
+  },
+  {
+   "id": "h8res",
+   "part": "P8",
+   "t0": 326.574,
+   "sent": [
+    {
+     "text": "Seven eight one against seven two oh.",
+     "t0": 326.574,
+     "t1": 328.231
+    },
+    {
+     "text": "Ramsey by about sixty centimeters, two feet.",
+     "t0": 328.391,
+     "t1": 330.427
+    },
+    {
+     "text": "But remember, Tara would beat almost every man in your high school by ten feet.",
+     "t0": 330.587,
+     "t1": 334.052
+    }
+   ],
+   "t1": 337.184
+  },
+  {
+   "id": "score",
+   "part": "P9",
+   "t0": 337.184,
+   "sent": [
+    {
+     "text": "Track stars, seven.",
+     "t0": 337.184,
+     "t1": 338.18
+    },
+    {
+     "text": "Famous people, one.",
+     "t0": 338.34,
+     "t1": 339.331
+    },
+    {
+     "text": "The only win came from a high school long jump.",
+     "t0": 339.491,
+     "t1": 341.662
+    },
+    {
+     "text": "And the closest race was a foot.",
+     "t0": 341.822,
+     "t1": 343.236
+    },
+    {
+     "text": "Devon Allen against Grant Holloway.",
+     "t0": 343.396,
+     "t1": 345.022
+    }
+   ],
+   "t1": 345.182
+  },
+  {
+   "id": "cta",
+   "part": "P9",
+   "t0": 345.182,
+   "sent": [
+    {
+     "text": "So who wins a real hundred?",
+     "t0": 345.182,
+     "t1": 346.515
+    },
+    {
+     "text": "I Show Speed or Noah Lyles, rematch?",
+     "t0": 346.675,
+     "t1": 348.45
+    },
+    {
+     "text": "And who should I race next?",
+     "t0": 348.61,
+     "t1": 349.707
+    },
+    {
+     "text": "Comment it.",
+     "t0": 349.867,
+     "t1": 350.447
+    },
+    {
+     "text": "And follow Slider Academy.",
+     "t0": 350.607,
+     "t1": 351.948
+    }
+   ],
+   "t1": 354.608
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "100 METERS",
+   "say": "Heat one! The one hundred meters.",
+   "lead0": 25.805,
+   "t0": 27.566,
+   "t1": 29.166
+  },
+  {
+   "part": "P2",
+   "label": "100 METERS",
+   "say": "Heat two! Still the hundred.",
+   "lead0": 69.212,
+   "t0": 70.606,
+   "t1": 72.206
+  },
+  {
+   "part": "P3",
+   "label": "200 METERS",
+   "say": "Heat three! The two hundred.",
+   "lead0": 108.059,
+   "t0": 109.515,
+   "t1": 111.115
+  },
+  {
+   "part": "P4",
+   "label": "200 METERS",
+   "say": "Heat four! The two hundred again.",
+   "lead0": 146.629,
+   "t0": 148.243,
+   "t1": 149.843
+  },
+  {
+   "part": "P5",
+   "label": "110 HURDLES",
+   "say": "Heat five! The hurdles.",
+   "lead0": 185.286,
+   "t0": 186.645,
+   "t1": 188.245
+  },
+  {
+   "part": "P6",
+   "label": "110 HURDLES",
+   "say": "Heat six! The hurdles again.",
+   "lead0": 222.495,
+   "t0": 224.059,
+   "t1": 225.659
+  },
+  {
+   "part": "P7",
+   "label": "LONG JUMP",
+   "say": "Heat seven! The long jump.",
+   "lead0": 261.114,
+   "t0": 262.601,
+   "t1": 264.201
+  },
+  {
+   "part": "P8",
+   "label": "LONG JUMP",
+   "say": "Heat eight! The last heat.",
+   "lead0": 297.779,
+   "t0": 299.073,
+   "t1": 300.673
+  },
+  {
+   "part": "P9",
+   "label": "FINAL SCORE",
+   "say": "The final score.",
+   "lead0": 334.462,
+   "t0": 335.584,
+   "t1": 337.184
+  }
+ ]
+}

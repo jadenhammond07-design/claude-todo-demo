@@ -463,7 +463,7 @@ def g_chase(img,tb,s):
     d=ImageDraw.Draw(img); title(d,'WHY YOU RUN FASTER',100,96)
     for lane,(lab,col,spd) in enumerate([('ALONE',GRY,1.0),('CHASING',OR,1.08)]):
         y=380+lane*230; d.rounded_rectangle([160,y-70,1760,y+70],30,fill=(25,25,32,230))
-        x=200+min(1500,(tb*330)*spd); txt(d,(260,y-100),lab,font('eb',44),fill=col,anchor='lm')
+        x=200+min(1500,(tb*170)*spd); txt(d,(260,y-100),lab,font('eb',44),fill=col,anchor='lm')
         if lane==1:
             x2=x+90; runner_dot(d,x2,y,(90,220,255)); 
         runner_dot(d,x,y,col)
@@ -486,7 +486,7 @@ def g_bag(img,tb,s):
     for i,it in enumerate(items):
         t=st_t(s,0)+.3+i*.5 if i<6 else st_t(s,1)
         if tb<t: continue
-        x=420 if i<4 else 1100; y=300+(i%4)*130
+        x=330 if i<4 else 1150; y=300+(i%4)*130
         if i==6: x=W/2-330; y=830
         check(d,x,y,26); txt(d,(x+60,y),it,font('eb',56),fill=OR if i==6 else WH,anchor='lm')
 def g_onei(img,tb,s):
