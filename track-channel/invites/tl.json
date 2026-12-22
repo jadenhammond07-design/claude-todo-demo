@@ -1,0 +1,1162 @@
+{
+ "dur": 299.877,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "If you only run at your local meets, you are hiding.",
+     "t0": 0.2,
+     "t1": 2.361
+    },
+    {
+     "text": "And it's costing you more than you think.",
+     "t0": 2.521,
+     "t1": 4.0
+    },
+    {
+     "text": "Exposure, scholarships, and the times you could be running.",
+     "t0": 4.16,
+     "t1": 6.601
+    }
+   ],
+   "t1": 6.761
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 6.761,
+   "sent": [
+    {
+     "text": "Invitationals are the big meets.",
+     "t0": 6.761,
+     "t1": 8.235
+    },
+    {
+     "text": "More schools, faster kids, bigger crowds, and college coaches in the stands.",
+     "t0": 8.395,
+     "t1": 11.941
+    },
+    {
+     "text": "And most high school athletes never run in one, or they're scared to.",
+     "t0": 12.101,
+     "t1": 15.018
+    }
+   ],
+   "t1": 15.178
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 15.178,
+   "sent": [
+    {
+     "text": "In this video, I'll give you five reasons you need to be at invitationals this season.",
+     "t0": 15.178,
+     "t1": 18.904
+    },
+    {
+     "text": "And the number one reason?",
+     "t0": 19.064,
+     "t1": 20.118
+    },
+    {
+     "text": "It's not the medals, and it's not the coaches.",
+     "t0": 20.278,
+     "t1": 22.163
+    },
+    {
+     "text": "Most people get it backwards.",
+     "t0": 22.323,
+     "t1": 23.584
+    },
+    {
+     "text": "I'm saving it for the end.",
+     "t0": 23.744,
+     "t1": 24.901
+    }
+   ],
+   "t1": 25.061
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 25.061,
+   "sent": [
+    {
+     "text": "Here's why you should be running invitationals.",
+     "t0": 25.061,
+     "t1": 26.991
+    }
+   ],
+   "t1": 30.446
+  },
+  {
+   "id": "exp1",
+   "part": "P1",
+   "t0": 30.446,
+   "sent": [
+    {
+     "text": "College coaches don't go to every dual meet.",
+     "t0": 30.446,
+     "t1": 32.564
+    },
+    {
+     "text": "They go where the fast kids are.",
+     "t0": 32.724,
+     "t1": 33.972
+    },
+    {
+     "text": "And that's invitationals.",
+     "t0": 34.132,
+     "t1": 35.259
+    }
+   ],
+   "t1": 35.419
+  },
+  {
+   "id": "exp2",
+   "part": "P1",
+   "t0": 35.419,
+   "sent": [
+    {
+     "text": "Your results go online.",
+     "t0": 35.419,
+     "t1": 36.608
+    },
+    {
+     "text": "Big meets get posted on sites like MileSplit and Athletic dot net, and coaches look at those lists.",
+     "t0": 36.768,
+     "t1": 41.554
+    },
+    {
+     "text": "A good time at a big meet puts your name in front of people who are recruiting.",
+     "t0": 41.714,
+     "t1": 44.923
+    }
+   ],
+   "t1": 45.083
+  },
+  {
+   "id": "exp3",
+   "part": "P1",
+   "t0": 45.083,
+   "sent": [
+    {
+     "text": "And a time at a big meet means more.",
+     "t0": 45.083,
+     "t1": 46.733
+    },
+    {
+     "text": "A fast time against tough competition with good timing tells a coach it's real.",
+     "t0": 46.893,
+     "t1": 50.479
+    }
+   ],
+   "t1": 50.639
+  },
+  {
+   "id": "exp4",
+   "part": "P1",
+   "t0": 50.639,
+   "sent": [
+    {
+     "text": "And if you're a junior or a senior, this matters even more.",
+     "t0": 50.639,
+     "t1": 52.982
+    },
+    {
+     "text": "That's when college coaches are building their recruiting lists.",
+     "t0": 53.142,
+     "t1": 55.717
+    },
+    {
+     "text": "You want your best times at the meets they actually watch.",
+     "t0": 55.877,
+     "t1": 58.187
+    }
+   ],
+   "t1": 58.347
+  },
+  {
+   "id": "tip1",
+   "part": "P1",
+   "t0": 58.347,
+   "sent": [
+    {
+     "text": "Quick tip.",
+     "t0": 58.347,
+     "t1": 58.912
+    },
+    {
+     "text": "Before a big meet, make sure your profile on those sites is right.",
+     "t0": 59.072,
+     "t1": 61.798
+    },
+    {
+     "text": "Name, school, graduation year, events.",
+     "t0": 61.958,
+     "t1": 63.8
+    },
+    {
+     "text": "If a coach looks you up, make it easy.",
+     "t0": 63.96,
+     "t1": 65.538
+    }
+   ],
+   "t1": 65.698
+  },
+  {
+   "id": "rem1",
+   "part": "P1",
+   "t0": 65.698,
+   "sent": [
+    {
+     "text": "Have you ever been seen by a college coach?",
+     "t0": 65.698,
+     "t1": 67.527
+    },
+    {
+     "text": "Comment yes or no.",
+     "t0": 67.687,
+     "t1": 68.714
+    },
+    {
+     "text": "We're about to change that.",
+     "t0": 68.874,
+     "t1": 69.975
+    }
+   ],
+   "t1": 73.81
+  },
+  {
+   "id": "comp1",
+   "part": "P2",
+   "t0": 73.81,
+   "sent": [
+    {
+     "text": "If you win every race at your local meet by ten meters, you're not racing.",
+     "t0": 73.81,
+     "t1": 77.281
+    },
+    {
+     "text": "You're running alone.",
+     "t0": 77.441,
+     "t1": 78.334
+    }
+   ],
+   "t1": 78.494
+  },
+  {
+   "id": "comp2",
+   "part": "P2",
+   "t0": 78.494,
+   "sent": [
+    {
+     "text": "When somebody faster is next to you, you run faster.",
+     "t0": 78.494,
+     "t1": 80.862
+    },
+    {
+     "text": "It's not magic.",
+     "t0": 81.022,
+     "t1": 81.797
+    },
+    {
+     "text": "You're chasing.",
+     "t0": 81.957,
+     "t1": 82.687
+    },
+    {
+     "text": "Your body finds another gear it didn't know it had.",
+     "t0": 82.847,
+     "t1": 85.012
+    }
+   ],
+   "t1": 85.172
+  },
+  {
+   "id": "comp3",
+   "part": "P2",
+   "t0": 85.172,
+   "sent": [
+    {
+     "text": "That's why so many PRs happen at big meets.",
+     "t0": 85.172,
+     "t1": 87.313
+    },
+    {
+     "text": "Fast heats make fast times.",
+     "t0": 87.473,
+     "t1": 88.753
+    }
+   ],
+   "t1": 88.913
+  },
+  {
+   "id": "comp5",
+   "part": "P2",
+   "t0": 88.913,
+   "sent": [
+    {
+     "text": "Think about it like this.",
+     "t0": 88.913,
+     "t1": 89.912
+    },
+    {
+     "text": "If you run eleven flat at every home meet, and you're always way out in front, eleven flat is all you'll ever run.",
+     "t0": 90.072,
+     "t1": 95.189
+    },
+    {
+     "text": "Put that same kid in a fast heat, and the people around him pull him faster.",
+     "t0": 95.349,
+     "t1": 98.732
+    }
+   ],
+   "t1": 98.892
+  },
+  {
+   "id": "comp4",
+   "part": "P2",
+   "t0": 98.892,
+   "sent": [
+    {
+     "text": "And you learn how to race.",
+     "t0": 98.892,
+     "t1": 99.996
+    },
+    {
+     "text": "How to stay calm when someone is next to you at sixty meters.",
+     "t0": 100.156,
+     "t1": 102.878
+    },
+    {
+     "text": "How to not tighten up.",
+     "t0": 103.038,
+     "t1": 103.984
+    },
+    {
+     "text": "You can't practice that alone.",
+     "t0": 104.144,
+     "t1": 105.401
+    }
+   ],
+   "t1": 105.561
+  },
+  {
+   "id": "poll",
+   "part": "P2",
+   "t0": 105.561,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 105.561,
+     "t1": 106.212
+    },
+    {
+     "text": "Do you run faster when someone is right next to you?",
+     "t0": 106.372,
+     "t1": 108.398
+    },
+    {
+     "text": "Yes or no in the comments.",
+     "t0": 108.558,
+     "t1": 109.735
+    }
+   ],
+   "t1": 113.317
+  },
+  {
+   "id": "tech1",
+   "part": "P3",
+   "t0": 113.317,
+   "sent": [
+    {
+     "text": "At a big meet, you're surrounded by the best athletes in your area.",
+     "t0": 113.317,
+     "t1": 115.955
+    },
+    {
+     "text": "Watch them.",
+     "t0": 116.115,
+     "t1": 116.719
+    }
+   ],
+   "t1": 116.879
+  },
+  {
+   "id": "tech2",
+   "part": "P3",
+   "t0": 116.879,
+   "sent": [
+    {
+     "text": "Watch how they warm up.",
+     "t0": 116.879,
+     "t1": 117.89
+    },
+    {
+     "text": "How long, what drills, how many strides.",
+     "t0": 118.05,
+     "t1": 119.746
+    },
+    {
+     "text": "A lot of kids find out their warm up is way too short.",
+     "t0": 119.906,
+     "t1": 122.337
+    }
+   ],
+   "t1": 122.497
+  },
+  {
+   "id": "tech3",
+   "part": "P3",
+   "t0": 122.497,
+   "sent": [
+    {
+     "text": "Watch their blocks.",
+     "t0": 122.497,
+     "t1": 123.354
+    },
+    {
+     "text": "How they set up, how they come out.",
+     "t0": 123.514,
+     "t1": 124.87
+    },
+    {
+     "text": "Watch the jumpers' approaches.",
+     "t0": 125.03,
+     "t1": 126.323
+    },
+    {
+     "text": "Watch the hurdlers' rhythm.",
+     "t0": 126.483,
+     "t1": 127.566
+    }
+   ],
+   "t1": 127.726
+  },
+  {
+   "id": "tech4",
+   "part": "P3",
+   "t0": 127.726,
+   "sent": [
+    {
+     "text": "You'll see drills you've never done and things your team never talks about.",
+     "t0": 127.726,
+     "t1": 130.638
+    },
+    {
+     "text": "Take notes on your phone.",
+     "t0": 130.798,
+     "t1": 131.89
+    },
+    {
+     "text": "Then try them at practice.",
+     "t0": 132.05,
+     "t1": 133.22
+    }
+   ],
+   "t1": 133.38
+  },
+  {
+   "id": "rem2",
+   "part": "P3",
+   "t0": 133.38,
+   "sent": [
+    {
+     "text": "And remember, the number one reason is coming at the end.",
+     "t0": 133.38,
+     "t1": 135.762
+    },
+    {
+     "text": "Stay with me.",
+     "t0": 135.922,
+     "t1": 136.645
+    }
+   ],
+   "t1": 140.246
+  },
+  {
+   "id": "coach1",
+   "part": "P4",
+   "t0": 140.246,
+   "sent": [
+    {
+     "text": "At invitationals, you're around coaches from all over.",
+     "t0": 140.246,
+     "t1": 142.492
+    },
+    {
+     "text": "High school coaches, club coaches, college coaches.",
+     "t0": 142.652,
+     "t1": 145.02
+    }
+   ],
+   "t1": 145.18
+  },
+  {
+   "id": "coach2",
+   "part": "P4",
+   "t0": 145.18,
+   "sent": [
+    {
+     "text": "Sometimes another coach explains something in a different way, and it finally clicks.",
+     "t0": 145.18,
+     "t1": 148.664
+    },
+    {
+     "text": "One new cue can fix something you've struggled with for a year.",
+     "t0": 148.824,
+     "t1": 151.214
+    }
+   ],
+   "t1": 151.374
+  },
+  {
+   "id": "coach3",
+   "part": "P4",
+   "t0": 151.374,
+   "sent": [
+    {
+     "text": "Don't be scared to say hi.",
+     "t0": 151.374,
+     "t1": 152.568
+    },
+    {
+     "text": "Be polite.",
+     "t0": 152.728,
+     "t1": 153.192
+    },
+    {
+     "text": "Introduce yourself, say your event, and say thank you.",
+     "t0": 153.352,
+     "t1": 155.536
+    },
+    {
+     "text": "Coaches remember athletes who are respectful.",
+     "t0": 155.696,
+     "t1": 157.709
+    }
+   ],
+   "t1": 157.869
+  },
+  {
+   "id": "coach4",
+   "part": "P4",
+   "t0": 157.869,
+   "sent": [
+    {
+     "text": "That's also how kids get invited to camps, clubs, and summer teams.",
+     "t0": 157.869,
+     "t1": 160.857
+    },
+    {
+     "text": "It starts with showing up.",
+     "t0": 161.017,
+     "t1": 162.139
+    }
+   ],
+   "t1": 165.724
+  },
+  {
+   "id": "out1",
+   "part": "P5",
+   "t0": 165.724,
+   "sent": [
+    {
+     "text": "Big meets feel different.",
+     "t0": 165.724,
+     "t1": 166.826
+    },
+    {
+     "text": "Big crowds, loud announcers, check in, heats, a schedule that runs late.",
+     "t0": 166.986,
+     "t1": 170.204
+    }
+   ],
+   "t1": 170.364
+  },
+  {
+   "id": "out2",
+   "part": "P5",
+   "t0": 170.364,
+   "sent": [
+    {
+     "text": "The first time, it's scary.",
+     "t0": 170.364,
+     "t1": 171.485
+    },
+    {
+     "text": "The second time, it's normal.",
+     "t0": 171.645,
+     "t1": 172.908
+    },
+    {
+     "text": "By the end of the season, you're the calm one.",
+     "t0": 173.068,
+     "t1": 174.792
+    },
+    {
+     "text": "Championship meets feel like big invitationals, so the more you run in them, the better you handle states.",
+     "t0": 174.952,
+     "t1": 179.502
+    }
+   ],
+   "t1": 179.662
+  },
+  {
+   "id": "out3",
+   "part": "P5",
+   "t0": 179.662,
+   "sent": [
+    {
+     "text": "Here's what to bring.",
+     "t0": 179.662,
+     "t1": 180.531
+    },
+    {
+     "text": "Spikes, extra pins and the wrench, water, real snacks, warm clothes, and a charger.",
+     "t0": 180.691,
+     "t1": 184.49
+    },
+    {
+     "text": "And know your heat time before you get there.",
+     "t0": 184.65,
+     "t1": 186.202
+    }
+   ],
+   "t1": 186.362
+  },
+  {
+   "id": "funny",
+   "part": "P5",
+   "t0": 186.362,
+   "sent": [
+    {
+     "text": "And one more thing.",
+     "t0": 186.362,
+     "t1": 187.145
+    },
+    {
+     "text": "Don't be the kid who misses his heat because he was in the concession line.",
+     "t0": 187.305,
+     "t1": 190.217
+    },
+    {
+     "text": "It happens every single meet.",
+     "t0": 190.377,
+     "t1": 191.789
+    }
+   ],
+   "t1": 191.949
+  },
+  {
+   "id": "get",
+   "part": "P5",
+   "t0": 191.949,
+   "sent": [
+    {
+     "text": "So how do you get in?",
+     "t0": 191.949,
+     "t1": 192.836
+    },
+    {
+     "text": "Ask your coach which invitationals your team can enter.",
+     "t0": 192.996,
+     "t1": 195.344
+    },
+    {
+     "text": "Some need a qualifying time, some are open to anybody.",
+     "t0": 195.504,
+     "t1": 197.987
+    },
+    {
+     "text": "If your school doesn't go, look at summer and club meets in your area.",
+     "t0": 198.147,
+     "t1": 200.924
+    }
+   ],
+   "t1": 204.545
+  },
+  {
+   "id": "plan1",
+   "part": "P6",
+   "t0": 204.545,
+   "sent": [
+    {
+     "text": "Here's a simple meet day plan so you're not stressed.",
+     "t0": 204.545,
+     "t1": 206.729
+    }
+   ],
+   "t1": 206.889
+  },
+  {
+   "id": "plan2",
+   "part": "P6",
+   "t0": 206.889,
+   "sent": [
+    {
+     "text": "Get there early.",
+     "t0": 206.889,
+     "t1": 207.612
+    },
+    {
+     "text": "At least ninety minutes before your event.",
+     "t0": 207.772,
+     "t1": 209.397
+    },
+    {
+     "text": "Find your team, find the bathrooms, and find check in.",
+     "t0": 209.557,
+     "t1": 211.828
+    }
+   ],
+   "t1": 211.988
+  },
+  {
+   "id": "plan3",
+   "part": "P6",
+   "t0": 211.988,
+   "sent": [
+    {
+     "text": "Check the heat sheet.",
+     "t0": 211.988,
+     "t1": 212.854
+    },
+    {
+     "text": "Know your heat, your lane, and what time it really starts.",
+     "t0": 213.014,
+     "t1": 215.294
+    },
+    {
+     "text": "Big meets run late, so keep checking.",
+     "t0": 215.454,
+     "t1": 217.07
+    }
+   ],
+   "t1": 217.23
+  },
+  {
+   "id": "plan4",
+   "part": "P6",
+   "t0": 217.23,
+   "sent": [
+    {
+     "text": "Start your warm up about forty five minutes before your race.",
+     "t0": 217.23,
+     "t1": 219.776
+    },
+    {
+     "text": "Jog, drills, strides, and a couple of starts.",
+     "t0": 219.936,
+     "t1": 221.918
+    },
+    {
+     "text": "Finish about fifteen minutes before, and stay warm.",
+     "t0": 222.078,
+     "t1": 224.212
+    }
+   ],
+   "t1": 224.372
+  },
+  {
+   "id": "plan5",
+   "part": "P6",
+   "t0": 224.372,
+   "sent": [
+    {
+     "text": "After your race, cool down, eat something, and write down your time and how it felt.",
+     "t0": 224.372,
+     "t1": 227.803
+    },
+    {
+     "text": "Win or lose, you learned something.",
+     "t0": 227.963,
+     "t1": 229.372
+    }
+   ],
+   "t1": 229.532
+  },
+  {
+   "id": "myth",
+   "part": "P6",
+   "t0": 229.532,
+   "sent": [
+    {
+     "text": "Now, quick fire.",
+     "t0": 229.532,
+     "t1": 230.395
+    },
+    {
+     "text": "Five excuses that keep kids home.",
+     "t0": 230.555,
+     "t1": 232.182
+    }
+   ],
+   "t1": 232.342
+  },
+  {
+   "id": "myth1",
+   "part": "P6",
+   "t0": 232.342,
+   "sent": [
+    {
+     "text": "One.",
+     "t0": 232.342,
+     "t1": 232.691
+    },
+    {
+     "text": "I'm not fast enough.",
+     "t0": 232.851,
+     "t1": 233.762
+    },
+    {
+     "text": "A lot of invitationals have open sections, and everybody starts somewhere.",
+     "t0": 233.922,
+     "t1": 237.305
+    }
+   ],
+   "t1": 237.465
+  },
+  {
+   "id": "myth2",
+   "part": "P6",
+   "t0": 237.465,
+   "sent": [
+    {
+     "text": "Two.",
+     "t0": 237.465,
+     "t1": 237.826
+    },
+    {
+     "text": "I'll get embarrassed.",
+     "t0": 237.986,
+     "t1": 238.839
+    },
+    {
+     "text": "Nobody in the stands remembers who got last.",
+     "t0": 238.999,
+     "t1": 240.955
+    },
+    {
+     "text": "Coaches remember who showed up and competed.",
+     "t0": 241.115,
+     "t1": 243.18
+    }
+   ],
+   "t1": 243.34
+  },
+  {
+   "id": "myth3",
+   "part": "P6",
+   "t0": 243.34,
+   "sent": [
+    {
+     "text": "Three.",
+     "t0": 243.34,
+     "t1": 243.745
+    },
+    {
+     "text": "It costs too much.",
+     "t0": 243.905,
+     "t1": 244.784
+    },
+    {
+     "text": "Ask your coach.",
+     "t0": 244.944,
+     "t1": 245.654
+    },
+    {
+     "text": "Some meets are cheap, and some teams help cover entry fees.",
+     "t0": 245.814,
+     "t1": 248.478
+    }
+   ],
+   "t1": 248.638
+  },
+  {
+   "id": "myth4",
+   "part": "P6",
+   "t0": 248.638,
+   "sent": [
+    {
+     "text": "Four.",
+     "t0": 248.638,
+     "t1": 249.049
+    },
+    {
+     "text": "I'll be nervous.",
+     "t0": 249.209,
+     "t1": 249.996
+    },
+    {
+     "text": "Good.",
+     "t0": 250.156,
+     "t1": 250.524
+    },
+    {
+     "text": "Nervous means you care.",
+     "t0": 250.684,
+     "t1": 251.716
+    },
+    {
+     "text": "It gets easier every time.",
+     "t0": 251.876,
+     "t1": 253.114
+    }
+   ],
+   "t1": 253.274
+  },
+  {
+   "id": "myth5",
+   "part": "P6",
+   "t0": 253.274,
+   "sent": [
+    {
+     "text": "Five.",
+     "t0": 253.274,
+     "t1": 253.696
+    },
+    {
+     "text": "I'll wait until I'm faster.",
+     "t0": 253.856,
+     "t1": 255.083
+    },
+    {
+     "text": "You get faster by racing fast people.",
+     "t0": 255.243,
+     "t1": 257.051
+    },
+    {
+     "text": "Don't wait.",
+     "t0": 257.211,
+     "t1": 257.775
+    }
+   ],
+   "t1": 257.935
+  },
+  {
+   "id": "rem3",
+   "part": "P6",
+   "t0": 257.935,
+   "sent": [
+    {
+     "text": "How many of those excuses have you used?",
+     "t0": 257.935,
+     "t1": 259.767
+    },
+    {
+     "text": "Be honest.",
+     "t0": 259.927,
+     "t1": 260.504
+    },
+    {
+     "text": "Now, the number one reason.",
+     "t0": 260.664,
+     "t1": 261.854
+    }
+   ],
+   "t1": 265.609
+  },
+  {
+   "id": "one",
+   "part": "P7",
+   "t0": 265.609,
+   "sent": [
+    {
+     "text": "So what's the number one reason to run invitationals?",
+     "t0": 265.609,
+     "t1": 268.08
+    },
+    {
+     "text": "To get beat.",
+     "t0": 268.24,
+     "t1": 268.932
+    }
+   ],
+   "t1": 269.092
+  },
+  {
+   "id": "one2",
+   "part": "P7",
+   "t0": 269.092,
+   "sent": [
+    {
+     "text": "That's right.",
+     "t0": 269.092,
+     "t1": 269.601
+    },
+    {
+     "text": "Losing to people faster than you is the fastest way to get better.",
+     "t0": 269.761,
+     "t1": 272.652
+    },
+    {
+     "text": "It shows you exactly where you stand, and exactly what you need to work on.",
+     "t0": 272.812,
+     "t1": 276.049
+    }
+   ],
+   "t1": 276.209
+  },
+  {
+   "id": "one3",
+   "part": "P7",
+   "t0": 276.209,
+   "sent": [
+    {
+     "text": "If you only race kids you can beat, you'll feel good and stay the same.",
+     "t0": 276.209,
+     "t1": 279.095
+    },
+    {
+     "text": "Race kids who can beat you, and you'll get faster.",
+     "t0": 279.255,
+     "t1": 281.327
+    }
+   ],
+   "t1": 281.487
+  },
+  {
+   "id": "one4",
+   "part": "P7",
+   "t0": 281.487,
+   "sent": [
+    {
+     "text": "So don't be scared to finish last in a fast heat.",
+     "t0": 281.487,
+     "t1": 283.471
+    },
+    {
+     "text": "Last in a fast heat can still be a PR.",
+     "t0": 283.631,
+     "t1": 285.54
+    }
+   ],
+   "t1": 285.7
+  },
+  {
+   "id": "recap",
+   "part": "P7",
+   "t0": 285.7,
+   "sent": [
+    {
+     "text": "Here's your recap.",
+     "t0": 285.7,
+     "t1": 286.479
+    },
+    {
+     "text": "Exposure.",
+     "t0": 286.639,
+     "t1": 287.277
+    },
+    {
+     "text": "Better competition.",
+     "t0": 287.437,
+     "t1": 288.443
+    },
+    {
+     "text": "New techniques.",
+     "t0": 288.603,
+     "t1": 289.347
+    },
+    {
+     "text": "New coaches.",
+     "t0": 289.507,
+     "t1": 290.252
+    },
+    {
+     "text": "Getting out there.",
+     "t0": 290.412,
+     "t1": 291.116
+    },
+    {
+     "text": "And getting beat on purpose.",
+     "t0": 291.276,
+     "t1": 292.502
+    }
+   ],
+   "t1": 292.662
+  },
+  {
+   "id": "cta",
+   "part": "P7",
+   "t0": 292.662,
+   "sent": [
+    {
+     "text": "Comment the biggest meet you've ever run in.",
+     "t0": 292.662,
+     "t1": 294.473
+    },
+    {
+     "text": "And follow Slider Academy, so you're ready for the big ones.",
+     "t0": 294.633,
+     "t1": 297.217
+    }
+   ],
+   "t1": 299.877
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "EXPOSURE",
+   "say": "Reason one! Exposure.",
+   "lead0": 27.401,
+   "t0": 28.846,
+   "t1": 30.446
+  },
+  {
+   "part": "P2",
+   "label": "BETTER COMPETITION",
+   "say": "Reason two! Better competition.",
+   "lead0": 70.385,
+   "t0": 72.21,
+   "t1": 73.81
+  },
+  {
+   "part": "P3",
+   "label": "NEW TECHNIQUES",
+   "say": "Reason three! New techniques.",
+   "lead0": 110.145,
+   "t0": 111.717,
+   "t1": 113.317
+  },
+  {
+   "part": "P4",
+   "label": "NEW COACHES",
+   "say": "Reason four! New coaches.",
+   "lead0": 137.055,
+   "t0": 138.646,
+   "t1": 140.246
+  },
+  {
+   "part": "P5",
+   "label": "GETTING OUT THERE",
+   "say": "Reason five! Getting out there.",
+   "lead0": 162.549,
+   "t0": 164.124,
+   "t1": 165.724
+  },
+  {
+   "part": "P6",
+   "label": "MEET DAY PLAN",
+   "say": "Part six! Your meet day plan.",
+   "lead0": 201.334,
+   "t0": 202.945,
+   "t1": 204.545
+  },
+  {
+   "part": "P7",
+   "label": "THE #1 REASON",
+   "say": "Part seven! The number one reason.",
+   "lead0": 262.264,
+   "t0": 264.009,
+   "t1": 265.609
+  }
+ ]
+}

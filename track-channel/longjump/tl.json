@@ -1,0 +1,1352 @@
+{
+ "dur": 309.428,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Twenty one feet.",
+     "t0": 0.2,
+     "t1": 1.065
+    },
+    {
+     "text": "That's longer than a pickup truck.",
+     "t0": 1.224,
+     "t1": 2.57
+    },
+    {
+     "text": "And you can jump it.",
+     "t0": 2.73,
+     "t1": 3.542
+    },
+    {
+     "text": "In this video, I'll walk you through every part of the long jump, from your first step to the sand, with drills you can do at practice tomorrow.",
+     "t0": 3.702,
+     "t1": 9.607
+    }
+   ],
+   "t1": 9.767
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 9.767,
+   "sent": [
+    {
+     "text": "In a lot of high school meets, twenty one feet scores.",
+     "t0": 9.767,
+     "t1": 12.044
+    },
+    {
+     "text": "It gets you on the podium, and it gets college coaches to notice.",
+     "t0": 12.204,
+     "t1": 15.172
+    },
+    {
+     "text": "And most jumpers stuck at eighteen feet don't need more speed.",
+     "t0": 15.332,
+     "t1": 17.915
+    },
+    {
+     "text": "They need a better runway.",
+     "t0": 18.075,
+     "t1": 19.151
+    }
+   ],
+   "t1": 19.311
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 19.311,
+   "sent": [
+    {
+     "text": "And the number one thing that adds the most distance?",
+     "t0": 19.311,
+     "t1": 21.325
+    },
+    {
+     "text": "It's not your speed, and it's not your legs.",
+     "t0": 21.485,
+     "t1": 23.265
+    },
+    {
+     "text": "I'm saving it for the very end.",
+     "t0": 23.425,
+     "t1": 24.801
+    }
+   ],
+   "t1": 24.961
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 24.961,
+   "sent": [
+    {
+     "text": "So here's how to jump twenty one feet, step by step.",
+     "t0": 24.961,
+     "t1": 27.345
+    }
+   ],
+   "t1": 30.647
+  },
+  {
+   "id": "run1",
+   "part": "P1",
+   "t0": 30.647,
+   "sent": [
+    {
+     "text": "Your approach is everything.",
+     "t0": 30.647,
+     "t1": 31.851
+    },
+    {
+     "text": "Most good high school jumpers use about sixteen to eighteen steps.",
+     "t0": 32.011,
+     "t1": 34.813
+    },
+    {
+     "text": "If you're new, start with twelve.",
+     "t0": 34.973,
+     "t1": 36.255
+    }
+   ],
+   "t1": 36.415
+  },
+  {
+   "id": "run2",
+   "part": "P1",
+   "t0": 36.415,
+   "sent": [
+    {
+     "text": "Start the same way every time.",
+     "t0": 36.415,
+     "t1": 37.888
+    },
+    {
+     "text": "Some jumpers walk in, some jog in.",
+     "t0": 38.048,
+     "t1": 39.735
+    },
+    {
+     "text": "It doesn't matter, as long as it's the same.",
+     "t0": 39.895,
+     "t1": 41.554
+    }
+   ],
+   "t1": 41.714
+  },
+  {
+   "id": "run3",
+   "part": "P1",
+   "t0": 41.714,
+   "sent": [
+    {
+     "text": "Then build speed like a sprint.",
+     "t0": 41.714,
+     "t1": 42.993
+    },
+    {
+     "text": "Push hard for the first few steps, then come up tall.",
+     "t0": 43.153,
+     "t1": 45.345
+    },
+    {
+     "text": "By the end, you should be running tall and fast, not leaning over.",
+     "t0": 45.505,
+     "t1": 48.183
+    }
+   ],
+   "t1": 48.343
+  },
+  {
+   "id": "drill1",
+   "part": "P1",
+   "t0": 48.343,
+   "sent": [
+    {
+     "text": "First drill.",
+     "t0": 48.343,
+     "t1": 48.999
+    },
+    {
+     "text": "Run throughs.",
+     "t0": 49.159,
+     "t1": 49.835
+    },
+    {
+     "text": "Run your full approach and run right past the board without jumping.",
+     "t0": 49.995,
+     "t1": 52.705
+    },
+    {
+     "text": "Have a teammate watch where your foot lands.",
+     "t0": 52.865,
+     "t1": 54.652
+    },
+    {
+     "text": "Do it until it lands in the same spot three times in a row.",
+     "t0": 54.812,
+     "t1": 57.359
+    }
+   ],
+   "t1": 57.519
+  },
+  {
+   "id": "mark",
+   "part": "P1",
+   "t0": 57.519,
+   "sent": [
+    {
+     "text": "Then put down a check mark about six steps out.",
+     "t0": 57.519,
+     "t1": 59.464
+    },
+    {
+     "text": "If you hit your check mark, you'll hit the board.",
+     "t0": 59.624,
+     "t1": 61.335
+    },
+    {
+     "text": "If you miss it, don't jump.",
+     "t0": 61.495,
+     "t1": 62.595
+    },
+    {
+     "text": "Run through and fix it.",
+     "t0": 62.755,
+     "t1": 63.728
+    }
+   ],
+   "t1": 63.888
+  },
+  {
+   "id": "rem1",
+   "part": "P1",
+   "t0": 63.888,
+   "sent": [
+    {
+     "text": "How far do you jump right now?",
+     "t0": 63.888,
+     "t1": 65.312
+    },
+    {
+     "text": "Keep that number in your head.",
+     "t0": 65.472,
+     "t1": 66.576
+    },
+    {
+     "text": "We're adding feet.",
+     "t0": 66.736,
+     "t1": 67.513
+    }
+   ],
+   "t1": 70.737
+  },
+  {
+   "id": "board",
+   "part": "P2",
+   "t0": 70.737,
+   "sent": [
+    {
+     "text": "The board is where your foot leaves the ground.",
+     "t0": 70.737,
+     "t1": 72.554
+    },
+    {
+     "text": "Step past the line, and it's a foul.",
+     "t0": 72.714,
+     "t1": 74.274
+    },
+    {
+     "text": "The jump doesn't count.",
+     "t0": 74.434,
+     "t1": 75.438
+    }
+   ],
+   "t1": 75.598
+  },
+  {
+   "id": "board2",
+   "part": "P2",
+   "t0": 75.598,
+   "sent": [
+    {
+     "text": "But here's the thing.",
+     "t0": 75.598,
+     "t1": 76.459
+    },
+    {
+     "text": "Most jumpers lose more distance by being way behind the board than by fouling.",
+     "t0": 76.619,
+     "t1": 79.997
+    },
+    {
+     "text": "A foot behind the board is a foot you jumped for nothing.",
+     "t0": 80.157,
+     "t1": 82.441
+    }
+   ],
+   "t1": 82.601
+  },
+  {
+   "id": "board3",
+   "part": "P2",
+   "t0": 82.601,
+   "sent": [
+    {
+     "text": "And never look down at the board.",
+     "t0": 82.601,
+     "t1": 83.915
+    },
+    {
+     "text": "When you look down, you slow down, and you start chopping your steps.",
+     "t0": 84.075,
+     "t1": 86.824
+    },
+    {
+     "text": "Trust your marks.",
+     "t0": 86.984,
+     "t1": 87.83
+    },
+    {
+     "text": "Eyes up.",
+     "t0": 87.99,
+     "t1": 88.545
+    }
+   ],
+   "t1": 88.705
+  },
+  {
+   "id": "boardchk",
+   "part": "P2",
+   "t0": 88.705,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 88.705,
+     "t1": 89.3
+    },
+    {
+     "text": "If your last few steps feel choppy or you stutter, your start mark is off.",
+     "t0": 89.46,
+     "t1": 92.687
+    },
+    {
+     "text": "Move it, don't fix it on the runway.",
+     "t0": 92.847,
+     "t1": 94.295
+    }
+   ],
+   "t1": 94.455
+  },
+  {
+   "id": "poll",
+   "part": "P2",
+   "t0": 94.455,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 94.455,
+     "t1": 95.106
+    },
+    {
+     "text": "Have you ever fouled your best jump of the day?",
+     "t0": 95.266,
+     "t1": 97.096
+    },
+    {
+     "text": "Yes or no in the comments.",
+     "t0": 97.256,
+     "t1": 98.432
+    },
+    {
+     "text": "It hurts every time.",
+     "t0": 98.592,
+     "t1": 99.654
+    }
+   ],
+   "t1": 103.054
+  },
+  {
+   "id": "take1",
+   "part": "P3",
+   "t0": 103.054,
+   "sent": [
+    {
+     "text": "Your second to last step is a little longer, and your hips drop just a bit.",
+     "t0": 103.054,
+     "t1": 106.104
+    },
+    {
+     "text": "That's what loads you up.",
+     "t0": 106.264,
+     "t1": 107.26
+    }
+   ],
+   "t1": 107.42
+  },
+  {
+   "id": "take2",
+   "part": "P3",
+   "t0": 107.42,
+   "sent": [
+    {
+     "text": "Your last step is quick and short.",
+     "t0": 107.42,
+     "t1": 108.782
+    },
+    {
+     "text": "Put your whole foot down flat, right under you.",
+     "t0": 108.942,
+     "t1": 110.797
+    },
+    {
+     "text": "Don't reach for the board.",
+     "t0": 110.957,
+     "t1": 111.955
+    }
+   ],
+   "t1": 112.115
+  },
+  {
+   "id": "take3",
+   "part": "P3",
+   "t0": 112.115,
+   "sent": [
+    {
+     "text": "Then drive your free knee up and forward, chest up, eyes up.",
+     "t0": 112.115,
+     "t1": 114.564
+    },
+    {
+     "text": "You're jumping up and out.",
+     "t0": 114.724,
+     "t1": 115.672
+    },
+    {
+     "text": "Not straight up like a high jumper.",
+     "t0": 115.832,
+     "t1": 117.363
+    },
+    {
+     "text": "More like an airplane taking off.",
+     "t0": 117.523,
+     "t1": 118.948
+    }
+   ],
+   "t1": 119.108
+  },
+  {
+   "id": "drill2",
+   "part": "P3",
+   "t0": 119.108,
+   "sent": [
+    {
+     "text": "Drill two.",
+     "t0": 119.108,
+     "t1": 119.738
+    },
+    {
+     "text": "Pop ups.",
+     "t0": 119.898,
+     "t1": 120.432
+    },
+    {
+     "text": "Six step approach, take off, drive the knee, and hold that position as long as you can before you land.",
+     "t0": 120.592,
+     "t1": 125.061
+    },
+    {
+     "text": "Learn to fly first.",
+     "t0": 125.221,
+     "t1": 126.203
+    }
+   ],
+   "t1": 126.363
+  },
+  {
+   "id": "drill3",
+   "part": "P3",
+   "t0": 126.363,
+   "sent": [
+    {
+     "text": "Drill three.",
+     "t0": 126.363,
+     "t1": 127.038
+    },
+    {
+     "text": "Bounding.",
+     "t0": 127.198,
+     "t1": 127.659
+    },
+    {
+     "text": "Big, springy steps for thirty meters.",
+     "t0": 127.819,
+     "t1": 129.429
+    },
+    {
+     "text": "It builds the power you need off one leg.",
+     "t0": 129.589,
+     "t1": 131.211
+    }
+   ],
+   "t1": 131.371
+  },
+  {
+   "id": "rem2",
+   "part": "P3",
+   "t0": 131.371,
+   "sent": [
+    {
+     "text": "And remember, the number one thing that adds distance is coming at the end.",
+     "t0": 131.371,
+     "t1": 134.263
+    },
+    {
+     "text": "Stay with me.",
+     "t0": 134.423,
+     "t1": 135.147
+    }
+   ],
+   "t1": 138.447
+  },
+  {
+   "id": "air1",
+   "part": "P4",
+   "t0": 138.447,
+   "sent": [
+    {
+     "text": "Once you're in the air, you can't go any faster.",
+     "t0": 138.447,
+     "t1": 140.232
+    },
+    {
+     "text": "But you can lose distance by falling forward.",
+     "t0": 140.392,
+     "t1": 142.35
+    }
+   ],
+   "t1": 142.51
+  },
+  {
+   "id": "air2",
+   "part": "P4",
+   "t0": 142.51,
+   "sent": [
+    {
+     "text": "Most high school jumpers use a hang.",
+     "t0": 142.51,
+     "t1": 144.086
+    },
+    {
+     "text": "Arms up, chest up, legs back for a split second, like you're hanging from a bar.",
+     "t0": 144.246,
+     "t1": 147.666
+    }
+   ],
+   "t1": 147.826
+  },
+  {
+   "id": "air3",
+   "part": "P4",
+   "t0": 147.826,
+   "sent": [
+    {
+     "text": "Better jumpers use a hitch kick.",
+     "t0": 147.826,
+     "t1": 149.268
+    },
+    {
+     "text": "That's running in the air.",
+     "t0": 149.428,
+     "t1": 150.424
+    },
+    {
+     "text": "It keeps you from tipping forward.",
+     "t0": 150.584,
+     "t1": 151.923
+    },
+    {
+     "text": "But start with the hang.",
+     "t0": 152.083,
+     "t1": 153.035
+    },
+    {
+     "text": "Learn one style and get good at it.",
+     "t0": 153.195,
+     "t1": 154.59
+    }
+   ],
+   "t1": 154.75
+  },
+  {
+   "id": "airchk",
+   "part": "P4",
+   "t0": 154.75,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 154.75,
+     "t1": 155.345
+    },
+    {
+     "text": "If your face is the first thing near the sand, you're rotating forward.",
+     "t0": 155.505,
+     "t1": 158.397
+    },
+    {
+     "text": "Chest up, longer.",
+     "t0": 158.557,
+     "t1": 159.46
+    }
+   ],
+   "t1": 159.62
+  },
+  {
+   "id": "funny",
+   "part": "P4",
+   "t0": 159.62,
+   "sent": [
+    {
+     "text": "Fun fact.",
+     "t0": 159.62,
+     "t1": 160.197
+    },
+    {
+     "text": "The world record is more than twenty nine feet.",
+     "t0": 160.357,
+     "t1": 162.285
+    },
+    {
+     "text": "Mike Powell set it in nineteen ninety one, and it still stands.",
+     "t0": 162.445,
+     "t1": 165.165
+    },
+    {
+     "text": "That's almost the length of a school bus.",
+     "t0": 165.325,
+     "t1": 167.006
+    },
+    {
+     "text": "Nobody has beaten it in over thirty years.",
+     "t0": 167.166,
+     "t1": 169.263
+    }
+   ],
+   "t1": 172.637
+  },
+  {
+   "id": "land1",
+   "part": "P5",
+   "t0": 172.637,
+   "sent": [
+    {
+     "text": "The landing is free distance, and most kids throw it away.",
+     "t0": 172.637,
+     "t1": 175.11
+    }
+   ],
+   "t1": 175.27
+  },
+  {
+   "id": "land2",
+   "part": "P5",
+   "t0": 175.27,
+   "sent": [
+    {
+     "text": "Your jump is measured from the board to the closest mark you leave in the sand.",
+     "t0": 175.27,
+     "t1": 178.43
+    },
+    {
+     "text": "So if you fall back, your hands or your butt land behind your feet, and that's your mark.",
+     "t0": 178.59,
+     "t1": 182.191
+    }
+   ],
+   "t1": 182.351
+  },
+  {
+   "id": "land3",
+   "part": "P5",
+   "t0": 182.351,
+   "sent": [
+    {
+     "text": "Kick your legs out in front of you, heels first.",
+     "t0": 182.351,
+     "t1": 184.225
+    },
+    {
+     "text": "Then slide your hips through, or fall to the side.",
+     "t0": 184.385,
+     "t1": 186.269
+    },
+    {
+     "text": "Never sit back.",
+     "t0": 186.429,
+     "t1": 187.198
+    }
+   ],
+   "t1": 187.358
+  },
+  {
+   "id": "drill4",
+   "part": "P5",
+   "t0": 187.358,
+   "sent": [
+    {
+     "text": "Drill four.",
+     "t0": 187.358,
+     "t1": 188.002
+    },
+    {
+     "text": "Standing long jumps into the sand.",
+     "t0": 188.162,
+     "t1": 189.73
+    },
+    {
+     "text": "Swing your arms, jump, and kick those legs out.",
+     "t0": 189.89,
+     "t1": 191.948
+    },
+    {
+     "text": "Ten jumps, and every one, fall forward.",
+     "t0": 192.108,
+     "t1": 193.93
+    }
+   ],
+   "t1": 194.09
+  },
+  {
+   "id": "landchk",
+   "part": "P5",
+   "t0": 194.09,
+   "sent": [
+    {
+     "text": "How to tell.",
+     "t0": 194.09,
+     "t1": 194.685
+    },
+    {
+     "text": "If you look back after your jump and there's a hand print behind your feet, you just gave away inches.",
+     "t0": 194.845,
+     "t1": 198.911
+    }
+   ],
+   "t1": 202.38
+  },
+  {
+   "id": "week",
+   "part": "P6",
+   "t0": 202.38,
+   "sent": [
+    {
+     "text": "Here's a simple week you can use in season.",
+     "t0": 202.38,
+     "t1": 204.242
+    }
+   ],
+   "t1": 204.402
+  },
+  {
+   "id": "week2",
+   "part": "P6",
+   "t0": 204.402,
+   "sent": [
+    {
+     "text": "Monday.",
+     "t0": 204.402,
+     "t1": 204.86
+    },
+    {
+     "text": "Speed day.",
+     "t0": 205.02,
+     "t1": 205.669
+    },
+    {
+     "text": "Short sprints, ten to forty meters, with full rest.",
+     "t0": 205.829,
+     "t1": 207.989
+    },
+    {
+     "text": "Fast legs make long jumps.",
+     "t0": 208.149,
+     "t1": 209.525
+    }
+   ],
+   "t1": 209.685
+  },
+  {
+   "id": "week3",
+   "part": "P6",
+   "t0": 209.685,
+   "sent": [
+    {
+     "text": "Tuesday.",
+     "t0": 209.685,
+     "t1": 210.212
+    },
+    {
+     "text": "Short approach jumps.",
+     "t0": 210.372,
+     "t1": 211.425
+    },
+    {
+     "text": "Six to eight steps, eight to ten good jumps.",
+     "t0": 211.585,
+     "t1": 213.476
+    },
+    {
+     "text": "Work on takeoff.",
+     "t0": 213.636,
+     "t1": 214.547
+    }
+   ],
+   "t1": 214.707
+  },
+  {
+   "id": "week4",
+   "part": "P6",
+   "t0": 214.707,
+   "sent": [
+    {
+     "text": "Wednesday.",
+     "t0": 214.707,
+     "t1": 215.243
+    },
+    {
+     "text": "Rest or easy day.",
+     "t0": 215.403,
+     "t1": 216.31
+    },
+    {
+     "text": "Core, mobility, and easy skips.",
+     "t0": 216.47,
+     "t1": 217.959
+    }
+   ],
+   "t1": 218.119
+  },
+  {
+   "id": "week5",
+   "part": "P6",
+   "t0": 218.119,
+   "sent": [
+    {
+     "text": "Thursday.",
+     "t0": 218.119,
+     "t1": 218.662
+    },
+    {
+     "text": "Full approach.",
+     "t0": 218.822,
+     "t1": 219.45
+    },
+    {
+     "text": "Run throughs first, then four to six full jumps.",
+     "t0": 219.61,
+     "t1": 221.702
+    },
+    {
+     "text": "When they get worse, stop.",
+     "t0": 221.862,
+     "t1": 222.878
+    }
+   ],
+   "t1": 223.038
+  },
+  {
+   "id": "week6",
+   "part": "P6",
+   "t0": 223.038,
+   "sent": [
+    {
+     "text": "Friday.",
+     "t0": 223.038,
+     "t1": 223.547
+    },
+    {
+     "text": "Light.",
+     "t0": 223.707,
+     "t1": 224.123
+    },
+    {
+     "text": "A few run throughs and some pop ups.",
+     "t0": 224.283,
+     "t1": 225.944
+    },
+    {
+     "text": "And Saturday, meet day.",
+     "t0": 226.104,
+     "t1": 227.194
+    }
+   ],
+   "t1": 227.354
+  },
+  {
+   "id": "gym",
+   "part": "P6",
+   "t0": 227.354,
+   "sent": [
+    {
+     "text": "In the weight room, think springy and strong.",
+     "t0": 227.354,
+     "t1": 229.061
+    },
+    {
+     "text": "Squats, box jumps, bounding, and single leg work.",
+     "t0": 229.221,
+     "t1": 231.54
+    },
+    {
+     "text": "And sprint.",
+     "t0": 231.7,
+     "t1": 232.307
+    },
+    {
+     "text": "Speed is the gas in the tank.",
+     "t0": 232.467,
+     "t1": 233.634
+    }
+   ],
+   "t1": 233.794
+  },
+  {
+   "id": "mist",
+   "part": "P6",
+   "t0": 233.794,
+   "sent": [
+    {
+     "text": "Now, quick fire.",
+     "t0": 233.794,
+     "t1": 234.656
+    },
+    {
+     "text": "Five mistakes that keep you stuck.",
+     "t0": 234.816,
+     "t1": 236.235
+    }
+   ],
+   "t1": 236.395
+  },
+  {
+   "id": "mist1",
+   "part": "P6",
+   "t0": 236.395,
+   "sent": [
+    {
+     "text": "One.",
+     "t0": 236.395,
+     "t1": 236.744
+    },
+    {
+     "text": "Slowing down at the end of the runway.",
+     "t0": 236.904,
+     "t1": 238.524
+    },
+    {
+     "text": "Your last steps should be your fastest.",
+     "t0": 238.684,
+     "t1": 240.214
+    }
+   ],
+   "t1": 240.374
+  },
+  {
+   "id": "mist2",
+   "part": "P6",
+   "t0": 240.374,
+   "sent": [
+    {
+     "text": "Two.",
+     "t0": 240.374,
+     "t1": 240.735
+    },
+    {
+     "text": "Looking at the board.",
+     "t0": 240.895,
+     "t1": 241.714
+    }
+   ],
+   "t1": 241.874
+  },
+  {
+   "id": "mist3",
+   "part": "P6",
+   "t0": 241.874,
+   "sent": [
+    {
+     "text": "Three.",
+     "t0": 241.874,
+     "t1": 242.279
+    },
+    {
+     "text": "Reaching for the board with a long last step.",
+     "t0": 242.439,
+     "t1": 244.151
+    },
+    {
+     "text": "It works like brakes.",
+     "t0": 244.311,
+     "t1": 245.306
+    }
+   ],
+   "t1": 245.466
+  },
+  {
+   "id": "mist4",
+   "part": "P6",
+   "t0": 245.466,
+   "sent": [
+    {
+     "text": "Four.",
+     "t0": 245.466,
+     "t1": 245.877
+    },
+    {
+     "text": "Jumping too high, like a high jumper.",
+     "t0": 246.037,
+     "t1": 247.747
+    },
+    {
+     "text": "You go up, but not out.",
+     "t0": 247.907,
+     "t1": 248.981
+    }
+   ],
+   "t1": 249.141
+  },
+  {
+   "id": "mist5",
+   "part": "P6",
+   "t0": 249.141,
+   "sent": [
+    {
+     "text": "Five.",
+     "t0": 249.141,
+     "t1": 249.562
+    },
+    {
+     "text": "Sitting back in the sand.",
+     "t0": 249.722,
+     "t1": 250.744
+    },
+    {
+     "text": "Free inches, gone.",
+     "t0": 250.904,
+     "t1": 251.783
+    }
+   ],
+   "t1": 251.943
+  },
+  {
+   "id": "rem3",
+   "part": "P6",
+   "t0": 251.943,
+   "sent": [
+    {
+     "text": "How many of those were you?",
+     "t0": 251.943,
+     "t1": 253.099
+    },
+    {
+     "text": "Comment your number.",
+     "t0": 253.259,
+     "t1": 254.102
+    },
+    {
+     "text": "Now, the number one thing.",
+     "t0": 254.262,
+     "t1": 255.372
+    }
+   ],
+   "t1": 259.045
+  },
+  {
+   "id": "one",
+   "part": "P7",
+   "t0": 259.045,
+   "sent": [
+    {
+     "text": "So what adds the most distance?",
+     "t0": 259.045,
+     "t1": 260.318
+    },
+    {
+     "text": "It's your last two steps.",
+     "t0": 260.478,
+     "t1": 261.545
+    }
+   ],
+   "t1": 261.705
+  },
+  {
+   "id": "one2",
+   "part": "P7",
+   "t0": 261.705,
+   "sent": [
+    {
+     "text": "A long second to last step drops your hips.",
+     "t0": 261.705,
+     "t1": 263.621
+    },
+    {
+     "text": "A quick, flat last step pops you up and out.",
+     "t0": 263.781,
+     "t1": 265.573
+    },
+    {
+     "text": "That combo is how you turn speed into distance.",
+     "t0": 265.733,
+     "t1": 267.82
+    }
+   ],
+   "t1": 267.98
+  },
+  {
+   "id": "one3",
+   "part": "P7",
+   "t0": 267.98,
+   "sent": [
+    {
+     "text": "Most kids do the opposite.",
+     "t0": 267.98,
+     "t1": 269.117
+    },
+    {
+     "text": "Their last step is the longest one, and they reach for the board.",
+     "t0": 269.277,
+     "t1": 271.746
+    },
+    {
+     "text": "That's like slamming on the brakes right before you jump.",
+     "t0": 271.906,
+     "t1": 274.088
+    }
+   ],
+   "t1": 274.248
+  },
+  {
+   "id": "one4",
+   "part": "P7",
+   "t0": 274.248,
+   "sent": [
+    {
+     "text": "So if you only fix one thing this week, fix your last two steps.",
+     "t0": 274.248,
+     "t1": 277.067
+    },
+    {
+     "text": "Long, then quick.",
+     "t0": 277.227,
+     "t1": 278.0
+    },
+    {
+     "text": "Say it every jump.",
+     "t0": 278.16,
+     "t1": 279.059
+    },
+    {
+     "text": "Long, quick, up.",
+     "t0": 279.219,
+     "t1": 279.921
+    }
+   ],
+   "t1": 280.081
+  },
+  {
+   "id": "meet",
+   "part": "P7",
+   "t0": 280.081,
+   "sent": [
+    {
+     "text": "At the meet, you usually get three jumps.",
+     "t0": 280.081,
+     "t1": 281.861
+    },
+    {
+     "text": "Make your first one safe.",
+     "t0": 282.021,
+     "t1": 283.031
+    },
+    {
+     "text": "Start a little behind the board, get a mark on the sheet, then go for it.",
+     "t0": 283.191,
+     "t1": 286.023
+    }
+   ],
+   "t1": 286.183
+  },
+  {
+   "id": "meet2",
+   "part": "P7",
+   "t0": 286.183,
+   "sent": [
+    {
+     "text": "Between jumps, stay warm.",
+     "t0": 286.183,
+     "t1": 287.424
+    },
+    {
+     "text": "Jacket on, a few strides, and picture your approach in your head.",
+     "t0": 287.584,
+     "t1": 290.209
+    },
+    {
+     "text": "See every step before you run it.",
+     "t0": 290.369,
+     "t1": 291.755
+    }
+   ],
+   "t1": 291.915
+  },
+  {
+   "id": "recap",
+   "part": "P7",
+   "t0": 291.915,
+   "sent": [
+    {
+     "text": "Here's your checklist.",
+     "t0": 291.915,
+     "t1": 292.73
+    },
+    {
+     "text": "Same start.",
+     "t0": 292.89,
+     "t1": 293.599
+    },
+    {
+     "text": "Build like a sprint.",
+     "t0": 293.759,
+     "t1": 294.638
+    },
+    {
+     "text": "Hit your check mark.",
+     "t0": 294.798,
+     "t1": 295.687
+    },
+    {
+     "text": "Eyes up.",
+     "t0": 295.847,
+     "t1": 296.401
+    },
+    {
+     "text": "Long, then quick.",
+     "t0": 296.561,
+     "t1": 297.333
+    },
+    {
+     "text": "Flat foot.",
+     "t0": 297.493,
+     "t1": 298.083
+    },
+    {
+     "text": "Knee up.",
+     "t0": 298.243,
+     "t1": 298.725
+    },
+    {
+     "text": "Chest up.",
+     "t0": 298.885,
+     "t1": 299.472
+    },
+    {
+     "text": "Legs out.",
+     "t0": 299.632,
+     "t1": 300.134
+    },
+    {
+     "text": "Fall forward.",
+     "t0": 300.294,
+     "t1": 301.013
+    }
+   ],
+   "t1": 301.173
+  },
+  {
+   "id": "cta",
+   "part": "P7",
+   "t0": 301.173,
+   "sent": [
+    {
+     "text": "Comment how far you're going for this season.",
+     "t0": 301.173,
+     "t1": 303.005
+    },
+    {
+     "text": "Twenty one feet, or more?",
+     "t0": 303.165,
+     "t1": 304.407
+    },
+    {
+     "text": "And follow Slider Academy for more jump tips.",
+     "t0": 304.567,
+     "t1": 306.768
+    }
+   ],
+   "t1": 309.428
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE RUNWAY",
+   "say": "Part one! The runway.",
+   "lead0": 27.755,
+   "t0": 29.047,
+   "t1": 30.647
+  },
+  {
+   "part": "P2",
+   "label": "THE BOARD",
+   "say": "Part two! The board.",
+   "lead0": 67.923,
+   "t0": 69.137,
+   "t1": 70.737
+  },
+  {
+   "part": "P3",
+   "label": "THE TAKEOFF",
+   "say": "Part three! The takeoff.",
+   "lead0": 100.064,
+   "t0": 101.454,
+   "t1": 103.054
+  },
+  {
+   "part": "P4",
+   "label": "IN THE AIR",
+   "say": "Part four! In the air.",
+   "lead0": 135.557,
+   "t0": 136.847,
+   "t1": 138.447
+  },
+  {
+   "part": "P5",
+   "label": "THE LANDING",
+   "say": "Part five! The landing.",
+   "lead0": 169.673,
+   "t0": 171.037,
+   "t1": 172.637
+  },
+  {
+   "part": "P6",
+   "label": "YOUR JUMP WEEK",
+   "say": "Part six! Your jump week.",
+   "lead0": 199.321,
+   "t0": 200.78,
+   "t1": 202.38
+  },
+  {
+   "part": "P7",
+   "label": "THE #1 THING",
+   "say": "Part seven! The number one thing.",
+   "lead0": 255.782,
+   "t0": 257.445,
+   "t1": 259.045
+  }
+ ]
+}
