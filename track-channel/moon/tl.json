@@ -1,0 +1,986 @@
+{
+ "dur": 301.192,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Mike Powell jumped twenty nine feet on Earth.",
+     "t0": 0.2,
+     "t1": 2.075
+    },
+    {
+     "text": "On the Moon, the same jump would go farther than a basketball court is long.",
+     "t0": 2.235,
+     "t1": 5.481
+    },
+    {
+     "text": "And that's not even the craziest number in this video.",
+     "t0": 5.641,
+     "t1": 7.744
+    }
+   ],
+   "t1": 7.904
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 7.904,
+   "sent": [
+    {
+     "text": "Today we're taking the biggest world records in track and field and moving them to the Moon, to Mars, and to the heaviest planet in the solar system.",
+     "t0": 7.904,
+     "t1": 14.182
+    },
+    {
+     "text": "Real gravity.",
+     "t0": 14.342,
+     "t1": 15.133
+    },
+    {
+     "text": "Real math.",
+     "t0": 15.293,
+     "t1": 15.941
+    }
+   ],
+   "t1": 16.101
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 16.101,
+   "sent": [
+    {
+     "text": "And one of these planets would make a world record high jumper fail to clear a six foot bar.",
+     "t0": 16.101,
+     "t1": 20.086
+    },
+    {
+     "text": "You'll see which one at the end.",
+     "t0": 20.246,
+     "t1": 21.423
+    }
+   ],
+   "t1": 21.583
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 21.583,
+   "sent": [
+    {
+     "text": "Here's the only rule.",
+     "t0": 21.583,
+     "t1": 22.556
+    },
+    {
+     "text": "Same athlete, same legs, same takeoff speed.",
+     "t0": 22.716,
+     "t1": 24.575
+    },
+    {
+     "text": "The only thing that changes is gravity.",
+     "t0": 24.735,
+     "t1": 26.606
+    }
+   ],
+   "t1": 30.34
+  },
+  {
+   "id": "g1",
+   "part": "P1",
+   "t0": 30.34,
+   "sent": [
+    {
+     "text": "On Earth, gravity pulls you down at nine point eight meters per second, every second.",
+     "t0": 30.34,
+     "t1": 33.999
+    },
+    {
+     "text": "That's what brings you back down after you jump.",
+     "t0": 34.159,
+     "t1": 36.056
+    }
+   ],
+   "t1": 36.216
+  },
+  {
+   "id": "g2",
+   "part": "P1",
+   "t0": 36.216,
+   "sent": [
+    {
+     "text": "The Moon has about one sixth of Earth's gravity.",
+     "t0": 36.216,
+     "t1": 38.272
+    },
+    {
+     "text": "Mars has a little more than one third.",
+     "t0": 38.432,
+     "t1": 40.042
+    },
+    {
+     "text": "And Jupiter has about two and a half times Earth's gravity.",
+     "t0": 40.202,
+     "t1": 42.713
+    }
+   ],
+   "t1": 42.873
+  },
+  {
+   "id": "g3",
+   "part": "P1",
+   "t0": 42.873,
+   "sent": [
+    {
+     "text": "Here's the cool part.",
+     "t0": 42.873,
+     "t1": 43.721
+    },
+    {
+     "text": "When you jump, the time you spend in the air, and how far you go, both depend on gravity.",
+     "t0": 43.881,
+     "t1": 47.715
+    },
+    {
+     "text": "Less gravity, you float longer and fly farther.",
+     "t0": 47.875,
+     "t1": 49.899
+    },
+    {
+     "text": "And the math is simple.",
+     "t0": 50.059,
+     "t1": 51.069
+    },
+    {
+     "text": "One sixth the gravity means about six times the distance.",
+     "t0": 51.229,
+     "t1": 53.767
+    }
+   ],
+   "t1": 53.927
+  },
+  {
+   "id": "g3b",
+   "part": "P1",
+   "t0": 53.927,
+   "sent": [
+    {
+     "text": "That's also why astronauts on the Moon could bounce around carrying heavy backpacks.",
+     "t0": 53.927,
+     "t1": 57.419
+    },
+    {
+     "text": "Everything weighs less.",
+     "t0": 57.579,
+     "t1": 58.611
+    },
+    {
+     "text": "A hundred and fifty pound athlete would feel like twenty five pounds on the Moon.",
+     "t0": 58.771,
+     "t1": 62.19
+    }
+   ],
+   "t1": 62.35
+  },
+  {
+   "id": "g4",
+   "part": "P1",
+   "t0": 62.35,
+   "sent": [
+    {
+     "text": "Quick question.",
+     "t0": 62.35,
+     "t1": 63.141
+    },
+    {
+     "text": "Which planet do you think you'd be fastest on?",
+     "t0": 63.301,
+     "t1": 65.122
+    },
+    {
+     "text": "Comment your guess before we get there.",
+     "t0": 65.282,
+     "t1": 66.792
+    }
+   ],
+   "t1": 70.157
+  },
+  {
+   "id": "lj1",
+   "part": "P2",
+   "t0": 70.157,
+   "sent": [
+    {
+     "text": "Mike Powell.",
+     "t0": 70.157,
+     "t1": 70.818
+    },
+    {
+     "text": "Eight point nine five meters.",
+     "t0": 70.978,
+     "t1": 72.365
+    },
+    {
+     "text": "Twenty nine feet, four inches.",
+     "t0": 72.525,
+     "t1": 73.887
+    },
+    {
+     "text": "The world record since nineteen ninety one.",
+     "t0": 74.047,
+     "t1": 75.891
+    }
+   ],
+   "t1": 76.051
+  },
+  {
+   "id": "lj2",
+   "part": "P2",
+   "t0": 76.051,
+   "sent": [
+    {
+     "text": "On Mars, with about thirty eight percent of Earth's gravity, the same takeoff would carry him about twenty three meters.",
+     "t0": 76.051,
+     "t1": 81.245
+    },
+    {
+     "text": "That's seventy seven feet.",
+     "t0": 81.405,
+     "t1": 82.513
+    },
+    {
+     "text": "Longer than a city bus and a half.",
+     "t0": 82.673,
+     "t1": 84.175
+    }
+   ],
+   "t1": 84.335
+  },
+  {
+   "id": "lj3",
+   "part": "P2",
+   "t0": 84.335,
+   "sent": [
+    {
+     "text": "On the Moon?",
+     "t0": 84.335,
+     "t1": 84.904
+    },
+    {
+     "text": "About fifty four meters.",
+     "t0": 85.064,
+     "t1": 86.229
+    },
+    {
+     "text": "One hundred seventy eight feet.",
+     "t0": 86.389,
+     "t1": 87.551
+    },
+    {
+     "text": "He'd jump over an entire basketball court, with room to spare.",
+     "t0": 87.711,
+     "t1": 90.441
+    },
+    {
+     "text": "And he'd be in the air for almost five seconds.",
+     "t0": 90.601,
+     "t1": 92.55
+    }
+   ],
+   "t1": 92.71
+  },
+  {
+   "id": "lj4",
+   "part": "P2",
+   "t0": 92.71,
+   "sent": [
+    {
+     "text": "Watch what that looks like.",
+     "t0": 92.71,
+     "t1": 93.755
+    },
+    {
+     "text": "Same jump.",
+     "t0": 93.915,
+     "t1": 94.614
+    },
+    {
+     "text": "Just floating, and floating, and floating.",
+     "t0": 94.774,
+     "t1": 96.434
+    }
+   ],
+   "t1": 96.594
+  },
+  {
+   "id": "lj5",
+   "part": "P2",
+   "t0": 96.594,
+   "sent": [
+    {
+     "text": "Now Jupiter.",
+     "t0": 96.594,
+     "t1": 97.332
+    },
+    {
+     "text": "Two and a half times the gravity.",
+     "t0": 97.492,
+     "t1": 98.904
+    },
+    {
+     "text": "Powell's world record shrinks to about three and a half meters.",
+     "t0": 99.064,
+     "t1": 101.705
+    },
+    {
+     "text": "Eleven feet.",
+     "t0": 101.865,
+     "t1": 102.608
+    },
+    {
+     "text": "Most middle schoolers jump farther than that on Earth.",
+     "t0": 102.768,
+     "t1": 104.749
+    }
+   ],
+   "t1": 108.153
+  },
+  {
+   "id": "hj1",
+   "part": "P3",
+   "t0": 108.153,
+   "sent": [
+    {
+     "text": "Javier Sotomayor.",
+     "t0": 108.153,
+     "t1": 109.16
+    },
+    {
+     "text": "Two point four five meters.",
+     "t0": 109.32,
+     "t1": 110.742
+    },
+    {
+     "text": "Eight feet.",
+     "t0": 110.902,
+     "t1": 111.486
+    },
+    {
+     "text": "But here's a secret.",
+     "t0": 111.646,
+     "t1": 112.464
+    },
+    {
+     "text": "He doesn't actually lift his body eight feet.",
+     "t0": 112.624,
+     "t1": 114.611
+    },
+    {
+     "text": "His center of mass starts about a meter off the ground and rises around one and a half meters.",
+     "t0": 114.771,
+     "t1": 118.908
+    },
+    {
+     "text": "That rise is what gravity controls.",
+     "t0": 119.068,
+     "t1": 120.825
+    }
+   ],
+   "t1": 120.985
+  },
+  {
+   "id": "hj2",
+   "part": "P3",
+   "t0": 120.985,
+   "sent": [
+    {
+     "text": "On Mars, that rise becomes almost four meters.",
+     "t0": 120.985,
+     "t1": 123.18
+    },
+    {
+     "text": "He'd clear a bar about five meters high.",
+     "t0": 123.34,
+     "t1": 125.134
+    },
+    {
+     "text": "Sixteen feet.",
+     "t0": 125.294,
+     "t1": 126.115
+    },
+    {
+     "text": "That's pole vault height, with no pole.",
+     "t0": 126.275,
+     "t1": 127.831
+    }
+   ],
+   "t1": 127.991
+  },
+  {
+   "id": "hj3",
+   "part": "P3",
+   "t0": 127.991,
+   "sent": [
+    {
+     "text": "On the Moon, the rise is about nine meters.",
+     "t0": 127.991,
+     "t1": 129.913
+    },
+    {
+     "text": "The bar would be up around ten meters.",
+     "t0": 130.073,
+     "t1": 131.662
+    },
+    {
+     "text": "Thirty three feet.",
+     "t0": 131.822,
+     "t1": 132.709
+    },
+    {
+     "text": "Higher than a three story building.",
+     "t0": 132.869,
+     "t1": 134.314
+    }
+   ],
+   "t1": 134.474
+  },
+  {
+   "id": "hj4",
+   "part": "P3",
+   "t0": 134.474,
+   "sent": [
+    {
+     "text": "And on Jupiter, the rise is only about sixty centimeters.",
+     "t0": 134.474,
+     "t1": 137.162
+    },
+    {
+     "text": "The bar would be at about one point six meters.",
+     "t0": 137.322,
+     "t1": 139.44
+    },
+    {
+     "text": "Five foot three.",
+     "t0": 139.6,
+     "t1": 140.452
+    },
+    {
+     "text": "The world record holder would fail to clear six feet.",
+     "t0": 140.612,
+     "t1": 142.718
+    }
+   ],
+   "t1": 142.878
+  },
+  {
+   "id": "hj5",
+   "part": "P3",
+   "t0": 142.878,
+   "sent": [
+    {
+     "text": "That's the answer to the question from the start.",
+     "t0": 142.878,
+     "t1": 144.668
+    },
+    {
+     "text": "On Jupiter, a high school jumper on Earth would beat the best high jumper in history.",
+     "t0": 144.828,
+     "t1": 148.365
+    }
+   ],
+   "t1": 148.525
+  },
+  {
+   "id": "hj6",
+   "part": "P3",
+   "t0": 148.525,
+   "sent": [
+    {
+     "text": "And pole vault?",
+     "t0": 148.525,
+     "t1": 149.3
+    },
+    {
+     "text": "Mondo Duplantis clears over six meters on Earth.",
+     "t0": 149.46,
+     "t1": 151.633
+    },
+    {
+     "text": "On the Moon, if he could plant the pole and swing up the same way, the bar would be somewhere up around thirty meters.",
+     "t0": 151.793,
+     "t1": 156.413
+    },
+    {
+     "text": "Nobody would even build a pole vault pit that tall.",
+     "t0": 156.573,
+     "t1": 158.812
+    },
+    {
+     "text": "You'd need a crane to set the bar.",
+     "t0": 158.972,
+     "t1": 160.391
+    }
+   ],
+   "t1": 163.72
+  },
+  {
+   "id": "r1",
+   "part": "P4",
+   "t0": 163.72,
+   "sent": [
+    {
+     "text": "Now sprinting.",
+     "t0": 163.72,
+     "t1": 164.492
+    },
+    {
+     "text": "You'd think less gravity means faster, right?",
+     "t0": 164.652,
+     "t1": 166.359
+    },
+    {
+     "text": "Wrong.",
+     "t0": 166.519,
+     "t1": 166.927
+    },
+    {
+     "text": "Probably.",
+     "t0": 167.087,
+     "t1": 167.694
+    }
+   ],
+   "t1": 167.854
+  },
+  {
+   "id": "r2",
+   "part": "P4",
+   "t0": 167.854,
+   "sent": [
+    {
+     "text": "To run fast, you push down into the ground hard.",
+     "t0": 167.854,
+     "t1": 169.944
+    },
+    {
+     "text": "But on the Moon, there's less weight pressing your feet down, so you can't push as hard without bouncing up into the air.",
+     "t0": 170.104,
+     "t1": 174.909
+    }
+   ],
+   "t1": 175.069
+  },
+  {
+   "id": "r3",
+   "part": "P4",
+   "t0": 175.069,
+   "sent": [
+    {
+     "text": "NASA tested this on special airplane flights that fake Moon gravity.",
+     "t0": 175.069,
+     "t1": 178.397
+    },
+    {
+     "text": "People ran in weird, bouncy skips, and their running felt totally different.",
+     "t0": 178.557,
+     "t1": 181.716
+    },
+    {
+     "text": "Astronauts on the Moon mostly hopped like kangaroos.",
+     "t0": 181.876,
+     "t1": 184.149
+    }
+   ],
+   "t1": 184.309
+  },
+  {
+   "id": "r4",
+   "part": "P4",
+   "t0": 184.309,
+   "sent": [
+    {
+     "text": "Nobody knows Bolt's exact Moon time.",
+     "t0": 184.309,
+     "t1": 186.222
+    },
+    {
+     "text": "But most scientists think his top speed would go down, because every stride would turn into a long float.",
+     "t0": 186.382,
+     "t1": 191.047
+    },
+    {
+     "text": "Our guess?",
+     "t0": 191.207,
+     "t1": 191.745
+    },
+    {
+     "text": "Way slower than nine five eight.",
+     "t0": 191.905,
+     "t1": 193.228
+    },
+    {
+     "text": "Maybe even double.",
+     "t0": 193.388,
+     "t1": 194.351
+    }
+   ],
+   "t1": 194.511
+  },
+  {
+   "id": "r5",
+   "part": "P4",
+   "t0": 194.511,
+   "sent": [
+    {
+     "text": "On Jupiter, it's the opposite problem.",
+     "t0": 194.511,
+     "t1": 196.248
+    },
+    {
+     "text": "Your body would feel two and a half times heavier.",
+     "t0": 196.408,
+     "t1": 198.359
+    },
+    {
+     "text": "Every step would feel like squatting a heavy weight.",
+     "t0": 198.519,
+     "t1": 200.563
+    },
+    {
+     "text": "Bolt would struggle to even jog.",
+     "t0": 200.723,
+     "t1": 202.291
+    }
+   ],
+   "t1": 205.619
+  },
+  {
+   "id": "th1",
+   "part": "P5",
+   "t0": 205.619,
+   "sent": [
+    {
+     "text": "The throws get crazy too.",
+     "t0": 205.619,
+     "t1": 206.851
+    },
+    {
+     "text": "The men's shot put world record is twenty three point five six meters, by Ryan Crouser.",
+     "t0": 207.011,
+     "t1": 211.341
+    }
+   ],
+   "t1": 211.501
+  },
+  {
+   "id": "th2",
+   "part": "P5",
+   "t0": 211.501,
+   "sent": [
+    {
+     "text": "On the Moon, ignoring the tiny bit of extra air time from height, that shot would land around one hundred forty meters away.",
+     "t0": 211.501,
+     "t1": 217.067
+    },
+    {
+     "text": "Longer than a football field.",
+     "t0": 217.227,
+     "t1": 218.528
+    },
+    {
+     "text": "Including both end zones.",
+     "t0": 218.688,
+     "t1": 220.037
+    }
+   ],
+   "t1": 220.197
+  },
+  {
+   "id": "th3",
+   "part": "P5",
+   "t0": 220.197,
+   "sent": [
+    {
+     "text": "And with no air on the Moon, a javelin or a discus wouldn't glide.",
+     "t0": 220.197,
+     "t1": 223.058
+    },
+    {
+     "text": "It would just fly in a perfect arc.",
+     "t0": 223.218,
+     "t1": 224.717
+    },
+    {
+     "text": "So throwers would need new technique.",
+     "t0": 224.877,
+     "t1": 226.42
+    }
+   ],
+   "t1": 230.325
+  },
+  {
+   "id": "best1",
+   "part": "P6",
+   "t0": 230.325,
+   "sent": [
+    {
+     "text": "So where would track and field be the most fun?",
+     "t0": 230.325,
+     "t1": 232.175
+    },
+    {
+     "text": "I say Mars.",
+     "t0": 232.335,
+     "t1": 233.096
+    },
+    {
+     "text": "Long jumps the length of a bus and a half, high jumps at pole vault height, and you can still run without bouncing off into space.",
+     "t0": 233.256,
+     "t1": 238.915
+    }
+   ],
+   "t1": 239.075
+  },
+  {
+   "id": "best2",
+   "part": "P6",
+   "t0": 239.075,
+   "sent": [
+    {
+     "text": "The Moon is too floaty.",
+     "t0": 239.075,
+     "t1": 240.204
+    },
+    {
+     "text": "You'd spend forever in the air on every stride.",
+     "t0": 240.364,
+     "t1": 242.402
+    },
+    {
+     "text": "And Jupiter would just crush you.",
+     "t0": 242.562,
+     "t1": 243.854
+    }
+   ],
+   "t1": 244.014
+  },
+  {
+   "id": "best2b",
+   "part": "P6",
+   "t0": 244.014,
+   "sent": [
+    {
+     "text": "And Mars has one more advantage.",
+     "t0": 244.014,
+     "t1": 245.6
+    },
+    {
+     "text": "Its air is super thin, about one percent of Earth's.",
+     "t0": 245.76,
+     "t1": 247.923
+    },
+    {
+     "text": "Less air means less drag, so sprinters and jumpers would barely feel any wind pushing back.",
+     "t0": 248.083,
+     "t1": 252.166
+    },
+    {
+     "text": "Just remember your space suit.",
+     "t0": 252.326,
+     "t1": 253.532
+    },
+    {
+     "text": "You can't breathe it.",
+     "t0": 253.692,
+     "t1": 254.44
+    }
+   ],
+   "t1": 254.6
+  },
+  {
+   "id": "best3",
+   "part": "P6",
+   "t0": 254.6,
+   "sent": [
+    {
+     "text": "Which planet would you want to compete on?",
+     "t0": 254.6,
+     "t1": 256.145
+    },
+    {
+     "text": "Comment it.",
+     "t0": 256.305,
+     "t1": 256.886
+    }
+   ],
+   "t1": 260.559
+  },
+  {
+   "id": "one1",
+   "part": "P7",
+   "t0": 260.559,
+   "sent": [
+    {
+     "text": "Here's the number one thing this video shows.",
+     "t0": 260.559,
+     "t1": 262.466
+    },
+    {
+     "text": "Gravity is the same for everybody on Earth.",
+     "t0": 262.626,
+     "t1": 264.533
+    },
+    {
+     "text": "Bolt, Powell, Sotomayor, and you.",
+     "t0": 264.693,
+     "t1": 266.128
+    },
+    {
+     "text": "Nine point eight.",
+     "t0": 266.288,
+     "t1": 267.151
+    }
+   ],
+   "t1": 267.311
+  },
+  {
+   "id": "one2",
+   "part": "P7",
+   "t0": 267.311,
+   "sent": [
+    {
+     "text": "So the only thing that separates them from you is how much force they put into the ground, and how fast.",
+     "t0": 267.311,
+     "t1": 271.826
+    },
+    {
+     "text": "That's power.",
+     "t0": 271.986,
+     "t1": 272.632
+    },
+    {
+     "text": "And power is trainable.",
+     "t0": 272.792,
+     "t1": 273.841
+    }
+   ],
+   "t1": 274.001
+  },
+  {
+   "id": "one3",
+   "part": "P7",
+   "t0": 274.001,
+   "sent": [
+    {
+     "text": "Sprints with full rest.",
+     "t0": 274.001,
+     "t1": 274.98
+    },
+    {
+     "text": "Jumps.",
+     "t0": 275.14,
+     "t1": 275.594
+    },
+    {
+     "text": "Heavy lifts done fast.",
+     "t0": 275.754,
+     "t1": 276.854
+    },
+    {
+     "text": "That's how you fight gravity.",
+     "t0": 277.014,
+     "t1": 278.18
+    },
+    {
+     "text": "On any planet.",
+     "t0": 278.34,
+     "t1": 279.108
+    }
+   ],
+   "t1": 279.268
+  },
+  {
+   "id": "cta",
+   "part": "P7",
+   "t0": 279.268,
+   "sent": [
+    {
+     "text": "What record should I take to space next?",
+     "t0": 279.268,
+     "t1": 280.991
+    },
+    {
+     "text": "Comment it.",
+     "t0": 281.151,
+     "t1": 281.731
+    },
+    {
+     "text": "And follow Slider Academy.",
+     "t0": 281.891,
+     "t1": 283.232
+    }
+   ],
+   "t1": 301.192
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "GRAVITY 101",
+   "say": "Part one! Gravity, made simple.",
+   "lead0": 27.016,
+   "t0": 28.74,
+   "t1": 30.34
+  },
+  {
+   "part": "P2",
+   "label": "LONG JUMP",
+   "say": "Part two! The long jump.",
+   "lead0": 67.202,
+   "t0": 68.557,
+   "t1": 70.157
+  },
+  {
+   "part": "P3",
+   "label": "HIGH JUMP",
+   "say": "Part three! The high jump.",
+   "lead0": 105.159,
+   "t0": 106.553,
+   "t1": 108.153
+  },
+  {
+   "part": "P4",
+   "label": "THE 100 METERS",
+   "say": "Part four! The hundred.",
+   "lead0": 160.801,
+   "t0": 162.12,
+   "t1": 163.72
+  },
+  {
+   "part": "P5",
+   "label": "THROWS",
+   "say": "Part five! The throws.",
+   "lead0": 202.701,
+   "t0": 204.019,
+   "t1": 205.619
+  },
+  {
+   "part": "P6",
+   "label": "THE BEST PLANET",
+   "say": "Part six! The best planet for track.",
+   "lead0": 226.83,
+   "t0": 228.725,
+   "t1": 230.325
+  },
+  {
+   "part": "P7",
+   "label": "THE #1 THING",
+   "say": "Part seven! The number one thing.",
+   "lead0": 257.296,
+   "t0": 258.959,
+   "t1": 260.559
+  }
+ ]
+}

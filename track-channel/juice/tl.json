@@ -1,0 +1,1030 @@
+{
+ "dur": 301.45,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Nineteen eighty eight.",
+     "t0": 0.2,
+     "t1": 1.016
+    },
+    {
+     "text": "Seoul Olympics.",
+     "t0": 1.176,
+     "t1": 1.916
+    },
+    {
+     "text": "Ben Johnson runs nine point seven nine and destroys the world record.",
+     "t0": 2.076,
+     "t1": 5.333
+    },
+    {
+     "text": "Three days later, it's gone.",
+     "t0": 5.493,
+     "t1": 6.644
+    },
+    {
+     "text": "He tested positive for steroids.",
+     "t0": 6.804,
+     "t1": 8.493
+    }
+   ],
+   "t1": 8.653
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 8.653,
+   "sent": [
+    {
+     "text": "So here's the question everybody's thought about.",
+     "t0": 8.653,
+     "t1": 10.648
+    },
+    {
+     "text": "Usain Bolt ran nine point five eight clean.",
+     "t0": 10.808,
+     "t1": 12.803
+    },
+    {
+     "text": "What if the greatest athletes ever had been juicing?",
+     "t0": 12.963,
+     "t1": 15.037
+    },
+    {
+     "text": "How fast?",
+     "t0": 15.197,
+     "t1": 15.765
+    },
+    {
+     "text": "How high?",
+     "t0": 15.925,
+     "t1": 16.48
+    },
+    {
+     "text": "How far?",
+     "t0": 16.64,
+     "t1": 17.246
+    }
+   ],
+   "t1": 17.406
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 17.406,
+   "sent": [
+    {
+     "text": "We're going to use real science to find out.",
+     "t0": 17.406,
+     "t1": 19.361
+    },
+    {
+     "text": "And the last one is the scariest number in the whole video.",
+     "t0": 19.521,
+     "t1": 22.013
+    },
+    {
+     "text": "Stay for it.",
+     "t0": 22.173,
+     "t1": 22.886
+    }
+   ],
+   "t1": 23.046
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 23.046,
+   "sent": [
+    {
+     "text": "Quick thing first.",
+     "t0": 23.046,
+     "t1": 23.924
+    },
+    {
+     "text": "This is not advice.",
+     "t0": 24.084,
+     "t1": 25.084
+    },
+    {
+     "text": "Juicing is banned, it's dangerous, and I'll show you exactly why.",
+     "t0": 25.244,
+     "t1": 27.989
+    },
+    {
+     "text": "This is just science and what ifs.",
+     "t0": 28.149,
+     "t1": 29.569
+    }
+   ],
+   "t1": 33.496
+  },
+  {
+   "id": "sci1",
+   "part": "P1",
+   "t0": 33.496,
+   "sent": [
+    {
+     "text": "In nineteen ninety six, a famous study gave young men big weekly doses of testosterone for ten weeks.",
+     "t0": 33.496,
+     "t1": 38.475
+    },
+    {
+     "text": "Way more than your body ever makes.",
+     "t0": 38.635,
+     "t1": 40.128
+    }
+   ],
+   "t1": 40.288
+  },
+  {
+   "id": "sci2",
+   "part": "P1",
+   "t0": 40.288,
+   "sent": [
+    {
+     "text": "Some lifted weights, some didn't.",
+     "t0": 40.288,
+     "t1": 41.599
+    },
+    {
+     "text": "The guys on testosterone who lifted added about twenty two kilos to their bench and about thirty eight to their squat.",
+     "t0": 41.759,
+     "t1": 46.879
+    },
+    {
+     "text": "In ten weeks.",
+     "t0": 47.039,
+     "t1": 47.817
+    }
+   ],
+   "t1": 47.977
+  },
+  {
+   "id": "sci3",
+   "part": "P1",
+   "t0": 47.977,
+   "sent": [
+    {
+     "text": "But here's the crazy part.",
+     "t0": 47.977,
+     "t1": 49.041
+    },
+    {
+     "text": "The guys on testosterone who didn't lift at all still gained more muscle than the guys who lifted on a fake pill.",
+     "t0": 49.201,
+     "t1": 54.114
+    }
+   ],
+   "t1": 54.274
+  },
+  {
+   "id": "sci4",
+   "part": "P1",
+   "t0": 54.274,
+   "sent": [
+    {
+     "text": "More muscle means more force into the ground.",
+     "t0": 54.274,
+     "t1": 56.245
+    },
+    {
+     "text": "And in sprinting and jumping, force is everything.",
+     "t0": 56.405,
+     "t1": 58.492
+    }
+   ],
+   "t1": 58.652
+  },
+  {
+   "id": "sci5",
+   "part": "P1",
+   "t0": 58.652,
+   "sent": [
+    {
+     "text": "And it's not just steroids.",
+     "t0": 58.652,
+     "t1": 59.788
+    },
+    {
+     "text": "There's E P O, which makes your body build extra red blood cells to carry more oxygen.",
+     "t0": 59.948,
+     "t1": 64.105
+    },
+    {
+     "text": "That one is mostly for distance runners.",
+     "t0": 64.265,
+     "t1": 66.086
+    },
+    {
+     "text": "And there's growth hormone, which helps you recover and rebuild.",
+     "t0": 66.246,
+     "t1": 68.761
+    },
+    {
+     "text": "People who cheat usually stack them together.",
+     "t0": 68.921,
+     "t1": 70.814
+    }
+   ],
+   "t1": 70.974
+  },
+  {
+   "id": "rem1",
+   "part": "P1",
+   "t0": 70.974,
+   "sent": [
+    {
+     "text": "So how much faster would that make Bolt?",
+     "t0": 70.974,
+     "t1": 72.586
+    },
+    {
+     "text": "Let's find out.",
+     "t0": 72.746,
+     "t1": 73.51
+    }
+   ],
+   "t1": 77.206
+  },
+  {
+   "id": "h1a",
+   "part": "P2",
+   "t0": 77.206,
+   "sent": [
+    {
+     "text": "In twenty ten, scientists tested growth hormone and testosterone on recreational athletes.",
+     "t0": 77.206,
+     "t1": 81.648
+    },
+    {
+     "text": "Their sprint power went up by eight percent.",
+     "t0": 81.808,
+     "t1": 83.414
+    }
+   ],
+   "t1": 83.574
+  },
+  {
+   "id": "h1b",
+   "part": "P2",
+   "t0": 83.574,
+   "sent": [
+    {
+     "text": "The lead scientist did the math.",
+     "t0": 83.574,
+     "t1": 84.833
+    },
+    {
+     "text": "That's about four tenths of a second in a ten second hundred meters.",
+     "t0": 84.993,
+     "t1": 87.911
+    }
+   ],
+   "t1": 88.071
+  },
+  {
+   "id": "h1c",
+   "part": "P2",
+   "t0": 88.071,
+   "sent": [
+    {
+     "text": "So take Bolt's nine point five eight, and take away four tenths.",
+     "t0": 88.071,
+     "t1": 90.857
+    },
+    {
+     "text": "Nine point one eight.",
+     "t0": 91.017,
+     "t1": 92.078
+    },
+    {
+     "text": "Let's race them.",
+     "t0": 92.238,
+     "t1": 93.0
+    },
+    {
+     "text": "Bolt, against juiced Bolt.",
+     "t0": 93.16,
+     "t1": 94.455
+    }
+   ],
+   "t1": 94.615
+  },
+  {
+   "id": "h1race",
+   "part": "P2",
+   "t0": 94.615,
+   "sent": [
+    {
+     "text": "Set.",
+     "t0": 94.615,
+     "t1": 95.046
+    },
+    {
+     "text": "Go!",
+     "t0": 95.206,
+     "t1": 95.604
+    },
+    {
+     "text": "Juiced Bolt is out first.",
+     "t0": 95.764,
+     "t1": 97.052
+    },
+    {
+     "text": "Twenty meters, already a step up!",
+     "t0": 97.212,
+     "t1": 98.662
+    },
+    {
+     "text": "Fifty meters, two meters!",
+     "t0": 98.822,
+     "t1": 100.057
+    },
+    {
+     "text": "Real Bolt is running his world record, and he's getting destroyed!",
+     "t0": 100.217,
+     "t1": 103.046
+    }
+   ],
+   "t1": 103.206
+  },
+  {
+   "id": "h1res",
+   "part": "P2",
+   "t0": 103.206,
+   "sent": [
+    {
+     "text": "Nine five eight against nine one eight.",
+     "t0": 103.206,
+     "t1": 104.902
+    },
+    {
+     "text": "About four meters.",
+     "t0": 105.062,
+     "t1": 105.966
+    },
+    {
+     "text": "The fastest man ever would look like he's jogging.",
+     "t0": 106.126,
+     "t1": 108.319
+    }
+   ],
+   "t1": 111.822
+  },
+  {
+   "id": "t1",
+   "part": "P3",
+   "t0": 111.822,
+   "sent": [
+    {
+     "text": "Bolt's two hundred world record is nineteen point one nine.",
+     "t0": 111.822,
+     "t1": 114.444
+    },
+    {
+     "text": "Take the same eight percent sprint power boost, and spread it over two hundred meters.",
+     "t0": 114.604,
+     "t1": 118.149
+    },
+    {
+     "text": "The math says about eighteen point four.",
+     "t0": 118.309,
+     "t1": 119.965
+    }
+   ],
+   "t1": 120.125
+  },
+  {
+   "id": "t2",
+   "part": "P3",
+   "t0": 120.125,
+   "sent": [
+    {
+     "text": "Eighteen point four would be the biggest jump in two hundred meter history.",
+     "t0": 120.125,
+     "t1": 123.183
+    },
+    {
+     "text": "For context, it took about forty years for the record to drop from nineteen point eight to nineteen point one nine.",
+     "t0": 123.343,
+     "t1": 128.27
+    }
+   ],
+   "t1": 128.43
+  },
+  {
+   "id": "t3",
+   "part": "P3",
+   "t0": 128.43,
+   "sent": [
+    {
+     "text": "And Bolt was already slowing down at the end of his races.",
+     "t0": 128.43,
+     "t1": 130.917
+    },
+    {
+     "text": "Juicing helps you hold your top speed longer.",
+     "t0": 131.077,
+     "t1": 133.058
+    },
+    {
+     "text": "So the last fifty meters is where juiced Bolt would really pull away.",
+     "t0": 133.218,
+     "t1": 136.313
+    }
+   ],
+   "t1": 139.788
+  },
+  {
+   "id": "lj1",
+   "part": "P4",
+   "t0": 139.788,
+   "sent": [
+    {
+     "text": "Long jump is all about speed on the runway.",
+     "t0": 139.788,
+     "t1": 141.577
+    },
+    {
+     "text": "And here's the physics.",
+     "t0": 141.737,
+     "t1": 142.644
+    },
+    {
+     "text": "Your distance goes up with your speed squared.",
+     "t0": 142.804,
+     "t1": 144.59
+    },
+    {
+     "text": "So a little more speed means a lot more distance.",
+     "t0": 144.75,
+     "t1": 146.719
+    }
+   ],
+   "t1": 146.879
+  },
+  {
+   "id": "lj2",
+   "part": "P4",
+   "t0": 146.879,
+   "sent": [
+    {
+     "text": "Mike Powell's world record is eight point nine five meters.",
+     "t0": 146.879,
+     "t1": 149.601
+    },
+    {
+     "text": "Twenty nine feet, four.",
+     "t0": 149.761,
+     "t1": 150.878
+    },
+    {
+     "text": "If juicing gave him four percent more speed, that's about eight percent more distance.",
+     "t0": 151.038,
+     "t1": 154.571
+    }
+   ],
+   "t1": 154.731
+  },
+  {
+   "id": "lj3",
+   "part": "P4",
+   "t0": 154.731,
+   "sent": [
+    {
+     "text": "That's nine point six seven meters.",
+     "t0": 154.731,
+     "t1": 156.396
+    },
+    {
+     "text": "Thirty one feet, eight.",
+     "t0": 156.556,
+     "t1": 157.653
+    },
+    {
+     "text": "Watch them side by side.",
+     "t0": 157.813,
+     "t1": 159.026
+    }
+   ],
+   "t1": 159.186
+  },
+  {
+   "id": "ljres",
+   "part": "P4",
+   "t0": 159.186,
+   "sent": [
+    {
+     "text": "Powell's real jump is still the world record, more than thirty years later.",
+     "t0": 159.186,
+     "t1": 162.589
+    },
+    {
+     "text": "Juiced Powell lands more than two feet past it.",
+     "t0": 162.749,
+     "t1": 164.627
+    }
+   ],
+   "t1": 168.079
+  },
+  {
+   "id": "hj1",
+   "part": "P5",
+   "t0": 168.079,
+   "sent": [
+    {
+     "text": "Javier Sotomayor's world record is two point four five meters.",
+     "t0": 168.079,
+     "t1": 171.292
+    },
+    {
+     "text": "That's eight feet and a quarter inch.",
+     "t0": 171.452,
+     "t1": 172.934
+    },
+    {
+     "text": "Picture a basketball hoop, and he's not even close to touching it.",
+     "t0": 173.094,
+     "t1": 175.826
+    },
+    {
+     "text": "He's clearing it by two feet.",
+     "t0": 175.986,
+     "t1": 177.195
+    }
+   ],
+   "t1": 177.355
+  },
+  {
+   "id": "hj2",
+   "part": "P5",
+   "t0": 177.355,
+   "sent": [
+    {
+     "text": "High jump is the same physics.",
+     "t0": 177.355,
+     "t1": 178.792
+    },
+    {
+     "text": "How high you rise depends on your takeoff speed squared.",
+     "t0": 178.952,
+     "t1": 181.407
+    },
+    {
+     "text": "Four percent more pop, about eight percent more rise.",
+     "t0": 181.567,
+     "t1": 183.894
+    }
+   ],
+   "t1": 184.054
+  },
+  {
+   "id": "hj3",
+   "part": "P5",
+   "t0": 184.054,
+   "sent": [
+    {
+     "text": "That's about two point five five.",
+     "t0": 184.054,
+     "t1": 185.477
+    },
+    {
+     "text": "Eight feet, four inches.",
+     "t0": 185.637,
+     "t1": 186.691
+    },
+    {
+     "text": "Almost a whole extra foot over a basketball rim.",
+     "t0": 186.851,
+     "t1": 189.173
+    }
+   ],
+   "t1": 189.333
+  },
+  {
+   "id": "hj4",
+   "part": "P5",
+   "t0": 189.333,
+   "sent": [
+    {
+     "text": "And think about this.",
+     "t0": 189.333,
+     "t1": 190.201
+    },
+    {
+     "text": "If you jump six feet in high school, the world record guy jumped two feet higher than you.",
+     "t0": 190.361,
+     "t1": 194.118
+    },
+    {
+     "text": "Juiced, he'd be jumping almost two and a half feet over you.",
+     "t0": 194.278,
+     "t1": 196.651
+    }
+   ],
+   "t1": 200.217
+  },
+  {
+   "id": "q1",
+   "part": "P6",
+   "t0": 200.217,
+   "sent": [
+    {
+     "text": "The four hundred is where it gets different.",
+     "t0": 200.217,
+     "t1": 201.896
+    },
+    {
+     "text": "It's not just power.",
+     "t0": 202.056,
+     "t1": 203.003
+    },
+    {
+     "text": "It's how long you can hold your speed when your legs are on fire.",
+     "t0": 203.163,
+     "t1": 205.67
+    }
+   ],
+   "t1": 205.83
+  },
+  {
+   "id": "q2",
+   "part": "P6",
+   "t0": 205.83,
+   "sent": [
+    {
+     "text": "Wayde van Niekerk ran forty three point oh three.",
+     "t0": 205.83,
+     "t1": 208.017
+    },
+    {
+     "text": "If juicing helped him by just four percent, that's forty one point three.",
+     "t0": 208.177,
+     "t1": 211.253
+    },
+    {
+     "text": "That's faster than anyone has ever run, by almost two seconds.",
+     "t0": 211.413,
+     "t1": 214.075
+    }
+   ],
+   "t1": 214.235
+  },
+  {
+   "id": "q3",
+   "part": "P6",
+   "t0": 214.235,
+   "sent": [
+    {
+     "text": "And juicing helps you recover faster too.",
+     "t0": 214.235,
+     "t1": 216.066
+    },
+    {
+     "text": "More hard practices, less rest.",
+     "t0": 216.226,
+     "t1": 217.758
+    },
+    {
+     "text": "That's a big reason it's banned.",
+     "t0": 217.918,
+     "t1": 219.175
+    },
+    {
+     "text": "It's not just race day.",
+     "t0": 219.335,
+     "t1": 220.483
+    },
+    {
+     "text": "It's every single practice.",
+     "t0": 220.643,
+     "t1": 221.872
+    }
+   ],
+   "t1": 225.419
+  },
+  {
+   "id": "dark1",
+   "part": "P7",
+   "t0": 225.419,
+   "sent": [
+    {
+     "text": "Now here's what they don't put on the poster.",
+     "t0": 225.419,
+     "t1": 227.139
+    },
+    {
+     "text": "Steroids can mess up your heart.",
+     "t0": 227.299,
+     "t1": 228.59
+    },
+    {
+     "text": "They can hurt your liver.",
+     "t0": 228.75,
+     "t1": 229.653
+    },
+    {
+     "text": "And they can shut down your body's own hormones, sometimes for good.",
+     "t0": 229.813,
+     "t1": 232.674
+    }
+   ],
+   "t1": 232.834
+  },
+  {
+   "id": "dark2",
+   "part": "P7",
+   "t0": 232.834,
+   "sent": [
+    {
+     "text": "And if you get caught, it's a ban for years.",
+     "t0": 232.834,
+     "t1": 234.595
+    },
+    {
+     "text": "Ben Johnson lost his gold medal and his record.",
+     "t0": 234.755,
+     "t1": 237.142
+    },
+    {
+     "text": "Marion Jones had to give back five Olympic medals.",
+     "t0": 237.302,
+     "t1": 239.771
+    }
+   ],
+   "t1": 239.931
+  },
+  {
+   "id": "dark3",
+   "part": "P7",
+   "t0": 239.931,
+   "sent": [
+    {
+     "text": "Some women's world records from the nineteen eighties still haven't been broken.",
+     "t0": 239.931,
+     "t1": 243.214
+    },
+    {
+     "text": "That was the same time East Germany ran a secret state doping program.",
+     "t0": 243.374,
+     "t1": 246.703
+    },
+    {
+     "text": "It came out in documents after the Berlin Wall fell.",
+     "t0": 246.863,
+     "t1": 249.241
+    },
+    {
+     "text": "Nobody can prove which records were juiced.",
+     "t0": 249.401,
+     "t1": 251.35
+    },
+    {
+     "text": "But people wonder.",
+     "t0": 251.51,
+     "t1": 252.387
+    }
+   ],
+   "t1": 252.547
+  },
+  {
+   "id": "dark4",
+   "part": "P7",
+   "t0": 252.547,
+   "sent": [
+    {
+     "text": "So, how many of these numbers surprised you?",
+     "t0": 252.547,
+     "t1": 254.397
+    },
+    {
+     "text": "Comment the one that shocked you most.",
+     "t0": 254.557,
+     "t1": 256.007
+    }
+   ],
+   "t1": 259.592
+  },
+  {
+   "id": "one1",
+   "part": "P8",
+   "t0": 259.592,
+   "sent": [
+    {
+     "text": "Here's the scariest number in this video.",
+     "t0": 259.592,
+     "t1": 261.217
+    },
+    {
+     "text": "Zero.",
+     "t0": 261.377,
+     "t1": 261.82
+    },
+    {
+     "text": "That's how many tenths you need to give up to be great clean.",
+     "t0": 261.98,
+     "t1": 264.306
+    },
+    {
+     "text": "Bolt's nine five eight was clean, and it's still the record.",
+     "t0": 264.466,
+     "t1": 266.899
+    },
+    {
+     "text": "Nobody juiced has touched it.",
+     "t0": 267.059,
+     "t1": 268.323
+    }
+   ],
+   "t1": 268.483
+  },
+  {
+   "id": "one2",
+   "part": "P8",
+   "t0": 268.483,
+   "sent": [
+    {
+     "text": "The real cheat codes are boring.",
+     "t0": 268.483,
+     "t1": 269.885
+    },
+    {
+     "text": "Sleep eight hours.",
+     "t0": 270.045,
+     "t1": 270.818
+    },
+    {
+     "text": "Eat real food.",
+     "t0": 270.978,
+     "t1": 271.864
+    },
+    {
+     "text": "Lift.",
+     "t0": 272.024,
+     "t1": 272.502
+    },
+    {
+     "text": "Sprint fast with full rest.",
+     "t0": 272.662,
+     "t1": 273.823
+    },
+    {
+     "text": "Do it for years.",
+     "t0": 273.983,
+     "t1": 274.772
+    }
+   ],
+   "t1": 274.932
+  },
+  {
+   "id": "one2b",
+   "part": "P8",
+   "t0": 274.932,
+   "sent": [
+    {
+     "text": "And here's something people forget.",
+     "t0": 274.932,
+     "t1": 276.249
+    },
+    {
+     "text": "Bolt didn't even eat that healthy.",
+     "t0": 276.409,
+     "t1": 277.845
+    },
+    {
+     "text": "He said he ate chicken nuggets at the Beijing Olympics.",
+     "t0": 278.005,
+     "t1": 280.324
+    },
+    {
+     "text": "His secret was years of training, great coaching, and being built different.",
+     "t0": 280.484,
+     "t1": 283.566
+    },
+    {
+     "text": "You can't fake years.",
+     "t0": 283.726,
+     "t1": 284.721
+    }
+   ],
+   "t1": 284.881
+  },
+  {
+   "id": "one3",
+   "part": "P8",
+   "t0": 284.881,
+   "sent": [
+    {
+     "text": "That's what Bolt did.",
+     "t0": 284.881,
+     "t1": 285.822
+    },
+    {
+     "text": "That's what Powell did.",
+     "t0": 285.982,
+     "t1": 286.968
+    },
+    {
+     "text": "And that's what you can do.",
+     "t0": 287.128,
+     "t1": 288.229
+    }
+   ],
+   "t1": 288.389
+  },
+  {
+   "id": "cta",
+   "part": "P8",
+   "t0": 288.389,
+   "sent": [
+    {
+     "text": "Who's the greatest natural athlete ever?",
+     "t0": 288.389,
+     "t1": 290.049
+    },
+    {
+     "text": "Comment it.",
+     "t0": 290.209,
+     "t1": 290.789
+    },
+    {
+     "text": "And follow Slider Academy.",
+     "t0": 290.949,
+     "t1": 292.29
+    }
+   ],
+   "t1": 301.45
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "WHAT JUICING DOES",
+   "say": "Part one! What juicing actually does.",
+   "lead0": 29.979,
+   "t0": 31.896,
+   "t1": 33.496
+  },
+  {
+   "part": "P2",
+   "label": "THE 100 METERS",
+   "say": "Part two! The one hundred meters.",
+   "lead0": 73.92,
+   "t0": 75.606,
+   "t1": 77.206
+  },
+  {
+   "part": "P3",
+   "label": "THE 200 METERS",
+   "say": "Part three! The two hundred.",
+   "lead0": 108.729,
+   "t0": 110.222,
+   "t1": 111.822
+  },
+  {
+   "part": "P4",
+   "label": "LONG JUMP",
+   "say": "Part four! The long jump.",
+   "lead0": 136.723,
+   "t0": 138.188,
+   "t1": 139.788
+  },
+  {
+   "part": "P5",
+   "label": "HIGH JUMP",
+   "say": "Part five! The high jump.",
+   "lead0": 165.037,
+   "t0": 166.479,
+   "t1": 168.079
+  },
+  {
+   "part": "P6",
+   "label": "THE 400 METERS",
+   "say": "Part six! The four hundred.",
+   "lead0": 197.061,
+   "t0": 198.617,
+   "t1": 200.217
+  },
+  {
+   "part": "P7",
+   "label": "THE DARK SIDE",
+   "say": "Part seven! The dark side.",
+   "lead0": 222.282,
+   "t0": 223.819,
+   "t1": 225.419
+  },
+  {
+   "part": "P8",
+   "label": "THE SCARIEST NUMBER",
+   "say": "Part eight! The scariest number.",
+   "lead0": 256.417,
+   "t0": 257.992,
+   "t1": 259.592
+  }
+ ]
+}
