@@ -125,7 +125,7 @@ def listbox(img,title,items,tt_items,tt,side='R',gap=84):
         txt(d,(x0+off+100+(1-ki)*40,y),s,font('eb',46),fill=WH+(int(255*ki),),anchor='lm')
     img.alpha_composite(L)
 # ---------------- captions (chunked, highlighted word by proportional timing) ----------------
-NUMS=[('twelve three, twelve four', '12.3, 12.4'), ('twelve three', '12.3'), ('eleven nine', '11.9'), ('twelve point two', '12.2'), ('twelve one', '12.1'), ('sub twelve', 'sub 12'), ('Sub twelve', 'Sub 12'), ('twelve seconds', '12 seconds'), ('break twelve', 'break 12'), ('under twelve', 'under 12'), ('eight point three meters', '8.3 meters'), ('eighteen miles', '18 miles'), ('four tenths', '0.4'), ('three and a half meters', '3.5 meters'), ('two tenths', '0.2'), ('four point six', '4.6'), ('seven point six', '7.6'), ('thirty meters', '30 meters'), ('sixty', '60'), ('two meters per second', '2 m/s'), ('ninety degrees', '90°'), ('one hundred twenty to one hundred thirty', '120-130'), ('thirty meters', '30m'), ('nine meters', '9 meters'), ('forty meters', '40 meters'), ('eighty meters', '80 meters'), ('eighty', '80'), ('A C L', 'ACL'), ('ten minute', '10 minute'), ('hundred meter', '100m'), ('Part one', 'Part 1')]
+NUMS=[('five a m', '5 AM'), ('eight miles', '8 miles'), ('twelve pairs', '12 pairs'), ('forty minutes', '40 minutes'), ('four hours', '4 hours'), ('eleven times', '11 times'), ('Three steps', '3 steps'), ('hurdle number eight', 'hurdle #8'), ('Four Hundred Runner', '400 Runner'), ('four hundred', '400'), ('thousand yard', '1,000-yard'), ('Part one', 'Part 1')]
 def numify(s):
     for a,b in NUMS: s=re.sub(r'\b'+a+r'\b',b,s)
     return s

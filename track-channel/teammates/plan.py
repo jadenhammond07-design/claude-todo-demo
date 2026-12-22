@@ -102,6 +102,7 @@ def lj_both(h,beat,a,z):
 # ---------- timeline ----------
 VIEWS={'side':([-3.8,1.0,0],[0,.9,0],36),'low':([-2.3,.38,.15],[0,.3,0],34),'hip':([-3.0,.85,.1],[0,.78,0],34),'q':([-4.4,1.15,1.9],[0,1.0,.1],34)}
 GIRL={'b':0x1b1b2e,'a':0xff4fa3,'skin':0x8d5a3b,'hair':0x15100c,'hs':[1.05,1.02,1.12],'pony':-1}
+KIT=[None]
 def sm(beat,view='side',tags=(),slow=.25,tl='r',l2='or',a=None,z=None,L='1'):
     b=BE[beat]; a=b['t0'] if a is None else a; z=b['t1'] if z is None else z
     ov=[('tag',t[0],t[1].replace('L',L),t[2],t[3],t[4])+tuple(t[5:]) for t in tags]
@@ -109,7 +110,7 @@ def sm(beat,view='side',tags=(),slow=.25,tl='r',l2='or',a=None,z=None,L='1'):
     c0,l0,fv=VIEWS[view]
     for i in range(f1-f0):
         tt=i/FPS*slow; zz=20+9.5*tt; p,key=runpose(1.3+tt); p=dict(p,zo=round(zz,4))
-        st=base(f0+i,[c0[0],c0[1],zz+c0[2]],[l0[0],l0[1],zz+l0[2]],fv); st.update(pose=p,_k=key,tlook=tl,look2=l2,kit=GIRL,bulk=.93); frames.append(st)
+        st=base(f0+i,[c0[0],c0[1],zz+c0[2]],[l0[0],l0[1],zz+l0[2]],fv); st.update(pose=p,_k=key,tlook=tl,look2=l2,kit=(KIT[0] or {}),bulk=(KIT[0] or {}).get('bulk',1)); frames.append(st)
 C=lambda beat,**ex: gfx(beat,'card',**ex)
 def start(beat,slow=.35,gun=.8,T=11.9,a=None,z=None,tags=()):
     b=BE[beat]; a=b['t0'] if a is None else a; z=b['t1'] if z is None else z
@@ -121,57 +122,81 @@ def start(beat,slow=.35,gun=.8,T=11.9,a=None,z=None,tags=()):
         k=min(1,max(0,(zz-.5)/3)); cz=max(1.6,zz+.3); lz=max(.9,zz+.2)
         cam=[-3.0-.6*k,.95+.05*k,cz]; look=[0,.55+.25*k,lz]; fv=40-2*k
         st=base(f0+i,cam,look,fv); st.update(pose=p,_k=key,blocks=1,kit=GIRL,bulk=.93); frames.append(st)
-HAM='hip1+kn1'
-sm('hook','side',slow=.2)
-C('stakes',t='GIRLS SUB 12 • 100m',items=[(1,'THE MATH','w'),(1,'THE START + DRIVE','o'),(1,'TOP SPEED + FINISH','g'),(1,'TRAINING + MISTAKES','w')])
-C('tease',t='#1 THING',items=[(0,'SUB 12 vs STUCK AT 12.2','o')])
+TO,LAND=.37,1.22
+def mj(beat,a,z,k,tl='r',l2='or',cam='side',label=None):
+    f0,f1=shot(beat,a,z,'one',{'hud':None})
+    for i in range(f1-f0):
+        t=i/FPS-1.2
+        if t<0:
+            zz=-2.3+9.5*t; p,key=runpose(3.0+t); p=dict(p,zo=round(zz,4)); by=0; lift=0
+        else:
+            if t<=TO: tj=t
+            elif t<=TO+(LAND-TO)*k: tj=TO+(t-TO)/k
+            else: tj=min(2.0,LAND+(t-TO-(LAND-TO)*k))
+            tj=round(round(tj*120)/120,4)
+            p0,by=jumpkit.lj(TO); p,by=jumpkit.lj(tj); p=json.loads(json.dumps(p))
+            z0=p0['raw']['z']; l0=p0['raw']['lift']; zr=p['raw']['z']; lr=p['raw']['lift']
+            if tj>TO:
+                p['raw']['z']=round(z0+(zr-z0)*k,4); p['raw']['lift']=round(l0+(lr-l0)*k,4)
+            zz=p['raw']['z']; lift=p['raw']['lift']; key=f"m{tj:.4f}{k:.3f}"
+        h=max(0,lift)*.85
+        if cam=='side': c=[-6.0,1.15+h,zz*.9]; l=[0,.9+h,zz*.9+.2]; fv=40
+        else: c=[-3.2,1.0+h*.6,zz+3.5]; l=[0,.9+h,zz]; fv=46
+        st=base(f0+i,c,l,fv); st.update(pose=p,byaw=by,_k=key,tlook=tl,look2=l2,props={'lj':{'z':0}})
+        frames.append(st)
+def hs(beat,slow=.35):
+    b=BE[beat]; f0,f1=shot(beat,b['t0'],b['t1'],'one',{'hud':None})
+    for i in range(f1-f0):
+        tt=i/FPS*slow; zz=11.0+8.6*tt; zz=11.0+((zz-11.0)%(9.14*4)); p,key=runpose(1.3+tt); p=dict(p,zo=round(zz,4),hb=R.hb(zz))
+        st=base(f0+i,[-4.6,1.0,zz+.8],[0,.8,zz+.6],46); st.update(pose=p,_k=key+'h%.3f'%p['hb'],props={'hurd':{'x':0}}); frames.append(st)
+OR=(255,106,0)
+def who(beat,name,kit,view='side',slow=.2,col=OR,extra=()):
+    KIT[0]=kit; sm(beat,view,slow=slow,tags=[(0,'head',name,280,-90,col)]+list(extra)); KIT[0]=None
+G=GIRL; DARK=0x4a2c1d; MED=0x8d5a3b; LIGHT=0xc79a7a
+K=lambda b,a,skin=MED,girl=False,bulk=1: dict(b=b,a=a,skin=skin,bulk=bulk,**({'hair':0x15100c,'hs':[1.05,1.02,1.12],'pony':-1} if girl else {}))
+sm('hook','q',slow=.3)
+C('stakes',t='EVERY TYPE OF TEAMMATE',items=[(1,'HOW TO SPOT THEM','o'),(1,'WHAT THEY TEACH YOU','g')])
+C('tease',t='THE MOST IMPORTANT ONE',items=[(1,'MIGHT BE YOU','o')])
 gfx('title','title')
-C('m1',t='TO BREAK 12.00',big='8.3 m/s',items=[(1,'18+ MPH THE WHOLE RACE','o')])
-C('m2',t='12.3 → 11.9',big='0.4 s',items=[(1,'≈ 3.5 METERS','g')])
-C('m3',t='HAND TIMES',items=[(0,'PHONE 11.9','w'),(1,'RUN ~0.2 FAST','r'),(2,'REALLY ≈ 12.1','o')])
-C('m4',t='SUB 12 SPLITS',items=[(1,'30m ≈ 4.6','o'),(2,'60m ≈ 7.6','o'),(3,'HOLD IT TO 100','g')])
-C('m5',t='WIND',items=[(0,'OVER +2.0 = NOT LEGAL','r'),(1,'CHASE LEGAL TIMES','g')])
-start('s1',slow=.25,gun=1.5)
-start('s2',slow=.0001,gun=1.0,tags=[(0,'kn1','FRONT KNEE ~90°',300,-120),(0,'kn-1','BACK KNEE ~120-130°',-320,-140),(0,'hip1','HIPS ABOVE SHOULDERS',260,-260)])
-start('s3',slow=.3,gun=.6,tags=[(0,'wr1','PUNCH THE ARMS',300,-160)])
-start('s4',slow=.2,gun=.4)
-start('s5',slow=.15,gun=.3,tags=[(0,'toe1','SHORT, QUICK, LOW',300,-120)])
-start('d1',slow=.35,gun=.3)
-start('d2',slow=.25,gun=.1,tags=[(0,'head','RISE SLOWLY',260,-100)])
-start('d3',slow=.2,gun=0,a=None,tags=[(1,'an1','PUSH BEHIND YOU',-330,-120)])
-C('d4',t='STEP LENGTH',items=[(0,'SHORT → LONGER → LONGER','o'),(1,"DON'T REACH EARLY",'r')])
-C('d5',t='DRILLS',items=[(0,'HILL SPRINTS','w'),(0,'SLED PUSHES','w'),(0,'FALLING STARTS','w'),(1,'10-20m • FULL REST • 2x/WEEK','g')])
-sm('t1','side',slow=.25)
-sm('t2','side',slow=.15,tags=[(0,'hip1','HIPS HIGH',300,-140),(0,'head','CHEST UP',260,-60)])
-sm('t3','side',slow=.1,tags=[(2,'an1','HIT HARD UNDER THE HIPS',300,-120)])
-sm('t4','low',slow=.1,tags=[(0,'toe1','TOES UP',300,-130,(57,255,20))])
-sm('t5','side',slow=.15,tags=[(0,'el1','ELBOWS ~90°',300,-140),(1,'wr1','HIP → CHIN',300,-40)])
-C('t6',t='FLYING SPRINTS',items=[(1,'BUILD 20m','w'),(1,'SPRINT 20-30m','o'),(2,'4-6 REPS • FULL REST','g')])
-sm('f1','q',slow=.35)
-sm('f2','side',slow=.15,tags=[(1,'head','LOOSE JAW',260,-80),(1,'wr1','LOOSE HANDS',300,40)])
-C('f3',t='THE FINISH',items=[(0,"DON'T TRY HARDER",'r'),(1,'SAME FORM • SAME RHYTHM','g')])
-C('f4',t='THE LEAN',items=[(0,'LAST STEP ONLY','o'),(1,"DIP THE CHEST, NOT THE HEAD",'g'),(2,'TOO EARLY = STUMBLE','r')])
-C('g1',t='STRENGTH FOR GIRLS',items=[(0,'BUILDS SPEED + POWER','g'),(1,'WON\'T MAKE YOU BULKY','o')])
-sm('g2','side',slow=.12,tags=[(0,'kn1','PROTECT YOUR KNEES',300,-120,(255,60,60)),(1,HAM,'HAMSTRINGS + GLUTES',-330,-100,(57,255,20))])
-C('g3',t='2x A WEEK',items=[(0,'SQUATS','w'),(0,'HIP THRUSTS','w'),(0,'SINGLE-LEG RDLs','w'),(0,'NORDIC CURLS','w'),(1,'3 SETS • PERFECT FORM','g')])
-C('g4',t='JUMPS',items=[(0,'BOX JUMPS • BOUNDS • POGOS','w'),(1,'LAND SOFT','o'),(1,"KNEES DON'T CAVE IN",'r')])
-C('g5',t='YOUR WEEK',items=[(1,'STARTS + ACCELERATION','o'),(2,'TOP SPEED','o'),(3,'STRENGTH + JUMPS','w'),(4,'SPEED ENDURANCE 3x80m','g'),(5,'REST DAYS','w')])
-C('r1',t='FUEL',items=[(0,'EMPTY TANK = SLOW','r'),(0,'MANY GIRLS UNDER-EAT','o')])
-C('r2',t='EAT REAL MEALS',items=[(0,'PROTEIN • CARBS • FATS','w'),(1,'CARBS = SPRINT FUEL','g')])
-C('r3',t='IRON',items=[(0,'LOW IRON = TIRED + SLOW','r'),(1,'RED MEAT • BEANS • SPINACH','w'),(2,'ALWAYS TIRED? SEE A DOCTOR','o')])
-C('r4',t='SLEEP',big='8-10',items=[(0,'HOURS A NIGHT','g')])
-C('w1',t='SUB 12 SPEED DAY',items=[(0,'10 MIN WARM UP','w')])
-start('w2',slow=.3,gun=.5)
-C('w3',t='FLYING 30s',items=[(0,'3 REPS','o'),(1,'REST 3-4 MIN','w')])
-C('w4',t='FINISH',items=[(0,'2 x 80m @ 90%','o'),(1,'QUALITY > QUANTITY','g'),(2,'SLOWER? STOP.','r')])
-C('x1',t='MISTAKE #1',items=[(0,'TOO MANY REPS TIRED','r'),(1,'FULL REST ON SPEED DAYS','g')])
-C('x2',t='MISTAKE #2',items=[(0,'LOOKING AT OTHER LANES','r'),(2,'RUN YOUR OWN RACE','g')])
-sm('x3','low',slow=.1,tags=[(0,'toe1','REACHING = BRAKES',300,-130,(255,60,60))])
-C('x4',t='MISTAKE #4',items=[(0,'SKIPPING THE WARM UP','r')])
-C('x5',t='MISTAKE #5',items=[(0,'RACING SCARED','r'),(2,'YOU BELONG THERE','g')])
-C('o1',t='THE #1 THING',items=[])
-C('o2',t='CONSISTENCY',items=[(1,'NOT ONE CRAZY WORKOUT','r'),(1,'NOT NEW SPIKES','r'),(2,'WEEK AFTER WEEK','g')])
-sm('o3','q',slow=.35)
+who('a1','THE HYPE SPRINTER',K(0x101010,0xffd400,DARK),col=(255,212,0))
+C('a2',t='REAL TALK',items=[(0,'ENERGY MATTERS','o'),(1,'RELAXED + CONFIDENT = FASTER','g'),(2,'TENSE = SLOWER','r')])
+C('a3',t='THEY TEACH YOU',items=[(0,'HAVE FUN OUT THERE','g'),(1,'MOST RELAXED RUNS BEST','o')])
+who('a4','THE EXCUSE SPRINTER',K(0x2b2b2b,0xff3b30,LIGHT),col=(255,60,60))
+C('a5',t='THEY TEACH YOU',items=[(0,'THE CLOCK IS HONEST','o'),(2,'OWN YOUR BAD RACES','g')])
+who('a6','THE 400 RUNNER',K(0x14213d,0x9b5cff,MED,True),col=(170,60,255))
+C('a7',t='THEY TEACH YOU',items=[(0,'TOUGHNESS','o'),(2,'RELAX WHEN IT BURNS','g')])
+who('b1','THE DISTANCE KID',K(0x0f3d2e,0x39ff14,LIGHT,True,.9),view='q',slow=.3,col=(57,255,20))
+C('b2',t='THE DISTANCE KID',items=[(0,'NOBODY UNDERSTANDS THEM','w'),(1,'RUNNING IN THE SNOW','o')])
+C('b3',t='THEY TEACH YOU',items=[(0,'CONSISTENCY','g'),(1,'SHOW UP EVERY DAY','o')])
+C('b4',t='THE LONG RUN HIDER',items=[(0,'LEAVES WITH THE GROUP','w'),(1,'DISAPPEARS','o'),(2,'NOT SWEATING. HAS SNACKS.','r')])
+C('b5',t='THEY TEACH YOU',big='NOTHING',items=[(1,'YOU ONLY CHEAT YOURSELF','r')])
+C('c1',t='THE THROWER',items=[(0,'COOLER • LAWN CHAIR','w'),(0,'ROTISSERIE CHICKEN','o'),(1,'3 THROWS, 4 HR NAP','g')])
+C('c2',t='REAL TALK',items=[(0,'MOST EXPLOSIVE ON THE TEAM','o'),(1,'OUT-JUMP THE SPRINTERS','g')])
+C('c3',t='THEY TEACH YOU',items=[(0,'POWER IS A SKILL','g')])
+C('c4',t='THE POLE VAULTER',items=[(0,'HIGHER THAN THE BUS','o'),(1,'COMPLETELY FEARLESS','g'),(2,'POSSIBLY NOT OKAY','r')])
+C('c5',t='THEY TEACH YOU',items=[(0,'COMMIT ALL THE WAY','g'),(1,'HESITATE = GET HURT','r'),(2,'HESITATE = GET BEAT','r')])
+b=BE['c6']; KIT[0]=None; mj('c6',b['t0'],b['t1'],1.0)
+C('c7',t='THEY TEACH YOU',items=[(0,'SMALL DETAILS MATTER','g'),(1,'1 FOOT = A MEDAL','o')])
+hs('c8',slow=.3)
+C('c9',t='THEY TEACH YOU',items=[(0,'RHYTHM','g'),(1,'3 STEPS, EVERY TIME','o'),(2,'RHYTHM BEATS PANIC','g')])
+who('d1','THE GEAR HEAD',K(0xffffff,0x00c2ff,MED),col=(90,220,255))
+C('d2',t='REAL TALK',items=[(0,'SPIKES HELP A LITTLE','w'),(1,"SPIKES DON'T RUN. LEGS DO.",'g')])
+C('d3',t='THE STRETCH GUY',items=[(0,'40 MIN ON THE GROUND','w'),(0,'ON HIS PHONE','o'),(1,'STILL STRETCHING','r')])
+C('d4',t='REAL TALK',items=[(0,'LONG STATIC STRETCH = SLOWER','r'),(1,'WARM UP WITH MOVEMENT','g')])
+C('d5',t='THE SNACK DEALER',items=[(0,'FRUIT SNACKS • CHIPS','w'),(0,'HONEY BUNS • 3 GATORADES','o'),(1,"EVERYBODY'S BEST FRIEND",'g')])
+C('d6',t='MEET DAY FOOD',items=[(1,'BANANA • BAGEL • CRACKERS','g'),(2,'HONEY BUN = AFTER','o')])
+who('d7','THE SOCIAL MEDIA STAR',K(0x1b1b2e,0xff4fa3,MED,True),col=(255,79,163))
+C('d8',t='REAL TALK',items=[(0,'FILMING IS SMART','g'),(1,'SLOW-MO FIXES FORM','o'),(2,'STILL DO THE WORK','w')])
+C('d9',t='THE NERVOUS ONE',items=[(0,'THROWS UP','r'),(1,'11 BATHROOM TRIPS','o'),(2,'RUNS A PR','g')])
+C('d10',t='REAL TALK',items=[(0,'NERVES ARE NORMAL','g'),(2,'BREATHE: OUT > IN','o'),(2,'NERVOUS = YOU CARE','g')])
+C('e1',t='THE OLD SCHOOL COACH',items=[(1,'"RUN FASTER."','o'),(1,'"GET ON THE LINE."','o'),(2,'SOMEHOW BOTH WORK','g')])
+C('e2',t='THE SCIENCE COACH',items=[(0,'SLOW-MO EVERY REP','w'),(1,'SPREADSHEET FOR YOUR SPREADSHEET','o')])
+C('e2b',t='THE PARENT COACH',items=[(0,'NOT ACTUALLY A COACH','r'),(1,'YELLING AT THE FENCE','o')])
+C('e3',t='THEY TEACH YOU',items=[(0,'HARD WORK','o'),(0,'+ SMART WORK','g')])
+C('f1',t='THE MOST IMPORTANT TEAMMATE?',items=[])
+who('f2','THE ENCOURAGER',K(0x0b0b0e,0xff6a00,DARK,True),view='q',slow=.3,col=(80,230,120))
+C('f3',t='REAL SCIENCE',items=[(0,'ENCOURAGEMENT HELPS YOU','g'),(0,'PUSH HARDER WHEN TIRED','o')])
+C('f4',t='NO ENCOURAGER?',big='BE IT',items=[(1,'CHEER THE LOUDEST','g')])
 gfx('cta','ctar')
 shots.sort(key=lambda s:s['f0'])
 # trim overlaps: a later-starting shot wins

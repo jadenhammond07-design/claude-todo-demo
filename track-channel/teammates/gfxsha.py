@@ -524,7 +524,7 @@ def g_score(img,tb,s):
 def g_ctar(img,tb,s):
     d=ImageDraw.Draw(img)
     if tb<st_t(s,1):
-        title(d,'WHAT\'S YOUR 100m TIME?',200,100); card(img,'COMMENT IT BELOW',None,tb-.4,y=520); return
+        title(d,'WHICH TEAMMATE ARE YOU?',200,100); card(img,'COMMENT IT BELOW',None,tb-.4,y=520); return
     k=back(cl((tb-st_t(s,1))/.35)); L=Image.new('RGBA',(1400,260),(0,0,0,0)); g=ImageDraw.Draw(L)
     fa=font('an',200); w1=fa.getlength('SLIDER '); w2=fa.getlength('ACADEMY'); x=700-(w1+w2)/2
     txt(g,(x,130),'SLIDER',fa,fill=WH,sw=8,anchor='lm'); txt(g,(x+w1,130),'ACADEMY',fa,fill=OR,sw=8,anchor='lm')
@@ -549,7 +549,7 @@ def g_card(img,tb,s):
         scaled_paste(img,L,.7+.3*kk,W/2,y0+i*gap,alpha=cl((tb-t)/.12))
 def g_titlej(img,tb,s):
     k=back(cl(tb/.3)); L=Image.new('RGBA',(1800,600),(0,0,0,0)); g=ImageDraw.Draw(L)
-    txt(g,(900,170),'GIRLS SUB 12',font('an',190),sw=12); txt(g,(900,400),'100 METERS',font('an',230),fill=OR,sw=14)
+    txt(g,(900,170),'EVERY TYPE OF',font('an',170),sw=12); txt(g,(900,400),'TEAMMATE',font('an',250),fill=OR,sw=14)
     scaled_paste(img,L,(2.2-1.2*k) if tb<.3 else 1+.01*math.sin(tb*5),W/2,380,alpha=cl(tb/.1))
-    if tb>st_t(s,1): popbox(img,'THE FULL PLAN',RED,tb-st_t(s,1),W/2,830,52)
+    if tb>st_t(s,1): popbox(img,'WHICH ONE ARE YOU?',RED,tb-st_t(s,1),W/2,830,52)
 GFXSU={'card':g_card,'vs':g_vs,'gap':g_gap,'grid':g_grid,'title':g_titlej,'score':g_score,'ctar':g_ctar}

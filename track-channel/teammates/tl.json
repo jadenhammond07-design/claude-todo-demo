@@ -1,0 +1,1222 @@
+{
+ "dur": 315.649,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "Every track team in America has the exact same people.",
+     "t0": 0.2,
+     "t1": 2.808
+    },
+    {
+     "text": "Different schools, different states, same characters.",
+     "t0": 2.969,
+     "t1": 5.024
+    },
+    {
+     "text": "And by the end of this video, you're going to know exactly which one you are.",
+     "t0": 5.184,
+     "t1": 8.06
+    }
+   ],
+   "t1": 8.22
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 8.22,
+   "sent": [
+    {
+     "text": "Today we're breaking down every type of track teammate.",
+     "t0": 8.22,
+     "t1": 10.489
+    },
+    {
+     "text": "What they do, how to spot them, and one thing every one of them can actually teach you.",
+     "t0": 10.649,
+     "t1": 14.366
+    }
+   ],
+   "t1": 14.526
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 14.526,
+   "sent": [
+    {
+     "text": "And the last one on this list is the most important person on any team.",
+     "t0": 14.526,
+     "t1": 17.585
+    },
+    {
+     "text": "If you don't have one, it might be you.",
+     "t0": 17.745,
+     "t1": 19.23
+    }
+   ],
+   "t1": 19.39
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 19.39,
+   "sent": [
+    {
+     "text": "Let's meet the team.",
+     "t0": 19.39,
+     "t1": 20.229
+    }
+   ],
+   "t1": 23.63
+  },
+  {
+   "id": "a1",
+   "part": "P1",
+   "t0": 23.63,
+   "sent": [
+    {
+     "text": "First, the Hype Sprinter.",
+     "t0": 23.63,
+     "t1": 24.774
+    },
+    {
+     "text": "Has a speaker in their bag at all times.",
+     "t0": 24.934,
+     "t1": 26.747
+    },
+    {
+     "text": "Wears sunglasses at an indoor meet.",
+     "t0": 26.907,
+     "t1": 28.362
+    },
+    {
+     "text": "Spends more time picking their warm up song than actually warming up.",
+     "t0": 28.522,
+     "t1": 31.422
+    }
+   ],
+   "t1": 31.582
+  },
+  {
+   "id": "a2",
+   "part": "P1",
+   "t0": 31.582,
+   "sent": [
+    {
+     "text": "But they bring the energy.",
+     "t0": 31.582,
+     "t1": 32.694
+    },
+    {
+     "text": "And energy matters.",
+     "t0": 32.854,
+     "t1": 33.754
+    },
+    {
+     "text": "Studies show that being relaxed and confident can really help performance.",
+     "t0": 33.914,
+     "t1": 37.078
+    },
+    {
+     "text": "Sprinters who are tense run slower.",
+     "t0": 37.238,
+     "t1": 38.718
+    }
+   ],
+   "t1": 38.878
+  },
+  {
+   "id": "a3",
+   "part": "P1",
+   "t0": 38.878,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 38.878,
+     "t1": 39.744
+    },
+    {
+     "text": "Have fun out there.",
+     "t0": 39.904,
+     "t1": 40.734
+    },
+    {
+     "text": "The most relaxed runner in the race usually runs the best.",
+     "t0": 40.894,
+     "t1": 43.429
+    }
+   ],
+   "t1": 43.589
+  },
+  {
+   "id": "a4",
+   "part": "P1",
+   "t0": 43.589,
+   "sent": [
+    {
+     "text": "Next, the Excuse Sprinter.",
+     "t0": 43.589,
+     "t1": 44.811
+    },
+    {
+     "text": "Never loses.",
+     "t0": 44.971,
+     "t1": 45.753
+    },
+    {
+     "text": "Something else always goes wrong.",
+     "t0": 45.913,
+     "t1": 47.302
+    },
+    {
+     "text": "The blocks were loose.",
+     "t0": 47.462,
+     "t1": 48.378
+    },
+    {
+     "text": "The wind was blowing.",
+     "t0": 48.538,
+     "t1": 49.48
+    },
+    {
+     "text": "The starter hates them.",
+     "t0": 49.64,
+     "t1": 50.62
+    },
+    {
+     "text": "Their shoelace looked at them funny.",
+     "t0": 50.78,
+     "t1": 52.179
+    }
+   ],
+   "t1": 52.339
+  },
+  {
+   "id": "a5",
+   "part": "P1",
+   "t0": 52.339,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 52.339,
+     "t1": 53.206
+    },
+    {
+     "text": "Track is honest.",
+     "t0": 53.366,
+     "t1": 54.042
+    },
+    {
+     "text": "The clock doesn't care about excuses.",
+     "t0": 54.202,
+     "t1": 55.839
+    },
+    {
+     "text": "The sooner you own your bad races, the sooner you fix them.",
+     "t0": 55.999,
+     "t1": 58.422
+    }
+   ],
+   "t1": 58.582
+  },
+  {
+   "id": "a6",
+   "part": "P1",
+   "t0": 58.582,
+   "sent": [
+    {
+     "text": "The Four Hundred Runner.",
+     "t0": 58.582,
+     "t1": 59.696
+    },
+    {
+     "text": "Has a thousand yard stare.",
+     "t0": 59.856,
+     "t1": 61.16
+    },
+    {
+     "text": "Lies on the ground after every race like they just survived a war.",
+     "t0": 61.32,
+     "t1": 64.251
+    },
+    {
+     "text": "Swears they'll never run it again.",
+     "t0": 64.411,
+     "t1": 65.76
+    },
+    {
+     "text": "Signs up for it again the next week.",
+     "t0": 65.92,
+     "t1": 67.527
+    }
+   ],
+   "t1": 67.687
+  },
+  {
+   "id": "a7",
+   "part": "P1",
+   "t0": 67.687,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 67.687,
+     "t1": 68.554
+    },
+    {
+     "text": "Toughness.",
+     "t0": 68.714,
+     "t1": 69.22
+    },
+    {
+     "text": "The four hundred hurts everybody.",
+     "t0": 69.38,
+     "t1": 70.962
+    },
+    {
+     "text": "The ones who get good at it learn to stay relaxed when everything burns.",
+     "t0": 71.122,
+     "t1": 74.286
+    }
+   ],
+   "t1": 77.798
+  },
+  {
+   "id": "b1",
+   "part": "P2",
+   "t0": 77.798,
+   "sent": [
+    {
+     "text": "The Distance Kid.",
+     "t0": 77.798,
+     "t1": 78.641
+    },
+    {
+     "text": "Wakes up at five a m to run eight miles for fun.",
+     "t0": 78.801,
+     "t1": 81.069
+    },
+    {
+     "text": "Owns twelve pairs of running shoes and knows every one of their names.",
+     "t0": 81.229,
+     "t1": 84.263
+    },
+    {
+     "text": "Says a cold rainy run is beautiful.",
+     "t0": 84.423,
+     "t1": 86.106
+    }
+   ],
+   "t1": 86.266
+  },
+  {
+   "id": "b2",
+   "part": "P2",
+   "t0": 86.266,
+   "sent": [
+    {
+     "text": "Nobody understands them, and they don't need you to.",
+     "t0": 86.266,
+     "t1": 88.313
+    },
+    {
+     "text": "They're out running in the snow while you're asleep.",
+     "t0": 88.473,
+     "t1": 90.26
+    }
+   ],
+   "t1": 90.42
+  },
+  {
+   "id": "b3",
+   "part": "P2",
+   "t0": 90.42,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 90.42,
+     "t1": 91.287
+    },
+    {
+     "text": "Consistency.",
+     "t0": 91.447,
+     "t1": 92.284
+    },
+    {
+     "text": "The distance kid shows up every single day.",
+     "t0": 92.444,
+     "t1": 94.551
+    },
+    {
+     "text": "That's how you get good at anything.",
+     "t0": 94.711,
+     "t1": 95.954
+    }
+   ],
+   "t1": 96.114
+  },
+  {
+   "id": "b4",
+   "part": "P2",
+   "t0": 96.114,
+   "sent": [
+    {
+     "text": "Then there's the Kid Who Hides During The Long Run.",
+     "t0": 96.114,
+     "t1": 98.135
+    },
+    {
+     "text": "Leaves with the group.",
+     "t0": 98.295,
+     "t1": 99.23
+    },
+    {
+     "text": "Disappears around the corner.",
+     "t0": 99.39,
+     "t1": 100.652
+    },
+    {
+     "text": "Comes back forty minutes later, somehow not sweating, holding a snack from the gas station.",
+     "t0": 100.812,
+     "t1": 104.65
+    }
+   ],
+   "t1": 104.81
+  },
+  {
+   "id": "b5",
+   "part": "P2",
+   "t0": 104.81,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 104.81,
+     "t1": 105.677
+    },
+    {
+     "text": "Nothing.",
+     "t0": 105.837,
+     "t1": 106.315
+    },
+    {
+     "text": "Don't be this person.",
+     "t0": 106.475,
+     "t1": 107.421
+    },
+    {
+     "text": "You only cheat yourself.",
+     "t0": 107.581,
+     "t1": 108.558
+    }
+   ],
+   "t1": 112.029
+  },
+  {
+   "id": "c1",
+   "part": "P3",
+   "t0": 112.029,
+   "sent": [
+    {
+     "text": "The Thrower.",
+     "t0": 112.029,
+     "t1": 112.633
+    },
+    {
+     "text": "Shows up with a cooler, a lawn chair, and a whole rotisserie chicken.",
+     "t0": 112.793,
+     "t1": 115.761
+    },
+    {
+     "text": "Throws three times, then naps in the shade for four hours.",
+     "t0": 115.921,
+     "t1": 118.337
+    }
+   ],
+   "t1": 118.497
+  },
+  {
+   "id": "c2",
+   "part": "P3",
+   "t0": 118.497,
+   "sent": [
+    {
+     "text": "But don't let them fool you.",
+     "t0": 118.497,
+     "t1": 119.585
+    },
+    {
+     "text": "Throwers are some of the most explosive people on the team.",
+     "t0": 119.745,
+     "t1": 122.087
+    },
+    {
+     "text": "A lot of them can jump higher than the sprinters.",
+     "t0": 122.247,
+     "t1": 124.22
+    }
+   ],
+   "t1": 124.38
+  },
+  {
+   "id": "c3",
+   "part": "P3",
+   "t0": 124.38,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 124.38,
+     "t1": 125.247
+    },
+    {
+     "text": "Power is a skill.",
+     "t0": 125.407,
+     "t1": 126.224
+    },
+    {
+     "text": "Throwers train to be fast and strong at the same time, and that helps every event.",
+     "t0": 126.384,
+     "t1": 129.909
+    }
+   ],
+   "t1": 130.069
+  },
+  {
+   "id": "c4",
+   "part": "P3",
+   "t0": 130.069,
+   "sent": [
+    {
+     "text": "The Pole Vaulter.",
+     "t0": 130.069,
+     "t1": 130.926
+    },
+    {
+     "text": "Runs with a giant stick and flies over a bar higher than the bus.",
+     "t0": 131.086,
+     "t1": 134.071
+    },
+    {
+     "text": "Completely fearless.",
+     "t0": 134.231,
+     "t1": 135.18
+    },
+    {
+     "text": "Possibly not okay.",
+     "t0": 135.34,
+     "t1": 136.354
+    },
+    {
+     "text": "Nobody knows what they're thinking, including them.",
+     "t0": 136.514,
+     "t1": 138.57
+    }
+   ],
+   "t1": 138.73
+  },
+  {
+   "id": "c5",
+   "part": "P3",
+   "t0": 138.73,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 138.73,
+     "t1": 139.596
+    },
+    {
+     "text": "Commit all the way.",
+     "t0": 139.756,
+     "t1": 140.607
+    },
+    {
+     "text": "In pole vault, if you hesitate, you get hurt.",
+     "t0": 140.767,
+     "t1": 142.606
+    },
+    {
+     "text": "In track, if you hesitate, you get beat.",
+     "t0": 142.766,
+     "t1": 144.474
+    }
+   ],
+   "t1": 144.634
+  },
+  {
+   "id": "c6",
+   "part": "P3",
+   "t0": 144.634,
+   "sent": [
+    {
+     "text": "The Jumper.",
+     "t0": 144.634,
+     "t1": 145.187
+    },
+    {
+     "text": "Lives in the sand pit.",
+     "t0": 145.347,
+     "t1": 146.321
+    },
+    {
+     "text": "Has sand in their shoes, socks, hair, and lunch.",
+     "t0": 146.481,
+     "t1": 148.373
+    },
+    {
+     "text": "Will measure their own jump three times to make sure the official got it right.",
+     "t0": 148.533,
+     "t1": 151.518
+    }
+   ],
+   "t1": 151.678
+  },
+  {
+   "id": "c7",
+   "part": "P3",
+   "t0": 151.678,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 151.678,
+     "t1": 152.545
+    },
+    {
+     "text": "Small details matter.",
+     "t0": 152.705,
+     "t1": 153.775
+    },
+    {
+     "text": "One foot behind the board can cost a jumper a whole medal.",
+     "t0": 153.935,
+     "t1": 156.48
+    }
+   ],
+   "t1": 156.64
+  },
+  {
+   "id": "c8",
+   "part": "P3",
+   "t0": 156.64,
+   "sent": [
+    {
+     "text": "The Hurdler.",
+     "t0": 156.64,
+     "t1": 157.156
+    },
+    {
+     "text": "Has bruises on both legs and calls them battle scars.",
+     "t0": 157.316,
+     "t1": 159.933
+    },
+    {
+     "text": "Clips hurdle number eight, falls, gets up, and finishes anyway.",
+     "t0": 160.093,
+     "t1": 162.747
+    }
+   ],
+   "t1": 162.907
+  },
+  {
+   "id": "c9",
+   "part": "P3",
+   "t0": 162.907,
+   "sent": [
+    {
+     "text": "What they teach you.",
+     "t0": 162.907,
+     "t1": 163.773
+    },
+    {
+     "text": "Rhythm.",
+     "t0": 163.933,
+     "t1": 164.39
+    },
+    {
+     "text": "Great hurdlers count their steps between every hurdle.",
+     "t0": 164.55,
+     "t1": 166.907
+    },
+    {
+     "text": "Three steps, every time.",
+     "t0": 167.067,
+     "t1": 168.239
+    },
+    {
+     "text": "Rhythm beats panic.",
+     "t0": 168.399,
+     "t1": 169.37
+    }
+   ],
+   "t1": 172.847
+  },
+  {
+   "id": "d1",
+   "part": "P4",
+   "t0": 172.847,
+   "sent": [
+    {
+     "text": "The Gear Head.",
+     "t0": 172.847,
+     "t1": 173.463
+    },
+    {
+     "text": "Has the newest spikes, the newest watch, the newest everything.",
+     "t0": 173.623,
+     "t1": 176.251
+    },
+    {
+     "text": "Ran one race and already has three pairs of carbon plates.",
+     "t0": 176.411,
+     "t1": 179.077
+    }
+   ],
+   "t1": 179.237
+  },
+  {
+   "id": "d2",
+   "part": "P4",
+   "t0": 179.237,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 179.237,
+     "t1": 179.888
+    },
+    {
+     "text": "Good spikes can help a little.",
+     "t0": 180.048,
+     "t1": 181.222
+    },
+    {
+     "text": "But spikes don't run.",
+     "t0": 181.382,
+     "t1": 182.441
+    },
+    {
+     "text": "Legs do.",
+     "t0": 182.601,
+     "t1": 183.261
+    },
+    {
+     "text": "A fast runner in old spikes beats a slow runner in new ones every time.",
+     "t0": 183.421,
+     "t1": 186.608
+    }
+   ],
+   "t1": 186.768
+  },
+  {
+   "id": "d3",
+   "part": "P4",
+   "t0": 186.768,
+   "sent": [
+    {
+     "text": "The Stretch Guy.",
+     "t0": 186.768,
+     "t1": 187.595
+    },
+    {
+     "text": "Spends forty minutes stretching.",
+     "t0": 187.755,
+     "t1": 189.019
+    },
+    {
+     "text": "On the ground.",
+     "t0": 189.179,
+     "t1": 189.832
+    },
+    {
+     "text": "Talking.",
+     "t0": 189.992,
+     "t1": 190.493
+    },
+    {
+     "text": "Looking at his phone.",
+     "t0": 190.653,
+     "t1": 191.547
+    },
+    {
+     "text": "Somehow still stretching when the meet is over.",
+     "t0": 191.707,
+     "t1": 193.573
+    }
+   ],
+   "t1": 193.733
+  },
+  {
+   "id": "d4",
+   "part": "P4",
+   "t0": 193.733,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 193.733,
+     "t1": 194.384
+    },
+    {
+     "text": "Long static stretches right before a sprint can actually make you a little slower.",
+     "t0": 194.544,
+     "t1": 198.01
+    },
+    {
+     "text": "Warm up with movement instead.",
+     "t0": 198.17,
+     "t1": 199.543
+    },
+    {
+     "text": "Skips, leg swings, and build ups.",
+     "t0": 199.703,
+     "t1": 201.125
+    }
+   ],
+   "t1": 201.285
+  },
+  {
+   "id": "d5",
+   "part": "P4",
+   "t0": 201.285,
+   "sent": [
+    {
+     "text": "The Snack Dealer.",
+     "t0": 201.285,
+     "t1": 202.086
+    },
+    {
+     "text": "Has a full grocery store in their backpack.",
+     "t0": 202.246,
+     "t1": 204.03
+    },
+    {
+     "text": "Fruit snacks, chips, honey buns, three Gatorades.",
+     "t0": 204.19,
+     "t1": 206.296
+    },
+    {
+     "text": "Everybody's best friend at the meet.",
+     "t0": 206.456,
+     "t1": 207.932
+    }
+   ],
+   "t1": 208.092
+  },
+  {
+   "id": "d6",
+   "part": "P4",
+   "t0": 208.092,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 208.092,
+     "t1": 208.743
+    },
+    {
+     "text": "What you eat at a meet matters.",
+     "t0": 208.903,
+     "t1": 210.145
+    },
+    {
+     "text": "Simple carbs like a banana, a bagel, or crackers give you quick energy without making your stomach hurt.",
+     "t0": 210.305,
+     "t1": 214.912
+    },
+    {
+     "text": "Save the honey bun for after.",
+     "t0": 215.072,
+     "t1": 216.445
+    }
+   ],
+   "t1": 216.605
+  },
+  {
+   "id": "d7",
+   "part": "P4",
+   "t0": 216.605,
+   "sent": [
+    {
+     "text": "The Social Media Star.",
+     "t0": 216.605,
+     "t1": 217.745
+    },
+    {
+     "text": "Films every rep.",
+     "t0": 217.905,
+     "t1": 218.817
+    },
+    {
+     "text": "Asks you to record their start from three different angles.",
+     "t0": 218.977,
+     "t1": 221.391
+    },
+    {
+     "text": "Has more slow motion videos than personal records.",
+     "t0": 221.551,
+     "t1": 223.879
+    }
+   ],
+   "t1": 224.039
+  },
+  {
+   "id": "d8",
+   "part": "P4",
+   "t0": 224.039,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 224.039,
+     "t1": 224.689
+    },
+    {
+     "text": "Filming yourself is actually smart.",
+     "t0": 224.849,
+     "t1": 226.462
+    },
+    {
+     "text": "Watching your form in slow motion is one of the fastest ways to fix mistakes.",
+     "t0": 226.622,
+     "t1": 230.194
+    },
+    {
+     "text": "Just make sure you're also doing the work.",
+     "t0": 230.354,
+     "t1": 231.891
+    }
+   ],
+   "t1": 232.051
+  },
+  {
+   "id": "d9",
+   "part": "P4",
+   "t0": 232.051,
+   "sent": [
+    {
+     "text": "The Nervous One.",
+     "t0": 232.051,
+     "t1": 232.812
+    },
+    {
+     "text": "Throws up before every race.",
+     "t0": 232.972,
+     "t1": 234.278
+    },
+    {
+     "text": "Goes to the bathroom eleven times.",
+     "t0": 234.438,
+     "t1": 236.135
+    },
+    {
+     "text": "Then runs a personal best.",
+     "t0": 236.295,
+     "t1": 237.54
+    }
+   ],
+   "t1": 237.7
+  },
+  {
+   "id": "d10",
+   "part": "P4",
+   "t0": 237.7,
+   "sent": [
+    {
+     "text": "Real talk.",
+     "t0": 237.7,
+     "t1": 238.35
+    },
+    {
+     "text": "Nerves are normal.",
+     "t0": 238.51,
+     "t1": 239.332
+    },
+    {
+     "text": "Your heart racing and your stomach flipping is your body getting ready to perform.",
+     "t0": 239.492,
+     "t1": 242.938
+    },
+    {
+     "text": "Breathe slow, out longer than in, and remind yourself that nervous means you care.",
+     "t0": 243.098,
+     "t1": 246.594
+    }
+   ],
+   "t1": 250.02
+  },
+  {
+   "id": "e1",
+   "part": "P5",
+   "t0": 250.02,
+   "sent": [
+    {
+     "text": "The Old School Coach.",
+     "t0": 250.02,
+     "t1": 250.92
+    },
+    {
+     "text": "Has been coaching since the stopwatch was invented.",
+     "t0": 251.08,
+     "t1": 253.291
+    },
+    {
+     "text": "Only says two things.",
+     "t0": 253.451,
+     "t1": 254.518
+    },
+    {
+     "text": "Run faster, and get on the line.",
+     "t0": 254.678,
+     "t1": 256.04
+    },
+    {
+     "text": "Somehow both work.",
+     "t0": 256.2,
+     "t1": 257.189
+    }
+   ],
+   "t1": 257.349
+  },
+  {
+   "id": "e2",
+   "part": "P5",
+   "t0": 257.349,
+   "sent": [
+    {
+     "text": "The Science Coach.",
+     "t0": 257.349,
+     "t1": 258.154
+    },
+    {
+     "text": "Films every rep in slow motion.",
+     "t0": 258.314,
+     "t1": 259.955
+    },
+    {
+     "text": "Has a spreadsheet for your spreadsheet.",
+     "t0": 260.115,
+     "t1": 261.539
+    },
+    {
+     "text": "Talks about ground contact time while you're trying to catch your breath.",
+     "t0": 261.699,
+     "t1": 264.569
+    }
+   ],
+   "t1": 264.729
+  },
+  {
+   "id": "e2b",
+   "part": "P5",
+   "t0": 264.729,
+   "sent": [
+    {
+     "text": "The Parent Coach.",
+     "t0": 264.729,
+     "t1": 265.481
+    },
+    {
+     "text": "Not actually a coach.",
+     "t0": 265.641,
+     "t1": 266.66
+    },
+    {
+     "text": "Stands at the fence yelling different advice than the real coach.",
+     "t0": 266.82,
+     "t1": 269.487
+    },
+    {
+     "text": "Every single race.",
+     "t0": 269.647,
+     "t1": 270.629
+    }
+   ],
+   "t1": 270.789
+  },
+  {
+   "id": "e3",
+   "part": "P5",
+   "t0": 270.789,
+   "sent": [
+    {
+     "text": "What they both teach you.",
+     "t0": 270.789,
+     "t1": 271.854
+    },
+    {
+     "text": "The best coaching mixes both.",
+     "t0": 272.014,
+     "t1": 273.305
+    },
+    {
+     "text": "Hard work and smart work.",
+     "t0": 273.465,
+     "t1": 274.725
+    },
+    {
+     "text": "You need someone who pushes you and someone who thinks about why.",
+     "t0": 274.885,
+     "t1": 277.518
+    }
+   ],
+   "t1": 281.385
+  },
+  {
+   "id": "f1",
+   "part": "P6",
+   "t0": 281.385,
+   "sent": [
+    {
+     "text": "So who's the most important person on any track team?",
+     "t0": 281.385,
+     "t1": 283.614
+    }
+   ],
+   "t1": 283.774
+  },
+  {
+   "id": "f2",
+   "part": "P6",
+   "t0": 283.774,
+   "sent": [
+    {
+     "text": "It's the Encourager.",
+     "t0": 283.774,
+     "t1": 284.72
+    },
+    {
+     "text": "The one screaming your name on the last turn of your race, even after their own race went bad.",
+     "t0": 284.88,
+     "t1": 288.839
+    },
+    {
+     "text": "The one who stays until the last relay.",
+     "t0": 288.999,
+     "t1": 290.684
+    }
+   ],
+   "t1": 290.844
+  },
+  {
+   "id": "f3",
+   "part": "P6",
+   "t0": 290.844,
+   "sent": [
+    {
+     "text": "And here's the cool part.",
+     "t0": 290.844,
+     "t1": 291.817
+    },
+    {
+     "text": "Research shows that hearing someone encourage you can actually help you push harder when you're tired.",
+     "t0": 291.977,
+     "t1": 296.005
+    },
+    {
+     "text": "That voice on the last turn is real.",
+     "t0": 296.165,
+     "t1": 297.763
+    }
+   ],
+   "t1": 297.923
+  },
+  {
+   "id": "f4",
+   "part": "P6",
+   "t0": 297.923,
+   "sent": [
+    {
+     "text": "So if your team doesn't have one, be that person.",
+     "t0": 297.923,
+     "t1": 299.901
+    },
+    {
+     "text": "Cheer the loudest.",
+     "t0": 300.061,
+     "t1": 300.88
+    },
+    {
+     "text": "It costs nothing, and it makes the whole team faster.",
+     "t0": 301.04,
+     "t1": 303.153
+    }
+   ],
+   "t1": 303.313
+  },
+  {
+   "id": "cta",
+   "part": "P6",
+   "t0": 303.313,
+   "sent": [
+    {
+     "text": "So which teammate are you?",
+     "t0": 303.313,
+     "t1": 304.34
+    },
+    {
+     "text": "Be honest.",
+     "t0": 304.5,
+     "t1": 305.077
+    },
+    {
+     "text": "Comment it below, and tag the teammate who's all of them.",
+     "t0": 305.237,
+     "t1": 307.488
+    },
+    {
+     "text": "And follow Slider Academy.",
+     "t0": 307.648,
+     "t1": 308.989
+    }
+   ],
+   "t1": 315.649
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE SPRINTERS",
+   "say": "Part one! The sprinters.",
+   "lead0": 20.639,
+   "t0": 22.03,
+   "t1": 23.63
+  },
+  {
+   "part": "P2",
+   "label": "THE DISTANCE CREW",
+   "say": "Part two! The distance crew.",
+   "lead0": 74.696,
+   "t0": 76.198,
+   "t1": 77.798
+  },
+  {
+   "part": "P3",
+   "label": "THE FIELD CREW",
+   "say": "Part three! The field crew.",
+   "lead0": 108.968,
+   "t0": 110.429,
+   "t1": 112.029
+  },
+  {
+   "part": "P4",
+   "label": "THE CHARACTERS",
+   "say": "Part four! The characters.",
+   "lead0": 169.78,
+   "t0": 171.247,
+   "t1": 172.847
+  },
+  {
+   "part": "P5",
+   "label": "THE COACHES",
+   "say": "Part five! The coaches.",
+   "lead0": 247.004,
+   "t0": 248.42,
+   "t1": 250.02
+  },
+  {
+   "part": "P6",
+   "label": "THE MOST IMPORTANT ONE",
+   "say": "Part six! The most important teammate.",
+   "lead0": 277.928,
+   "t0": 279.785,
+   "t1": 281.385
+  }
+ ]
+}
