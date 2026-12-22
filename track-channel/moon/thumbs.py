@@ -1,9 +1,8 @@
-import ov
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 AN=lambda s: ImageFont.truetype('/root/.fonts/Anton.ttf',s); BI=lambda s: ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf',s)
 OR=(255,106,0); RED=(255,50,40); GRN=(70,230,110); WH=(255,255,255)
 def base(i,crop=None,rot=0):
-    im=ov.comp2(i).convert('RGB')
+    im=Image.open(f'fr/{i:04d}.jpg').convert('RGB').resize((1920,1080))
     if rot: im=im.rotate(rot,Image.BICUBIC,center=(960,810)).resize((2304,1296)).crop((192,108,2112,1188))
     if crop: im=im.crop(crop)
     im=im.resize((1280,720),Image.LANCZOS); im=ImageEnhance.Contrast(im).enhance(1.12); im=ImageEnhance.Color(im).enhance(1.15); return im.convert('RGBA')
@@ -19,12 +18,12 @@ def shade(im,side='L',n=700,a=170):
 
 import json; SH=json.load(open('shots.json'))
 def mid(beat,fr=.5): c=[x for x in SH if x['beat']==beat and x['mode']!='gfx'][0]; f=int(c['f0']+(c['f1']-c['f0'])*fr); return f-f%2
-im=base(mid('h1b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
-T(d,(1250,150),'LYLES',AN(140),anchor='rm'); T(d,(1250,290),'vs SPEED',AN(140),fill=RED,anchor='rm')
-badge(d,880,400,'REAL PRs • 1v1',OR,BI(44)); badge(d,30,630,'SLIDER ACADEMY',(20,20,24),BI(34)); im.convert('RGB').save('../../races-thumb-A.jpg',quality=92)
-im=base(mid('h3b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
-T(d,(1250,150),'BOLT vs',AN(150),anchor='rm'); T(d,(1250,310),'TYREEK',AN(150),fill=OR,anchor='rm')
-badge(d,860,430,'WHO WINS?',RED,BI(52)); im.convert('RGB').save('../../races-thumb-B.jpg',quality=92)
-im=base(mid('h5b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
-T(d,(1250,150),'TRACK STARS',AN(120),fill=OR,anchor='rm'); T(d,(1250,290),'vs NFL',AN(150),anchor='rm')
-badge(d,940,410,'8 HEATS',GRN,BI(52)); im.convert('RGB').save('../../races-thumb-C.jpg',quality=92)
+im=base(2616,(420,120,1320,626)); d=ImageDraw.Draw(im)
+T(d,(30,150),'LONG JUMP',AN(130)); T(d,(30,320),'ON THE MOON',AN(150),fill=OR)
+badge(d,30,450,'178 FEET',GRN,BI(56)); badge(d,30,630,'SLIDER ACADEMY',(20,20,24),BI(34)); im.convert('RGB').save('../../moon-thumb-A.jpg',quality=92)
+im=base(2820,(560,150,1460,656)); d=ImageDraw.Draw(im)
+T(d,(1250,150),'WORLD RECORDS',AN(120),anchor='rm'); T(d,(1250,310),'IN SPACE',AN(170),fill=OR,anchor='rm')
+badge(d,760,440,'MOON • MARS • JUPITER',RED,BI(40)); im.convert('RGB').save('../../moon-thumb-B.jpg',quality=92)
+im=base(82,(420,120,1320,626)); d=ImageDraw.Draw(im)
+T(d,(30,150),'HIGH JUMP',AN(140)); T(d,(30,310),'ON JUPITER?',AN(150),fill=RED)
+badge(d,30,440,"CAN'T CLEAR 6 FT",OR,BI(46)); im.convert('RGB').save('../../moon-thumb-C.jpg',quality=92)
