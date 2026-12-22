@@ -1,0 +1,121 @@
+[INTRO]
+@hook
+You're running twenty five five, twenty five eight, and every race feels the same. You fly around the curve, and then the last fifty meters, your legs turn into cement.
+@stakes
+Today I'm going to show you exactly how to go sub twenty five in the girls two hundred meter dash. The math, the blocks on the curve, how to run the turn, the race plan, the training, and the mistakes that are costing you.
+@tease
+And at the end, I'll show you the one part of the race where most girls lose half a second without even knowing it.
+@title
+Sub twenty five. Let's get you there.
+
+[P1|THE MATH|Part one! The math.]
+@m1
+To break twenty five seconds, you have to average eight meters per second for the whole race. That's about eighteen miles an hour, for two hundred meters, around a curve.
+@m2
+Going from twenty five five to twenty four nine is only six tenths of a second. That's under five meters. A few steps. You're closer than you think.
+@m3
+Watch out for hand times. A phone time of twenty four eight is really about a twenty five oh. Hand times run fast, so don't celebrate until it's on a real clock.
+@m4
+A sub twenty five race usually splits about twelve point three for the first hundred, and about twelve point six for the second hundred. The first half includes the start, so it's normal for it to be close.
+@m5
+Here's the key. The girls who break twenty five aren't always the fastest in the first hundred. They're the ones who slow down the least in the second hundred.
+
+[P2|BLOCKS ON THE CURVE|Part two! Blocks on the curve.]
+@b1
+Starting on a curve is different from the hundred. If you set your blocks straight down the lane, your first steps will run you right into the outside line.
+@b2
+So place your blocks at the outside edge of your lane, angled so you're aiming at the inside line just ahead of you. That way your first steps run in a straight line, like a tangent to the curve.
+@b3
+Same set position as the hundred. Front knee about ninety degrees, back knee about one hundred twenty to one hundred thirty, hips a little higher than your shoulders.
+@b4
+On the gun, punch the arms, push both legs hard, and stay low. Let your body rise slowly over the first twenty to thirty meters, just like the hundred.
+
+[P3|RUNNING THE CURVE|Part three! How to run the curve.]
+@c1
+The curve is where the two hundred gets won. And most girls run it wrong.
+@c2
+First, run close to the inside line of your lane. Every step you take near the outside line, you're running a longer race than everyone else.
+@c3
+Second, lean into the curve from your ankles, not your waist. Your whole body tilts a little to the left, like a motorcycle on a turn.
+@c4
+Third, your arms change. Your right arm swings a little across your body, and your left arm stays closer to your side. That helps you turn without fighting the curve.
+@c5
+And your feet. Your right foot lands a little more toward the inside, and your left foot lands on its outer edge. It feels weird at first, but it keeps you tight to the line.
+@c6
+Drill for this. Practice curve sprints of sixty to eighty meters, in different lanes. Lane one feels very different from lane eight, so learn them all.
+
+[P4|THE RACE PLAN|Part four! The race plan.]
+@p1
+Now the race plan. Break the two hundred into four parts.
+@p2
+Zero to fifty. Drive. Attack out of the blocks and get up to speed on the curve. This is the hardest you'll push all race.
+@p3
+Fifty to one hundred. Float. You're at top speed, so stay smooth and relaxed. Don't force it. Let the speed carry you.
+@p4
+One hundred to one fifty. The slingshot. Coming off the curve, you naturally get a little boost. Use it. Lift your knees, drive your arms, and accelerate out of the turn.
+@p5
+One fifty to two hundred. Form. Everybody is slowing down now. This is where races are won. Stay tall, stay loose, and keep your arms moving. Don't tighten up.
+
+[P5|THE LAST FIFTY|Part five! The last fifty meters.]
+@l1
+So why do your legs turn into cement at the end? It's not just being out of shape.
+@l2
+In a hard two hundred, your body burns through its fastest energy in about seven to ten seconds. After that, it switches to an energy system that creates that burning feeling in your legs.
+@l3
+You can't stop that. But you can train your body to handle it better, so you slow down less.
+@l4
+And here's the trick most girls miss. When it starts to burn, your face and shoulders tighten up. That tightness spreads down your whole body and slows you down. Relax your face, drop your shoulders, and keep your hands loose.
+@l5
+Think about running tall and fast, not hard. Hard makes you tight. Fast and relaxed wins.
+
+[P6|TRAINING FOR GIRLS|Part six! Training, built for girls.]
+@t1
+Two hundred meter runners need two things. Raw speed, and speed endurance. Speed endurance means holding your speed longer.
+@t2
+For raw speed, do short sprints. Thirty to sixty meters, all out, with full rest. Just like a hundred meter runner.
+@t3
+For speed endurance, do longer reps. Like three times one fifty, or four times one twenty, at about ninety percent, with eight to ten minutes rest.
+@t4
+Add tempo days. Six to eight times one hundred at about seventy percent, with a short walk back. This builds your engine without beating up your legs.
+@t5
+Strength twice a week. Squats, hip thrusts, single leg Romanian deadlifts, and Nordic curls. And practice landing jumps with your knees over your toes. Girls have a higher risk of knee injuries like A C L tears, and strong hamstrings and glutes help protect you.
+
+[P7|A SUB 25 WORKOUT|Part seven! A real sub twenty five workout.]
+@w1
+Here's a speed endurance day you can do this week. Warm up for fifteen minutes. Jog, skips, leg swings, and a few build ups.
+@w2
+Then do two times one fifty meters on the curve, at about ninety five percent. Rest ten minutes between them. Focus on the slingshot off the turn.
+@w3
+Then one time two hundred meters at race pace, with a ten minute rest before it. Time it. This is your check in.
+@w4
+That's it. Quality, not quantity. If your form falls apart, you've done enough.
+
+[P8|FUEL AND RECOVERY|Part eight! Fuel and recovery.]
+@r1
+You can't hold speed if you're running on empty. A lot of female athletes don't eat enough for how hard they train. Eat real meals with protein, carbs, and healthy fats. Carbs are your fuel.
+@r2
+Watch your iron. Female athletes are more likely to run low, and low iron can make you feel tired and slow. If you're always exhausted, talk to a doctor.
+@r3
+And sleep eight to ten hours. Your body builds speed endurance while you rest, not while you train.
+
+[P9|FIVE MISTAKES|Part nine! Five mistakes.]
+@x1
+Mistake number one. Going all out for the whole race. Nobody can sprint at a hundred percent for two hundred meters. Drive, float, slingshot, form.
+@x2
+Mistake number two. Drifting to the outside of your lane on the curve. You're adding extra distance for free.
+@x3
+Mistake number three. Only training like a hundred meter runner. If you never train speed endurance, the last fifty will always hurt the most.
+@x4
+Mistake number four. Leaning at the line too early. Stay tall until your last step.
+@x5
+Mistake number five. Watching the girl in the next lane. The stagger makes it look like people are ahead of you. Run your own race until the straightaway.
+
+[P10|THE HALF SECOND|Part ten! Where you lose half a second.]
+@o1
+So where do most girls lose half a second without knowing it? Coming off the curve.
+@o2
+They relax too much, or they start to tighten up right at one hundred meters, and they never use the slingshot. That's where the race is really decided.
+@o3
+Attack the last part of the curve, lift the knees, and come off the turn accelerating. Then stay relaxed all the way home.
+@cta
+What's your two hundred time right now? Comment it below, and let's get you under twenty five. Follow Slider Academy.
