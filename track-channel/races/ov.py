@@ -488,6 +488,8 @@ for s in SH:
 
 import numpy as _np, racekit as RK
 def comp2(f):
+    if not os.path.exists('fr/%04d.jpg'%(f+200000)) and f%2:
+        f=f-1 if os.path.exists('fr/%04d.jpg'%(f+199999)) else f+1
     A=_np.asarray(Image.open('fr/%04d.jpg'%(f+200000)).convert('RGB')).astype(_np.float32)
     B=_np.asarray(Image.open('fr/%04d.jpg'%(f+100000)).convert('RGB')).astype(_np.float32)
     R_,G_,B_=B[...,0],B[...,1],B[...,2]
@@ -539,7 +541,8 @@ def frame(f):
             try: img=comp2(f)
             except Exception: img=Image.new('RGBA',(W,H),(40,0,0,255))
         else:
-          try: img=Image.open('fr/%04d.jpg'%f).convert('RGBA').resize((W,H),Image.BICUBIC)
+          ff=f if os.path.exists('fr/%04d.jpg'%f) or f%2==0 else (f-1 if os.path.exists('fr/%04d.jpg'%(f-1)) else f+1)
+          try: img=Image.open('fr/%04d.jpg'%ff).convert('RGBA').resize((W,H),Image.BICUBIC)
           except Exception: img=Image.new('RGBA',(W,H),(40,0,0,255))
         r=s['ex'].get('rot')
         if r:

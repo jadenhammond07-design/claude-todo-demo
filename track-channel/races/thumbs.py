@@ -1,8 +1,9 @@
+import ov
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 AN=lambda s: ImageFont.truetype('/root/.fonts/Anton.ttf',s); BI=lambda s: ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf',s)
 OR=(255,106,0); RED=(255,50,40); GRN=(70,230,110); WH=(255,255,255)
 def base(i,crop=None,rot=0):
-    im=Image.open(f'fr/{i:04d}.jpg').convert('RGB')
+    im=ov.comp2(i).convert('RGB')
     if rot: im=im.rotate(rot,Image.BICUBIC,center=(960,810)).resize((2304,1296)).crop((192,108,2112,1188))
     if crop: im=im.crop(crop)
     im=im.resize((1280,720),Image.LANCZOS); im=ImageEnhance.Contrast(im).enhance(1.12); im=ImageEnhance.Color(im).enhance(1.15); return im.convert('RGBA')
@@ -16,17 +17,14 @@ def shade(im,side='L',n=700,a=170):
     im.alpha_composite(g)
 
 
-im=base(60,(380,40,1880,884)); shade(im,'R',760,215); d=ImageDraw.Draw(im)
-T(d,(1250,140),'STOP',AN(170),anchor='rm'); T(d,(1250,310),'DOING THIS',AN(120),fill=RED,anchor='rm')
-d.rounded_rectangle([870,400,1250,540],18,fill=OR,outline=WH,width=5); T(d,(1060,470),'10 MISTAKES',AN(70),anchor='mm',sw=6)
-badge(d,790,600,'HIGH SCHOOL SPRINTERS',(20,20,24),BI(32)); im.convert('RGB').save('../../mistakes-thumb-A.jpg',quality=92)
-im=base(2646,(0,0,1600,900)); shade(im,'L',760,215); d=ImageDraw.Draw(im)
-T(d,(30,170),'#1 REASON',AN(150)); T(d,(30,340),"YOU'RE SLOW",AN(150),fill=RED)
-badge(d,30,460,'(IT\'S NOT YOUR LEGS)',OR,BI(40)); im.convert('RGB').save('../../mistakes-thumb-B.jpg',quality=92)
-im=base(130,(160,0,1760,900)); d=ImageDraw.Draw(im)
-g=Image.new('RGBA',(1280,720),(0,0,0,0)); gd=ImageDraw.Draw(g)
-for x in range(460): gd.line([(x,0),(x,720)],fill=(0,0,0,int(200*(1-x/460)))); gd.line([(1279-x,0),(1279-x,720)],fill=(0,0,0,int(200*(1-x/460))))
-im.alpha_composite(g); d=ImageDraw.Draw(im)
-T(d,(30,190),'YOU DO',AN(140)); T(d,(30,340),'3 OF THESE',AN(110),fill=OR)
-T(d,(1250,200),'X',AN(220),fill=RED,anchor='rm')
-badge(d,30,610,'10 SPRINT MISTAKES',RED,BI(44)); badge(d,880,610,'SLIDER ACADEMY',(20,20,24),BI(34)); im.convert('RGB').save('../../mistakes-thumb-C.jpg',quality=92)
+import json; SH=json.load(open('shots.json'))
+def mid(beat,fr=.5): c=[x for x in SH if x['beat']==beat and x['mode']!='gfx'][0]; f=int(c['f0']+(c['f1']-c['f0'])*fr); return f-f%2
+im=base(mid('h1b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
+T(d,(1250,150),'LYLES',AN(140),anchor='rm'); T(d,(1250,290),'vs SPEED',AN(140),fill=RED,anchor='rm')
+badge(d,880,400,'REAL PRs • 1v1',OR,BI(44)); badge(d,30,630,'SLIDER ACADEMY',(20,20,24),BI(34)); im.convert('RGB').save('../../races-thumb-A.jpg',quality=92)
+im=base(mid('h3b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
+T(d,(1250,150),'BOLT vs',AN(150),anchor='rm'); T(d,(1250,310),'TYREEK',AN(150),fill=OR,anchor='rm')
+badge(d,860,430,'WHO WINS?',RED,BI(52)); im.convert('RGB').save('../../races-thumb-B.jpg',quality=92)
+im=base(mid('h5b'),(0,60,1500,904)); d=ImageDraw.Draw(im)
+T(d,(1250,150),'TRACK STARS',AN(120),fill=OR,anchor='rm'); T(d,(1250,290),'vs NFL',AN(150),anchor='rm')
+badge(d,940,410,'8 HEATS',GRN,BI(52)); im.convert('RGB').save('../../races-thumb-C.jpg',quality=92)
