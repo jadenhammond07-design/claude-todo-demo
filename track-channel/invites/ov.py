@@ -177,8 +177,15 @@ def chrome(img,t):
 # ---------------- 3D overlays ----------------
 PTS={}
 def pts(f):
+    if f%2 and not os.path.exists('fr/%04d.json'%f): f=f-1 if os.path.exists('fr/%04d.json'%(f-1)) else f+1
     if f not in PTS:
-        try: PTS[f]=json.load(open('fr/%04d.json'%f))
+        try:
+            P=json.load(open('fr/%04d.json'%f)); sc=1.0
+            try:
+                if Image.open('fr/%04d.jpg'%f).size[0]==1280: sc=1.5
+            except Exception: pass
+            def _s(v): return [x*sc for x in v] if isinstance(v,list) and all(isinstance(x,(int,float)) for x in v) else v
+            PTS[f]={k:_s(v) for k,v in P.items()} if isinstance(P,dict) else P
         except Exception: PTS[f]={}
     return PTS[f]
 GROUND={}
@@ -491,7 +498,8 @@ def frame(f):
     if s['mode']=='gfx':
         img=gbg(t,LOOKC.get(s['part'],OR)); GFX[s['gfx']](img,t-s['bt0'],s)
     else:
-        try: img=Image.open('fr/%04d.jpg'%f).convert('RGBA')
+        ff=f if os.path.exists('fr/%04d.jpg'%f) or f%2==0 else (f-1 if os.path.exists('fr/%04d.jpg'%(f-1)) else f+1)
+        try: img=Image.open('fr/%04d.jpg'%ff).convert('RGBA').resize((W,H),Image.BICUBIC)
         except Exception: img=Image.new('RGBA',(W,H),(40,0,0,255))
         r=s['ex'].get('rot')
         if r:

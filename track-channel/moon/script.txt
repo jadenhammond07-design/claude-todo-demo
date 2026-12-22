@@ -1,0 +1,88 @@
+[INTRO]
+@hook
+Mike Powell jumped twenty nine feet on Earth. On the Moon, the same jump would go farther than a basketball court is long. And that's not even the craziest number in this video.
+@stakes
+Today we're taking the biggest world records in track and field and moving them to the Moon, to Mars, and to the heaviest planet in the solar system. Real gravity. Real math.
+@tease
+And one of these planets would make a world record high jumper fail to clear a six foot bar. You'll see which one at the end.
+@title
+Here's the only rule. Same athlete, same legs, same takeoff speed. The only thing that changes is gravity.
+
+[P1|GRAVITY 101|Part one! Gravity, made simple.]
+@g1
+On Earth, gravity pulls you down at nine point eight meters per second, every second. That's what brings you back down after you jump.
+@g2
+The Moon has about one sixth of Earth's gravity. Mars has a little more than one third. And Jupiter has about two and a half times Earth's gravity.
+@g3
+Here's the cool part. When you jump, the time you spend in the air, and how far you go, both depend on gravity. Less gravity, you float longer and fly farther. And the math is simple. One sixth the gravity means about six times the distance.
+@g3b
+That's also why astronauts on the Moon could bounce around carrying heavy backpacks. Everything weighs less. A hundred and fifty pound athlete would feel like twenty five pounds on the Moon.
+@g4
+Quick question. Which planet do you think you'd be fastest on? Comment your guess before we get there.
+
+[P2|LONG JUMP|Part two! The long jump.]
+@lj1
+Mike Powell. Eight point nine five meters. Twenty nine feet, four inches. The world record since nineteen ninety one.
+@lj2
+On Mars, with about thirty eight percent of Earth's gravity, the same takeoff would carry him about twenty three meters. That's seventy seven feet. Longer than a city bus and a half.
+@lj3
+On the Moon? About fifty four meters. One hundred seventy eight feet. He'd jump over an entire basketball court, with room to spare. And he'd be in the air for almost five seconds.
+@lj4
+Watch what that looks like. Same jump. Just floating, and floating, and floating.
+@lj5
+Now Jupiter. Two and a half times the gravity. Powell's world record shrinks to about three and a half meters. Eleven feet. Most middle schoolers jump farther than that on Earth.
+
+[P3|HIGH JUMP|Part three! The high jump.]
+@hj1
+Javier Sotomayor. Two point four five meters. Eight feet. But here's a secret. He doesn't actually lift his body eight feet. His center of mass starts about a meter off the ground and rises around one and a half meters. That rise is what gravity controls.
+@hj2
+On Mars, that rise becomes almost four meters. He'd clear a bar about five meters high. Sixteen feet. That's pole vault height, with no pole.
+@hj3
+On the Moon, the rise is about nine meters. The bar would be up around ten meters. Thirty three feet. Higher than a three story building.
+@hj4
+And on Jupiter, the rise is only about sixty centimeters. The bar would be at about one point six meters. Five foot three. The world record holder would fail to clear six feet.
+@hj5
+That's the answer to the question from the start. On Jupiter, a high school jumper on Earth would beat the best high jumper in history.
+
+@hj6
+And pole vault? Mondo Duplantis clears over six meters on Earth. On the Moon, if he could plant the pole and swing up the same way, the bar would be somewhere up around thirty meters. Nobody would even build a pole vault pit that tall. You'd need a crane to set the bar.
+
+[P4|THE 100 METERS|Part four! The hundred.]
+@r1
+Now sprinting. You'd think less gravity means faster, right? Wrong. Probably.
+@r2
+To run fast, you push down into the ground hard. But on the Moon, there's less weight pressing your feet down, so you can't push as hard without bouncing up into the air.
+@r3
+NASA tested this on special airplane flights that fake Moon gravity. People ran in weird, bouncy skips, and their running felt totally different. Astronauts on the Moon mostly hopped like kangaroos.
+@r4
+Nobody knows Bolt's exact Moon time. But most scientists think his top speed would go down, because every stride would turn into a long float. Our guess? Way slower than nine five eight. Maybe even double.
+@r5
+On Jupiter, it's the opposite problem. Your body would feel two and a half times heavier. Every step would feel like squatting a heavy weight. Bolt would struggle to even jog.
+
+[P5|THROWS|Part five! The throws.]
+@th1
+The throws get crazy too. The men's shot put world record is twenty three point five six meters, by Ryan Crouser.
+@th2
+On the Moon, ignoring the tiny bit of extra air time from height, that shot would land around one hundred forty meters away. Longer than a football field. Including both end zones.
+@th3
+And with no air on the Moon, a javelin or a discus wouldn't glide. It would just fly in a perfect arc. So throwers would need new technique.
+
+[P6|THE BEST PLANET|Part six! The best planet for track.]
+@best1
+So where would track and field be the most fun? I say Mars. Long jumps the length of a bus and a half, high jumps at pole vault height, and you can still run without bouncing off into space.
+@best2
+The Moon is too floaty. You'd spend forever in the air on every stride. And Jupiter would just crush you.
+@best2b
+And Mars has one more advantage. Its air is super thin, about one percent of Earth's. Less air means less drag, so sprinters and jumpers would barely feel any wind pushing back. Just remember your space suit. You can't breathe it.
+@best3
+Which planet would you want to compete on? Comment it.
+
+[P7|THE #1 THING|Part seven! The number one thing.]
+@one1
+Here's the number one thing this video shows. Gravity is the same for everybody on Earth. Bolt, Powell, Sotomayor, and you. Nine point eight.
+@one2
+So the only thing that separates them from you is how much force they put into the ground, and how fast. That's power. And power is trainable.
+@one3
+Sprints with full rest. Jumps. Heavy lifts done fast. That's how you fight gravity. On any planet.
+@cta
+What record should I take to space next? Comment it. And follow Slider Academy.

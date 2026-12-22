@@ -1,0 +1,93 @@
+[INTRO]
+@hook
+Nineteen eighty eight. Seoul Olympics. Ben Johnson runs nine point seven nine and destroys the world record. Three days later, it's gone. He tested positive for steroids.
+@stakes
+So here's the question everybody's thought about. Usain Bolt ran nine point five eight clean. What if the greatest athletes ever had been juicing? How fast? How high? How far?
+@tease
+We're going to use real science to find out. And the last one is the scariest number in the whole video. Stay for it.
+@title
+Quick thing first. This is not advice. Juicing is banned, it's dangerous, and I'll show you exactly why. This is just science and what ifs.
+
+[P1|WHAT JUICING DOES|Part one! What juicing actually does.]
+@sci1
+In nineteen ninety six, a famous study gave young men big weekly doses of testosterone for ten weeks. Way more than your body ever makes.
+@sci2
+Some lifted weights, some didn't. The guys on testosterone who lifted added about twenty two kilos to their bench and about thirty eight to their squat. In ten weeks.
+@sci3
+But here's the crazy part. The guys on testosterone who didn't lift at all still gained more muscle than the guys who lifted on a fake pill.
+@sci4
+More muscle means more force into the ground. And in sprinting and jumping, force is everything.
+@sci5
+And it's not just steroids. There's E P O, which makes your body build extra red blood cells to carry more oxygen. That one is mostly for distance runners. And there's growth hormone, which helps you recover and rebuild. People who cheat usually stack them together.
+@rem1
+So how much faster would that make Bolt? Let's find out.
+
+[P2|THE 100 METERS|Part two! The one hundred meters.]
+@h1a
+In twenty ten, scientists tested growth hormone and testosterone on recreational athletes. Their sprint power went up by eight percent.
+@h1b
+The lead scientist did the math. That's about four tenths of a second in a ten second hundred meters.
+@h1c
+So take Bolt's nine point five eight, and take away four tenths. Nine point one eight. Let's race them. Bolt, against juiced Bolt.
+@h1race
+Set. Go! Juiced Bolt is out first. Twenty meters, already a step up! Fifty meters, two meters! Real Bolt is running his world record, and he's getting destroyed!
+@h1res
+Nine five eight against nine one eight. About four meters. The fastest man ever would look like he's jogging.
+
+[P3|THE 200 METERS|Part three! The two hundred.]
+@t1
+Bolt's two hundred world record is nineteen point one nine. Take the same eight percent sprint power boost, and spread it over two hundred meters. The math says about eighteen point four.
+@t2
+Eighteen point four would be the biggest jump in two hundred meter history. For context, it took about forty years for the record to drop from nineteen point eight to nineteen point one nine.
+@t3
+And Bolt was already slowing down at the end of his races. Juicing helps you hold your top speed longer. So the last fifty meters is where juiced Bolt would really pull away.
+
+[P4|LONG JUMP|Part four! The long jump.]
+@lj1
+Long jump is all about speed on the runway. And here's the physics. Your distance goes up with your speed squared. So a little more speed means a lot more distance.
+@lj2
+Mike Powell's world record is eight point nine five meters. Twenty nine feet, four. If juicing gave him four percent more speed, that's about eight percent more distance.
+@lj3
+That's nine point six seven meters. Thirty one feet, eight. Watch them side by side.
+@ljres
+Powell's real jump is still the world record, more than thirty years later. Juiced Powell lands more than two feet past it.
+
+[P5|HIGH JUMP|Part five! The high jump.]
+@hj1
+Javier Sotomayor's world record is two point four five meters. That's eight feet and a quarter inch. Picture a basketball hoop, and he's not even close to touching it. He's clearing it by two feet.
+@hj2
+High jump is the same physics. How high you rise depends on your takeoff speed squared. Four percent more pop, about eight percent more rise.
+@hj3
+That's about two point five five. Eight feet, four inches. Almost a whole extra foot over a basketball rim.
+@hj4
+And think about this. If you jump six feet in high school, the world record guy jumped two feet higher than you. Juiced, he'd be jumping almost two and a half feet over you.
+
+[P6|THE 400 METERS|Part six! The four hundred.]
+@q1
+The four hundred is where it gets different. It's not just power. It's how long you can hold your speed when your legs are on fire.
+@q2
+Wayde van Niekerk ran forty three point oh three. If juicing helped him by just four percent, that's forty one point three. That's faster than anyone has ever run, by almost two seconds.
+@q3
+And juicing helps you recover faster too. More hard practices, less rest. That's a big reason it's banned. It's not just race day. It's every single practice.
+
+[P7|THE DARK SIDE|Part seven! The dark side.]
+@dark1
+Now here's what they don't put on the poster. Steroids can mess up your heart. They can hurt your liver. And they can shut down your body's own hormones, sometimes for good.
+@dark2
+And if you get caught, it's a ban for years. Ben Johnson lost his gold medal and his record. Marion Jones had to give back five Olympic medals.
+@dark3
+Some women's world records from the nineteen eighties still haven't been broken. That was the same time East Germany ran a secret state doping program. It came out in documents after the Berlin Wall fell. Nobody can prove which records were juiced. But people wonder.
+@dark4
+So, how many of these numbers surprised you? Comment the one that shocked you most.
+
+[P8|THE SCARIEST NUMBER|Part eight! The scariest number.]
+@one1
+Here's the scariest number in this video. Zero. That's how many tenths you need to give up to be great clean. Bolt's nine five eight was clean, and it's still the record. Nobody juiced has touched it.
+@one2
+The real cheat codes are boring. Sleep eight hours. Eat real food. Lift. Sprint fast with full rest. Do it for years.
+@one2b
+And here's something people forget. Bolt didn't even eat that healthy. He said he ate chicken nuggets at the Beijing Olympics. His secret was years of training, great coaching, and being built different. You can't fake years.
+@one3
+That's what Bolt did. That's what Powell did. And that's what you can do.
+@cta
+Who's the greatest natural athlete ever? Comment it. And follow Slider Academy.
