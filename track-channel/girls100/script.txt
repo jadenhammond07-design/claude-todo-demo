@@ -1,0 +1,123 @@
+[INTRO]
+@hook
+You're running twelve three, twelve four, and you keep telling yourself you just need to be faster. But speed isn't your problem. Time leaks are.
+@stakes
+Today, I'm going to show you exactly how to go sub twelve in the girls one hundred meter dash. The math, the start, the drive phase, top speed, the finish, the training, and the mistakes that are holding you back.
+@tease
+And at the end, I'll tell you the number one thing that separates girls who break twelve from girls who stay stuck at twelve point two forever.
+@title
+Sub twelve. Let's get you there.
+
+[P1|THE MATH|Part one! The math.]
+@m1
+To break twelve seconds, you have to average more than eight point three meters per second. That's over eighteen miles an hour, for the whole race.
+@m2
+Here's the good news. Going from twelve three to eleven nine is only four tenths of a second. On the track, that's about three and a half meters. A few steps. You're closer than you think.
+@m3
+But be careful with hand times. If your coach timed you on a phone and got eleven nine, that's not the same as a real race. Hand times usually run about two tenths of a second fast. So a hand eleven nine is really about a twelve one.
+@m4
+A sub twelve race usually looks something like this. About four point six seconds at thirty meters. About seven point six at sixty. And then holding your speed all the way to the line.
+@m5
+And remember the wind. A tailwind over two meters per second doesn't count for records. So chase legal times.
+
+[P2|THE START|Part two! The start.]
+@s1
+The start is the easiest place to find time, and most girls lose a tenth or more right here.
+@s2
+In the set position, your front knee should be bent at about ninety degrees, your back knee at about one hundred twenty to one hundred thirty. Your hips should be a little higher than your shoulders. Weight forward on your hands, but not so much that you fall out.
+@s3
+On the gun, don't think about your legs first. Think about your arms. A violent arm punch helps drive your legs out of the blocks.
+@s4
+Push both feet hard into the blocks. The back foot leaves first, but the front leg does a big push too. Most girls barely use the front leg, and that's free speed left in the blocks.
+@s5
+Your first step should be quick and low. Not a big reach. A short, powerful step that lands behind your knee, not in front of it.
+
+[P3|THE DRIVE PHASE|Part three! The drive phase.]
+@d1
+The first thirty meters is called the drive phase, and this is where most races are won or lost.
+@d2
+Stay low and let your body rise slowly. Think of a plane taking off, not a rocket going straight up. Popping up in the first few steps is the number one acceleration mistake.
+@d3
+Push the ground behind you. Every step is a push, like you're pushing a heavy car. Your shins should be angled forward, and your heels stay low as you bring your legs through.
+@d4
+Your steps start short and get longer every single step. Don't try to reach for long strides early. Let them grow on their own.
+@d5
+Drill for this. Hill sprints, sled pushes, and falling starts. Ten to twenty meters, all out, with full rest. Two days a week.
+
+[P4|TOP SPEED|Part four! Top speed.]
+@t1
+From about thirty to sixty meters, you hit your top speed. For a girl running under twelve, that's over nine meters per second.
+@t2
+At top speed, run tall. Hips high, chest up, eyes forward. If you sit back in a chair position, you lose power on every step.
+@t3
+Here's the science. The fastest sprinters don't move their legs faster. They hit the ground harder. So think about striking the ground under your hips, quick and hard, like the track is hot.
+@t4
+Keep your foot flexed, toes pulled up. When your foot is flexed, your ankle acts like a spring and bounces you off the ground faster.
+@t5
+Arms matter. Elbows around ninety degrees, hands from your hip to your chin. Your arms set your rhythm. Fast, relaxed arms make faster legs.
+@t6
+Drill for this. Flying sprints. Build up for twenty meters, then sprint all out for twenty or thirty meters. Walk back, rest, and do it again. Four to six reps.
+
+[P5|THE FINISH|Part five! The finish.]
+@f1
+Everybody slows down in the last forty meters. Even the fastest women in the world. The winner is usually the girl who slows down the least.
+@f2
+The secret is staying relaxed. When you tighten your face, neck, and shoulders, your whole body gets tight and slow. Loose jaw. Loose hands. Some sprinters even smile at the end on purpose.
+@f3
+Don't try to run harder at the end. Run the same. Keep your form and your rhythm. Trying harder makes you tighter.
+@f4
+And lean at the line, but only on your last step. Dip your chest, don't throw your head. Leaning too early makes you stumble and slow down.
+
+[P6|TRAINING FOR GIRLS|Part six! Training, built for girls.]
+@g1
+Now, training. Girls can build serious speed and power with strength training. Lifting won't make you bulky. It makes you fast and helps keep you healthy.
+@g2
+And this part is important. Girls have a higher risk of knee injuries like A C L tears than boys do, often from how they land and cut. Strong hamstrings and glutes help protect your knees.
+@g3
+So twice a week, do squats, hip thrusts, single leg Romanian deadlifts, and Nordic curls. Three sets each, with perfect form.
+@g4
+Add jump training. Box jumps, bounds, and pogo hops. And practice landing soft, knees over your toes, not caving in.
+@g5
+A simple week looks like this. One day of starts and acceleration. One day of top speed. One day of strength and jumps. One speed endurance day, like three times eighty meters. And real rest days in between.
+
+[P7|FUEL AND RECOVERY|Part seven! Fuel and recovery.]
+@r1
+You can't run fast on an empty tank. A lot of female athletes don't eat enough for how much they train, and their speed and health both suffer.
+@r2
+Eat real meals with protein, carbs, and healthy fats. Carbs are not the enemy. They're your fuel for sprinting.
+@r3
+And watch your iron. Female athletes are more likely to run low on iron, which can make you feel tired and slow. Foods like red meat, beans, spinach, and fortified cereal help. If you always feel tired, talk to a doctor.
+@r4
+Sleep eight to ten hours. Your body gets faster while you sleep, not while you train.
+
+[P8|A SUB 12 WORKOUT|Part eight! A real sub twelve workout.]
+@w1
+Here's a real speed day you can do this week. Start with a ten minute warm up. Jog, skips, leg swings, and A skips.
+@w2
+Then three falling starts to ten meters. Then four block starts to thirty meters. Walk back and rest two to three minutes after each one.
+@w3
+Then three flying thirties. Build up for twenty, sprint thirty all out. Rest three to four minutes.
+@w4
+Finish with two times eighty meters at about ninety percent, with your best relaxed form. That's it. Quality, not quantity. If your times start getting slower, stop for the day.
+
+[P9|FIVE MISTAKES|Part nine! Five mistakes.]
+@x1
+Mistake number one. Doing too many reps tired. If you sprint tired, you train your body to run slow. Full rest on speed days.
+@x2
+Mistake number two. Looking at the other lanes. Every time you turn your head, you lose speed. Run your own race.
+@x3
+Mistake number three. Reaching out in front with your foot. It's like hitting the brakes every step.
+@x4
+Mistake number four. Skipping the warm up. A cold start is a slow start, and a fast way to pull a hamstring.
+@x5
+Mistake number five. Racing scared. Confidence is real. Get in the blocks like you belong there, because you do.
+
+[P10|THE NUMBER ONE THING|Part ten! The number one thing.]
+@o1
+So what's the number one thing that separates girls who break twelve from girls who stay stuck?
+@o2
+It's consistency. Not one crazy workout. Not new spikes. Showing up week after week, getting a little stronger, a little sharper, and a little more relaxed.
+@o3
+The girls who break twelve didn't get there in one practice. They stacked hundreds of good ones.
+@cta
+What's your hundred meter time right now? Comment it below, and let's get you under twelve. Follow Slider Academy.

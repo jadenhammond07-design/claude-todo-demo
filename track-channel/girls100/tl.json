@@ -1,0 +1,1285 @@
+{
+ "dur": 375.267,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "You're running twelve three, twelve four, and you keep telling yourself you just need to be faster.",
+     "t0": 0.2,
+     "t1": 4.121
+    },
+    {
+     "text": "But speed isn't your problem.",
+     "t0": 4.281,
+     "t1": 5.545
+    },
+    {
+     "text": "Time leaks are.",
+     "t0": 5.705,
+     "t1": 6.46
+    }
+   ],
+   "t1": 6.62
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 6.62,
+   "sent": [
+    {
+     "text": "Today, I'm going to show you exactly how to go sub twelve in the girls one hundred meter dash.",
+     "t0": 6.62,
+     "t1": 10.893
+    },
+    {
+     "text": "The math, the start, the drive phase, top speed, the finish, the training, and the mistakes that are holding you back.",
+     "t0": 11.053,
+     "t1": 15.82
+    }
+   ],
+   "t1": 15.98
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 15.98,
+   "sent": [
+    {
+     "text": "And at the end, I'll tell you the number one thing that separates girls who break twelve from girls who stay stuck at twelve point two forever.",
+     "t0": 15.98,
+     "t1": 21.79
+    }
+   ],
+   "t1": 21.95
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 21.95,
+   "sent": [
+    {
+     "text": "Sub twelve.",
+     "t0": 21.95,
+     "t1": 22.578
+    },
+    {
+     "text": "Let's get you there.",
+     "t0": 22.738,
+     "t1": 23.559
+    }
+   ],
+   "t1": 26.828
+  },
+  {
+   "id": "m1",
+   "part": "P1",
+   "t0": 26.828,
+   "sent": [
+    {
+     "text": "To break twelve seconds, you have to average more than eight point three meters per second.",
+     "t0": 26.828,
+     "t1": 30.492
+    },
+    {
+     "text": "That's over eighteen miles an hour, for the whole race.",
+     "t0": 30.652,
+     "t1": 32.763
+    }
+   ],
+   "t1": 32.923
+  },
+  {
+   "id": "m2",
+   "part": "P1",
+   "t0": 32.923,
+   "sent": [
+    {
+     "text": "Here's the good news.",
+     "t0": 32.923,
+     "t1": 33.867
+    },
+    {
+     "text": "Going from twelve three to eleven nine is only four tenths of a second.",
+     "t0": 34.027,
+     "t1": 37.258
+    },
+    {
+     "text": "On the track, that's about three and a half meters.",
+     "t0": 37.418,
+     "t1": 39.288
+    },
+    {
+     "text": "A few steps.",
+     "t0": 39.448,
+     "t1": 40.124
+    },
+    {
+     "text": "You're closer than you think.",
+     "t0": 40.284,
+     "t1": 41.354
+    }
+   ],
+   "t1": 41.514
+  },
+  {
+   "id": "m3",
+   "part": "P1",
+   "t0": 41.514,
+   "sent": [
+    {
+     "text": "But be careful with hand times.",
+     "t0": 41.514,
+     "t1": 42.894
+    },
+    {
+     "text": "If your coach timed you on a phone and got eleven nine, that's not the same as a real race.",
+     "t0": 43.054,
+     "t1": 47.078
+    },
+    {
+     "text": "Hand times usually run about two tenths of a second fast.",
+     "t0": 47.238,
+     "t1": 49.896
+    },
+    {
+     "text": "So a hand eleven nine is really about a twelve one.",
+     "t0": 50.056,
+     "t1": 52.284
+    }
+   ],
+   "t1": 52.444
+  },
+  {
+   "id": "m4",
+   "part": "P1",
+   "t0": 52.444,
+   "sent": [
+    {
+     "text": "A sub twelve race usually looks something like this.",
+     "t0": 52.444,
+     "t1": 54.713
+    },
+    {
+     "text": "About four point six seconds at thirty meters.",
+     "t0": 54.873,
+     "t1": 56.958
+    },
+    {
+     "text": "About seven point six at sixty.",
+     "t0": 57.118,
+     "t1": 58.611
+    },
+    {
+     "text": "And then holding your speed all the way to the line.",
+     "t0": 58.771,
+     "t1": 60.8
+    }
+   ],
+   "t1": 60.96
+  },
+  {
+   "id": "m5",
+   "part": "P1",
+   "t0": 60.96,
+   "sent": [
+    {
+     "text": "And remember the wind.",
+     "t0": 60.96,
+     "t1": 61.913
+    },
+    {
+     "text": "A tailwind over two meters per second doesn't count for records.",
+     "t0": 62.073,
+     "t1": 64.883
+    },
+    {
+     "text": "So chase legal times.",
+     "t0": 65.043,
+     "t1": 66.217
+    }
+   ],
+   "t1": 69.358
+  },
+  {
+   "id": "s1",
+   "part": "P2",
+   "t0": 69.358,
+   "sent": [
+    {
+     "text": "The start is the easiest place to find time, and most girls lose a tenth or more right here.",
+     "t0": 69.358,
+     "t1": 73.547
+    }
+   ],
+   "t1": 73.707
+  },
+  {
+   "id": "s2",
+   "part": "P2",
+   "t0": 73.707,
+   "sent": [
+    {
+     "text": "In the set position, your front knee should be bent at about ninety degrees, your back knee at about one hundred twenty to one hundred thirty.",
+     "t0": 73.707,
+     "t1": 79.512
+    },
+    {
+     "text": "Your hips should be a little higher than your shoulders.",
+     "t0": 79.672,
+     "t1": 81.68
+    },
+    {
+     "text": "Weight forward on your hands, but not so much that you fall out.",
+     "t0": 81.84,
+     "t1": 84.257
+    }
+   ],
+   "t1": 84.417
+  },
+  {
+   "id": "s3",
+   "part": "P2",
+   "t0": 84.417,
+   "sent": [
+    {
+     "text": "On the gun, don't think about your legs first.",
+     "t0": 84.417,
+     "t1": 86.222
+    },
+    {
+     "text": "Think about your arms.",
+     "t0": 86.382,
+     "t1": 87.29
+    },
+    {
+     "text": "A violent arm punch helps drive your legs out of the blocks.",
+     "t0": 87.45,
+     "t1": 90.084
+    }
+   ],
+   "t1": 90.244
+  },
+  {
+   "id": "s4",
+   "part": "P2",
+   "t0": 90.244,
+   "sent": [
+    {
+     "text": "Push both feet hard into the blocks.",
+     "t0": 90.244,
+     "t1": 91.847
+    },
+    {
+     "text": "The back foot leaves first, but the front leg does a big push too.",
+     "t0": 92.007,
+     "t1": 94.658
+    },
+    {
+     "text": "Most girls barely use the front leg, and that's free speed left in the blocks.",
+     "t0": 94.818,
+     "t1": 98.088
+    }
+   ],
+   "t1": 98.248
+  },
+  {
+   "id": "s5",
+   "part": "P2",
+   "t0": 98.248,
+   "sent": [
+    {
+     "text": "Your first step should be quick and low.",
+     "t0": 98.248,
+     "t1": 99.827
+    },
+    {
+     "text": "Not a big reach.",
+     "t0": 99.987,
+     "t1": 100.868
+    },
+    {
+     "text": "A short, powerful step that lands behind your knee, not in front of it.",
+     "t0": 101.028,
+     "t1": 103.994
+    }
+   ],
+   "t1": 107.586
+  },
+  {
+   "id": "d1",
+   "part": "P3",
+   "t0": 107.586,
+   "sent": [
+    {
+     "text": "The first thirty meters is called the drive phase, and this is where most races are won or lost.",
+     "t0": 107.586,
+     "t1": 112.044
+    }
+   ],
+   "t1": 112.204
+  },
+  {
+   "id": "d2",
+   "part": "P3",
+   "t0": 112.204,
+   "sent": [
+    {
+     "text": "Stay low and let your body rise slowly.",
+     "t0": 112.204,
+     "t1": 113.997
+    },
+    {
+     "text": "Think of a plane taking off, not a rocket going straight up.",
+     "t0": 114.157,
+     "t1": 116.687
+    },
+    {
+     "text": "Popping up in the first few steps is the number one acceleration mistake.",
+     "t0": 116.847,
+     "t1": 120.139
+    }
+   ],
+   "t1": 120.299
+  },
+  {
+   "id": "d3",
+   "part": "P3",
+   "t0": 120.299,
+   "sent": [
+    {
+     "text": "Push the ground behind you.",
+     "t0": 120.299,
+     "t1": 121.462
+    },
+    {
+     "text": "Every step is a push, like you're pushing a heavy car.",
+     "t0": 121.622,
+     "t1": 123.867
+    },
+    {
+     "text": "Your shins should be angled forward, and your heels stay low as you bring your legs through.",
+     "t0": 124.027,
+     "t1": 127.672
+    }
+   ],
+   "t1": 127.832
+  },
+  {
+   "id": "d4",
+   "part": "P3",
+   "t0": 127.832,
+   "sent": [
+    {
+     "text": "Your steps start short and get longer every single step.",
+     "t0": 127.832,
+     "t1": 130.342
+    },
+    {
+     "text": "Don't try to reach for long strides early.",
+     "t0": 130.502,
+     "t1": 132.266
+    },
+    {
+     "text": "Let them grow on their own.",
+     "t0": 132.426,
+     "t1": 133.503
+    }
+   ],
+   "t1": 133.663
+  },
+  {
+   "id": "d5",
+   "part": "P3",
+   "t0": 133.663,
+   "sent": [
+    {
+     "text": "Drill for this.",
+     "t0": 133.663,
+     "t1": 134.431
+    },
+    {
+     "text": "Hill sprints, sled pushes, and falling starts.",
+     "t0": 134.591,
+     "t1": 136.632
+    },
+    {
+     "text": "Ten to twenty meters, all out, with full rest.",
+     "t0": 136.792,
+     "t1": 138.738
+    },
+    {
+     "text": "Two days a week.",
+     "t0": 138.898,
+     "t1": 139.696
+    }
+   ],
+   "t1": 143.143
+  },
+  {
+   "id": "t1",
+   "part": "P4",
+   "t0": 143.143,
+   "sent": [
+    {
+     "text": "From about thirty to sixty meters, you hit your top speed.",
+     "t0": 143.143,
+     "t1": 145.694
+    },
+    {
+     "text": "For a girl running under twelve, that's over nine meters per second.",
+     "t0": 145.854,
+     "t1": 148.581
+    }
+   ],
+   "t1": 148.741
+  },
+  {
+   "id": "t2",
+   "part": "P4",
+   "t0": 148.741,
+   "sent": [
+    {
+     "text": "At top speed, run tall.",
+     "t0": 148.741,
+     "t1": 149.949
+    },
+    {
+     "text": "Hips high, chest up, eyes forward.",
+     "t0": 150.109,
+     "t1": 151.623
+    },
+    {
+     "text": "If you sit back in a chair position, you lose power on every step.",
+     "t0": 151.783,
+     "t1": 154.619
+    }
+   ],
+   "t1": 154.779
+  },
+  {
+   "id": "t3",
+   "part": "P4",
+   "t0": 154.779,
+   "sent": [
+    {
+     "text": "Here's the science.",
+     "t0": 154.779,
+     "t1": 155.593
+    },
+    {
+     "text": "The fastest sprinters don't move their legs faster.",
+     "t0": 155.753,
+     "t1": 157.864
+    },
+    {
+     "text": "They hit the ground harder.",
+     "t0": 158.024,
+     "t1": 159.047
+    },
+    {
+     "text": "So think about striking the ground under your hips, quick and hard, like the track is hot.",
+     "t0": 159.207,
+     "t1": 162.685
+    }
+   ],
+   "t1": 162.845
+  },
+  {
+   "id": "t4",
+   "part": "P4",
+   "t0": 162.845,
+   "sent": [
+    {
+     "text": "Keep your foot flexed, toes pulled up.",
+     "t0": 162.845,
+     "t1": 164.393
+    },
+    {
+     "text": "When your foot is flexed, your ankle acts like a spring and bounces you off the ground faster.",
+     "t0": 164.553,
+     "t1": 168.346
+    }
+   ],
+   "t1": 168.506
+  },
+  {
+   "id": "t5",
+   "part": "P4",
+   "t0": 168.506,
+   "sent": [
+    {
+     "text": "Arms matter.",
+     "t0": 168.506,
+     "t1": 169.168
+    },
+    {
+     "text": "Elbows around ninety degrees, hands from your hip to your chin.",
+     "t0": 169.328,
+     "t1": 172.045
+    },
+    {
+     "text": "Your arms set your rhythm.",
+     "t0": 172.205,
+     "t1": 173.333
+    },
+    {
+     "text": "Fast, relaxed arms make faster legs.",
+     "t0": 173.493,
+     "t1": 175.281
+    }
+   ],
+   "t1": 175.441
+  },
+  {
+   "id": "t6",
+   "part": "P4",
+   "t0": 175.441,
+   "sent": [
+    {
+     "text": "Drill for this.",
+     "t0": 175.441,
+     "t1": 176.209
+    },
+    {
+     "text": "Flying sprints.",
+     "t0": 176.369,
+     "t1": 177.167
+    },
+    {
+     "text": "Build up for twenty meters, then sprint all out for twenty or thirty meters.",
+     "t0": 177.327,
+     "t1": 180.5
+    },
+    {
+     "text": "Walk back, rest, and do it again.",
+     "t0": 180.66,
+     "t1": 182.061
+    },
+    {
+     "text": "Four to six reps.",
+     "t0": 182.221,
+     "t1": 183.137
+    }
+   ],
+   "t1": 186.453
+  },
+  {
+   "id": "f1",
+   "part": "P5",
+   "t0": 186.453,
+   "sent": [
+    {
+     "text": "Everybody slows down in the last forty meters.",
+     "t0": 186.453,
+     "t1": 188.666
+    },
+    {
+     "text": "Even the fastest women in the world.",
+     "t0": 188.826,
+     "t1": 190.329
+    },
+    {
+     "text": "The winner is usually the girl who slows down the least.",
+     "t0": 190.489,
+     "t1": 192.825
+    }
+   ],
+   "t1": 192.985
+  },
+  {
+   "id": "f2",
+   "part": "P5",
+   "t0": 192.985,
+   "sent": [
+    {
+     "text": "The secret is staying relaxed.",
+     "t0": 192.985,
+     "t1": 194.346
+    },
+    {
+     "text": "When you tighten your face, neck, and shoulders, your whole body gets tight and slow.",
+     "t0": 194.506,
+     "t1": 197.975
+    },
+    {
+     "text": "Loose jaw.",
+     "t0": 198.135,
+     "t1": 198.792
+    },
+    {
+     "text": "Loose hands.",
+     "t0": 198.952,
+     "t1": 199.634
+    },
+    {
+     "text": "Some sprinters even smile at the end on purpose.",
+     "t0": 199.794,
+     "t1": 201.838
+    }
+   ],
+   "t1": 201.998
+  },
+  {
+   "id": "f3",
+   "part": "P5",
+   "t0": 201.998,
+   "sent": [
+    {
+     "text": "Don't try to run harder at the end.",
+     "t0": 201.998,
+     "t1": 203.467
+    },
+    {
+     "text": "Run the same.",
+     "t0": 203.627,
+     "t1": 204.312
+    },
+    {
+     "text": "Keep your form and your rhythm.",
+     "t0": 204.472,
+     "t1": 205.735
+    },
+    {
+     "text": "Trying harder makes you tighter.",
+     "t0": 205.895,
+     "t1": 207.189
+    }
+   ],
+   "t1": 207.349
+  },
+  {
+   "id": "f4",
+   "part": "P5",
+   "t0": 207.349,
+   "sent": [
+    {
+     "text": "And lean at the line, but only on your last step.",
+     "t0": 207.349,
+     "t1": 209.356
+    },
+    {
+     "text": "Dip your chest, don't throw your head.",
+     "t0": 209.516,
+     "t1": 210.88
+    },
+    {
+     "text": "Leaning too early makes you stumble and slow down.",
+     "t0": 211.04,
+     "t1": 213.173
+    }
+   ],
+   "t1": 217.119
+  },
+  {
+   "id": "g1",
+   "part": "P6",
+   "t0": 217.119,
+   "sent": [
+    {
+     "text": "Now, training.",
+     "t0": 217.119,
+     "t1": 217.868
+    },
+    {
+     "text": "Girls can build serious speed and power with strength training.",
+     "t0": 218.028,
+     "t1": 220.542
+    },
+    {
+     "text": "Lifting won't make you bulky.",
+     "t0": 220.702,
+     "t1": 222.01
+    },
+    {
+     "text": "It makes you fast and helps keep you healthy.",
+     "t0": 222.17,
+     "t1": 224.03
+    }
+   ],
+   "t1": 224.19
+  },
+  {
+   "id": "g2",
+   "part": "P6",
+   "t0": 224.19,
+   "sent": [
+    {
+     "text": "And this part is important.",
+     "t0": 224.19,
+     "t1": 225.313
+    },
+    {
+     "text": "Girls have a higher risk of knee injuries like A C L tears than boys do, often from how they land and cut.",
+     "t0": 225.473,
+     "t1": 230.261
+    },
+    {
+     "text": "Strong hamstrings and glutes help protect your knees.",
+     "t0": 230.421,
+     "t1": 232.618
+    }
+   ],
+   "t1": 232.778
+  },
+  {
+   "id": "g3",
+   "part": "P6",
+   "t0": 232.778,
+   "sent": [
+    {
+     "text": "So twice a week, do squats, hip thrusts, single leg Romanian deadlifts, and Nordic curls.",
+     "t0": 232.778,
+     "t1": 237.098
+    },
+    {
+     "text": "Three sets each, with perfect form.",
+     "t0": 237.258,
+     "t1": 238.826
+    }
+   ],
+   "t1": 238.986
+  },
+  {
+   "id": "g4",
+   "part": "P6",
+   "t0": 238.986,
+   "sent": [
+    {
+     "text": "Add jump training.",
+     "t0": 238.986,
+     "t1": 239.916
+    },
+    {
+     "text": "Box jumps, bounds, and pogo hops.",
+     "t0": 240.076,
+     "t1": 241.866
+    },
+    {
+     "text": "And practice landing soft, knees over your toes, not caving in.",
+     "t0": 242.026,
+     "t1": 244.89
+    }
+   ],
+   "t1": 245.05
+  },
+  {
+   "id": "g5",
+   "part": "P6",
+   "t0": 245.05,
+   "sent": [
+    {
+     "text": "A simple week looks like this.",
+     "t0": 245.05,
+     "t1": 246.39
+    },
+    {
+     "text": "One day of starts and acceleration.",
+     "t0": 246.55,
+     "t1": 248.296
+    },
+    {
+     "text": "One day of top speed.",
+     "t0": 248.456,
+     "t1": 249.555
+    },
+    {
+     "text": "One day of strength and jumps.",
+     "t0": 249.715,
+     "t1": 251.042
+    },
+    {
+     "text": "One speed endurance day, like three times eighty meters.",
+     "t0": 251.202,
+     "t1": 253.692
+    },
+    {
+     "text": "And real rest days in between.",
+     "t0": 253.852,
+     "t1": 255.303
+    }
+   ],
+   "t1": 259.144
+  },
+  {
+   "id": "r1",
+   "part": "P7",
+   "t0": 259.144,
+   "sent": [
+    {
+     "text": "You can't run fast on an empty tank.",
+     "t0": 259.144,
+     "t1": 260.797
+    },
+    {
+     "text": "A lot of female athletes don't eat enough for how much they train, and their speed and health both suffer.",
+     "t0": 260.957,
+     "t1": 265.434
+    }
+   ],
+   "t1": 265.594
+  },
+  {
+   "id": "r2",
+   "part": "P7",
+   "t0": 265.594,
+   "sent": [
+    {
+     "text": "Eat real meals with protein, carbs, and healthy fats.",
+     "t0": 265.594,
+     "t1": 268.065
+    },
+    {
+     "text": "Carbs are not the enemy.",
+     "t0": 268.225,
+     "t1": 269.328
+    },
+    {
+     "text": "They're your fuel for sprinting.",
+     "t0": 269.488,
+     "t1": 270.75
+    }
+   ],
+   "t1": 270.91
+  },
+  {
+   "id": "r3",
+   "part": "P7",
+   "t0": 270.91,
+   "sent": [
+    {
+     "text": "And watch your iron.",
+     "t0": 270.91,
+     "t1": 271.763
+    },
+    {
+     "text": "Female athletes are more likely to run low on iron, which can make you feel tired and slow.",
+     "t0": 271.923,
+     "t1": 276.113
+    },
+    {
+     "text": "Foods like red meat, beans, spinach, and fortified cereal help.",
+     "t0": 276.273,
+     "t1": 279.297
+    },
+    {
+     "text": "If you always feel tired, talk to a doctor.",
+     "t0": 279.457,
+     "t1": 281.362
+    }
+   ],
+   "t1": 281.522
+  },
+  {
+   "id": "r4",
+   "part": "P7",
+   "t0": 281.522,
+   "sent": [
+    {
+     "text": "Sleep eight to ten hours.",
+     "t0": 281.522,
+     "t1": 282.706
+    },
+    {
+     "text": "Your body gets faster while you sleep, not while you train.",
+     "t0": 282.866,
+     "t1": 285.344
+    }
+   ],
+   "t1": 289.308
+  },
+  {
+   "id": "w1",
+   "part": "P8",
+   "t0": 289.308,
+   "sent": [
+    {
+     "text": "Here's a real speed day you can do this week.",
+     "t0": 289.308,
+     "t1": 291.151
+    },
+    {
+     "text": "Start with a ten minute warm up.",
+     "t0": 291.311,
+     "t1": 292.696
+    },
+    {
+     "text": "Jog, skips, leg swings, and A skips.",
+     "t0": 292.856,
+     "t1": 294.488
+    }
+   ],
+   "t1": 294.648
+  },
+  {
+   "id": "w2",
+   "part": "P8",
+   "t0": 294.648,
+   "sent": [
+    {
+     "text": "Then three falling starts to ten meters.",
+     "t0": 294.648,
+     "t1": 296.462
+    },
+    {
+     "text": "Then four block starts to thirty meters.",
+     "t0": 296.622,
+     "t1": 298.384
+    },
+    {
+     "text": "Walk back and rest two to three minutes after each one.",
+     "t0": 298.544,
+     "t1": 300.797
+    }
+   ],
+   "t1": 300.957
+  },
+  {
+   "id": "w3",
+   "part": "P8",
+   "t0": 300.957,
+   "sent": [
+    {
+     "text": "Then three flying thirties.",
+     "t0": 300.957,
+     "t1": 302.31
+    },
+    {
+     "text": "Build up for twenty, sprint thirty all out.",
+     "t0": 302.47,
+     "t1": 304.152
+    },
+    {
+     "text": "Rest three to four minutes.",
+     "t0": 304.312,
+     "t1": 305.438
+    }
+   ],
+   "t1": 305.598
+  },
+  {
+   "id": "w4",
+   "part": "P8",
+   "t0": 305.598,
+   "sent": [
+    {
+     "text": "Finish with two times eighty meters at about ninety percent, with your best relaxed form.",
+     "t0": 305.598,
+     "t1": 309.42
+    },
+    {
+     "text": "That's it.",
+     "t0": 309.58,
+     "t1": 310.092
+    },
+    {
+     "text": "Quality, not quantity.",
+     "t0": 310.252,
+     "t1": 311.291
+    },
+    {
+     "text": "If your times start getting slower, stop for the day.",
+     "t0": 311.451,
+     "t1": 313.683
+    }
+   ],
+   "t1": 317.186
+  },
+  {
+   "id": "x1",
+   "part": "P9",
+   "t0": 317.186,
+   "sent": [
+    {
+     "text": "Mistake number one.",
+     "t0": 317.186,
+     "t1": 318.168
+    },
+    {
+     "text": "Doing too many reps tired.",
+     "t0": 318.328,
+     "t1": 319.517
+    },
+    {
+     "text": "If you sprint tired, you train your body to run slow.",
+     "t0": 319.677,
+     "t1": 321.978
+    },
+    {
+     "text": "Full rest on speed days.",
+     "t0": 322.138,
+     "t1": 323.43
+    }
+   ],
+   "t1": 323.59
+  },
+  {
+   "id": "x2",
+   "part": "P9",
+   "t0": 323.59,
+   "sent": [
+    {
+     "text": "Mistake number two.",
+     "t0": 323.59,
+     "t1": 324.574
+    },
+    {
+     "text": "Looking at the other lanes.",
+     "t0": 324.734,
+     "t1": 325.834
+    },
+    {
+     "text": "Every time you turn your head, you lose speed.",
+     "t0": 325.994,
+     "t1": 327.843
+    },
+    {
+     "text": "Run your own race.",
+     "t0": 328.003,
+     "t1": 328.89
+    }
+   ],
+   "t1": 329.05
+  },
+  {
+   "id": "x3",
+   "part": "P9",
+   "t0": 329.05,
+   "sent": [
+    {
+     "text": "Mistake number three.",
+     "t0": 329.05,
+     "t1": 330.104
+    },
+    {
+     "text": "Reaching out in front with your foot.",
+     "t0": 330.264,
+     "t1": 331.663
+    },
+    {
+     "text": "It's like hitting the brakes every step.",
+     "t0": 331.823,
+     "t1": 333.354
+    }
+   ],
+   "t1": 333.514
+  },
+  {
+   "id": "x4",
+   "part": "P9",
+   "t0": 333.514,
+   "sent": [
+    {
+     "text": "Mistake number four.",
+     "t0": 333.514,
+     "t1": 334.536
+    },
+    {
+     "text": "Skipping the warm up.",
+     "t0": 334.696,
+     "t1": 335.644
+    },
+    {
+     "text": "A cold start is a slow start, and a fast way to pull a hamstring.",
+     "t0": 335.804,
+     "t1": 338.861
+    }
+   ],
+   "t1": 339.021
+  },
+  {
+   "id": "x5",
+   "part": "P9",
+   "t0": 339.021,
+   "sent": [
+    {
+     "text": "Mistake number five.",
+     "t0": 339.021,
+     "t1": 340.008
+    },
+    {
+     "text": "Racing scared.",
+     "t0": 340.168,
+     "t1": 340.96
+    },
+    {
+     "text": "Confidence is real.",
+     "t0": 341.12,
+     "t1": 342.181
+    },
+    {
+     "text": "Get in the blocks like you belong there, because you do.",
+     "t0": 342.341,
+     "t1": 344.402
+    }
+   ],
+   "t1": 348.051
+  },
+  {
+   "id": "o1",
+   "part": "P10",
+   "t0": 348.051,
+   "sent": [
+    {
+     "text": "So what's the number one thing that separates girls who break twelve from girls who stay stuck?",
+     "t0": 348.051,
+     "t1": 351.845
+    }
+   ],
+   "t1": 352.005
+  },
+  {
+   "id": "o2",
+   "part": "P10",
+   "t0": 352.005,
+   "sent": [
+    {
+     "text": "It's consistency.",
+     "t0": 352.005,
+     "t1": 352.98
+    },
+    {
+     "text": "Not one crazy workout.",
+     "t0": 353.14,
+     "t1": 354.269
+    },
+    {
+     "text": "Not new spikes.",
+     "t0": 354.429,
+     "t1": 355.167
+    },
+    {
+     "text": "Showing up week after week, getting a little stronger, a little sharper, and a little more relaxed.",
+     "t0": 355.327,
+     "t1": 359.094
+    }
+   ],
+   "t1": 359.254
+  },
+  {
+   "id": "o3",
+   "part": "P10",
+   "t0": 359.254,
+   "sent": [
+    {
+     "text": "The girls who break twelve didn't get there in one practice.",
+     "t0": 359.254,
+     "t1": 361.666
+    },
+    {
+     "text": "They stacked hundreds of good ones.",
+     "t0": 361.826,
+     "t1": 363.269
+    }
+   ],
+   "t1": 363.429
+  },
+  {
+   "id": "cta",
+   "part": "P10",
+   "t0": 363.429,
+   "sent": [
+    {
+     "text": "What's your hundred meter time right now?",
+     "t0": 363.429,
+     "t1": 365.059
+    },
+    {
+     "text": "Comment it below, and let's get you under twelve.",
+     "t0": 365.219,
+     "t1": 367.208
+    },
+    {
+     "text": "Follow Slider Academy.",
+     "t0": 367.368,
+     "t1": 368.607
+    }
+   ],
+   "t1": 375.267
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "THE MATH",
+   "say": "Part one! The math.",
+   "lead0": 23.969,
+   "t0": 25.228,
+   "t1": 26.828
+  },
+  {
+   "part": "P2",
+   "label": "THE START",
+   "say": "Part two! The start.",
+   "lead0": 66.627,
+   "t0": 67.758,
+   "t1": 69.358
+  },
+  {
+   "part": "P3",
+   "label": "THE DRIVE PHASE",
+   "say": "Part three! The drive phase.",
+   "lead0": 104.404,
+   "t0": 105.986,
+   "t1": 107.586
+  },
+  {
+   "part": "P4",
+   "label": "TOP SPEED",
+   "say": "Part four! Top speed.",
+   "lead0": 140.106,
+   "t0": 141.543,
+   "t1": 143.143
+  },
+  {
+   "part": "P5",
+   "label": "THE FINISH",
+   "say": "Part five! The finish.",
+   "lead0": 183.547,
+   "t0": 184.853,
+   "t1": 186.453
+  },
+  {
+   "part": "P6",
+   "label": "TRAINING FOR GIRLS",
+   "say": "Part six! Training, built for girls.",
+   "lead0": 213.583,
+   "t0": 215.519,
+   "t1": 217.119
+  },
+  {
+   "part": "P7",
+   "label": "FUEL AND RECOVERY",
+   "say": "Part seven! Fuel and recovery.",
+   "lead0": 255.713,
+   "t0": 257.544,
+   "t1": 259.144
+  },
+  {
+   "part": "P8",
+   "label": "A SUB 12 WORKOUT",
+   "say": "Part eight! A real sub twelve workout.",
+   "lead0": 285.754,
+   "t0": 287.708,
+   "t1": 289.308
+  },
+  {
+   "part": "P9",
+   "label": "FIVE MISTAKES",
+   "say": "Part nine! Five mistakes.",
+   "lead0": 314.093,
+   "t0": 315.586,
+   "t1": 317.186
+  },
+  {
+   "part": "P10",
+   "label": "THE NUMBER ONE THING",
+   "say": "Part ten! The number one thing.",
+   "lead0": 344.812,
+   "t0": 346.451,
+   "t1": 348.051
+  }
+ ]
+}
