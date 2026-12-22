@@ -1,0 +1,984 @@
+{
+ "dur": 303.218,
+ "beats": [
+  {
+   "id": "hook",
+   "part": "INTRO",
+   "t0": 0.2,
+   "sent": [
+    {
+     "text": "The fastest sprinters on Earth don't move their legs faster than you.",
+     "t0": 0.2,
+     "t1": 2.886
+    },
+    {
+     "text": "Scientists measured it.",
+     "t0": 3.046,
+     "t1": 3.984
+    },
+    {
+     "text": "Their legs swing at about the same speed as a regular runner's.",
+     "t0": 4.144,
+     "t1": 6.836
+    },
+    {
+     "text": "So what makes them so much faster?",
+     "t0": 6.996,
+     "t1": 8.354
+    }
+   ],
+   "t1": 8.514
+  },
+  {
+   "id": "stakes",
+   "part": "INTRO",
+   "t0": 8.514,
+   "sent": [
+    {
+     "text": "It's hidden inside the body.",
+     "t0": 8.514,
+     "t1": 9.842
+    },
+    {
+     "text": "A few muscles and tendons most people never train, and some people have never even heard of.",
+     "t0": 10.002,
+     "t1": 14.24
+    },
+    {
+     "text": "They decide how fast you run more than your quads or your six pack ever will.",
+     "t0": 14.4,
+     "t1": 17.813
+    }
+   ],
+   "t1": 17.973
+  },
+  {
+   "id": "tease",
+   "part": "INTRO",
+   "t0": 17.973,
+   "sent": [
+    {
+     "text": "And the number one body part for speed isn't a muscle at all.",
+     "t0": 17.973,
+     "t1": 20.669
+    },
+    {
+     "text": "Stay to the end, because most coaches skip it.",
+     "t0": 20.829,
+     "t1": 22.665
+    }
+   ],
+   "t1": 22.825
+  },
+  {
+   "id": "title",
+   "part": "INTRO",
+   "t0": 22.825,
+   "sent": [
+    {
+     "text": "Today we go through every hidden part, one by one.",
+     "t0": 22.825,
+     "t1": 25.227
+    },
+    {
+     "text": "What it does, why it matters, and exactly how to train it.",
+     "t0": 25.387,
+     "t1": 27.65
+    }
+   ],
+   "t1": 31.019
+  },
+  {
+   "id": "gf1",
+   "part": "P1",
+   "t0": 31.019,
+   "sent": [
+    {
+     "text": "Here's the big secret.",
+     "t0": 31.019,
+     "t1": 31.953
+    },
+    {
+     "text": "In a famous study from Harvard, researchers put sprinters on a force treadmill.",
+     "t0": 32.113,
+     "t1": 35.543
+    },
+    {
+     "text": "The fastest runners didn't move their legs quicker.",
+     "t0": 35.703,
+     "t1": 37.709
+    },
+    {
+     "text": "They hit the ground harder.",
+     "t0": 37.869,
+     "t1": 38.891
+    }
+   ],
+   "t1": 39.051
+  },
+  {
+   "id": "gf2",
+   "part": "P1",
+   "t0": 39.051,
+   "sent": [
+    {
+     "text": "At top speed, an elite sprinter pushes into the ground with four to five times their body weight.",
+     "t0": 39.051,
+     "t1": 43.062
+    },
+    {
+     "text": "And they do it in less than one tenth of a second.",
+     "t0": 43.222,
+     "t1": 45.309
+    }
+   ],
+   "t1": 45.469
+  },
+  {
+   "id": "gf3",
+   "part": "P1",
+   "t0": 45.469,
+   "sent": [
+    {
+     "text": "That's the whole game.",
+     "t0": 45.469,
+     "t1": 46.36
+    },
+    {
+     "text": "Big force, tiny time.",
+     "t0": 46.52,
+     "t1": 47.687
+    },
+    {
+     "text": "Every body part in this video helps you do one of those two things.",
+     "t0": 47.847,
+     "t1": 50.767
+    },
+    {
+     "text": "Push harder, or push faster.",
+     "t0": 50.927,
+     "t1": 52.238
+    }
+   ],
+   "t1": 52.398
+  },
+  {
+   "id": "gf4",
+   "part": "P1",
+   "t0": 52.398,
+   "sent": [
+    {
+     "text": "Think of it like a basketball.",
+     "t0": 52.398,
+     "t1": 53.641
+    },
+    {
+     "text": "A flat ball hits the floor and dies.",
+     "t0": 53.801,
+     "t1": 55.456
+    },
+    {
+     "text": "A pumped up ball hits the floor and explodes back up.",
+     "t0": 55.616,
+     "t1": 57.876
+    },
+    {
+     "text": "You want to be the pumped up ball.",
+     "t0": 58.036,
+     "t1": 59.466
+    }
+   ],
+   "t1": 63.061
+  },
+  {
+   "id": "ach1",
+   "part": "P2",
+   "t0": 63.061,
+   "sent": [
+    {
+     "text": "Your Achilles tendon is the thick cord on the back of your ankle.",
+     "t0": 63.061,
+     "t1": 65.768
+    },
+    {
+     "text": "It connects your calf to your heel, and it's the strongest tendon in your whole body.",
+     "t0": 65.928,
+     "t1": 69.214
+    }
+   ],
+   "t1": 69.374
+  },
+  {
+   "id": "ach2",
+   "part": "P2",
+   "t0": 69.374,
+   "sent": [
+    {
+     "text": "But here's what most people don't know.",
+     "t0": 69.374,
+     "t1": 70.923
+    },
+    {
+     "text": "It's a spring.",
+     "t0": 71.083,
+     "t1": 71.797
+    },
+    {
+     "text": "When your foot hits the ground, the Achilles stretches and stores energy, like pulling back a rubber band.",
+     "t0": 71.957,
+     "t1": 76.441
+    }
+   ],
+   "t1": 76.601
+  },
+  {
+   "id": "ach3",
+   "part": "P2",
+   "t0": 76.601,
+   "sent": [
+    {
+     "text": "Then it snaps back and gives most of that energy right back to you.",
+     "t0": 76.601,
+     "t1": 79.439
+    },
+    {
+     "text": "Free speed.",
+     "t0": 79.599,
+     "t1": 80.253
+    },
+    {
+     "text": "Your muscles barely have to work for it.",
+     "t0": 80.413,
+     "t1": 82.025
+    }
+   ],
+   "t1": 82.185
+  },
+  {
+   "id": "ach4",
+   "part": "P2",
+   "t0": 82.185,
+   "sent": [
+    {
+     "text": "When you sprint, your Achilles can take many times your body weight on every single step.",
+     "t0": 82.185,
+     "t1": 85.862
+    },
+    {
+     "text": "A stiff, strong Achilles is like a brand new spring.",
+     "t0": 86.022,
+     "t1": 88.166
+    },
+    {
+     "text": "A weak one is like an old, stretched out rubber band.",
+     "t0": 88.326,
+     "t1": 90.565
+    }
+   ],
+   "t1": 90.725
+  },
+  {
+   "id": "ach5",
+   "part": "P2",
+   "t0": 90.725,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 90.725,
+     "t1": 91.378
+    },
+    {
+     "text": "Pogo hops.",
+     "t0": 91.538,
+     "t1": 92.284
+    },
+    {
+     "text": "Stay on your toes, keep your knees almost straight, and bounce off the ground as fast as you can.",
+     "t0": 92.444,
+     "t1": 96.323
+    },
+    {
+     "text": "Think hot ground.",
+     "t0": 96.483,
+     "t1": 97.265
+    },
+    {
+     "text": "Three sets of twenty.",
+     "t0": 97.425,
+     "t1": 98.419
+    }
+   ],
+   "t1": 101.938
+  },
+  {
+   "id": "ank1",
+   "part": "P3",
+   "t0": 101.938,
+   "sent": [
+    {
+     "text": "This one sounds bad, but it's actually a superpower.",
+     "t0": 101.938,
+     "t1": 104.153
+    },
+    {
+     "text": "Ankle stiffness means your ankle doesn't collapse when your foot hits the ground.",
+     "t0": 104.313,
+     "t1": 107.618
+    }
+   ],
+   "t1": 107.778
+  },
+  {
+   "id": "ank2",
+   "part": "P3",
+   "t0": 107.778,
+   "sent": [
+    {
+     "text": "If your heel sinks down every step, you lose the energy your Achilles just stored.",
+     "t0": 107.778,
+     "t1": 111.338
+    },
+    {
+     "text": "It's like running on a flat tire.",
+     "t0": 111.498,
+     "t1": 112.905
+    }
+   ],
+   "t1": 113.065
+  },
+  {
+   "id": "ank3",
+   "part": "P3",
+   "t0": 113.065,
+   "sent": [
+    {
+     "text": "Elite sprinters land on the ball of the foot, and the ankle barely gives.",
+     "t0": 113.065,
+     "t1": 116.135
+    },
+    {
+     "text": "It's like landing on a pogo stick.",
+     "t0": 116.295,
+     "t1": 117.808
+    },
+    {
+     "text": "Bang, and you're gone.",
+     "t0": 117.968,
+     "t1": 118.777
+    }
+   ],
+   "t1": 118.937
+  },
+  {
+   "id": "ank4",
+   "part": "P3",
+   "t0": 118.937,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 118.937,
+     "t1": 119.589
+    },
+    {
+     "text": "Ankling drills, line hops, and jump rope.",
+     "t0": 119.749,
+     "t1": 121.67
+    },
+    {
+     "text": "Short, quick contacts, ankle locked, toes pulled up before you land.",
+     "t0": 121.83,
+     "t1": 124.764
+    },
+    {
+     "text": "Do it before every practice.",
+     "t0": 124.924,
+     "t1": 126.18
+    }
+   ],
+   "t1": 130.066
+  },
+  {
+   "id": "calf1",
+   "part": "P4",
+   "t0": 130.066,
+   "sent": [
+    {
+     "text": "Everybody knows the big calf muscle you can see.",
+     "t0": 130.066,
+     "t1": 132.239
+    },
+    {
+     "text": "But there's a hidden one underneath it called the soleus.",
+     "t0": 132.399,
+     "t1": 134.578
+    }
+   ],
+   "t1": 134.738
+  },
+  {
+   "id": "calf2",
+   "part": "P4",
+   "t0": 134.738,
+   "sent": [
+    {
+     "text": "Research on running shows the soleus is one of the hardest working muscles in your whole leg.",
+     "t0": 134.738,
+     "t1": 138.83
+    },
+    {
+     "text": "It takes a huge load every step, many times your body weight, and it holds your ankle steady so your Achilles can do its job.",
+     "t0": 138.99,
+     "t1": 144.633
+    }
+   ],
+   "t1": 144.793
+  },
+  {
+   "id": "calf3",
+   "part": "P4",
+   "t0": 144.793,
+   "sent": [
+    {
+     "text": "Here's the trick.",
+     "t0": 144.793,
+     "t1": 145.526
+    },
+    {
+     "text": "The soleus works hardest when your knee is bent.",
+     "t0": 145.686,
+     "t1": 147.635
+    },
+    {
+     "text": "So regular straight leg calf raises miss most of it.",
+     "t0": 147.795,
+     "t1": 150.037
+    }
+   ],
+   "t1": 150.197
+  },
+  {
+   "id": "calf4",
+   "part": "P4",
+   "t0": 150.197,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 150.197,
+     "t1": 150.849
+    },
+    {
+     "text": "Bent knee calf raises.",
+     "t0": 151.009,
+     "t1": 152.099
+    },
+    {
+     "text": "Sit down, put weight on your knees, and raise your heels.",
+     "t0": 152.259,
+     "t1": 154.503
+    },
+    {
+     "text": "Slow and heavy.",
+     "t0": 154.663,
+     "t1": 155.457
+    },
+    {
+     "text": "Three sets of fifteen.",
+     "t0": 155.617,
+     "t1": 156.67
+    }
+   ],
+   "t1": 160.26
+  },
+  {
+   "id": "hf1",
+   "part": "P5",
+   "t0": 160.26,
+   "sent": [
+    {
+     "text": "Your hip flexors are the muscles at the front of your hip.",
+     "t0": 160.26,
+     "t1": 162.5
+    },
+    {
+     "text": "The biggest one, the psoas, connects your spine to your leg.",
+     "t0": 162.66,
+     "t1": 164.98
+    },
+    {
+     "text": "It's buried deep inside your body.",
+     "t0": 165.14,
+     "t1": 166.744
+    }
+   ],
+   "t1": 166.904
+  },
+  {
+   "id": "hf2",
+   "part": "P5",
+   "t0": 166.904,
+   "sent": [
+    {
+     "text": "Every step, your hip flexors pull your knee forward and up.",
+     "t0": 166.904,
+     "t1": 169.392
+    },
+    {
+     "text": "The faster you get your knee back in front, the sooner your next step can hit the ground.",
+     "t0": 169.552,
+     "t1": 173.047
+    }
+   ],
+   "t1": 173.207
+  },
+  {
+   "id": "hf3",
+   "part": "P5",
+   "t0": 173.207,
+   "sent": [
+    {
+     "text": "Weak hip flexors mean your leg swings behind you like a pendulum.",
+     "t0": 173.207,
+     "t1": 176.243
+    },
+    {
+     "text": "That's called back side mechanics, and it kills your top speed.",
+     "t0": 176.403,
+     "t1": 178.94
+    }
+   ],
+   "t1": 179.1
+  },
+  {
+   "id": "hf4",
+   "part": "P5",
+   "t0": 179.1,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 179.1,
+     "t1": 179.753
+    },
+    {
+     "text": "A skips, band marches, and hanging knee raises.",
+     "t0": 179.913,
+     "t1": 182.012
+    },
+    {
+     "text": "Drive the knee up fast, then hold it at the top for one second.",
+     "t0": 182.172,
+     "t1": 184.894
+    }
+   ],
+   "t1": 188.382
+  },
+  {
+   "id": "ham1",
+   "part": "P6",
+   "t0": 188.382,
+   "sent": [
+    {
+     "text": "The hamstrings are on the back of your thigh.",
+     "t0": 188.382,
+     "t1": 190.054
+    },
+    {
+     "text": "And they are the number one injury in sprinting.",
+     "t0": 190.214,
+     "t1": 192.083
+    }
+   ],
+   "t1": 192.243
+  },
+  {
+   "id": "ham2",
+   "part": "P6",
+   "t0": 192.243,
+   "sent": [
+    {
+     "text": "Here's why.",
+     "t0": 192.243,
+     "t1": 192.848
+    },
+    {
+     "text": "Right before your foot hits the ground, your leg is swinging forward fast.",
+     "t0": 193.008,
+     "t1": 196.005
+    },
+    {
+     "text": "Your hamstrings have to catch it and stop it while they're stretched out long.",
+     "t0": 196.165,
+     "t1": 199.214
+    },
+    {
+     "text": "That's the most dangerous moment.",
+     "t0": 199.374,
+     "t1": 200.729
+    }
+   ],
+   "t1": 200.889
+  },
+  {
+   "id": "ham3",
+   "part": "P6",
+   "t0": 200.889,
+   "sent": [
+    {
+     "text": "Strong hamstrings let you swing your leg harder without getting hurt.",
+     "t0": 200.889,
+     "t1": 203.544
+    },
+    {
+     "text": "Weak ones pop.",
+     "t0": 203.704,
+     "t1": 204.578
+    }
+   ],
+   "t1": 204.738
+  },
+  {
+   "id": "ham4",
+   "part": "P6",
+   "t0": 204.738,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 204.738,
+     "t1": 205.391
+    },
+    {
+     "text": "Nordic curls.",
+     "t0": 205.551,
+     "t1": 206.344
+    },
+    {
+     "text": "Kneel down, have a partner hold your ankles, and lower yourself forward as slowly as you can.",
+     "t0": 206.504,
+     "t1": 210.633
+    },
+    {
+     "text": "Studies show programs with this one exercise can cut hamstring injuries about in half.",
+     "t0": 210.793,
+     "t1": 214.629
+    }
+   ],
+   "t1": 217.986
+  },
+  {
+   "id": "gl1",
+   "part": "P7",
+   "t0": 217.986,
+   "sent": [
+    {
+     "text": "Your glutes are the biggest muscle in your body.",
+     "t0": 217.986,
+     "t1": 219.853
+    },
+    {
+     "text": "They're the main engine that drives your leg down and back into the ground.",
+     "t0": 220.013,
+     "t1": 223.042
+    }
+   ],
+   "t1": 223.202
+  },
+  {
+   "id": "gl2",
+   "part": "P7",
+   "t0": 223.202,
+   "sent": [
+    {
+     "text": "Remember the ground force?",
+     "t0": 223.202,
+     "t1": 224.385
+    },
+    {
+     "text": "The glutes are a big reason sprinters can hit the ground so hard.",
+     "t0": 224.545,
+     "t1": 227.497
+    },
+    {
+     "text": "If your glutes are asleep, your hamstrings and lower back try to do their job, and that's how people get hurt.",
+     "t0": 227.657,
+     "t1": 232.024
+    }
+   ],
+   "t1": 232.184
+  },
+  {
+   "id": "gl3",
+   "part": "P7",
+   "t0": 232.184,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 232.184,
+     "t1": 232.836
+    },
+    {
+     "text": "Hip thrusts, single leg glute bridges, and bounding.",
+     "t0": 232.996,
+     "t1": 235.241
+    },
+    {
+     "text": "Squeeze hard at the top every rep, like you're cracking a walnut.",
+     "t0": 235.401,
+     "t1": 238.063
+    }
+   ],
+   "t1": 241.265
+  },
+  {
+   "id": "ft1",
+   "part": "P8",
+   "t0": 241.265,
+   "sent": [
+    {
+     "text": "Your foot has more than twenty muscles, and almost nobody trains them.",
+     "t0": 241.265,
+     "t1": 244.301
+    },
+    {
+     "text": "Your arch is a spring too, just like your Achilles.",
+     "t0": 244.461,
+     "t1": 246.581
+    }
+   ],
+   "t1": 246.741
+  },
+  {
+   "id": "ft2",
+   "part": "P8",
+   "t0": 246.741,
+   "sent": [
+    {
+     "text": "And your big toe is the last thing to push off the ground on every step.",
+     "t0": 246.741,
+     "t1": 249.716
+    },
+    {
+     "text": "A weak big toe means a weak push off.",
+     "t0": 249.876,
+     "t1": 251.608
+    }
+   ],
+   "t1": 251.768
+  },
+  {
+   "id": "ft3",
+   "part": "P8",
+   "t0": 251.768,
+   "sent": [
+    {
+     "text": "How to train it.",
+     "t0": 251.768,
+     "t1": 252.421
+    },
+    {
+     "text": "Short barefoot strides on grass, toe curls, and calf raises where you push through your big toe.",
+     "t0": 252.581,
+     "t1": 256.661
+    },
+    {
+     "text": "Your feet will feel weird at first.",
+     "t0": 256.821,
+     "t1": 258.211
+    },
+    {
+     "text": "That means it's working.",
+     "t0": 258.371,
+     "t1": 259.3
+    }
+   ],
+   "t1": 262.874
+  },
+  {
+   "id": "one1",
+   "part": "P9",
+   "t0": 262.874,
+   "sent": [
+    {
+     "text": "So what's the number one body part for speed?",
+     "t0": 262.874,
+     "t1": 264.827
+    },
+    {
+     "text": "It's not one part.",
+     "t0": 264.987,
+     "t1": 265.828
+    },
+    {
+     "text": "It's the chain.",
+     "t0": 265.988,
+     "t1": 266.717
+    }
+   ],
+   "t1": 266.877
+  },
+  {
+   "id": "one2",
+   "part": "P9",
+   "t0": 266.877,
+   "sent": [
+    {
+     "text": "Your glutes push, your hamstrings catch, your hip flexors pull, your calves hold, your Achilles springs, and your foot finishes.",
+     "t0": 266.877,
+     "t1": 272.11
+    },
+    {
+     "text": "If one link is weak, the whole chain is slow.",
+     "t0": 272.27,
+     "t1": 274.172
+    }
+   ],
+   "t1": 274.332
+  },
+  {
+   "id": "one3",
+   "part": "P9",
+   "t0": 274.332,
+   "sent": [
+    {
+     "text": "That's why the fastest sprinters aren't always the biggest.",
+     "t0": 274.332,
+     "t1": 276.765
+    },
+    {
+     "text": "They're the stiffest and the springiest.",
+     "t0": 276.925,
+     "t1": 278.362
+    },
+    {
+     "text": "They hit the ground hard and get off it fast.",
+     "t0": 278.522,
+     "t1": 280.309
+    }
+   ],
+   "t1": 280.469
+  },
+  {
+   "id": "one4",
+   "part": "P9",
+   "t0": 280.469,
+   "sent": [
+    {
+     "text": "Here's your weekly plan.",
+     "t0": 280.469,
+     "t1": 281.477
+    },
+    {
+     "text": "Two days of springs, pogo hops, ankling, and jump rope.",
+     "t0": 281.637,
+     "t1": 284.294
+    },
+    {
+     "text": "Two days of strength, Nordics, hip thrusts, and bent knee calf raises.",
+     "t0": 284.454,
+     "t1": 287.439
+    },
+    {
+     "text": "And sprint fast, with full rest, every week.",
+     "t0": 287.599,
+     "t1": 289.46
+    }
+   ],
+   "t1": 289.62
+  },
+  {
+   "id": "cta",
+   "part": "P9",
+   "t0": 289.62,
+   "sent": [
+    {
+     "text": "Which body part is your weakest?",
+     "t0": 289.62,
+     "t1": 290.986
+    },
+    {
+     "text": "Comment it below.",
+     "t0": 291.146,
+     "t1": 292.035
+    },
+    {
+     "text": "And follow Slider Academy for more speed science.",
+     "t0": 292.195,
+     "t1": 294.558
+    }
+   ],
+   "t1": 303.218
+  }
+ ],
+ "breaks": [
+  {
+   "part": "P1",
+   "label": "GROUND FORCE",
+   "say": "Part one! Ground force.",
+   "lead0": 28.06,
+   "t0": 29.419,
+   "t1": 31.019
+  },
+  {
+   "part": "P2",
+   "label": "THE ACHILLES",
+   "say": "Part two! The Achilles tendon.",
+   "lead0": 59.876,
+   "t0": 61.461,
+   "t1": 63.061
+  },
+  {
+   "part": "P3",
+   "label": "ANKLE STIFFNESS",
+   "say": "Part three! Ankle stiffness.",
+   "lead0": 98.829,
+   "t0": 100.338,
+   "t1": 101.938
+  },
+  {
+   "part": "P4",
+   "label": "THE CALVES",
+   "say": "Part four! The calves, and the hidden one.",
+   "lead0": 126.59,
+   "t0": 128.466,
+   "t1": 130.066
+  },
+  {
+   "part": "P5",
+   "label": "HIP FLEXORS",
+   "say": "Part five! The hip flexors.",
+   "lead0": 157.08,
+   "t0": 158.66,
+   "t1": 160.26
+  },
+  {
+   "part": "P6",
+   "label": "HAMSTRINGS",
+   "say": "Part six! The hamstrings.",
+   "lead0": 185.304,
+   "t0": 186.782,
+   "t1": 188.382
+  },
+  {
+   "part": "P7",
+   "label": "THE GLUTES",
+   "say": "Part seven! The glutes.",
+   "lead0": 215.039,
+   "t0": 216.386,
+   "t1": 217.986
+  },
+  {
+   "part": "P8",
+   "label": "THE FEET",
+   "say": "Part eight! Your feet.",
+   "lead0": 238.473,
+   "t0": 239.665,
+   "t1": 241.265
+  },
+  {
+   "part": "P9",
+   "label": "THE NUMBER ONE THING",
+   "say": "Part nine! The number one thing.",
+   "lead0": 259.71,
+   "t0": 261.274,
+   "t1": 262.874
+  }
+ ]
+}
